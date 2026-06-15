@@ -1,0 +1,2683 @@
+{
+  "language": "en",
+  "language_probability": 0.998,
+  "duration_sec": 1615.37,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.68,
+      "text": "Back in 2002, I got banned from playing EverQuest."
+    },
+    {
+      "start": 3.68,
+      "end": 8.0,
+      "text": "This was a massive multiplayer online role-playing game, or MMO RPG."
+    },
+    {
+      "start": 8.0,
+      "end": 12.16,
+      "text": "I spent years playing the game as a half-elf-bar traveling through the world of Norath."
+    },
+    {
+      "start": 12.16,
+      "end": 15.68,
+      "text": "I consumed my life, but I had ventures that I'll never forget."
+    },
+    {
+      "start": 15.68,
+      "end": 20.72,
+      "text": "Like the time I got together with eight other players and killed dragons like Lady Vox and Nagefin,"
+    },
+    {
+      "start": 20.72,
+      "end": 24.0,
+      "text": "but after years of doing the same repetitive things over and over,"
+    },
+    {
+      "start": 24.0,
+      "end": 27.2,
+      "text": "and making it to the top, I got bored, and I quit."
+    },
+    {
+      "start": 28.0,
+      "end": 31.68,
+      "text": "But that didn't last long because I found myself playing again a few weeks later."
+    },
+    {
+      "start": 31.68,
+      "end": 35.44,
+      "text": "I had spent years working on my character, and it was just too hard to let it go."
+    },
+    {
+      "start": 35.44,
+      "end": 38.08,
+      "text": "I got to the point where I just couldn't quit the game."
+    },
+    {
+      "start": 38.08,
+      "end": 42.56,
+      "text": "So the only solution I could think of to force me to quit was to find a way to get banned."
+    },
+    {
+      "start": 43.2,
+      "end": 44.88,
+      "text": "So I started using a bot."
+    },
+    {
+      "start": 44.88,
+      "end": 48.0,
+      "text": "The bot would take control of my character and automate it for me."
+    },
+    {
+      "start": 48.0,
+      "end": 50.08,
+      "text": "This was strictly against game rules."
+    },
+    {
+      "start": 50.08,
+      "end": 54.72,
+      "text": "I would leave the bot run all night long fighting monsters and gain experience while I was sleeping."
+    },
+    {
+      "start": 54.72,
+      "end": 58.08,
+      "text": "And when I woke, I was surprised to see that I was still fighting monsters."
+    },
+    {
+      "start": 58.64,
+      "end": 63.12,
+      "text": "Still not banned. I kept botting and letting it run night after night,"
+    },
+    {
+      "start": 63.12,
+      "end": 66.48,
+      "text": "and eventually players complained to a GM or Game Master,"
+    },
+    {
+      "start": 66.48,
+      "end": 68.32,
+      "text": "which is like the game's admin."
+    },
+    {
+      "start": 68.32,
+      "end": 70.0,
+      "text": "And I got just what I wanted."
+    },
+    {
+      "start": 70.0,
+      "end": 70.4,
+      "text": "Banned."
+    },
+    {
+      "start": 71.6,
+      "end": 73.92,
+      "text": "While this story is epic in my own memories,"
+    },
+    {
+      "start": 73.92,
+      "end": 76.16,
+      "text": "it's nothing compared to the story you're about to hear."
+    },
+    {
+      "start": 76.96,
+      "end": 80.96,
+      "text": "You're about to hear possibly the most epic online video game story of all time."
+    },
+    {
+      "start": 81.68,
+      "end": 85.76,
+      "text": "This tale is so crazy that it was even featured in Wired Magazine."
+    },
+    {
+      "start": 85.76,
+      "end": 89.04,
+      "text": "The world will become altered in ways you never expected,"
+    },
+    {
+      "start": 89.04,
+      "end": 91.36,
+      "text": "and there will be massive amounts of gold and wealth,"
+    },
+    {
+      "start": 91.36,
+      "end": 94.24,
+      "text": "so gather around and listen to a tale of epic proportions."
+    },
+    {
+      "start": 97.28,
+      "end": 101.6,
+      "text": "This is Darknet Diaries, true stories from the dark side of the internet."
+    },
+    {
+      "start": 102.4,
+      "end": 103.44,
+      "text": "I'm Jack Recyder."
+    },
+    {
+      "start": 104.16,
+      "end": 112.48,
+      "text": "This episode is sponsored by Draughta."
+    },
+    {
+      "start": 112.48,
+      "end": 115.44,
+      "text": "Let's face it, if you're leading GRC at your organization,"
+    },
+    {
+      "start": 115.44,
+      "end": 119.2,
+      "text": "chances are you're drowning in a sea of spreadsheets every day."
+    },
+    {
+      "start": 119.2,
+      "end": 123.2,
+      "text": "Balancing security, risk, and compliance in an ever-changing landscape of threats"
+    },
+    {
+      "start": 123.2,
+      "end": 127.36,
+      "text": "and regulatory frameworks can feel like running a never-ending marathon."
+    },
+    {
+      "start": 127.36,
+      "end": 130.4,
+      "text": "Enter Draughta's agentic trust management platform,"
+    },
+    {
+      "start": 130.4,
+      "end": 132.24,
+      "text": "designed for leaders like you."
+    },
+    {
+      "start": 132.32,
+      "end": 136.24,
+      "text": "Draughta automates the tedious tasks, security questionnaires, responses,"
+    },
+    {
+      "start": 136.24,
+      "end": 138.72,
+      "text": "continuous evidence collection, and much more,"
+    },
+    {
+      "start": 138.72,
+      "end": 141.04,
+      "text": "saving you hundreds of hours each year."
+    },
+    {
+      "start": 141.04,
+      "end": 144.64,
+      "text": "With Draughta, you can spend less time chasing documents and more time solving"
+    },
+    {
+      "start": 144.64,
+      "end": 146.08,
+      "text": "real security problems."
+    },
+    {
+      "start": 146.08,
+      "end": 149.12,
+      "text": "With Draughta, you also get access to a powerful trust center,"
+    },
+    {
+      "start": 149.12,
+      "end": 153.12,
+      "text": "a live customizable product that supports you in expediting your never-ending"
+    },
+    {
+      "start": 153.12,
+      "end": 155.76,
+      "text": "security review requests in the deal process."
+    },
+    {
+      "start": 155.76,
+      "end": 158.96,
+      "text": "It's perfect for sharing your security posture with stakeholders"
+    },
+    {
+      "start": 158.96,
+      "end": 162.0,
+      "text": "or potential customers cutting down on the back and forth questions"
+    },
+    {
+      "start": 162.0,
+      "end": 164.24,
+      "text": "and building trust at every interaction."
+    },
+    {
+      "start": 164.24,
+      "end": 167.6,
+      "text": "Ready to modernize your GRC program and take back your time?"
+    },
+    {
+      "start": 168.32,
+      "end": 171.6,
+      "text": "Visit Draughta.com slash Darknet Diaries to learn more."
+    },
+    {
+      "start": 171.6,
+      "end": 175.28,
+      "text": "That's Draughta spelled D-R-A-T-A."
+    },
+    {
+      "start": 175.28,
+      "end": 178.0,
+      "text": "Draughta.com slash Darknet Diaries."
+    },
+    {
+      "start": 183.04,
+      "end": 185.28,
+      "text": "This episode is sponsored by Vanta."
+    },
+    {
+      "start": 185.28,
+      "end": 189.2,
+      "text": "What's the one thing in business that's spreading as fast as AI?"
+    },
+    {
+      "start": 189.84,
+      "end": 190.8,
+      "text": "Risk."
+    },
+    {
+      "start": 190.8,
+      "end": 195.28,
+      "text": "Every new tool your team signs up for, every vendor that turns on AI features,"
+    },
+    {
+      "start": 195.28,
+      "end": 199.76,
+      "text": "every new integration, each one is an opportunity for something to go wrong,"
+    },
+    {
+      "start": 199.76,
+      "end": 203.52,
+      "text": "and most security programs weren't built for AI's pace of growth."
+    },
+    {
+      "start": 203.52,
+      "end": 204.64,
+      "text": "Enter Vanta."
+    },
+    {
+      "start": 204.64,
+      "end": 210.56,
+      "text": "Vanta is the number one agentic trust platform used by over 16,000 fast moving companies"
+    },
+    {
+      "start": 210.56,
+      "end": 214.72,
+      "text": "like Ramp, Cursor, and Harvey to ensure they're always audit ready."
+    },
+    {
+      "start": 214.72,
+      "end": 218.8,
+      "text": "And now Vanta is helping companies like yours watch for the risks that show up"
+    },
+    {
+      "start": 218.8,
+      "end": 220.08,
+      "text": "between audits."
+    },
+    {
+      "start": 220.08,
+      "end": 223.52,
+      "text": "Across your vendors, your AI tools, your whole environment."
+    },
+    {
+      "start": 223.52,
+      "end": 224.0,
+      "text": "How?"
+    },
+    {
+      "start": 224.0,
+      "end": 228.64,
+      "text": "The Vanta agent works like a 24-7 GRC engineer in the background,"
+    },
+    {
+      "start": 228.64,
+      "end": 230.8,
+      "text": "finding issues, drafting fixes for you,"
+    },
+    {
+      "start": 230.8,
+      "end": 234.32,
+      "text": "and cutting vendor assessment time by up to 50%."
+    },
+    {
+      "start": 234.32,
+      "end": 237.28,
+      "text": "Whether you're a fast growing startup or a global enterprise,"
+    },
+    {
+      "start": 237.28,
+      "end": 241.84,
+      "text": "Vanta is here to help you automate your security and compliance and earn and prove trust."
+    },
+    {
+      "start": 241.84,
+      "end": 244.72,
+      "text": "Get started today at Vanta.com slash Darknet."
+    },
+    {
+      "start": 244.72,
+      "end": 256.0,
+      "text": "I feel really lucky to have captured this story."
+    },
+    {
+      "start": 256.0,
+      "end": 259.84,
+      "text": "This is one that almost got away and disappeared into the sunset forever."
+    },
+    {
+      "start": 259.84,
+      "end": 261.68,
+      "text": "It's a rare one to be heard."
+    },
+    {
+      "start": 261.68,
+      "end": 263.92,
+      "text": "This is a story from a guy named Manfred."
+    },
+    {
+      "start": 263.92,
+      "end": 265.52,
+      "text": "Hello, hey, how's it going?"
+    },
+    {
+      "start": 265.52,
+      "end": 268.64,
+      "text": "Manfred has kept his story quiet for 20 years."
+    },
+    {
+      "start": 268.64,
+      "end": 272.08,
+      "text": "He's never publicly told these stories until this year."
+    },
+    {
+      "start": 272.16,
+      "end": 274.16,
+      "text": "He first spoke about this at DEFCON,"
+    },
+    {
+      "start": 274.16,
+      "end": 276.56,
+      "text": "the largest hacker conference in the world."
+    },
+    {
+      "start": 276.56,
+      "end": 278.96,
+      "text": "But he didn't get to say everything he wanted to say."
+    },
+    {
+      "start": 278.96,
+      "end": 283.28,
+      "text": "So I was going to show two zero-day exploits in a couple of games."
+    },
+    {
+      "start": 284.0,
+      "end": 289.36,
+      "text": "So I was in the green room at DEFCON like 15 minutes before my talk."
+    },
+    {
+      "start": 290.24,
+      "end": 295.68,
+      "text": "One of the DEFCON team members, Goons, they asked me what my talks about"
+    },
+    {
+      "start": 295.68,
+      "end": 300.16,
+      "text": "and began the subject of me demonstrating this exploit."
+    },
+    {
+      "start": 300.96,
+      "end": 305.12,
+      "text": "He went and talked to another Goon and they both came back to me"
+    },
+    {
+      "start": 305.12,
+      "end": 306.96,
+      "text": "and they were like, you probably don't want to do this."
+    },
+    {
+      "start": 307.92,
+      "end": 309.52,
+      "text": "Like you can talk about the exploit."
+    },
+    {
+      "start": 309.52,
+      "end": 311.84,
+      "text": "Just don't demonstrate how to reproduce it."
+    },
+    {
+      "start": 312.4,
+      "end": 315.36,
+      "text": "So then I was like, you know, you guys are probably right."
+    },
+    {
+      "start": 315.36,
+      "end": 318.8,
+      "text": "He did talk about the numerous games he did hack during his DEFCON talk,"
+    },
+    {
+      "start": 319.52,
+      "end": 321.68,
+      "text": "which was recorded and put on YouTube."
+    },
+    {
+      "start": 321.68,
+      "end": 322.96,
+      "text": "But that didn't last long."
+    },
+    {
+      "start": 322.96,
+      "end": 327.68,
+      "text": "My DEFCON talk got taken down due to like a copyright claim by arena"
+    },
+    {
+      "start": 327.68,
+      "end": 329.44,
+      "text": "that the makers of Guild Wars 2."
+    },
+    {
+      "start": 329.52,
+      "end": 333.68,
+      "text": "As you can see, this story is not only rare, but in some ways, for Bidden."
+    },
+    {
+      "start": 334.48,
+      "end": 336.0,
+      "text": "So let's begin, shall we?"
+    },
+    {
+      "start": 338.08,
+      "end": 340.08,
+      "text": "First off, what kind of name is Manfred?"
+    },
+    {
+      "start": 340.8,
+      "end": 346.56,
+      "text": "So back in the early days of Ultima Online, I did a lot of peaking, griefing,"
+    },
+    {
+      "start": 346.56,
+      "end": 347.44,
+      "text": "and all that good stuff."
+    },
+    {
+      "start": 348.16,
+      "end": 352.56,
+      "text": "So originally, my name wasn't Manfred, it was Fuck Chop."
+    },
+    {
+      "start": 353.52,
+      "end": 356.24,
+      "text": "P-H-U-C-K-E-C-H-O-P."
+    },
+    {
+      "start": 357.84,
+      "end": 361.28,
+      "text": "I guess it kind of like added insults to injury to the players that I'd kill"
+    },
+    {
+      "start": 361.28,
+      "end": 363.68,
+      "text": "and they called their hard earned resources."
+    },
+    {
+      "start": 364.4,
+      "end": 367.92,
+      "text": "All good fun, you know, it's not me in real life."
+    },
+    {
+      "start": 367.92,
+      "end": 370.64,
+      "text": "It was just a game and I did all good fun."
+    },
+    {
+      "start": 370.64,
+      "end": 377.76,
+      "text": "Under that name of Fuck Chop, I player killed PKD, as it's called, for weeks and maybe months."
+    },
+    {
+      "start": 378.4,
+      "end": 385.12,
+      "text": "And then one day, I was just think AFK and town, under guard protection next to an in-game bank."
+    },
+    {
+      "start": 386.0,
+      "end": 389.52,
+      "text": "And I went out to get some crispy cream donuts for lunch."
+    },
+    {
+      "start": 389.52,
+      "end": 391.76,
+      "text": "That was my usual lunch, like a dozen of those."
+    },
+    {
+      "start": 392.56,
+      "end": 393.36,
+      "text": "They're pretty awesome."
+    },
+    {
+      "start": 394.24,
+      "end": 398.48,
+      "text": "I came back and I looked at my character and my name was Manfred."
+    },
+    {
+      "start": 399.52,
+      "end": 401.12,
+      "text": "I was like, hmm, this is interesting."
+    },
+    {
+      "start": 402.08,
+      "end": 407.28,
+      "text": "So I looked at the chat log and I saw that GM told me that"
+    },
+    {
+      "start": 407.28,
+      "end": 410.0,
+      "text": "he can't have me going around killing players as Fuck Chop."
+    },
+    {
+      "start": 411.44,
+      "end": 413.76,
+      "text": "He's like, you can kill players or whatever."
+    },
+    {
+      "start": 413.76,
+      "end": 419.36,
+      "text": "It's part of the game but we can't have that name so he just changed my name to a random name"
+    },
+    {
+      "start": 419.36,
+      "end": 422.72,
+      "text": "and it happened to be Manfred and it stuck ever since."
+    },
+    {
+      "start": 423.28,
+      "end": 425.52,
+      "text": "That story took place 20 years ago."
+    },
+    {
+      "start": 425.52,
+      "end": 428.32,
+      "text": "Manfred has been playing MMO RPGs ever since."
+    },
+    {
+      "start": 429.04,
+      "end": 430.56,
+      "text": "It always starts out the same way."
+    },
+    {
+      "start": 430.56,
+      "end": 433.92,
+      "text": "He'll play, have fun, learn the game inside and out,"
+    },
+    {
+      "start": 433.92,
+      "end": 436.72,
+      "text": "and then eventually get bored and start to tinker with it."
+    },
+    {
+      "start": 436.72,
+      "end": 441.52,
+      "text": "For fun, I reverse into your games and they reverse into your how the protocol talks to the server"
+    },
+    {
+      "start": 442.4,
+      "end": 445.6,
+      "text": "and vice versa, how the server talks back to the client."
+    },
+    {
+      "start": 445.6,
+      "end": 447.52,
+      "text": "He hacks online video games."
+    },
+    {
+      "start": 447.52,
+      "end": 448.8,
+      "text": "This is what he's good at."
+    },
+    {
+      "start": 448.8,
+      "end": 453.04,
+      "text": "And after 20 years of doing this, he's an expert at finding bugs and MMOs."
+    },
+    {
+      "start": 453.04,
+      "end": 455.68,
+      "text": "He captures the packets and analyzes what's in them."
+    },
+    {
+      "start": 455.68,
+      "end": 459.04,
+      "text": "He'll inject his own data into packets and see how the game responds."
+    },
+    {
+      "start": 459.04,
+      "end": 462.72,
+      "text": "He'll find ways into the game client and manipulate what traffic is sent to the server."
+    },
+    {
+      "start": 463.28,
+      "end": 466.48,
+      "text": "The exploit he finds in almost every game is an integer overflow."
+    },
+    {
+      "start": 466.96,
+      "end": 470.08,
+      "text": "To understand this, imagine you have a clock and the time is 1 o'clock."
+    },
+    {
+      "start": 470.88,
+      "end": 475.12,
+      "text": "Now, if you were to subtract 1 minute from it, the time would then be 1259."
+    },
+    {
+      "start": 475.6,
+      "end": 479.04,
+      "text": "Do you see how by subtracting it resulted in a larger number?"
+    },
+    {
+      "start": 479.6,
+      "end": 481.92,
+      "text": "Computers have a limit of how high they can count."
+    },
+    {
+      "start": 481.92,
+      "end": 486.96,
+      "text": "And once they hit that limit, it rolls all the way around to the lowest number they can count."
+    },
+    {
+      "start": 486.96,
+      "end": 490.8,
+      "text": "And video games don't always check if you can subtract from the lowest amounts."
+    },
+    {
+      "start": 490.8,
+      "end": 494.96,
+      "text": "So Manfred tries to subtract from 0 and he sometimes gets surprising results."
+    },
+    {
+      "start": 495.6,
+      "end": 498.8,
+      "text": "He's doing this at the packet level, sort of like a man in the middle."
+    },
+    {
+      "start": 498.8,
+      "end": 502.4,
+      "text": "When a packet is sent from his computer to the server, he captures it,"
+    },
+    {
+      "start": 502.4,
+      "end": 504.24,
+      "text": "changes some values, and sends it off."
+    },
+    {
+      "start": 504.88,
+      "end": 508.88,
+      "text": "He's been doing this for a long time, so he can pretty much find bugs in any game."
+    },
+    {
+      "start": 509.44,
+      "end": 511.68,
+      "text": "So far, he's found bugs in all these games."
+    },
+    {
+      "start": 511.68,
+      "end": 518.0,
+      "text": "Ultimate online, Dark Age of Camelon, Anarchy Online, Lineage 2, Final Fantasy Online,"
+    },
+    {
+      "start": 518.64,
+      "end": 523.6,
+      "text": "the first one, World of Warcraft, Rift Online, Elder Scrolls Online,"
+    },
+    {
+      "start": 523.6,
+      "end": 529.52,
+      "text": "Lord of the Rings Online, Rift Online, the second Final Fantasy XIV, Guild Wars 2,"
+    },
+    {
+      "start": 529.52,
+      "end": 532.8,
+      "text": "and Wild Star Online, I'm sure I forgot, Fiverr 6 more."
+    },
+    {
+      "start": 533.6,
+      "end": 537.44,
+      "text": "Because I personally played a lot of World of Warcraft, let's start there."
+    },
+    {
+      "start": 538.8,
+      "end": 543.44,
+      "text": "World of Warcraft was leading the pack as the most popular MMORPG in 2007."
+    },
+    {
+      "start": 543.44,
+      "end": 547.04,
+      "text": "Back when I was playing it, I think it had close to 10 million players."
+    },
+    {
+      "start": 547.04,
+      "end": 550.8,
+      "text": "Manfred had been playing for a while, when he was having fun, leveling up his characters,"
+    },
+    {
+      "start": 550.8,
+      "end": 552.72,
+      "text": "fighting creatures, and exploring the world."
+    },
+    {
+      "start": 552.72,
+      "end": 555.04,
+      "text": "This game had a thing called a talent system."
+    },
+    {
+      "start": 555.04,
+      "end": 559.68,
+      "text": "For every level you level up, you get one talent point to put into improving your character."
+    },
+    {
+      "start": 559.68,
+      "end": 563.2,
+      "text": "Manfred became curious what packets the computer was sending to the server"
+    },
+    {
+      "start": 563.2,
+      "end": 564.88,
+      "text": "when he would use a talent point."
+    },
+    {
+      "start": 564.88,
+      "end": 566.24,
+      "text": "But there was a problem."
+    },
+    {
+      "start": 566.24,
+      "end": 569.12,
+      "text": "The packets between his computer and the server were encrypted,"
+    },
+    {
+      "start": 569.12,
+      "end": 572.32,
+      "text": "so he couldn't see what was inside them, or inject his own data in it."
+    },
+    {
+      "start": 573.04,
+      "end": 575.76,
+      "text": "But he's a reverse engineer, so he starts to tinker with,"
+    },
+    {
+      "start": 576.0,
+      "end": 579.6,
+      "text": "slightly modifying the game client, so I could take over the communication"
+    },
+    {
+      "start": 581.92,
+      "end": 584.8,
+      "text": "before encryption happens when the packets are outgoing,"
+    },
+    {
+      "start": 584.8,
+      "end": 589.2,
+      "text": "and I take over communication after encryption happens when they're coming from the server."
+    },
+    {
+      "start": 589.2,
+      "end": 591.92,
+      "text": "Once he has his hooks in the game communication,"
+    },
+    {
+      "start": 591.92,
+      "end": 595.36,
+      "text": "he played the game and spent a talent point to boost his character."
+    },
+    {
+      "start": 595.36,
+      "end": 597.92,
+      "text": "And he saw what the data looks like when this happens."
+    },
+    {
+      "start": 597.92,
+      "end": 600.88,
+      "text": "So he tried replaying that same packet back to the game client."
+    },
+    {
+      "start": 601.68,
+      "end": 604.88,
+      "text": "What he was expecting to see was that he had spent one talent point"
+    },
+    {
+      "start": 604.88,
+      "end": 606.72,
+      "text": "and his talent would go up by one."
+    },
+    {
+      "start": 606.72,
+      "end": 612.88,
+      "text": "And I noticed that my skills didn't match up with the talent points I spent."
+    },
+    {
+      "start": 612.88,
+      "end": 617.6,
+      "text": "There was like a disconnect, like, supposedly I had, for example,"
+    },
+    {
+      "start": 617.6,
+      "end": 619.92,
+      "text": "like 15 skill points in this one's kill tree,"
+    },
+    {
+      "start": 621.28,
+      "end": 624.72,
+      "text": "but I didn't use any of my talent points, which was weird."
+    },
+    {
+      "start": 626.08,
+      "end": 631.36,
+      "text": "Somehow, at least initially, I thought it was just a client side glitch where I raised my"
+    },
+    {
+      "start": 632.32,
+      "end": 635.04,
+      "text": "talents without using any skill points."
+    },
+    {
+      "start": 635.04,
+      "end": 637.2,
+      "text": "So I logged out of the game, closed down the client,"
+    },
+    {
+      "start": 637.92,
+      "end": 641.12,
+      "text": "and I'd pull up a fresh copy of my character from the server,"
+    },
+    {
+      "start": 641.12,
+      "end": 644.32,
+      "text": "and that would tell me the true story of what's going on."
+    },
+    {
+      "start": 644.32,
+      "end": 647.84,
+      "text": "So I logged into the game, and I still have my, you know, whatever, 15"
+    },
+    {
+      "start": 648.64,
+      "end": 652.16,
+      "text": "points in my talent tree, and I still have my 15 skill points."
+    },
+    {
+      "start": 652.16,
+      "end": 655.2,
+      "text": "So I was like, okay, this is interesting. Let's see what's going on here."
+    },
+    {
+      "start": 656.96,
+      "end": 659.6,
+      "text": "Talent points are rare, and you can only get a certain amount."
+    },
+    {
+      "start": 659.6,
+      "end": 662.72,
+      "text": "And you could only spend a maximum of five on a specific skill,"
+    },
+    {
+      "start": 662.72,
+      "end": 666.88,
+      "text": "but Manfred found a way to spend talent points without using talent points,"
+    },
+    {
+      "start": 666.88,
+      "end": 668.48,
+      "text": "and to spend more than five."
+    },
+    {
+      "start": 668.48,
+      "end": 673.2,
+      "text": "I was able to boost it up to 15 points using only five points."
+    },
+    {
+      "start": 673.92,
+      "end": 678.88,
+      "text": "Any exploits that improves your character's strength or give you an advantage over another player"
+    },
+    {
+      "start": 678.88,
+      "end": 682.64,
+      "text": "were pretty significant, because, you know, you gained an advantage,"
+    },
+    {
+      "start": 682.64,
+      "end": 685.76,
+      "text": "an unfair advantage over 10 million players, basically."
+    },
+    {
+      "start": 685.76,
+      "end": 688.88,
+      "text": "After Manfred overloaded his talents with this exploit,"
+    },
+    {
+      "start": 688.88,
+      "end": 694.24,
+      "text": "he became godlike in the game. His powers were far more superior than any other player."
+    },
+    {
+      "start": 694.24,
+      "end": 699.28,
+      "text": "He started decking out his character and all the best equipment and made himself even more powerful."
+    },
+    {
+      "start": 699.28,
+      "end": 703.12,
+      "text": "And then I want to see if I could like complete the dungeon solo."
+    },
+    {
+      "start": 703.12,
+      "end": 707.2,
+      "text": "He was able to easily clear dungeons that normally takes five people to complete,"
+    },
+    {
+      "start": 707.2,
+      "end": 710.32,
+      "text": "allowing him to gather even better equipment and improving more."
+    },
+    {
+      "start": 710.32,
+      "end": 714.8,
+      "text": "He kept pushing his abilities to see what was possible to do with this super character."
+    },
+    {
+      "start": 714.88,
+      "end": 717.2,
+      "text": "At one point his goal became molten core."
+    },
+    {
+      "start": 717.2,
+      "end": 720.96,
+      "text": "This was a raid level dungeon, which required 40 people to clear,"
+    },
+    {
+      "start": 720.96,
+      "end": 722.32,
+      "text": "so he tried to solo it."
+    },
+    {
+      "start": 722.32,
+      "end": 726.32,
+      "text": "My character wasn't powerful enough to like complete molten core,"
+    },
+    {
+      "start": 726.32,
+      "end": 729.52,
+      "text": "so we started getting some friends together."
+    },
+    {
+      "start": 729.52,
+      "end": 733.84,
+      "text": "So I buffed up my characters and my friends characters,"
+    },
+    {
+      "start": 734.96,
+      "end": 739.12,
+      "text": "and we go in and complete molten core, which I think was a 40% dungeon up."
+    },
+    {
+      "start": 739.12,
+      "end": 741.44,
+      "text": "We do it with like eight people."
+    },
+    {
+      "start": 742.4,
+      "end": 745.28,
+      "text": "It was a lot of fun, it was challenging."
+    },
+    {
+      "start": 745.28,
+      "end": 753.04,
+      "text": "We used the style of the exploit to complete dungeons with very few people for probably eight to nine months."
+    },
+    {
+      "start": 757.2,
+      "end": 761.2,
+      "text": "The game developers never detected or caught manfred doing these exploits."
+    },
+    {
+      "start": 761.2,
+      "end": 764.72,
+      "text": "You'd think they'd have metrics on all these dungeons and they could see"
+    },
+    {
+      "start": 765.76,
+      "end": 769.76,
+      "text": "how quickly a group of players could finish the dungeon or what not."
+    },
+    {
+      "start": 770.08,
+      "end": 772.08,
+      "text": "But they didn't."
+    },
+    {
+      "start": 772.08,
+      "end": 774.48,
+      "text": "He went back to reverse engineering the client."
+    },
+    {
+      "start": 774.48,
+      "end": 778.24,
+      "text": "He found there were debug packets that were enabled in production servers."
+    },
+    {
+      "start": 778.88,
+      "end": 781.84,
+      "text": "After spending time analyzing the debug packets,"
+    },
+    {
+      "start": 781.84,
+      "end": 784.4,
+      "text": "he found ways of doing some amazing things."
+    },
+    {
+      "start": 784.4,
+      "end": 787.76,
+      "text": "Things like broadcasting messages to the entire server,"
+    },
+    {
+      "start": 787.76,
+      "end": 789.76,
+      "text": "like teleport directly to the player."
+    },
+    {
+      "start": 789.76,
+      "end": 792.08,
+      "text": "Even after using these exploits for a few months,"
+    },
+    {
+      "start": 792.08,
+      "end": 793.92,
+      "text": "he still wasn't caught or detected."
+    },
+    {
+      "start": 793.92,
+      "end": 795.92,
+      "text": "So he eventually started getting bored with the game,"
+    },
+    {
+      "start": 795.92,
+      "end": 798.96,
+      "text": "and decided to see how far he can push this before getting banned."
+    },
+    {
+      "start": 799.04,
+      "end": 801.36,
+      "text": "So usually the way this ends is in PvP."
+    },
+    {
+      "start": 802.48,
+      "end": 805.76,
+      "text": "People complain when they get killed instantly."
+    },
+    {
+      "start": 806.32,
+      "end": 809.52,
+      "text": "So we started going out into the PvP lands and"
+    },
+    {
+      "start": 811.2,
+      "end": 816.88,
+      "text": "just basically one child and people killing a person like a super buffed up"
+    },
+    {
+      "start": 816.88,
+      "end": 820.64,
+      "text": "level 80 person or level 50, whatever the level cap was back then."
+    },
+    {
+      "start": 820.64,
+      "end": 822.72,
+      "text": "You know, in a single hit or a couple of hits."
+    },
+    {
+      "start": 823.36,
+      "end": 826.48,
+      "text": "So the players just started playing, they take screenshots,"
+    },
+    {
+      "start": 826.48,
+      "end": 833.36,
+      "text": "state, call GMs, and you know, fairly quickly maybe one or two weeks,"
+    },
+    {
+      "start": 833.36,
+      "end": 836.48,
+      "text": "maybe three weeks afterwards, we don't get banned."
+    },
+    {
+      "start": 837.6,
+      "end": 840.08,
+      "text": "What surprises me most about this story is how a game,"
+    },
+    {
+      "start": 840.08,
+      "end": 843.04,
+      "text": "the size of World of Warcraft can have these exploits in them."
+    },
+    {
+      "start": 843.68,
+      "end": 847.84,
+      "text": "The game had 10 million players who were all paying $15 a month to play."
+    },
+    {
+      "start": 847.84,
+      "end": 851.84,
+      "text": "The game developers were bringing in over $100 million a month"
+    },
+    {
+      "start": 851.84,
+      "end": 853.6,
+      "text": "or $3 million a day."
+    },
+    {
+      "start": 854.32,
+      "end": 857.68,
+      "text": "With a budget like that, you'd think they'd have solved every exploit."
+    },
+    {
+      "start": 858.24,
+      "end": 861.84,
+      "text": "That was a huge oversight on the developer's part."
+    },
+    {
+      "start": 861.84,
+      "end": 866.4,
+      "text": "You know, they shouldn't have included the development packets and their production"
+    },
+    {
+      "start": 867.12,
+      "end": 870.64,
+      "text": "MMORPG on the scale of a World of Warcraft."
+    },
+    {
+      "start": 870.64,
+      "end": 873.28,
+      "text": "So while Manfred was banned from World of Warcraft,"
+    },
+    {
+      "start": 873.28,
+      "end": 876.48,
+      "text": "it was no problem for him because he could just move on to another game."
+    },
+    {
+      "start": 878.56,
+      "end": 880.8,
+      "text": "This episode is sponsored by Ripley."
+    },
+    {
+      "start": 880.88,
+      "end": 883.6,
+      "text": "Let's face it, any AI can give you business insights,"
+    },
+    {
+      "start": 883.6,
+      "end": 887.92,
+      "text": "but Ripley gives you AI that takes action across your global workforce."
+    },
+    {
+      "start": 887.92,
+      "end": 889.76,
+      "text": "So what makes them different?"
+    },
+    {
+      "start": 889.76,
+      "end": 893.68,
+      "text": "Ripley AI is built on your live global workforce data."
+    },
+    {
+      "start": 893.68,
+      "end": 898.24,
+      "text": "It's one platform giving you one unified source of truth with HR, IT,"
+    },
+    {
+      "start": 898.24,
+      "end": 900.64,
+      "text": "and Finance connected from day one."
+    },
+    {
+      "start": 900.64,
+      "end": 904.48,
+      "text": "This means they can operate with the full context of your live business,"
+    },
+    {
+      "start": 904.48,
+      "end": 908.96,
+      "text": "surfacing insights and taking action using your org chart and comp history"
+    },
+    {
+      "start": 909.04,
+      "end": 912.08,
+      "text": "and device inventory even tenure and so much more."
+    },
+    {
+      "start": 912.08,
+      "end": 914.56,
+      "text": "This means you can ask Ripley AI something like,"
+    },
+    {
+      "start": 914.56,
+      "end": 916.24,
+      "text": "Who are my top performers this year?"
+    },
+    {
+      "start": 916.24,
+      "end": 919.76,
+      "text": "And instantly receiver reports supported by your data."
+    },
+    {
+      "start": 919.76,
+      "end": 924.48,
+      "text": "It can take this report and suggest a retention strategy turning insight into action."
+    },
+    {
+      "start": 924.48,
+      "end": 926.88,
+      "text": "Don't settle for AI that's all talk."
+    },
+    {
+      "start": 926.88,
+      "end": 930.8,
+      "text": "Head to Ripley.ai slash darknet and get the only AI"
+    },
+    {
+      "start": 930.8,
+      "end": 934.0,
+      "text": "built to give you full visibility across your business"
+    },
+    {
+      "start": 934.0,
+      "end": 937.28,
+      "text": "and take complex actions across your entire organization."
+    },
+    {
+      "start": 937.28,
+      "end": 941.68,
+      "text": "That's Ripley spelled R-I-P-P-L-I-N-G."
+    },
+    {
+      "start": 941.68,
+      "end": 944.88,
+      "text": "Ripley.ai slash darknet."
+    },
+    {
+      "start": 944.88,
+      "end": 946.88,
+      "text": "Sign up for exclusive access today."
+    },
+    {
+      "start": 951.52,
+      "end": 954.4,
+      "text": "A few years before that, he played a game called Shadow Bay."
+    },
+    {
+      "start": 954.4,
+      "end": 956.32,
+      "text": "It was an MMO RPG."
+    },
+    {
+      "start": 956.32,
+      "end": 958.48,
+      "text": "You level up your character by killing monsters,"
+    },
+    {
+      "start": 958.48,
+      "end": 960.88,
+      "text": "equipment, new items, and you fight other players too,"
+    },
+    {
+      "start": 960.88,
+      "end": 962.56,
+      "text": "but only in certain areas."
+    },
+    {
+      "start": 962.56,
+      "end": 965.2,
+      "text": "Menfred was amazed at how buggy this game was."
+    },
+    {
+      "start": 965.2,
+      "end": 968.24,
+      "text": "He concluded the game must have skipped any alpha testing,"
+    },
+    {
+      "start": 968.24,
+      "end": 971.6,
+      "text": "any beta testing, and went directly to final release."
+    },
+    {
+      "start": 971.6,
+      "end": 974.08,
+      "text": "In all his 20 years of hacking video games,"
+    },
+    {
+      "start": 974.08,
+      "end": 978.0,
+      "text": "none have come close to how bad Shadow Bay was in terms of bugs."
+    },
+    {
+      "start": 978.0,
+      "end": 981.52,
+      "text": "So I think Shadow Bay deserves its own category"
+    },
+    {
+      "start": 981.52,
+      "end": 983.52,
+      "text": "and maybe it will be made after it."
+    },
+    {
+      "start": 984.4,
+      "end": 988.08,
+      "text": "Shadow Bay was so hopelessly insecure that,"
+    },
+    {
+      "start": 988.08,
+      "end": 991.84,
+      "text": "you know, if I were to write a game to demonstrate to game developers,"
+    },
+    {
+      "start": 991.84,
+      "end": 996.24,
+      "text": "no, do not write the game like this because this is very insecure."
+    },
+    {
+      "start": 996.24,
+      "end": 998.0,
+      "text": "I'd basically give him Shadow Bay."
+    },
+    {
+      "start": 998.0,
+      "end": 1000.32,
+      "text": "The story starts the same way as others."
+    },
+    {
+      "start": 1000.32,
+      "end": 1002.8,
+      "text": "Menfred played the game, got good at it,"
+    },
+    {
+      "start": 1002.8,
+      "end": 1005.76,
+      "text": "and then got bored and started reverse engineering the client."
+    },
+    {
+      "start": 1005.76,
+      "end": 1007.84,
+      "text": "He saw that when you get experience points,"
+    },
+    {
+      "start": 1007.84,
+      "end": 1009.2,
+      "text": "a packet is sent to the game,"
+    },
+    {
+      "start": 1009.2,
+      "end": 1012.0,
+      "text": "indicating how many experience points you just earned."
+    },
+    {
+      "start": 1012.0,
+      "end": 1014.72,
+      "text": "He captured that packet, sent it a second time,"
+    },
+    {
+      "start": 1014.72,
+      "end": 1017.12,
+      "text": "and sure enough he got experience points in the game"
+    },
+    {
+      "start": 1017.12,
+      "end": 1019.36,
+      "text": "just for resending that packet again."
+    },
+    {
+      "start": 1019.36,
+      "end": 1021.84,
+      "text": "He could keep getting unlimited experience points"
+    },
+    {
+      "start": 1021.84,
+      "end": 1025.04,
+      "text": "by just sending specially crafted packets to the server."
+    },
+    {
+      "start": 1025.04,
+      "end": 1027.52,
+      "text": "Within a few minutes, he gained over 100 levels."
+    },
+    {
+      "start": 1030.08,
+      "end": 1032.32,
+      "text": "He found that there was no server side validation"
+    },
+    {
+      "start": 1032.32,
+      "end": 1034.32,
+      "text": "for any packet he sent,"
+    },
+    {
+      "start": 1034.32,
+      "end": 1036.08,
+      "text": "so he could do almost anything he wanted."
+    },
+    {
+      "start": 1036.96,
+      "end": 1038.8,
+      "text": "He could open up other players' bank faults,"
+    },
+    {
+      "start": 1040.08,
+      "end": 1041.12,
+      "text": "and take items from them."
+    },
+    {
+      "start": 1041.76,
+      "end": 1044.08,
+      "text": "He could load any piece of equipment into his inventory."
+    },
+    {
+      "start": 1044.8,
+      "end": 1048.24,
+      "text": "He could even gain massive amounts of strength and hit points."
+    },
+    {
+      "start": 1049.92,
+      "end": 1053.68,
+      "text": "Pretty much anything that I tried and exploit I tried worked."
+    },
+    {
+      "start": 1054.64,
+      "end": 1057.84,
+      "text": "It was like, is this real life?"
+    },
+    {
+      "start": 1057.84,
+      "end": 1060.56,
+      "text": "He tried to see if anyone would be willing to buy equipment,"
+    },
+    {
+      "start": 1060.56,
+      "end": 1062.96,
+      "text": "gold, or characters from him for real dollars."
+    },
+    {
+      "start": 1063.52,
+      "end": 1065.12,
+      "text": "But there just wasn't enough demand"
+    },
+    {
+      "start": 1065.12,
+      "end": 1067.92,
+      "text": "because there wasn't enough players playing Shadow Bay."
+    },
+    {
+      "start": 1068.48,
+      "end": 1070.32,
+      "text": "He decided the game was so buggy"
+    },
+    {
+      "start": 1070.32,
+      "end": 1071.84,
+      "text": "and he didn't want to play it anymore."
+    },
+    {
+      "start": 1071.84,
+      "end": 1075.04,
+      "text": "So we just decided to do a grand finale hack"
+    },
+    {
+      "start": 1075.04,
+      "end": 1077.52,
+      "text": "and basically unassault the game and move on."
+    },
+    {
+      "start": 1078.4,
+      "end": 1082.4,
+      "text": "I knew if we made this super obvious"
+    },
+    {
+      "start": 1082.4,
+      "end": 1084.32,
+      "text": "that the servers would get rolled back."
+    },
+    {
+      "start": 1084.32,
+      "end": 1087.04,
+      "text": "So we did have to kind of go over the top"
+    },
+    {
+      "start": 1087.04,
+      "end": 1088.72,
+      "text": "because I mean if we killed a few players here"
+    },
+    {
+      "start": 1088.72,
+      "end": 1089.76,
+      "text": "and they're in blah, blah, blah, blah,"
+    },
+    {
+      "start": 1090.88,
+      "end": 1092.96,
+      "text": "they'd complain to developers on the forums"
+    },
+    {
+      "start": 1092.96,
+      "end": 1094.32,
+      "text": "and they ignored it."
+    },
+    {
+      "start": 1094.32,
+      "end": 1098.64,
+      "text": "But if we do like a mass scale game mechanic"
+    },
+    {
+      "start": 1098.64,
+      "end": 1101.84,
+      "text": "changing attack where it kills hundreds of players"
+    },
+    {
+      "start": 1102.56,
+      "end": 1104.8,
+      "text": "and totally alter the rules of the game,"
+    },
+    {
+      "start": 1105.76,
+      "end": 1106.96,
+      "text": "then they get rolled back."
+    },
+    {
+      "start": 1107.76,
+      "end": 1112.16,
+      "text": "So one of our grand finale acts was to basically"
+    },
+    {
+      "start": 1112.16,
+      "end": 1114.72,
+      "text": "teleport high level monsters"
+    },
+    {
+      "start": 1114.72,
+      "end": 1115.84,
+      "text": "into safe havens."
+    },
+    {
+      "start": 1115.84,
+      "end": 1117.44,
+      "text": "So these that new players should start"
+    },
+    {
+      "start": 1117.44,
+      "end": 1120.0,
+      "text": "and so like let's say create a new character in Shadow Bay"
+    },
+    {
+      "start": 1120.0,
+      "end": 1122.08,
+      "text": "and you're sent into this little island"
+    },
+    {
+      "start": 1122.08,
+      "end": 1123.92,
+      "text": "where the game teaches you how to play."
+    },
+    {
+      "start": 1123.92,
+      "end": 1125.76,
+      "text": "It's supposed to be completely safe."
+    },
+    {
+      "start": 1126.56,
+      "end": 1129.12,
+      "text": "But we teleported like level 200 monsters"
+    },
+    {
+      "start": 1129.12,
+      "end": 1131.36,
+      "text": "in there to kill anybody that joined the game."
+    },
+    {
+      "start": 1132.0,
+      "end": 1133.76,
+      "text": "So you joined the game as a new player"
+    },
+    {
+      "start": 1133.76,
+      "end": 1136.0,
+      "text": "and then suddenly this level 200 dragon"
+    },
+    {
+      "start": 1136.0,
+      "end": 1137.28,
+      "text": "just totally destiny."
+    },
+    {
+      "start": 1138.08,
+      "end": 1140.48,
+      "text": "So on this little island of new players"
+    },
+    {
+      "start": 1141.36,
+      "end": 1144.4,
+      "text": "we probably killed dozens and dozens and dozens"
+    },
+    {
+      "start": 1144.4,
+      "end": 1146.72,
+      "text": "of new players joining the game"
+    },
+    {
+      "start": 1146.72,
+      "end": 1150.88,
+      "text": "and responding over like a course of 30 minutes to an hour."
+    },
+    {
+      "start": 1154.08,
+      "end": 1156.72,
+      "text": "We teleported an entire town full of people"
+    },
+    {
+      "start": 1156.72,
+      "end": 1157.68,
+      "text": "like under the ocean."
+    },
+    {
+      "start": 1158.4,
+      "end": 1160.08,
+      "text": "So they'd slowly drown"
+    },
+    {
+      "start": 1161.68,
+      "end": 1163.12,
+      "text": "you know they weren't drawing fast enough"
+    },
+    {
+      "start": 1163.28,
+      "end": 1165.28,
+      "text": "so we also teleported the monsters with them"
+    },
+    {
+      "start": 1165.84,
+      "end": 1168.08,
+      "text": "so that the monsters would kill the drowning players."
+    },
+    {
+      "start": 1169.68,
+      "end": 1171.92,
+      "text": "So you know we're killing newbies"
+    },
+    {
+      "start": 1171.92,
+      "end": 1172.96,
+      "text": "joining in the game."
+    },
+    {
+      "start": 1172.96,
+      "end": 1174.88,
+      "text": "We're killing active players"
+    },
+    {
+      "start": 1174.88,
+      "end": 1177.52,
+      "text": "where teleporting players into the ocean"
+    },
+    {
+      "start": 1178.24,
+      "end": 1179.6,
+      "text": "is just completely chaos."
+    },
+    {
+      "start": 1182.4,
+      "end": 1184.8,
+      "text": "It was yeah it was pretty funny."
+    },
+    {
+      "start": 1184.8,
+      "end": 1186.32,
+      "text": "I mean it was all good fun"
+    },
+    {
+      "start": 1186.32,
+      "end": 1188.24,
+      "text": "and I was kind of shocked and awe."
+    },
+    {
+      "start": 1188.24,
+      "end": 1190.8,
+      "text": "It was funny that you know"
+    },
+    {
+      "start": 1190.88,
+      "end": 1192.48,
+      "text": "that the events that were going on"
+    },
+    {
+      "start": 1192.48,
+      "end": 1194.8,
+      "text": "you know players being teleported under the sea"
+    },
+    {
+      "start": 1194.8,
+      "end": 1197.84,
+      "text": "monsters being teleported into new areas"
+    },
+    {
+      "start": 1197.84,
+      "end": 1199.76,
+      "text": "where players are supposed to be safe."
+    },
+    {
+      "start": 1199.76,
+      "end": 1201.04,
+      "text": "I was shocking that you know"
+    },
+    {
+      "start": 1201.04,
+      "end": 1203.36,
+      "text": "how is it possible that we could pull this off"
+    },
+    {
+      "start": 1203.36,
+      "end": 1204.88,
+      "text": "and it's supposedly a final game."
+    },
+    {
+      "start": 1205.44,
+      "end": 1206.96,
+      "text": "But still that wasn't enough."
+    },
+    {
+      "start": 1206.96,
+      "end": 1209.2,
+      "text": "He decided to make every safe zone in the game"
+    },
+    {
+      "start": 1209.2,
+      "end": 1210.16,
+      "text": "a PvP zone."
+    },
+    {
+      "start": 1210.72,
+      "end": 1212.8,
+      "text": "This means the players could attack other players"
+    },
+    {
+      "start": 1212.8,
+      "end": 1214.24,
+      "text": "anywhere in the world."
+    },
+    {
+      "start": 1214.24,
+      "end": 1216.08,
+      "text": "There was no place to hide."
+    },
+    {
+      "start": 1216.08,
+      "end": 1218.0,
+      "text": "Renford had used his exploits too"
+    },
+    {
+      "start": 1218.0,
+      "end": 1219.52,
+      "text": "level his character high up"
+    },
+    {
+      "start": 1219.6,
+      "end": 1221.84,
+      "text": "and gave his character all the best equipment in the game."
+    },
+    {
+      "start": 1222.72,
+      "end": 1225.44,
+      "text": "So now that the whole world is a PvP area"
+    },
+    {
+      "start": 1225.44,
+      "end": 1226.88,
+      "text": "you can guess what he did next."
+    },
+    {
+      "start": 1227.68,
+      "end": 1229.28,
+      "text": "Uh me and my friends are just going"
+    },
+    {
+      "start": 1229.28,
+      "end": 1230.96,
+      "text": "to get a decimating everybody"
+    },
+    {
+      "start": 1230.96,
+      "end": 1233.76,
+      "text": "with highly overpowered characters."
+    },
+    {
+      "start": 1234.96,
+      "end": 1237.52,
+      "text": "Yeah yeah it was completely chaos"
+    },
+    {
+      "start": 1237.52,
+      "end": 1238.56,
+      "text": "and this order"
+    },
+    {
+      "start": 1241.28,
+      "end": 1242.0,
+      "text": "all good fun."
+    },
+    {
+      "start": 1242.08,
+      "end": 1250.48,
+      "text": "Manfred's chaos impacted everyone on the entire server."
+    },
+    {
+      "start": 1250.48,
+      "end": 1253.6,
+      "text": "There were hundreds of tombstones everywhere you looked"
+    },
+    {
+      "start": 1253.6,
+      "end": 1256.8,
+      "text": "and everyone was wondering what in the world is happening."
+    },
+    {
+      "start": 1256.8,
+      "end": 1258.88,
+      "text": "Some people are saying the gods went crazy"
+    },
+    {
+      "start": 1258.88,
+      "end": 1260.88,
+      "text": "and other people are saying there's bugs in the game."
+    },
+    {
+      "start": 1261.52,
+      "end": 1263.76,
+      "text": "After about an hour of total chaos"
+    },
+    {
+      "start": 1263.76,
+      "end": 1265.12,
+      "text": "the servers went offline."
+    },
+    {
+      "start": 1266.48,
+      "end": 1268.24,
+      "text": "Him and his friends were banned from the game"
+    },
+    {
+      "start": 1268.24,
+      "end": 1270.24,
+      "text": "and the server rolled back to a save point"
+    },
+    {
+      "start": 1270.24,
+      "end": 1271.44,
+      "text": "before the chaos began."
+    },
+    {
+      "start": 1272.08,
+      "end": 1273.92,
+      "text": "And all players were restored."
+    },
+    {
+      "start": 1273.92,
+      "end": 1275.52,
+      "text": "Initially the shadowbait people thought"
+    },
+    {
+      "start": 1275.52,
+      "end": 1277.92,
+      "text": "you know somebody rooted their servers"
+    },
+    {
+      "start": 1278.88,
+      "end": 1281.2,
+      "text": "you know gained the legal access to their servers"
+    },
+    {
+      "start": 1281.2,
+      "end": 1283.28,
+      "text": "and they thought their servers were compromised"
+    },
+    {
+      "start": 1283.28,
+      "end": 1284.8,
+      "text": "when all we were doing was just"
+    },
+    {
+      "start": 1285.44,
+      "end": 1286.72,
+      "text": "using in-game mechanics"
+    },
+    {
+      "start": 1287.68,
+      "end": 1288.96,
+      "text": "and they look at the aftermath"
+    },
+    {
+      "start": 1288.96,
+      "end": 1290.64,
+      "text": "and the shadowbait informs."
+    },
+    {
+      "start": 1290.64,
+      "end": 1292.16,
+      "text": "And some of the players were saying like"
+    },
+    {
+      "start": 1292.72,
+      "end": 1293.76,
+      "text": "this should happen more often."
+    },
+    {
+      "start": 1293.76,
+      "end": 1295.36,
+      "text": "This was like the most fun they've ever had"
+    },
+    {
+      "start": 1295.36,
+      "end": 1296.24,
+      "text": "since they bought the game."
+    },
+    {
+      "start": 1297.36,
+      "end": 1298.56,
+      "text": "So I mean"
+    },
+    {
+      "start": 1299.12,
+      "end": 1301.44,
+      "text": "there were some players that were kind of annoyed"
+    },
+    {
+      "start": 1301.76,
+      "end": 1303.68,
+      "text": "and some players were like hey this is pretty cool."
+    },
+    {
+      "start": 1303.68,
+      "end": 1304.4,
+      "text": "Let's do it again."
+    },
+    {
+      "start": 1305.36,
+      "end": 1307.44,
+      "text": "This shadowbaiting hack was so ridiculous"
+    },
+    {
+      "start": 1307.44,
+      "end": 1309.2,
+      "text": "that wired wrote an article about it"
+    },
+    {
+      "start": 1309.2,
+      "end": 1311.04,
+      "text": "back in 2003 when it happened."
+    },
+    {
+      "start": 1311.68,
+      "end": 1313.52,
+      "text": "Nobody ever knew who was behind this"
+    },
+    {
+      "start": 1313.52,
+      "end": 1314.08,
+      "text": "until now."
+    },
+    {
+      "start": 1314.88,
+      "end": 1317.28,
+      "text": "Wired posted a comment from the game developers"
+    },
+    {
+      "start": 1317.28,
+      "end": 1318.32,
+      "text": "which said quote"
+    },
+    {
+      "start": 1318.32,
+      "end": 1319.76,
+      "text": "we're working with law enforcement"
+    },
+    {
+      "start": 1319.76,
+      "end": 1322.0,
+      "text": "and we promise all of you that these individuals"
+    },
+    {
+      "start": 1322.0,
+      "end": 1324.72,
+      "text": "will be prosecuted to the full extent of the law."
+    },
+    {
+      "start": 1324.72,
+      "end": 1325.2,
+      "text": "End quote."
+    },
+    {
+      "start": 1326.4,
+      "end": 1327.36,
+      "text": "That was all bark."
+    },
+    {
+      "start": 1328.0,
+      "end": 1330.8,
+      "text": "I think they realized that their servers weren't compromised"
+    },
+    {
+      "start": 1330.96,
+      "end": 1333.76,
+      "text": "and we were just using the game protocol"
+    },
+    {
+      "start": 1333.76,
+      "end": 1335.52,
+      "text": "and the game logic against itself"
+    },
+    {
+      "start": 1335.52,
+      "end": 1338.48,
+      "text": "by finding unintended features"
+    },
+    {
+      "start": 1338.48,
+      "end": 1339.84,
+      "text": "and the protocol."
+    },
+    {
+      "start": 1340.56,
+      "end": 1343.04,
+      "text": "Manfred was never contacted by game developers"
+    },
+    {
+      "start": 1343.04,
+      "end": 1344.8,
+      "text": "or law enforcement for this event."
+    },
+    {
+      "start": 1345.92,
+      "end": 1348.0,
+      "text": "Manfred has tried working with game developers"
+    },
+    {
+      "start": 1348.0,
+      "end": 1350.48,
+      "text": "to responsibly disclose the bugs he finds."
+    },
+    {
+      "start": 1350.48,
+      "end": 1352.72,
+      "text": "Back in the early days when I started doing this"
+    },
+    {
+      "start": 1352.72,
+      "end": 1355.76,
+      "text": "I tried to work with game developers"
+    },
+    {
+      "start": 1356.4,
+      "end": 1358.0,
+      "text": "and it's always backfired."
+    },
+    {
+      "start": 1358.64,
+      "end": 1361.68,
+      "text": "For one example would be anarchy online"
+    },
+    {
+      "start": 1361.68,
+      "end": 1364.96,
+      "text": "and I think it came out in 2000 or 2001."
+    },
+    {
+      "start": 1365.68,
+      "end": 1369.28,
+      "text": "So I page GM and game and I go hey"
+    },
+    {
+      "start": 1369.28,
+      "end": 1371.92,
+      "text": "I want to talk to one of your developers"
+    },
+    {
+      "start": 1371.92,
+      "end": 1373.52,
+      "text": "about some exploits I found."
+    },
+    {
+      "start": 1375.04,
+      "end": 1379.04,
+      "text": "So we go in and we talk in IRC"
+    },
+    {
+      "start": 1379.04,
+      "end": 1381.84,
+      "text": "you know we can go on a band outside the game"
+    },
+    {
+      "start": 1382.4,
+      "end": 1384.16,
+      "text": "and talk over IRC"
+    },
+    {
+      "start": 1384.16,
+      "end": 1386.48,
+      "text": "and we're like here's these exploits"
+    },
+    {
+      "start": 1386.64,
+      "end": 1387.76,
+      "text": "and here's how we produce them"
+    },
+    {
+      "start": 1387.76,
+      "end": 1388.72,
+      "text": "and here's how to do them"
+    },
+    {
+      "start": 1389.68,
+      "end": 1391.04,
+      "text": "and they're like okay cool thanks"
+    },
+    {
+      "start": 1392.72,
+      "end": 1395.2,
+      "text": "next day we wake up and our accounts are banned"
+    },
+    {
+      "start": 1396.4,
+      "end": 1399.2,
+      "text": "this happened twice early on"
+    },
+    {
+      "start": 1399.68,
+      "end": 1402.08,
+      "text": "and you know if it happens twice"
+    },
+    {
+      "start": 1402.08,
+      "end": 1404.08,
+      "text": "or if it happens in one game"
+    },
+    {
+      "start": 1404.08,
+      "end": 1405.36,
+      "text": "and then it happens in another game"
+    },
+    {
+      "start": 1405.36,
+      "end": 1407.04,
+      "text": "with a completely different development theme"
+    },
+    {
+      "start": 1407.52,
+      "end": 1408.88,
+      "text": "and you got to assume you know"
+    },
+    {
+      "start": 1408.88,
+      "end": 1411.12,
+      "text": "maybe the game industry doesn't want to work with"
+    },
+    {
+      "start": 1411.12,
+      "end": 1413.52,
+      "text": "people responsibly disclosing hacks"
+    },
+    {
+      "start": 1413.52,
+      "end": 1414.72,
+      "text": "I think their main point is"
+    },
+    {
+      "start": 1414.72,
+      "end": 1416.24,
+      "text": "they don't want people"
+    },
+    {
+      "start": 1416.24,
+      "end": 1418.4,
+      "text": "reversions during their client in the first place"
+    },
+    {
+      "start": 1418.4,
+      "end": 1419.52,
+      "text": "so maybe"
+    },
+    {
+      "start": 1419.52,
+      "end": 1422.4,
+      "text": "I think that's their motive for banning people"
+    },
+    {
+      "start": 1422.4,
+      "end": 1424.16,
+      "text": "that find these sorts of things"
+    },
+    {
+      "start": 1424.16,
+      "end": 1425.68,
+      "text": "but it's kind of counterintuitive"
+    },
+    {
+      "start": 1425.68,
+      "end": 1426.88,
+      "text": "because you don't want to ban the people"
+    },
+    {
+      "start": 1426.88,
+      "end": 1428.24,
+      "text": "that are trying to help you out"
+    },
+    {
+      "start": 1428.24,
+      "end": 1430.4,
+      "text": "you'd think they'd want to give us resources"
+    },
+    {
+      "start": 1430.4,
+      "end": 1432.32,
+      "text": "or additional resources or be like hey"
+    },
+    {
+      "start": 1432.32,
+      "end": 1434.0,
+      "text": "here's some free accounts and here's"
+    },
+    {
+      "start": 1434.0,
+      "end": 1435.84,
+      "text": "you know here's our private test servers"
+    },
+    {
+      "start": 1436.72,
+      "end": 1438.08,
+      "text": "have that"
+    },
+    {
+      "start": 1438.08,
+      "end": 1439.2,
+      "text": "you know the opposite happens"
+    },
+    {
+      "start": 1439.2,
+      "end": 1440.48,
+      "text": "they just said"
+    },
+    {
+      "start": 1440.48,
+      "end": 1441.92,
+      "text": "we're gonna ban you"
+    },
+    {
+      "start": 1441.92,
+      "end": 1443.12,
+      "text": "don't come back"
+    },
+    {
+      "start": 1443.12,
+      "end": 1445.52,
+      "text": "this year Manfred gave a talk at DEFCON"
+    },
+    {
+      "start": 1445.52,
+      "end": 1448.0,
+      "text": "he was going to expose two unfixed bugs"
+    },
+    {
+      "start": 1448.0,
+      "end": 1449.52,
+      "text": "and Elder Scrolls Online"
+    },
+    {
+      "start": 1449.52,
+      "end": 1451.12,
+      "text": "and Wildstar Online"
+    },
+    {
+      "start": 1451.12,
+      "end": 1453.44,
+      "text": "he decided not to demonstrate the hack"
+    },
+    {
+      "start": 1453.44,
+      "end": 1454.48,
+      "text": "after the talk"
+    },
+    {
+      "start": 1454.48,
+      "end": 1455.36,
+      "text": "one of the companies"
+    },
+    {
+      "start": 1456.4,
+      "end": 1458.72,
+      "text": "that was behind Elder Scrolls Online"
+    },
+    {
+      "start": 1458.72,
+      "end": 1459.52,
+      "text": "came up to me"
+    },
+    {
+      "start": 1460.48,
+      "end": 1462.32,
+      "text": "and they were like here's my business card"
+    },
+    {
+      "start": 1462.32,
+      "end": 1462.8,
+      "text": "let's talk"
+    },
+    {
+      "start": 1464.32,
+      "end": 1465.36,
+      "text": "so I talked to them"
+    },
+    {
+      "start": 1465.36,
+      "end": 1466.8,
+      "text": "I showed them the exploit"
+    },
+    {
+      "start": 1467.84,
+      "end": 1468.96,
+      "text": "shortly after DEFCON"
+    },
+    {
+      "start": 1470.56,
+      "end": 1471.76,
+      "text": "while we were still in Vegas"
+    },
+    {
+      "start": 1471.76,
+      "end": 1473.52,
+      "text": "I showed it to them in person"
+    },
+    {
+      "start": 1473.52,
+      "end": 1474.72,
+      "text": "and they were like cool thanks"
+    },
+    {
+      "start": 1476.8,
+      "end": 1479.28,
+      "text": "the other one for Wildstar Online"
+    },
+    {
+      "start": 1479.28,
+      "end": 1480.72,
+      "text": "I sent them an email"
+    },
+    {
+      "start": 1480.72,
+      "end": 1481.44,
+      "text": "describing"
+    },
+    {
+      "start": 1483.12,
+      "end": 1484.32,
+      "text": "the issue at hand"
+    },
+    {
+      "start": 1484.32,
+      "end": 1485.84,
+      "text": "and its ramifications"
+    },
+    {
+      "start": 1487.36,
+      "end": 1488.96,
+      "text": "and they got back to me"
+    },
+    {
+      "start": 1488.96,
+      "end": 1490.56,
+      "text": "and said cool thanks"
+    },
+    {
+      "start": 1490.56,
+      "end": 1491.36,
+      "text": "and that's about it"
+    },
+    {
+      "start": 1492.64,
+      "end": 1494.24,
+      "text": "for Elder Scrolls Online"
+    },
+    {
+      "start": 1496.24,
+      "end": 1498.32,
+      "text": "I last checked about a month and a half ago"
+    },
+    {
+      "start": 1498.96,
+      "end": 1500.0,
+      "text": "which was about"
+    },
+    {
+      "start": 1500.96,
+      "end": 1502.48,
+      "text": "six weeks after DEFCON"
+    },
+    {
+      "start": 1502.48,
+      "end": 1503.2,
+      "text": "and disclosure"
+    },
+    {
+      "start": 1503.76,
+      "end": 1505.36,
+      "text": "and it still hasn't been fixed"
+    },
+    {
+      "start": 1507.12,
+      "end": 1508.0,
+      "text": "Wildstar Online"
+    },
+    {
+      "start": 1508.0,
+      "end": 1509.04,
+      "text": "I haven't checked since"
+    },
+    {
+      "start": 1510.56,
+      "end": 1512.08,
+      "text": "but this is just chapter one"
+    },
+    {
+      "start": 1512.08,
+      "end": 1514.08,
+      "text": "of Manfred's epic journey"
+    },
+    {
+      "start": 1514.08,
+      "end": 1516.16,
+      "text": "all of these exploits you've heard are just for fun"
+    },
+    {
+      "start": 1516.88,
+      "end": 1518.72,
+      "text": "but he found exploits in other games"
+    },
+    {
+      "start": 1518.72,
+      "end": 1520.72,
+      "text": "that would change his life for decades"
+    },
+    {
+      "start": 1521.36,
+      "end": 1523.6,
+      "text": "he found ways to turn his virtual items"
+    },
+    {
+      "start": 1523.6,
+      "end": 1525.44,
+      "text": "into real US dollars"
+    },
+    {
+      "start": 1526.16,
+      "end": 1528.24,
+      "text": "no longer was this about funding games"
+    },
+    {
+      "start": 1528.4,
+      "end": 1530.72,
+      "text": "it became a serious full-time business"
+    },
+    {
+      "start": 1530.72,
+      "end": 1532.16,
+      "text": "let me just say that"
+    },
+    {
+      "start": 1532.16,
+      "end": 1534.16,
+      "text": "given the option of getting a day job"
+    },
+    {
+      "start": 1534.96,
+      "end": 1536.24,
+      "text": "as a software engineer"
+    },
+    {
+      "start": 1537.04,
+      "end": 1538.48,
+      "text": "and you can imagine how much"
+    },
+    {
+      "start": 1538.48,
+      "end": 1540.16,
+      "text": "a software engineer makes these"
+    },
+    {
+      "start": 1540.16,
+      "end": 1541.84,
+      "text": "given the option of doing that"
+    },
+    {
+      "start": 1541.84,
+      "end": 1542.32,
+      "text": "versus"
+    },
+    {
+      "start": 1543.28,
+      "end": 1544.64,
+      "text": "hacking online video games"
+    },
+    {
+      "start": 1545.28,
+      "end": 1547.28,
+      "text": "I chose to hack online video games"
+    },
+    {
+      "start": 1548.08,
+      "end": 1548.88,
+      "text": "because the pay"
+    },
+    {
+      "start": 1549.92,
+      "end": 1550.64,
+      "text": "was good"
+    },
+    {
+      "start": 1550.64,
+      "end": 1553.28,
+      "text": "but also because I was running my own business"
+    },
+    {
+      "start": 1553.28,
+      "end": 1554.96,
+      "text": "and making my own hours"
+    },
+    {
+      "start": 1555.84,
+      "end": 1557.68,
+      "text": "join us in part two of this story"
+    },
+    {
+      "start": 1557.68,
+      "end": 1559.92,
+      "text": "as we shift from putting coins into the game"
+    },
+    {
+      "start": 1559.92,
+      "end": 1561.76,
+      "text": "to taking coins out of the game"
+    },
+    {
+      "start": 1567.52,
+      "end": 1569.84,
+      "text": "you've been listening to Darknet Diaries"
+    },
+    {
+      "start": 1569.84,
+      "end": 1571.12,
+      "text": "there's a bunch of screenshots"
+    },
+    {
+      "start": 1571.12,
+      "end": 1574.0,
+      "text": "of Manfred's adventures at darknetdiaries.com"
+    },
+    {
+      "start": 1574.0,
+      "end": 1575.04,
+      "text": "be sure to check them out"
+    },
+    {
+      "start": 1575.04,
+      "end": 1576.48,
+      "text": "as well as links to some of the stories"
+    },
+    {
+      "start": 1576.48,
+      "end": 1577.68,
+      "text": "that were mentioned"
+    },
+    {
+      "start": 1577.68,
+      "end": 1579.84,
+      "text": "music is provided by Ian Alex Mack"
+    },
+    {
+      "start": 1579.84,
+      "end": 1580.8,
+      "text": "Kevin McClood"
+    },
+    {
+      "start": 1580.8,
+      "end": 1581.84,
+      "text": "and Tabletop Audio"
+    },
+    {
+      "start": 1587.68,
+      "end": 1601.92,
+      "text": "music"
+    },
+    {
+      "start": 1601.92,
+      "end": 1609.6,
+      "text": "a5, b1, b2, b3, b4, b5, c5"
+    },
+    {
+      "start": 1610.4,
+      "end": 1611.6,
+      "text": "let's play a game"
+    },
+    {
+      "start": 1612.24,
+      "end": 1613.04,
+      "text": "it's your move"
+    }
+  ],
+  "full_text": "Back in 2002, I got banned from playing EverQuest. This was a massive multiplayer online role-playing game, or MMO RPG. I spent years playing the game as a half-elf-bar traveling through the world of Norath. I consumed my life, but I had ventures that I'll never forget. Like the time I got together with eight other players and killed dragons like Lady Vox and Nagefin, but after years of doing the same repetitive things over and over, and making it to the top, I got bored, and I quit. But that didn't last long because I found myself playing again a few weeks later. I had spent years working on my character, and it was just too hard to let it go. I got to the point where I just couldn't quit the game. So the only solution I could think of to force me to quit was to find a way to get banned. So I started using a bot. The bot would take control of my character and automate it for me. This was strictly against game rules. I would leave the bot run all night long fighting monsters and gain experience while I was sleeping. And when I woke, I was surprised to see that I was still fighting monsters. Still not banned. I kept botting and letting it run night after night, and eventually players complained to a GM or Game Master, which is like the game's admin. And I got just what I wanted. Banned. While this story is epic in my own memories, it's nothing compared to the story you're about to hear. You're about to hear possibly the most epic online video game story of all time. This tale is so crazy that it was even featured in Wired Magazine. The world will become altered in ways you never expected, and there will be massive amounts of gold and wealth, so gather around and listen to a tale of epic proportions. This is Darknet Diaries, true stories from the dark side of the internet. I'm Jack Recyder. This episode is sponsored by Draughta. Let's face it, if you're leading GRC at your organization, chances are you're drowning in a sea of spreadsheets every day. Balancing security, risk, and compliance in an ever-changing landscape of threats and regulatory frameworks can feel like running a never-ending marathon. Enter Draughta's agentic trust management platform, designed for leaders like you. Draughta automates the tedious tasks, security questionnaires, responses, continuous evidence collection, and much more, saving you hundreds of hours each year. With Draughta, you can spend less time chasing documents and more time solving real security problems. With Draughta, you also get access to a powerful trust center, a live customizable product that supports you in expediting your never-ending security review requests in the deal process. It's perfect for sharing your security posture with stakeholders or potential customers cutting down on the back and forth questions and building trust at every interaction. Ready to modernize your GRC program and take back your time? Visit Draughta.com slash Darknet Diaries to learn more. That's Draughta spelled D-R-A-T-A. Draughta.com slash Darknet Diaries. This episode is sponsored by Vanta. What's the one thing in business that's spreading as fast as AI? Risk. Every new tool your team signs up for, every vendor that turns on AI features, every new integration, each one is an opportunity for something to go wrong, and most security programs weren't built for AI's pace of growth. Enter Vanta. Vanta is the number one agentic trust platform used by over 16,000 fast moving companies like Ramp, Cursor, and Harvey to ensure they're always audit ready. And now Vanta is helping companies like yours watch for the risks that show up between audits. Across your vendors, your AI tools, your whole environment. How? The Vanta agent works like a 24-7 GRC engineer in the background, finding issues, drafting fixes for you, and cutting vendor assessment time by up to 50%. Whether you're a fast growing startup or a global enterprise, Vanta is here to help you automate your security and compliance and earn and prove trust. Get started today at Vanta.com slash Darknet. I feel really lucky to have captured this story. This is one that almost got away and disappeared into the sunset forever. It's a rare one to be heard. This is a story from a guy named Manfred. Hello, hey, how's it going? Manfred has kept his story quiet for 20 years. He's never publicly told these stories until this year. He first spoke about this at DEFCON, the largest hacker conference in the world. But he didn't get to say everything he wanted to say. So I was going to show two zero-day exploits in a couple of games. So I was in the green room at DEFCON like 15 minutes before my talk. One of the DEFCON team members, Goons, they asked me what my talks about and began the subject of me demonstrating this exploit. He went and talked to another Goon and they both came back to me and they were like, you probably don't want to do this. Like you can talk about the exploit. Just don't demonstrate how to reproduce it. So then I was like, you know, you guys are probably right. He did talk about the numerous games he did hack during his DEFCON talk, which was recorded and put on YouTube. But that didn't last long. My DEFCON talk got taken down due to like a copyright claim by arena that the makers of Guild Wars 2. As you can see, this story is not only rare, but in some ways, for Bidden. So let's begin, shall we? First off, what kind of name is Manfred? So back in the early days of Ultima Online, I did a lot of peaking, griefing, and all that good stuff. So originally, my name wasn't Manfred, it was Fuck Chop. P-H-U-C-K-E-C-H-O-P. I guess it kind of like added insults to injury to the players that I'd kill and they called their hard earned resources. All good fun, you know, it's not me in real life. It was just a game and I did all good fun. Under that name of Fuck Chop, I player killed PKD, as it's called, for weeks and maybe months. And then one day, I was just think AFK and town, under guard protection next to an in-game bank. And I went out to get some crispy cream donuts for lunch. That was my usual lunch, like a dozen of those. They're pretty awesome. I came back and I looked at my character and my name was Manfred. I was like, hmm, this is interesting. So I looked at the chat log and I saw that GM told me that he can't have me going around killing players as Fuck Chop. He's like, you can kill players or whatever. It's part of the game but we can't have that name so he just changed my name to a random name and it happened to be Manfred and it stuck ever since. That story took place 20 years ago. Manfred has been playing MMO RPGs ever since. It always starts out the same way. He'll play, have fun, learn the game inside and out, and then eventually get bored and start to tinker with it. For fun, I reverse into your games and they reverse into your how the protocol talks to the server and vice versa, how the server talks back to the client. He hacks online video games. This is what he's good at. And after 20 years of doing this, he's an expert at finding bugs and MMOs. He captures the packets and analyzes what's in them. He'll inject his own data into packets and see how the game responds. He'll find ways into the game client and manipulate what traffic is sent to the server. The exploit he finds in almost every game is an integer overflow. To understand this, imagine you have a clock and the time is 1 o'clock. Now, if you were to subtract 1 minute from it, the time would then be 1259. Do you see how by subtracting it resulted in a larger number? Computers have a limit of how high they can count. And once they hit that limit, it rolls all the way around to the lowest number they can count. And video games don't always check if you can subtract from the lowest amounts. So Manfred tries to subtract from 0 and he sometimes gets surprising results. He's doing this at the packet level, sort of like a man in the middle. When a packet is sent from his computer to the server, he captures it, changes some values, and sends it off. He's been doing this for a long time, so he can pretty much find bugs in any game. So far, he's found bugs in all these games. Ultimate online, Dark Age of Camelon, Anarchy Online, Lineage 2, Final Fantasy Online, the first one, World of Warcraft, Rift Online, Elder Scrolls Online, Lord of the Rings Online, Rift Online, the second Final Fantasy XIV, Guild Wars 2, and Wild Star Online, I'm sure I forgot, Fiverr 6 more. Because I personally played a lot of World of Warcraft, let's start there. World of Warcraft was leading the pack as the most popular MMORPG in 2007. Back when I was playing it, I think it had close to 10 million players. Manfred had been playing for a while, when he was having fun, leveling up his characters, fighting creatures, and exploring the world. This game had a thing called a talent system. For every level you level up, you get one talent point to put into improving your character. Manfred became curious what packets the computer was sending to the server when he would use a talent point. But there was a problem. The packets between his computer and the server were encrypted, so he couldn't see what was inside them, or inject his own data in it. But he's a reverse engineer, so he starts to tinker with, slightly modifying the game client, so I could take over the communication before encryption happens when the packets are outgoing, and I take over communication after encryption happens when they're coming from the server. Once he has his hooks in the game communication, he played the game and spent a talent point to boost his character. And he saw what the data looks like when this happens. So he tried replaying that same packet back to the game client. What he was expecting to see was that he had spent one talent point and his talent would go up by one. And I noticed that my skills didn't match up with the talent points I spent. There was like a disconnect, like, supposedly I had, for example, like 15 skill points in this one's kill tree, but I didn't use any of my talent points, which was weird. Somehow, at least initially, I thought it was just a client side glitch where I raised my talents without using any skill points. So I logged out of the game, closed down the client, and I'd pull up a fresh copy of my character from the server, and that would tell me the true story of what's going on. So I logged into the game, and I still have my, you know, whatever, 15 points in my talent tree, and I still have my 15 skill points. So I was like, okay, this is interesting. Let's see what's going on here. Talent points are rare, and you can only get a certain amount. And you could only spend a maximum of five on a specific skill, but Manfred found a way to spend talent points without using talent points, and to spend more than five. I was able to boost it up to 15 points using only five points. Any exploits that improves your character's strength or give you an advantage over another player were pretty significant, because, you know, you gained an advantage, an unfair advantage over 10 million players, basically. After Manfred overloaded his talents with this exploit, he became godlike in the game. His powers were far more superior than any other player. He started decking out his character and all the best equipment and made himself even more powerful. And then I want to see if I could like complete the dungeon solo. He was able to easily clear dungeons that normally takes five people to complete, allowing him to gather even better equipment and improving more. He kept pushing his abilities to see what was possible to do with this super character. At one point his goal became molten core. This was a raid level dungeon, which required 40 people to clear, so he tried to solo it. My character wasn't powerful enough to like complete molten core, so we started getting some friends together. So I buffed up my characters and my friends characters, and we go in and complete molten core, which I think was a 40% dungeon up. We do it with like eight people. It was a lot of fun, it was challenging. We used the style of the exploit to complete dungeons with very few people for probably eight to nine months. The game developers never detected or caught manfred doing these exploits. You'd think they'd have metrics on all these dungeons and they could see how quickly a group of players could finish the dungeon or what not. But they didn't. He went back to reverse engineering the client. He found there were debug packets that were enabled in production servers. After spending time analyzing the debug packets, he found ways of doing some amazing things. Things like broadcasting messages to the entire server, like teleport directly to the player. Even after using these exploits for a few months, he still wasn't caught or detected. So he eventually started getting bored with the game, and decided to see how far he can push this before getting banned. So usually the way this ends is in PvP. People complain when they get killed instantly. So we started going out into the PvP lands and just basically one child and people killing a person like a super buffed up level 80 person or level 50, whatever the level cap was back then. You know, in a single hit or a couple of hits. So the players just started playing, they take screenshots, state, call GMs, and you know, fairly quickly maybe one or two weeks, maybe three weeks afterwards, we don't get banned. What surprises me most about this story is how a game, the size of World of Warcraft can have these exploits in them. The game had 10 million players who were all paying $15 a month to play. The game developers were bringing in over $100 million a month or $3 million a day. With a budget like that, you'd think they'd have solved every exploit. That was a huge oversight on the developer's part. You know, they shouldn't have included the development packets and their production MMORPG on the scale of a World of Warcraft. So while Manfred was banned from World of Warcraft, it was no problem for him because he could just move on to another game. This episode is sponsored by Ripley. Let's face it, any AI can give you business insights, but Ripley gives you AI that takes action across your global workforce. So what makes them different? Ripley AI is built on your live global workforce data. It's one platform giving you one unified source of truth with HR, IT, and Finance connected from day one. This means they can operate with the full context of your live business, surfacing insights and taking action using your org chart and comp history and device inventory even tenure and so much more. This means you can ask Ripley AI something like, Who are my top performers this year? And instantly receiver reports supported by your data. It can take this report and suggest a retention strategy turning insight into action. Don't settle for AI that's all talk. Head to Ripley.ai slash darknet and get the only AI built to give you full visibility across your business and take complex actions across your entire organization. That's Ripley spelled R-I-P-P-L-I-N-G. Ripley.ai slash darknet. Sign up for exclusive access today. A few years before that, he played a game called Shadow Bay. It was an MMO RPG. You level up your character by killing monsters, equipment, new items, and you fight other players too, but only in certain areas. Menfred was amazed at how buggy this game was. He concluded the game must have skipped any alpha testing, any beta testing, and went directly to final release. In all his 20 years of hacking video games, none have come close to how bad Shadow Bay was in terms of bugs. So I think Shadow Bay deserves its own category and maybe it will be made after it. Shadow Bay was so hopelessly insecure that, you know, if I were to write a game to demonstrate to game developers, no, do not write the game like this because this is very insecure. I'd basically give him Shadow Bay. The story starts the same way as others. Menfred played the game, got good at it, and then got bored and started reverse engineering the client. He saw that when you get experience points, a packet is sent to the game, indicating how many experience points you just earned. He captured that packet, sent it a second time, and sure enough he got experience points in the game just for resending that packet again. He could keep getting unlimited experience points by just sending specially crafted packets to the server. Within a few minutes, he gained over 100 levels. He found that there was no server side validation for any packet he sent, so he could do almost anything he wanted. He could open up other players' bank faults, and take items from them. He could load any piece of equipment into his inventory. He could even gain massive amounts of strength and hit points. Pretty much anything that I tried and exploit I tried worked. It was like, is this real life? He tried to see if anyone would be willing to buy equipment, gold, or characters from him for real dollars. But there just wasn't enough demand because there wasn't enough players playing Shadow Bay. He decided the game was so buggy and he didn't want to play it anymore. So we just decided to do a grand finale hack and basically unassault the game and move on. I knew if we made this super obvious that the servers would get rolled back. So we did have to kind of go over the top because I mean if we killed a few players here and they're in blah, blah, blah, blah, they'd complain to developers on the forums and they ignored it. But if we do like a mass scale game mechanic changing attack where it kills hundreds of players and totally alter the rules of the game, then they get rolled back. So one of our grand finale acts was to basically teleport high level monsters into safe havens. So these that new players should start and so like let's say create a new character in Shadow Bay and you're sent into this little island where the game teaches you how to play. It's supposed to be completely safe. But we teleported like level 200 monsters in there to kill anybody that joined the game. So you joined the game as a new player and then suddenly this level 200 dragon just totally destiny. So on this little island of new players we probably killed dozens and dozens and dozens of new players joining the game and responding over like a course of 30 minutes to an hour. We teleported an entire town full of people like under the ocean. So they'd slowly drown you know they weren't drawing fast enough so we also teleported the monsters with them so that the monsters would kill the drowning players. So you know we're killing newbies joining in the game. We're killing active players where teleporting players into the ocean is just completely chaos. It was yeah it was pretty funny. I mean it was all good fun and I was kind of shocked and awe. It was funny that you know that the events that were going on you know players being teleported under the sea monsters being teleported into new areas where players are supposed to be safe. I was shocking that you know how is it possible that we could pull this off and it's supposedly a final game. But still that wasn't enough. He decided to make every safe zone in the game a PvP zone. This means the players could attack other players anywhere in the world. There was no place to hide. Renford had used his exploits too level his character high up and gave his character all the best equipment in the game. So now that the whole world is a PvP area you can guess what he did next. Uh me and my friends are just going to get a decimating everybody with highly overpowered characters. Yeah yeah it was completely chaos and this order all good fun. Manfred's chaos impacted everyone on the entire server. There were hundreds of tombstones everywhere you looked and everyone was wondering what in the world is happening. Some people are saying the gods went crazy and other people are saying there's bugs in the game. After about an hour of total chaos the servers went offline. Him and his friends were banned from the game and the server rolled back to a save point before the chaos began. And all players were restored. Initially the shadowbait people thought you know somebody rooted their servers you know gained the legal access to their servers and they thought their servers were compromised when all we were doing was just using in-game mechanics and they look at the aftermath and the shadowbait informs. And some of the players were saying like this should happen more often. This was like the most fun they've ever had since they bought the game. So I mean there were some players that were kind of annoyed and some players were like hey this is pretty cool. Let's do it again. This shadowbaiting hack was so ridiculous that wired wrote an article about it back in 2003 when it happened. Nobody ever knew who was behind this until now. Wired posted a comment from the game developers which said quote we're working with law enforcement and we promise all of you that these individuals will be prosecuted to the full extent of the law. End quote. That was all bark. I think they realized that their servers weren't compromised and we were just using the game protocol and the game logic against itself by finding unintended features and the protocol. Manfred was never contacted by game developers or law enforcement for this event. Manfred has tried working with game developers to responsibly disclose the bugs he finds. Back in the early days when I started doing this I tried to work with game developers and it's always backfired. For one example would be anarchy online and I think it came out in 2000 or 2001. So I page GM and game and I go hey I want to talk to one of your developers about some exploits I found. So we go in and we talk in IRC you know we can go on a band outside the game and talk over IRC and we're like here's these exploits and here's how we produce them and here's how to do them and they're like okay cool thanks next day we wake up and our accounts are banned this happened twice early on and you know if it happens twice or if it happens in one game and then it happens in another game with a completely different development theme and you got to assume you know maybe the game industry doesn't want to work with people responsibly disclosing hacks I think their main point is they don't want people reversions during their client in the first place so maybe I think that's their motive for banning people that find these sorts of things but it's kind of counterintuitive because you don't want to ban the people that are trying to help you out you'd think they'd want to give us resources or additional resources or be like hey here's some free accounts and here's you know here's our private test servers have that you know the opposite happens they just said we're gonna ban you don't come back this year Manfred gave a talk at DEFCON he was going to expose two unfixed bugs and Elder Scrolls Online and Wildstar Online he decided not to demonstrate the hack after the talk one of the companies that was behind Elder Scrolls Online came up to me and they were like here's my business card let's talk so I talked to them I showed them the exploit shortly after DEFCON while we were still in Vegas I showed it to them in person and they were like cool thanks the other one for Wildstar Online I sent them an email describing the issue at hand and its ramifications and they got back to me and said cool thanks and that's about it for Elder Scrolls Online I last checked about a month and a half ago which was about six weeks after DEFCON and disclosure and it still hasn't been fixed Wildstar Online I haven't checked since but this is just chapter one of Manfred's epic journey all of these exploits you've heard are just for fun but he found exploits in other games that would change his life for decades he found ways to turn his virtual items into real US dollars no longer was this about funding games it became a serious full-time business let me just say that given the option of getting a day job as a software engineer and you can imagine how much a software engineer makes these given the option of doing that versus hacking online video games I chose to hack online video games because the pay was good but also because I was running my own business and making my own hours join us in part two of this story as we shift from putting coins into the game to taking coins out of the game you've been listening to Darknet Diaries there's a bunch of screenshots of Manfred's adventures at darknetdiaries.com be sure to check them out as well as links to some of the stories that were mentioned music is provided by Ian Alex Mack Kevin McClood and Tabletop Audio music a5, b1, b2, b3, b4, b5, c5 let's play a game it's your move"
+}

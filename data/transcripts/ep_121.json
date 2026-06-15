@@ -1,0 +1,3638 @@
+{
+  "language": "en",
+  "language_probability": 0.999,
+  "duration_sec": 2217.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 9.44,
+      "text": "There's a big list of all known security vulnerabilities for computers."
+    },
+    {
+      "start": 9.44,
+      "end": 12.96,
+      "text": "And you want to know what the oldest known computer vulnerability is?"
+    },
+    {
+      "start": 12.96,
+      "end": 16.68,
+      "text": "The oldest I could find is weak default passwords."
+    },
+    {
+      "start": 16.68,
+      "end": 20.12,
+      "text": "This has been a known vulnerability since 1969."
+    },
+    {
+      "start": 20.12,
+      "end": 26.6,
+      "text": "Specifically, computers sometimes have the username admin with the password also admin."
+    },
+    {
+      "start": 26.6,
+      "end": 29.84,
+      "text": "And the computer doesn't ask you to change it when you buy it."
+    },
+    {
+      "start": 29.84,
+      "end": 33.68,
+      "text": "So it can stay that way for a long time, years."
+    },
+    {
+      "start": 33.68,
+      "end": 39.36,
+      "text": "And many computers after that also use admin admin as the default username and password."
+    },
+    {
+      "start": 39.36,
+      "end": 43.6,
+      "text": "And over the years, many hackers have been able to get into many systems that they didn't"
+    },
+    {
+      "start": 43.6,
+      "end": 47.32,
+      "text": "own using this basic username password."
+    },
+    {
+      "start": 47.32,
+      "end": 52.44,
+      "text": "So now it's been 40 years since we became aware of this security weakness."
+    },
+    {
+      "start": 52.44,
+      "end": 56.08,
+      "text": "Surely by now this weakness has been resolved, right?"
+    },
+    {
+      "start": 56.08,
+      "end": 60.56,
+      "text": "And there aren't any computers in the world that have this username and password anymore,"
+    },
+    {
+      "start": 60.56,
+      "end": 61.56,
+      "text": "right?"
+    },
+    {
+      "start": 61.56,
+      "end": 62.56,
+      "text": "Right?"
+    },
+    {
+      "start": 62.56,
+      "end": 69.2,
+      "text": "I sure hope so."
+    },
+    {
+      "start": 69.2,
+      "end": 71.24,
+      "text": "This is Darknet Diaries."
+    },
+    {
+      "start": 71.24,
+      "end": 74.12,
+      "text": "True stories from the dark side of the internet."
+    },
+    {
+      "start": 74.12,
+      "end": 81.88,
+      "text": "I'm Jack Recyder."
+    },
+    {
+      "start": 81.88,
+      "end": 84.24,
+      "text": "This episode is sponsored by Draughta."
+    },
+    {
+      "start": 84.24,
+      "end": 85.24,
+      "text": "This faces it."
+    },
+    {
+      "start": 85.24,
+      "end": 89.72,
+      "text": "If you're leading GRC at your organization, chances are you're drowning in a sea of spreadsheets"
+    },
+    {
+      "start": 89.72,
+      "end": 94.92,
+      "text": "every day, balancing security, risk and compliance in an ever-changing landscape of threats and"
+    },
+    {
+      "start": 94.92,
+      "end": 99.08,
+      "text": "regulatory frameworks can feel like running a never-ending marathon."
+    },
+    {
+      "start": 99.08,
+      "end": 103.88,
+      "text": "Enter Draughta's agentic trust management platform designed for leaders like you."
+    },
+    {
+      "start": 103.88,
+      "end": 108.64,
+      "text": "Draughta automates the tedious tasks, security questionnaires, responses, continuous evidence"
+    },
+    {
+      "start": 108.64,
+      "end": 112.8,
+      "text": "collection, and much more, saving you hundreds of hours each year."
+    },
+    {
+      "start": 112.8,
+      "end": 116.76,
+      "text": "With Draughta, you can spend less time chasing documents and more time solving real security"
+    },
+    {
+      "start": 116.76,
+      "end": 117.76,
+      "text": "problems."
+    },
+    {
+      "start": 117.76,
+      "end": 122.24,
+      "text": "With Draughta, you also get access to a powerful trust center, a live customizable product"
+    },
+    {
+      "start": 122.24,
+      "end": 127.48,
+      "text": "that supports you in expediting your never-ending security review requests in the deal process."
+    },
+    {
+      "start": 127.48,
+      "end": 131.6,
+      "text": "It's perfect for sharing your security posture with stakeholders or potential customers"
+    },
+    {
+      "start": 131.6,
+      "end": 136.08,
+      "text": "cutting down on the back and forth questions and building trust at every interaction."
+    },
+    {
+      "start": 136.08,
+      "end": 140.08,
+      "text": "Ready to modernize your GRC program and take back your time?"
+    },
+    {
+      "start": 140.08,
+      "end": 156.88,
+      "text": "This episode is sponsored by Vanta."
+    },
+    {
+      "start": 156.88,
+      "end": 160.8,
+      "text": "What's the one thing in business that's spreading as fast as AI?"
+    },
+    {
+      "start": 160.8,
+      "end": 162.56,
+      "text": "AI risk."
+    },
+    {
+      "start": 162.56,
+      "end": 167.24,
+      "text": "Every new tool your team signs up for, every vendor that turns on AI features, every new"
+    },
+    {
+      "start": 167.24,
+      "end": 172.0,
+      "text": "integration, each one is an opportunity for something to go wrong, and most security"
+    },
+    {
+      "start": 172.0,
+      "end": 175.36,
+      "text": "programs weren't built for AI's pace of growth."
+    },
+    {
+      "start": 175.36,
+      "end": 176.36,
+      "text": "Enter Vanta."
+    },
+    {
+      "start": 176.36,
+      "end": 182.04,
+      "text": "Vanta is the number one agentic trust platform used by over 16,000 fast moving companies"
+    },
+    {
+      "start": 182.04,
+      "end": 186.4,
+      "text": "like Ramp, Cursor, and Harvey to ensure they're always audit ready."
+    },
+    {
+      "start": 186.4,
+      "end": 190.84,
+      "text": "And now Vanta is helping companies like yours watch for the risks that show up between"
+    },
+    {
+      "start": 190.84,
+      "end": 191.84,
+      "text": "audits."
+    },
+    {
+      "start": 191.84,
+      "end": 195.16,
+      "text": "Across your vendors, your AI tools, your whole environment."
+    },
+    {
+      "start": 195.16,
+      "end": 200.88,
+      "text": "Now, the Vanta agent works like a 24-7 GRC engineer in the background, finding issues"
+    },
+    {
+      "start": 200.88,
+      "end": 206.16,
+      "text": "drafting fixes for you and cutting vendor assessment time by up to 50%."
+    },
+    {
+      "start": 206.16,
+      "end": 209.92,
+      "text": "Whether you're a fast growing startup or a global enterprise, Vanta is here to help you"
+    },
+    {
+      "start": 209.92,
+      "end": 213.56,
+      "text": "automate your security and compliance and earn and prove trust."
+    },
+    {
+      "start": 213.56,
+      "end": 222.12,
+      "text": "Let's start it today at Vanta.com-darknet, that's spelled V-A-N-T-A. Vanta.com-darknet."
+    },
+    {
+      "start": 222.12,
+      "end": 230.96,
+      "text": "In 2012, a security researcher began scanning the internet to see what computers are still"
+    },
+    {
+      "start": 230.96,
+      "end": 233.96,
+      "text": "running talent."
+    },
+    {
+      "start": 233.96,
+      "end": 238.0,
+      "text": "Talent is a way to log into a computer remotely, but it doesn't have encryption."
+    },
+    {
+      "start": 238.0,
+      "end": 243.04,
+      "text": "So when you log into a computer using talent, you send your username and password in clear"
+    },
+    {
+      "start": 243.04,
+      "end": 245.52,
+      "text": "text for anyone to see on the internet."
+    },
+    {
+      "start": 245.52,
+      "end": 250.52,
+      "text": "The alternative is to use SSH, which does the same job, but it's encrypted."
+    },
+    {
+      "start": 250.52,
+      "end": 256.36,
+      "text": "An SSH has been around since the 90s, so there's really no excuse to run talent at anymore."
+    },
+    {
+      "start": 256.36,
+      "end": 260.0,
+      "text": "But while the security researcher was scanning the internet, trying to see how many systems"
+    },
+    {
+      "start": 260.0,
+      "end": 264.44,
+      "text": "are running talent at, they also wanted to see how many systems are using those default"
+    },
+    {
+      "start": 264.44,
+      "end": 265.44,
+      "text": "passwords."
+    },
+    {
+      "start": 265.44,
+      "end": 269.28,
+      "text": "They used the following four, username password combinations."
+    },
+    {
+      "start": 269.28,
+      "end": 275.2,
+      "text": "admin, admin with no password, root root, and root with no password."
+    },
+    {
+      "start": 275.2,
+      "end": 279.28,
+      "text": "They took these four, username password combinations, and started scanning the internet to see if"
+    },
+    {
+      "start": 279.28,
+      "end": 282.2,
+      "text": "any systems would let them log in using talent."
+    },
+    {
+      "start": 282.2,
+      "end": 287.76,
+      "text": "And they were finding unsecured systems pretty quickly, but it took them over 16 hours"
+    },
+    {
+      "start": 287.76,
+      "end": 293.72,
+      "text": "just to scan 100,000 IPs, and the internet had almost 4 billion IPs, so scanning the"
+    },
+    {
+      "start": 293.72,
+      "end": 296.24,
+      "text": "whole thing poses a big challenge."
+    },
+    {
+      "start": 296.24,
+      "end": 301.2,
+      "text": "If they were to scan 10 IPs a second, it would take them 10 years to complete the scan."
+    },
+    {
+      "start": 301.2,
+      "end": 306.4,
+      "text": "So the researcher thought if they had two scanners, it would go twice as fast, and 100 scanners"
+    },
+    {
+      "start": 306.4,
+      "end": 308.64,
+      "text": "would go 100 times faster."
+    },
+    {
+      "start": 308.64,
+      "end": 311.76,
+      "text": "And since the researcher was finding all these systems on the internet that they could"
+    },
+    {
+      "start": 311.76,
+      "end": 318.16,
+      "text": "log into as admin, then why not put those systems to work to help scan the internet?"
+    },
+    {
+      "start": 318.16,
+      "end": 323.04,
+      "text": "So the researcher created a program that would scan and find unprotected systems, and then"
+    },
+    {
+      "start": 323.04,
+      "end": 328.16,
+      "text": "upload that same program to the systems that found, and then put that system to work scanning"
+    },
+    {
+      "start": 328.16,
+      "end": 330.2,
+      "text": "for more systems."
+    },
+    {
+      "start": 330.2,
+      "end": 332.64,
+      "text": "They were creating a botnet."
+    },
+    {
+      "start": 332.64,
+      "end": 336.56,
+      "text": "Botnet is a program running on many computers that are all working together to do the same"
+    },
+    {
+      "start": 336.56,
+      "end": 342.48,
+      "text": "task, but the botnet creator doesn't have permission to use any of those computers,"
+    },
+    {
+      "start": 342.48,
+      "end": 348.36,
+      "text": "and actually just logging into one computer as admin that they didn't own was illegal."
+    },
+    {
+      "start": 348.36,
+      "end": 352.4,
+      "text": "So of course it was very illegal to do it to thousands of computers."
+    },
+    {
+      "start": 352.4,
+      "end": 357.24,
+      "text": "The researcher knew this was illegal, had to stay anonymous and knock your cot, and"
+    },
+    {
+      "start": 357.24,
+      "end": 365.64,
+      "text": "they let this program run and propagate all over the internet all night long."
+    },
+    {
+      "start": 365.64,
+      "end": 371.96,
+      "text": "The next day, the botnet had spread to 30,000 computers, and wasn't even close to finishing"
+    },
+    {
+      "start": 371.96,
+      "end": 373.96,
+      "text": "the full scan."
+    },
+    {
+      "start": 373.96,
+      "end": 378.28,
+      "text": "After some tweaks and more testing and more scans, the botnet finished the scan of the"
+    },
+    {
+      "start": 378.28,
+      "end": 384.44,
+      "text": "internet, looking for all devices running townnets that had those default passwords, and"
+    },
+    {
+      "start": 384.44,
+      "end": 389.96,
+      "text": "the botnet discovered 1.2 million of these kinds of devices."
+    },
+    {
+      "start": 389.96,
+      "end": 392.76,
+      "text": "Many of these vulnerable devices shouldn't even be on the internet."
+    },
+    {
+      "start": 392.76,
+      "end": 398.28,
+      "text": "There were TVs and industrial control systems, cameras, water sprinklers, none of which"
+    },
+    {
+      "start": 398.28,
+      "end": 404.36,
+      "text": "should be accessible from the internet, and out of those 1.2 million vulnerable devices,"
+    },
+    {
+      "start": 404.36,
+      "end": 409.2,
+      "text": "a botnet got installed in 420,000 hosts."
+    },
+    {
+      "start": 409.2,
+      "end": 412.92,
+      "text": "Not all the systems could run the program, and they didn't want to install it on any industrial"
+    },
+    {
+      "start": 412.92,
+      "end": 414.72,
+      "text": "control systems."
+    },
+    {
+      "start": 414.72,
+      "end": 419.64,
+      "text": "Controlling 420,000 machines all at once was a complicated task."
+    },
+    {
+      "start": 419.64,
+      "end": 424.36,
+      "text": "The researcher had to set up an elaborate system, which included middle nodes and end nodes,"
+    },
+    {
+      "start": 424.36,
+      "end": 429.12,
+      "text": "and each system had to be controlled individually to perform a different task."
+    },
+    {
+      "start": 429.12,
+      "end": 433.6,
+      "text": "Some systems would get rebooted, and their IPs would change, and it was a constant changing"
+    },
+    {
+      "start": 433.6,
+      "end": 434.6,
+      "text": "environment."
+    },
+    {
+      "start": 434.6,
+      "end": 440.64,
+      "text": "Now, what would you do if you had control of 420,000 computers?"
+    },
+    {
+      "start": 440.64,
+      "end": 444.88,
+      "text": "With that many computers, you could do a massive denial of service attack against your enemies,"
+    },
+    {
+      "start": 444.88,
+      "end": 447.8,
+      "text": "or try to infect the world with a terrible virus."
+    },
+    {
+      "start": 447.8,
+      "end": 451.2,
+      "text": "But this person had no evil intentions as far as we can tell."
+    },
+    {
+      "start": 451.2,
+      "end": 455.08,
+      "text": "They were just a security researcher that was willing to break a few laws to try to understand"
+    },
+    {
+      "start": 455.08,
+      "end": 456.72,
+      "text": "the internet further."
+    },
+    {
+      "start": 456.72,
+      "end": 462.68,
+      "text": "They now had a new mission, which was to get a detailed scan of the entire internet."
+    },
+    {
+      "start": 462.68,
+      "end": 466.68,
+      "text": "The first mission was just to see how many devices were running telnet with default"
+    },
+    {
+      "start": 466.68,
+      "end": 467.68,
+      "text": "password."
+    },
+    {
+      "start": 467.68,
+      "end": 473.08,
+      "text": "This new mission was to use those vulnerable devices to do a full scan of the internet."
+    },
+    {
+      "start": 473.08,
+      "end": 478.6,
+      "text": "Not just checking for telnet, but pinging every IP and checking the top 100 ports."
+    },
+    {
+      "start": 478.6,
+      "end": 483.96,
+      "text": "In 2012, there really wasn't that much data of people scanning the entire internet, partially"
+    },
+    {
+      "start": 483.96,
+      "end": 485.76,
+      "text": "because it just takes so long."
+    },
+    {
+      "start": 485.76,
+      "end": 489.92,
+      "text": "If you were to scan 10 IPs at a time, it would take you over 10 years to complete it."
+    },
+    {
+      "start": 489.92,
+      "end": 494.04,
+      "text": "There were over 3.6 billion IPs allocated at the time."
+    },
+    {
+      "start": 494.04,
+      "end": 498.16,
+      "text": "So scanning the whole internet required a lot of storage for the results, and it also"
+    },
+    {
+      "start": 498.16,
+      "end": 500.36,
+      "text": "required a lot of time to complete the scan."
+    },
+    {
+      "start": 500.36,
+      "end": 504.2,
+      "text": "So they wanted to use this botnet to try to quickly scan the internet and see what's out"
+    },
+    {
+      "start": 504.2,
+      "end": 505.2,
+      "text": "there."
+    },
+    {
+      "start": 505.2,
+      "end": 509.6,
+      "text": "The scan they decided to do did numerous checks to see if the IP is alive."
+    },
+    {
+      "start": 509.6,
+      "end": 514.76,
+      "text": "They would ping it, end map it, and test to see if the top 100 ports were open on it."
+    },
+    {
+      "start": 514.76,
+      "end": 518.96,
+      "text": "So even though the internet had almost 4 billion IPs on it, the scan would really need to make"
+    },
+    {
+      "start": 518.96,
+      "end": 522.88,
+      "text": "over 60 billion probes to test all these different things."
+    },
+    {
+      "start": 522.88,
+      "end": 527.84,
+      "text": "But with the help of 420,000 systems, they calculated they could scan the whole internet"
+    },
+    {
+      "start": 527.84,
+      "end": 529.16,
+      "text": "in an hour."
+    },
+    {
+      "start": 529.16,
+      "end": 531.12,
+      "text": "But this kind of creates a new problem."
+    },
+    {
+      "start": 531.12,
+      "end": 535.84,
+      "text": "Storing that many scan results creates a major logistics issue."
+    },
+    {
+      "start": 535.84,
+      "end": 539.6,
+      "text": "We're talking about having the ability to receive over 1 million events per second"
+    },
+    {
+      "start": 539.6,
+      "end": 542.36,
+      "text": "of data coming back from the scan."
+    },
+    {
+      "start": 542.36,
+      "end": 547.96,
+      "text": "So the researcher built a web application using Python and PHP and used a DUP as a database."
+    },
+    {
+      "start": 548.96,
+      "end": 554.4,
+      "text": "At this point, the botnet was now fully built and ready to conduct a full scan of the"
+    },
+    {
+      "start": 554.4,
+      "end": 555.4,
+      "text": "internet."
+    },
+    {
+      "start": 555.4,
+      "end": 561.36,
+      "text": "The researcher looked at this creation and decided to call it the Karna Botnet."
+    },
+    {
+      "start": 561.36,
+      "end": 564.24,
+      "text": "Botnets are sometimes named after Roman or Greek gods."
+    },
+    {
+      "start": 564.24,
+      "end": 570.08,
+      "text": "Karna was the Roman goddess known to protect the vital organs of the physical body."
+    },
+    {
+      "start": 570.08,
+      "end": 573.64,
+      "text": "While the researcher was setting up the botnet, they noticed something strange."
+    },
+    {
+      "start": 574.36,
+      "end": 579.44,
+      "text": "We were finding someone else was also building a botnet and using the exact same vulnerabilities."
+    },
+    {
+      "start": 579.44,
+      "end": 584.12,
+      "text": "And they were finding this other botnet on the same computers that the Karna botnet was"
+    },
+    {
+      "start": 584.12,
+      "end": 585.68,
+      "text": "installed on."
+    },
+    {
+      "start": 585.68,
+      "end": 588.36,
+      "text": "It was known as the Aydra botnet."
+    },
+    {
+      "start": 588.36,
+      "end": 590.96,
+      "text": "But the Aydra botnet had malicious intent."
+    },
+    {
+      "start": 590.96,
+      "end": 594.88,
+      "text": "It was being used to take down computers and did bad things."
+    },
+    {
+      "start": 594.88,
+      "end": 599.44,
+      "text": "The researcher was able to detect that Aydra had infected over 30,000 of the same computers"
+    },
+    {
+      "start": 599.44,
+      "end": 601.8,
+      "text": "as the Karna botnet."
+    },
+    {
+      "start": 601.8,
+      "end": 606.64,
+      "text": "Being in this unique position, the researcher decided to block the Aydra botnet from accessing"
+    },
+    {
+      "start": 606.64,
+      "end": 607.64,
+      "text": "devices."
+    },
+    {
+      "start": 607.64,
+      "end": 611.72,
+      "text": "They were able to remove Aydra from a system and block that IP so Aydra wouldn't come"
+    },
+    {
+      "start": 611.72,
+      "end": 612.72,
+      "text": "back."
+    },
+    {
+      "start": 612.72,
+      "end": 616.44,
+      "text": "And so Aydra started losing numerous nodes because of this."
+    },
+    {
+      "start": 616.44,
+      "end": 620.72,
+      "text": "It fascinates me to think about these two botnets out there in the world battling each"
+    },
+    {
+      "start": 620.72,
+      "end": 622.72,
+      "text": "other."
+    },
+    {
+      "start": 622.72,
+      "end": 627.6,
+      "text": "And after the Karna botnet was built and more tests were done, it was time to conduct"
+    },
+    {
+      "start": 627.6,
+      "end": 629.36,
+      "text": "the full scan."
+    },
+    {
+      "start": 629.36,
+      "end": 636.08,
+      "text": "The researcher gave the command for all 420,000 systems to scan the entire internet."
+    },
+    {
+      "start": 636.08,
+      "end": 637.68,
+      "text": "And it worked."
+    },
+    {
+      "start": 637.68,
+      "end": 642.56,
+      "text": "All public IPs in the world were scanned and the data was collected on the results."
+    },
+    {
+      "start": 642.56,
+      "end": 645.88,
+      "text": "But to the researcher, that wasn't enough."
+    },
+    {
+      "start": 645.88,
+      "end": 650.44,
+      "text": "After building this massive botnet and an incredible infrastructure does support it,"
+    },
+    {
+      "start": 650.44,
+      "end": 653.56,
+      "text": "a single scan just wasn't satisfying enough."
+    },
+    {
+      "start": 653.56,
+      "end": 659.94,
+      "text": "So they decided to scan a second time, an a third, an a fourth, and in fact they continued"
+    },
+    {
+      "start": 659.94,
+      "end": 665.96,
+      "text": "to scan the entire internet over and over, repeating it again and again weeks after weeks, month"
+    },
+    {
+      "start": 665.96,
+      "end": 667.52,
+      "text": "after month."
+    },
+    {
+      "start": 667.52,
+      "end": 671.88,
+      "text": "Because hour by hour and day by day the internet changes, so by conducting numerous scans"
+    },
+    {
+      "start": 671.88,
+      "end": 677.2,
+      "text": "of the entire internet, it would be the only way to understand exactly what's out there."
+    },
+    {
+      "start": 677.2,
+      "end": 681.08,
+      "text": "After six weeks of continually scanning the internet and collecting all the data, the"
+    },
+    {
+      "start": 681.08,
+      "end": 684.0,
+      "text": "researcher shut down the botnet."
+    },
+    {
+      "start": 684.0,
+      "end": 688.28,
+      "text": "All the programs that were on the infected hosts quietly deleted themselves and all systems"
+    },
+    {
+      "start": 688.28,
+      "end": 692.32,
+      "text": "were returned just to how they were before the botnet was installed."
+    },
+    {
+      "start": 692.32,
+      "end": 694.8,
+      "text": "That's the end of the story for the Karna botnet."
+    },
+    {
+      "start": 694.8,
+      "end": 697.84,
+      "text": "Now begins the story of the internet census."
+    },
+    {
+      "start": 697.84,
+      "end": 702.84,
+      "text": "With all these billions of probes and data points collected from the Karna botnet, it was"
+    },
+    {
+      "start": 702.84,
+      "end": 707.04,
+      "text": "now time for the researcher to pour through all this data and try to make sense of it."
+    },
+    {
+      "start": 707.04,
+      "end": 711.56,
+      "text": "The researcher called this project the internet census of 2012."
+    },
+    {
+      "start": 711.56,
+      "end": 714.76,
+      "text": "Because there was so much data, it was not easy to figure out what to do with it."
+    },
+    {
+      "start": 714.76,
+      "end": 718.6,
+      "text": "The researcher analyzed and calculated and reviewed the data in numerous ways."
+    },
+    {
+      "start": 718.6,
+      "end": 722.56,
+      "text": "Now I think what this researcher did next was absolutely brilliant."
+    },
+    {
+      "start": 722.56,
+      "end": 726.8,
+      "text": "Yes, the work they did up to this point was brilliant as well, but if they just published"
+    },
+    {
+      "start": 726.8,
+      "end": 732.68,
+      "text": "this data in a big spreadsheet and 40 page report, it would just probably have gone unnoticed."
+    },
+    {
+      "start": 732.68,
+      "end": 736.04,
+      "text": "All this data that's in the database is interesting, but it's boring to read."
+    },
+    {
+      "start": 736.2,
+      "end": 739.56,
+      "text": "It's like reading a really dry technical book that's just too long."
+    },
+    {
+      "start": 739.56,
+      "end": 743.0,
+      "text": "Regions of the world are assigned a range of IP addresses."
+    },
+    {
+      "start": 743.0,
+      "end": 746.36,
+      "text": "Africa gets one block, U.S. gets another, and so forth."
+    },
+    {
+      "start": 746.36,
+      "end": 751.44,
+      "text": "But even more specific states and cities are also given IP address ranges."
+    },
+    {
+      "start": 751.44,
+      "end": 756.36,
+      "text": "So the researcher started adding geographic locations to all the data they collected."
+    },
+    {
+      "start": 756.36,
+      "end": 762.0,
+      "text": "GOIP lookups were done on every IP address to determine where that computer was in the world."
+    },
+    {
+      "start": 762.0,
+      "end": 764.8,
+      "text": "Eventually, the data started to tell a story."
+    },
+    {
+      "start": 764.8,
+      "end": 768.92,
+      "text": "The data was showing which IPs were online and where they were in the world."
+    },
+    {
+      "start": 768.92,
+      "end": 774.48,
+      "text": "So the researcher compiled all this location data and placed it over a map of the world."
+    },
+    {
+      "start": 774.48,
+      "end": 777.24,
+      "text": "And this had amazing results."
+    },
+    {
+      "start": 780.72,
+      "end": 785.88,
+      "text": "The security researcher compiled all the data and published it anonymously for the world to see."
+    },
+    {
+      "start": 785.88,
+      "end": 789.4,
+      "text": "This included a lot of details on how the current botnet was created,"
+    },
+    {
+      "start": 789.4,
+      "end": 793.04,
+      "text": "as well as how all the data was collected, and of course, the map"
+    },
+    {
+      "start": 793.04,
+      "end": 795.28,
+      "text": "of all the computers in the world."
+    },
+    {
+      "start": 795.28,
+      "end": 797.56,
+      "text": "You know what? You've got to see this map for yourself."
+    },
+    {
+      "start": 797.56,
+      "end": 800.0,
+      "text": "If you can, right now, stop what you're doing."
+    },
+    {
+      "start": 800.0,
+      "end": 804.8,
+      "text": "Go to darknetdiars.com, find episode 13, and let's take a look at this map together."
+    },
+    {
+      "start": 804.8,
+      "end": 806.84,
+      "text": "I'll pause for a minute for you to load it."
+    },
+    {
+      "start": 814.12,
+      "end": 816.44,
+      "text": "This episode is sponsored by Ripley."
+    },
+    {
+      "start": 816.44,
+      "end": 819.16,
+      "text": "Let's face it, any AI can give you business insights,"
+    },
+    {
+      "start": 819.16,
+      "end": 823.56,
+      "text": "but Ripley gives you AI that takes action across your global workforce."
+    },
+    {
+      "start": 823.56,
+      "end": 825.4,
+      "text": "So what makes them different?"
+    },
+    {
+      "start": 825.4,
+      "end": 829.28,
+      "text": "Ripley AI is built on your live global workforce data."
+    },
+    {
+      "start": 829.28,
+      "end": 832.6,
+      "text": "It's one platform giving you one unified source of truth,"
+    },
+    {
+      "start": 832.6,
+      "end": 836.24,
+      "text": "with HR, IT, and finance connected from day one."
+    },
+    {
+      "start": 836.24,
+      "end": 840.04,
+      "text": "This means they can operate with the full context of your live business,"
+    },
+    {
+      "start": 840.04,
+      "end": 844.6,
+      "text": "surfacing insights and taking action using your org chart and comp history"
+    },
+    {
+      "start": 844.6,
+      "end": 847.72,
+      "text": "and device inventory even tenure and so much more."
+    },
+    {
+      "start": 847.72,
+      "end": 850.2,
+      "text": "This means you can ask Ripley AI something like,"
+    },
+    {
+      "start": 850.2,
+      "end": 851.84,
+      "text": "who are my top performers this year?"
+    },
+    {
+      "start": 851.84,
+      "end": 855.36,
+      "text": "And instantly receiver reports supported by your data."
+    },
+    {
+      "start": 855.36,
+      "end": 857.96,
+      "text": "It can take this report and suggest a retention strategy"
+    },
+    {
+      "start": 857.96,
+      "end": 860.08,
+      "text": "turning insight into action."
+    },
+    {
+      "start": 860.08,
+      "end": 862.44,
+      "text": "Don't settle for AI, that's all talk."
+    },
+    {
+      "start": 862.44,
+      "end": 866.8,
+      "text": "Head to ripley.ai slash darknet and get the only AI built"
+    },
+    {
+      "start": 866.8,
+      "end": 869.6,
+      "text": "to give you full visibility across your business"
+    },
+    {
+      "start": 869.6,
+      "end": 872.92,
+      "text": "and take complex actions across your entire organization."
+    },
+    {
+      "start": 872.92,
+      "end": 877.24,
+      "text": "That's Ripley spelled R-I-P-P-L-I-N-G."
+    },
+    {
+      "start": 877.24,
+      "end": 880.48,
+      "text": "Ripley.ai slash darknet."
+    },
+    {
+      "start": 880.48,
+      "end": 882.68,
+      "text": "Sign up for exclusive access today."
+    },
+    {
+      "start": 892.52,
+      "end": 896.4,
+      "text": "Okay, on the map, you'll see lots of dots."
+    },
+    {
+      "start": 896.4,
+      "end": 899.36,
+      "text": "There's a dot on the map for every computer and location"
+    },
+    {
+      "start": 899.36,
+      "end": 903.64,
+      "text": "that was in the database and there are billions of dots."
+    },
+    {
+      "start": 903.64,
+      "end": 905.72,
+      "text": "It's hard for me to describe it."
+    },
+    {
+      "start": 905.72,
+      "end": 909.12,
+      "text": "It's truly a case where the data is beautiful and brilliant"
+    },
+    {
+      "start": 909.12,
+      "end": 912.6,
+      "text": "and magical, but that probably doesn't describe anything."
+    },
+    {
+      "start": 912.6,
+      "end": 914.8,
+      "text": "So I took a trip to my local hackerspace"
+    },
+    {
+      "start": 914.8,
+      "end": 917.56,
+      "text": "and asked some friends to describe it."
+    },
+    {
+      "start": 917.56,
+      "end": 919.04,
+      "text": "It's pretty, that's true."
+    },
+    {
+      "start": 919.04,
+      "end": 920.0,
+      "text": "It is pretty."
+    },
+    {
+      "start": 920.0,
+      "end": 921.8,
+      "text": "That's insane."
+    },
+    {
+      "start": 921.8,
+      "end": 923.16,
+      "text": "It's pretty cool, pretty cool."
+    },
+    {
+      "start": 923.16,
+      "end": 927.8,
+      "text": "Wow, there's a lot of dark areas."
+    },
+    {
+      "start": 927.8,
+      "end": 930.64,
+      "text": "No real surprise."
+    },
+    {
+      "start": 930.64,
+      "end": 931.96,
+      "text": "This is impressive."
+    },
+    {
+      "start": 931.96,
+      "end": 934.8,
+      "text": "Pretty colors."
+    },
+    {
+      "start": 934.8,
+      "end": 938.08,
+      "text": "It looks remarkably densely internet-y."
+    },
+    {
+      "start": 938.08,
+      "end": 939.08,
+      "text": "Technology."
+    },
+    {
+      "start": 939.08,
+      "end": 941.24,
+      "text": "The amount of technology that is on this planet"
+    },
+    {
+      "start": 941.24,
+      "end": 943.32,
+      "text": "just in a Columbus is insane."
+    },
+    {
+      "start": 943.32,
+      "end": 946.08,
+      "text": "I didn't expect Brazil to have that much."
+    },
+    {
+      "start": 946.08,
+      "end": 949.4,
+      "text": "Brazil's a lot denser than I expected it to be."
+    },
+    {
+      "start": 949.4,
+      "end": 952.44,
+      "text": "It seems kind of surprising that Europe seems"
+    },
+    {
+      "start": 952.44,
+      "end": 956.36,
+      "text": "to have a greater concentration in the United States."
+    },
+    {
+      "start": 956.36,
+      "end": 958.0,
+      "text": "Yeah, no, I would have expected the United States"
+    },
+    {
+      "start": 958.0,
+      "end": 959.64,
+      "text": "to be a lot more red than that."
+    },
+    {
+      "start": 959.64,
+      "end": 962.24,
+      "text": "The map they're looking at has billions of dots"
+    },
+    {
+      "start": 962.24,
+      "end": 964.64,
+      "text": "all over the globe in regions that"
+    },
+    {
+      "start": 964.64,
+      "end": 967.2,
+      "text": "have a high concentration of computers online."
+    },
+    {
+      "start": 967.2,
+      "end": 969.2,
+      "text": "They show up red and very bright."
+    },
+    {
+      "start": 969.2,
+      "end": 971.2,
+      "text": "In the regions that have a low number of computers,"
+    },
+    {
+      "start": 971.2,
+      "end": 972.68,
+      "text": "they show up blue."
+    },
+    {
+      "start": 972.68,
+      "end": 976.36,
+      "text": "In areas that have no computers are completely dark."
+    },
+    {
+      "start": 976.36,
+      "end": 980.64,
+      "text": "The brightness of America doesn't surprise me at all."
+    },
+    {
+      "start": 980.64,
+      "end": 982.48,
+      "text": "It's like half a century."
+    },
+    {
+      "start": 982.48,
+      "end": 984.76,
+      "text": "Like, X Australia is like the coast to lit up."
+    },
+    {
+      "start": 984.76,
+      "end": 986.76,
+      "text": "And I know that Australia is really barren"
+    },
+    {
+      "start": 986.76,
+      "end": 988.4,
+      "text": "in the middle, it's mostly desert."
+    },
+    {
+      "start": 988.4,
+      "end": 991.44,
+      "text": "But it's still not to see how it's"
+    },
+    {
+      "start": 991.44,
+      "end": 993.8,
+      "text": "how tightly packed it is towards the water."
+    },
+    {
+      "start": 993.8,
+      "end": 995.64,
+      "text": "New Zealand."
+    },
+    {
+      "start": 995.64,
+      "end": 996.8,
+      "text": "New Zealand is amazing."
+    },
+    {
+      "start": 996.8,
+      "end": 999.44,
+      "text": "It's like the whole thing."
+    },
+    {
+      "start": 999.44,
+      "end": 1002.48,
+      "text": "Look at the islands in the Caribbean."
+    },
+    {
+      "start": 1002.48,
+      "end": 1004.56,
+      "text": "That I mean, they look almost like they're"
+    },
+    {
+      "start": 1004.56,
+      "end": 1008.64,
+      "text": "forming a contiguous line of lands,"
+    },
+    {
+      "start": 1008.64,
+      "end": 1011.24,
+      "text": "all the way up to Florida."
+    },
+    {
+      "start": 1011.24,
+      "end": 1014.04,
+      "text": "I'm looking at bright spots in the middle of the water"
+    },
+    {
+      "start": 1014.04,
+      "end": 1016.8,
+      "text": "and thinking about what that means."
+    },
+    {
+      "start": 1016.8,
+      "end": 1021.0,
+      "text": "But this map is even more amazing than just dots on the world."
+    },
+    {
+      "start": 1021.0,
+      "end": 1023.12,
+      "text": "The researcher had so much data"
+    },
+    {
+      "start": 1023.12,
+      "end": 1025.56,
+      "text": "from scanning the internet over and over and over"
+    },
+    {
+      "start": 1025.56,
+      "end": 1028.0,
+      "text": "that they were able to create an animated map"
+    },
+    {
+      "start": 1028.0,
+      "end": 1030.8,
+      "text": "showing the daytime night time cycle."
+    },
+    {
+      "start": 1030.8,
+      "end": 1034.4,
+      "text": "And along with this animation, we can see what hour of the day"
+    },
+    {
+      "start": 1034.4,
+      "end": 1038.32,
+      "text": "different regions of the world come online and go offline."
+    },
+    {
+      "start": 1038.32,
+      "end": 1043.64,
+      "text": "I'm watching the sun shadow pass over the lights"
+    },
+    {
+      "start": 1043.64,
+      "end": 1045.56,
+      "text": "and matching that up."
+    },
+    {
+      "start": 1045.56,
+      "end": 1047.96,
+      "text": "Hey, what I'm seeing is that when you look at it,"
+    },
+    {
+      "start": 1047.96,
+      "end": 1049.56,
+      "text": "you're seeing it how it lights up."
+    },
+    {
+      "start": 1049.56,
+      "end": 1051.44,
+      "text": "It lights up and I got almost a cascade."
+    },
+    {
+      "start": 1051.44,
+      "end": 1054.08,
+      "text": "It goes from bottom to top and it's"
+    },
+    {
+      "start": 1054.08,
+      "end": 1057.16,
+      "text": "in its wave, basically, and how it lights up."
+    },
+    {
+      "start": 1057.16,
+      "end": 1059.24,
+      "text": "Really interesting."
+    },
+    {
+      "start": 1059.24,
+      "end": 1066.44,
+      "text": "Well, Italy gets goes full load earlier than the rest of Europe."
+    },
+    {
+      "start": 1066.44,
+      "end": 1069.96,
+      "text": "Yeah, it's almost like Italy is a couple hours ahead"
+    },
+    {
+      "start": 1069.96,
+      "end": 1073.24,
+      "text": "of the rest of Europe because it also, you know,"
+    },
+    {
+      "start": 1073.24,
+      "end": 1077.2,
+      "text": "it surges earlier and it drops off earlier."
+    },
+    {
+      "start": 1077.2,
+      "end": 1079.24,
+      "text": "Middle of Australia, there's a huge area"
+    },
+    {
+      "start": 1079.24,
+      "end": 1081.96,
+      "text": "where there's no computers turning on and off."
+    },
+    {
+      "start": 1081.96,
+      "end": 1085.16,
+      "text": "Notice how also bright that India is."
+    },
+    {
+      "start": 1085.16,
+      "end": 1087.96,
+      "text": "I love that even you go way up north, like North Pole"
+    },
+    {
+      "start": 1087.96,
+      "end": 1091.96,
+      "text": "Greenland and stuff, you still see activity like way, way"
+    },
+    {
+      "start": 1091.96,
+      "end": 1097.44,
+      "text": "out. Everybody who I showed this map to marvel"
+    },
+    {
+      "start": 1097.44,
+      "end": 1100.44,
+      "text": "that the magnificence of the data they were looking at."
+    },
+    {
+      "start": 1100.44,
+      "end": 1102.48,
+      "text": "Some people noticed Los Angeles comes online"
+    },
+    {
+      "start": 1102.48,
+      "end": 1104.28,
+      "text": "about the same time as New York."
+    },
+    {
+      "start": 1104.28,
+      "end": 1107.32,
+      "text": "Some people noticed it's completely dark in North Korea."
+    },
+    {
+      "start": 1107.36,
+      "end": 1109.32,
+      "text": "And other people saw that Canada, Russia,"
+    },
+    {
+      "start": 1109.32,
+      "end": 1113.88,
+      "text": "and the northern parts were all dark, except Scandinavia."
+    },
+    {
+      "start": 1113.88,
+      "end": 1117.08,
+      "text": "Even at extreme northern latitudes, it's lit up."
+    },
+    {
+      "start": 1117.08,
+      "end": 1120.12,
+      "text": "Because the security researcher created such a beautiful map"
+    },
+    {
+      "start": 1120.12,
+      "end": 1123.68,
+      "text": "to display the data collected, this map went viral,"
+    },
+    {
+      "start": 1123.68,
+      "end": 1125.96,
+      "text": "spread across the world, and everyone got to marvel"
+    },
+    {
+      "start": 1125.96,
+      "end": 1127.56,
+      "text": "at how big the internet was."
+    },
+    {
+      "start": 1127.56,
+      "end": 1129.76,
+      "text": "This is the first map of the internet,"
+    },
+    {
+      "start": 1129.76,
+      "end": 1131.52,
+      "text": "and it amazed us all."
+    },
+    {
+      "start": 1131.52,
+      "end": 1134.72,
+      "text": "And now, a half decade later, I still see this map pop up"
+    },
+    {
+      "start": 1134.72,
+      "end": 1136.32,
+      "text": "in my social feeds from time to time"
+    },
+    {
+      "start": 1136.32,
+      "end": 1140.04,
+      "text": "with someone new discovering it and swooning over its beauty."
+    },
+    {
+      "start": 1140.04,
+      "end": 1142.12,
+      "text": "Most people see this map and have no idea"
+    },
+    {
+      "start": 1142.12,
+      "end": 1143.68,
+      "text": "what it took to create it."
+    },
+    {
+      "start": 1143.68,
+      "end": 1146.4,
+      "text": "But because of how beautiful the map is,"
+    },
+    {
+      "start": 1146.4,
+      "end": 1148.6,
+      "text": "to them, it doesn't matter how it was created."
+    },
+    {
+      "start": 1148.6,
+      "end": 1150.52,
+      "text": "It's still marvelous."
+    },
+    {
+      "start": 1150.52,
+      "end": 1152.84,
+      "text": "And we're spending a minute to look at."
+    },
+    {
+      "start": 1152.84,
+      "end": 1155.2,
+      "text": "The creator of this botanet remained anonymous,"
+    },
+    {
+      "start": 1155.2,
+      "end": 1158.04,
+      "text": "and nobody ever openly took credit for this."
+    },
+    {
+      "start": 1158.04,
+      "end": 1161.64,
+      "text": "This is because even though the Carnabinet had good intentions,"
+    },
+    {
+      "start": 1161.64,
+      "end": 1164.28,
+      "text": "it was still illegal since it uploaded and ran programs"
+    },
+    {
+      "start": 1164.28,
+      "end": 1166.8,
+      "text": "on machines that weren't owned by the researcher."
+    },
+    {
+      "start": 1166.8,
+      "end": 1168.8,
+      "text": "So the botanet creator had to stay hidden"
+    },
+    {
+      "start": 1168.8,
+      "end": 1171.12,
+      "text": "and anonymous after publishing the data."
+    },
+    {
+      "start": 1171.12,
+      "end": 1174.12,
+      "text": "And this story probably would have ended right here,"
+    },
+    {
+      "start": 1174.12,
+      "end": 1176.2,
+      "text": "if it wasn't for one person."
+    },
+    {
+      "start": 1176.2,
+      "end": 1178.0,
+      "text": "My name is Pat Shukla."
+    },
+    {
+      "start": 1178.0,
+      "end": 1182.32,
+      "text": "I'm currently a security engineer at Google here in Switzerland."
+    },
+    {
+      "start": 1182.32,
+      "end": 1185.24,
+      "text": "Previously, before Google, I used to work for Osset,"
+    },
+    {
+      "start": 1185.24,
+      "end": 1188.04,
+      "text": "the Australian computer emergency response team,"
+    },
+    {
+      "start": 1188.04,
+      "end": 1190.04,
+      "text": "based in Brisbane, Australia."
+    },
+    {
+      "start": 1190.04,
+      "end": 1191.76,
+      "text": "When I first read about this,"
+    },
+    {
+      "start": 1191.76,
+      "end": 1194.6,
+      "text": "I had just started working for Osset."
+    },
+    {
+      "start": 1194.6,
+      "end": 1196.56,
+      "text": "It was my first month."
+    },
+    {
+      "start": 1196.56,
+      "end": 1199.72,
+      "text": "This is my first IT security job ever."
+    },
+    {
+      "start": 1199.72,
+      "end": 1201.44,
+      "text": "I was still studying at the time."
+    },
+    {
+      "start": 1201.44,
+      "end": 1203.16,
+      "text": "I still hadn't graduated."
+    },
+    {
+      "start": 1203.16,
+      "end": 1207.0,
+      "text": "So I was the newbie."
+    },
+    {
+      "start": 1207.0,
+      "end": 1207.92,
+      "text": "I read this thing."
+    },
+    {
+      "start": 1207.92,
+      "end": 1209.88,
+      "text": "I went, well, this is interesting."
+    },
+    {
+      "start": 1209.88,
+      "end": 1211.12,
+      "text": "I don't know what we're supposed to do."
+    },
+    {
+      "start": 1211.12,
+      "end": 1213.28,
+      "text": "I'm looking for gardens from the senior people,"
+    },
+    {
+      "start": 1213.28,
+      "end": 1216.32,
+      "text": "because I'm not sure what the standard response procedure"
+    },
+    {
+      "start": 1216.32,
+      "end": 1219.04,
+      "text": "is within a company."
+    },
+    {
+      "start": 1219.04,
+      "end": 1221.16,
+      "text": "And I think someone suggested just email the guy,"
+    },
+    {
+      "start": 1221.16,
+      "end": 1222.64,
+      "text": "and I went, what?"
+    },
+    {
+      "start": 1222.64,
+      "end": 1223.68,
+      "text": "And they're like, yeah, just email him."
+    },
+    {
+      "start": 1223.68,
+      "end": 1225.0,
+      "text": "Maybe he'll give you something."
+    },
+    {
+      "start": 1225.0,
+      "end": 1226.76,
+      "text": "But I think it was actually ingest."
+    },
+    {
+      "start": 1226.76,
+      "end": 1227.6,
+      "text": "They made a joke."
+    },
+    {
+      "start": 1227.6,
+      "end": 1229.8,
+      "text": "It was like, yeah, as if you're gonna hear back."
+    },
+    {
+      "start": 1229.8,
+      "end": 1232.6,
+      "text": "And I'm like, okay, I guess I can do that."
+    },
+    {
+      "start": 1232.6,
+      "end": 1234.56,
+      "text": "And so I found the email that was,"
+    },
+    {
+      "start": 1234.56,
+      "end": 1237.48,
+      "text": "I think, on the GitHub page already."
+    },
+    {
+      "start": 1237.48,
+      "end": 1239.72,
+      "text": "And I sent him an encrypted email saying,"
+    },
+    {
+      "start": 1239.72,
+      "end": 1242.92,
+      "text": "hey, can you give us, since we're Osset,"
+    },
+    {
+      "start": 1242.92,
+      "end": 1245.52,
+      "text": "we're supposed to look up the Australian interest,"
+    },
+    {
+      "start": 1245.52,
+      "end": 1248.04,
+      "text": "can you give us the compromised IPs"
+    },
+    {
+      "start": 1248.04,
+      "end": 1250.08,
+      "text": "that you used for the botnet scan?"
+    },
+    {
+      "start": 1250.08,
+      "end": 1251.64,
+      "text": "For Australia only."
+    },
+    {
+      "start": 1253.12,
+      "end": 1256.24,
+      "text": "And I got back a response that said,"
+    },
+    {
+      "start": 1256.24,
+      "end": 1259.16,
+      "text": "actually, you're the first person to contact me,"
+    },
+    {
+      "start": 1259.16,
+      "end": 1260.2,
+      "text": "and here is everything."
+    },
+    {
+      "start": 1261.96,
+      "end": 1263.68,
+      "text": "I was pretty shocked."
+    },
+    {
+      "start": 1265.2,
+      "end": 1266.68,
+      "text": "So that's how that started."
+    },
+    {
+      "start": 1268.48,
+      "end": 1270.44,
+      "text": "When you read about the current botnet,"
+    },
+    {
+      "start": 1270.44,
+      "end": 1272.4,
+      "text": "it was one thing that stood out to him."
+    },
+    {
+      "start": 1272.4,
+      "end": 1275.52,
+      "text": "Those 1.2 million systems that were on the internet,"
+    },
+    {
+      "start": 1275.52,
+      "end": 1278.6,
+      "text": "running talent and using default passwords."
+    },
+    {
+      "start": 1278.6,
+      "end": 1280.0,
+      "text": "He thought there should be no reason"
+    },
+    {
+      "start": 1280.0,
+      "end": 1283.08,
+      "text": "for this many unsecured devices to be out there."
+    },
+    {
+      "start": 1283.08,
+      "end": 1285.92,
+      "text": "And he wanted to understand that problem further."
+    },
+    {
+      "start": 1285.92,
+      "end": 1287.48,
+      "text": "And when he asked the botnet creator"
+    },
+    {
+      "start": 1287.48,
+      "end": 1290.12,
+      "text": "for just the vulnerable devices in Australia,"
+    },
+    {
+      "start": 1290.12,
+      "end": 1292.32,
+      "text": "the researcher gave part the full list"
+    },
+    {
+      "start": 1292.32,
+      "end": 1295.8,
+      "text": "of all 1.2 million vulnerable devices."
+    },
+    {
+      "start": 1295.8,
+      "end": 1300.8,
+      "text": "So the data itself was about 892 megs of,"
+    },
+    {
+      "start": 1302.08,
+      "end": 1305.8,
+      "text": "it was big text file that was formatted with tabs."
+    },
+    {
+      "start": 1305.8,
+      "end": 1308.28,
+      "text": "And it's just basically contained MAC addresses,"
+    },
+    {
+      "start": 1308.28,
+      "end": 1313.28,
+      "text": "manufacturers, RAM, you name, CPU info, IPs, country codes,"
+    },
+    {
+      "start": 1313.4,
+      "end": 1317.24,
+      "text": "of all the devices approximately 1.2, 1.3 million."
+    },
+    {
+      "start": 1317.24,
+      "end": 1320.04,
+      "text": "Path got busy trying to make sense of the data."
+    },
+    {
+      "start": 1320.04,
+      "end": 1322.04,
+      "text": "First, he did everything he legally could do"
+    },
+    {
+      "start": 1322.04,
+      "end": 1323.6,
+      "text": "to verify the data."
+    },
+    {
+      "start": 1323.6,
+      "end": 1325.36,
+      "text": "And he organized the data in different ways,"
+    },
+    {
+      "start": 1325.36,
+      "end": 1328.52,
+      "text": "figuring out which countries had the most vulnerable systems,"
+    },
+    {
+      "start": 1328.52,
+      "end": 1330.44,
+      "text": "and which manufacturers were responsible"
+    },
+    {
+      "start": 1330.44,
+      "end": 1332.52,
+      "text": "for creating the most vulnerable devices."
+    },
+    {
+      "start": 1333.44,
+      "end": 1335.72,
+      "text": "And to me, these kind of, this indicated, for example,"
+    },
+    {
+      "start": 1335.72,
+      "end": 1339.4,
+      "text": "the manufacturer indicated this was like a systemic issue."
+    },
+    {
+      "start": 1339.4,
+      "end": 1341.76,
+      "text": "They were building and shipping devices"
+    },
+    {
+      "start": 1341.76,
+      "end": 1344.52,
+      "text": "that were vulnerable from the factory"
+    },
+    {
+      "start": 1344.52,
+      "end": 1345.84,
+      "text": "and they were shipping them on mass."
+    },
+    {
+      "start": 1345.84,
+      "end": 1348.8,
+      "text": "And that's why there were this one or two manufacturers,"
+    },
+    {
+      "start": 1348.8,
+      "end": 1351.04,
+      "text": "I think they were three really big manufacturers"
+    },
+    {
+      "start": 1351.04,
+      "end": 1353.16,
+      "text": "that were overrepresented in the data set."
+    },
+    {
+      "start": 1353.16,
+      "end": 1355.92,
+      "text": "And for the IPs, it was a little harder"
+    },
+    {
+      "start": 1355.92,
+      "end": 1359.52,
+      "text": "because certain countries were overrepresented"
+    },
+    {
+      "start": 1359.52,
+      "end": 1364.28,
+      "text": "but they also had more devices allocated to them globally anyway."
+    },
+    {
+      "start": 1364.28,
+      "end": 1367.72,
+      "text": "So percentage wise, they were not that bad."
+    },
+    {
+      "start": 1367.72,
+      "end": 1371.08,
+      "text": "So actually one of the things that I did in my research paper"
+    },
+    {
+      "start": 1371.08,
+      "end": 1376.4,
+      "text": "is I try to figure out how easy it is"
+    },
+    {
+      "start": 1376.4,
+      "end": 1380.52,
+      "text": "it would have been to find a vulnerable device."
+    },
+    {
+      "start": 1380.52,
+      "end": 1383.68,
+      "text": "So if you started scanning a random IP range,"
+    },
+    {
+      "start": 1383.68,
+      "end": 1386.12,
+      "text": "in a particular country of interest,"
+    },
+    {
+      "start": 1386.12,
+      "end": 1387.76,
+      "text": "how long would it take you?"
+    },
+    {
+      "start": 1387.76,
+      "end": 1391.76,
+      "text": "And I published a table as part of my paper"
+    },
+    {
+      "start": 1392.52,
+      "end": 1394.0,
+      "text": "of the number of seconds it would take you"
+    },
+    {
+      "start": 1394.0,
+      "end": 1396.84,
+      "text": "to find a vulnerable device given the statistics we have."
+    },
+    {
+      "start": 1396.84,
+      "end": 1400.32,
+      "text": "So we know from all the internet registries,"
+    },
+    {
+      "start": 1400.32,
+      "end": 1402.48,
+      "text": "all the allocated devices,"
+    },
+    {
+      "start": 1402.48,
+      "end": 1405.52,
+      "text": "sorry, all the allocated IP ranges for each of the countries."
+    },
+    {
+      "start": 1405.52,
+      "end": 1406.88,
+      "text": "We know from Khan Abortnet,"
+    },
+    {
+      "start": 1406.88,
+      "end": 1410.12,
+      "text": "all of the number of devices in each country."
+    },
+    {
+      "start": 1410.12,
+      "end": 1412.92,
+      "text": "And so we can do some simple mats"
+    },
+    {
+      "start": 1412.92,
+      "end": 1415.64,
+      "text": "to figure out percentages, likelihoods."
+    },
+    {
+      "start": 1415.64,
+      "end": 1418.72,
+      "text": "And I think, for example, the device,"
+    },
+    {
+      "start": 1418.72,
+      "end": 1421.64,
+      "text": "the thing for Australia, for example,"
+    },
+    {
+      "start": 1421.64,
+      "end": 1423.2,
+      "text": "what I was interested in,"
+    },
+    {
+      "start": 1423.2,
+      "end": 1425.44,
+      "text": "it would, if you started scanning randomly"
+    },
+    {
+      "start": 1425.44,
+      "end": 1428.24,
+      "text": "within just the Australian IP address range,"
+    },
+    {
+      "start": 1428.24,
+      "end": 1430.52,
+      "text": "it would take you about an hour on average"
+    },
+    {
+      "start": 1430.52,
+      "end": 1432.8,
+      "text": "to find one vulnerable device."
+    },
+    {
+      "start": 1432.8,
+      "end": 1436.84,
+      "text": "Whereas in China, it would take you an average about 20 seconds."
+    },
+    {
+      "start": 1436.84,
+      "end": 1440.16,
+      "text": "When Parth started realizing how vulnerable the internet was,"
+    },
+    {
+      "start": 1440.16,
+      "end": 1442.48,
+      "text": "he decided to do something about it."
+    },
+    {
+      "start": 1442.48,
+      "end": 1447.32,
+      "text": "And the end result was that I talked to over 20 sets"
+    },
+    {
+      "start": 1447.32,
+      "end": 1450.08,
+      "text": "from different countries as I notified all the certs"
+    },
+    {
+      "start": 1450.08,
+      "end": 1452.84,
+      "text": "that had more than 10,000 devices in their countries."
+    },
+    {
+      "start": 1452.84,
+      "end": 1454.36,
+      "text": "And I emailed them, I actually emailed them"
+    },
+    {
+      "start": 1454.36,
+      "end": 1456.52,
+      "text": "the copy of the relevant data."
+    },
+    {
+      "start": 1456.52,
+      "end": 1457.76,
+      "text": "So for example, for the US,"
+    },
+    {
+      "start": 1457.76,
+      "end": 1460.64,
+      "text": "I would have sent them a copy of all the US compromised devices."
+    },
+    {
+      "start": 1460.64,
+      "end": 1463.48,
+      "text": "For China, I send them all the Chinese compromised devices."
+    },
+    {
+      "start": 1463.48,
+      "end": 1465.68,
+      "text": "And the intention there is this is kind of the job"
+    },
+    {
+      "start": 1465.68,
+      "end": 1467.56,
+      "text": "of the certs is to try and coordinate"
+    },
+    {
+      "start": 1467.56,
+      "end": 1469.44,
+      "text": "with other national agencies"
+    },
+    {
+      "start": 1469.44,
+      "end": 1471.72,
+      "text": "who would know better how to handle the situation"
+    },
+    {
+      "start": 1471.72,
+      "end": 1472.88,
+      "text": "in their local country."
+    },
+    {
+      "start": 1472.88,
+      "end": 1475.24,
+      "text": "So the Chinese would know which manufacturers"
+    },
+    {
+      "start": 1475.24,
+      "end": 1477.32,
+      "text": "or which carriers they should go talk to"
+    },
+    {
+      "start": 1477.32,
+      "end": 1480.24,
+      "text": "and they have their own national contacts."
+    },
+    {
+      "start": 1480.24,
+      "end": 1483.88,
+      "text": "To me, the responsibility here lies more so with the manufacturer"
+    },
+    {
+      "start": 1483.88,
+      "end": 1486.88,
+      "text": "because they sold you a device with certain promises."
+    },
+    {
+      "start": 1486.88,
+      "end": 1490.08,
+      "text": "So for the manufacturer's sides,"
+    },
+    {
+      "start": 1490.08,
+      "end": 1492.04,
+      "text": "I actually contacted the IEEE."
+    },
+    {
+      "start": 1492.04,
+      "end": 1494.72,
+      "text": "The IEEE is an organization that creates standards"
+    },
+    {
+      "start": 1494.72,
+      "end": 1496.6,
+      "text": "for electronic components."
+    },
+    {
+      "start": 1496.6,
+      "end": 1497.76,
+      "text": "They are the authority figure"
+    },
+    {
+      "start": 1497.76,
+      "end": 1500.52,
+      "text": "for which manufacturer can use which MAC address."
+    },
+    {
+      "start": 1500.52,
+      "end": 1502.28,
+      "text": "The MAC address is a local designator"
+    },
+    {
+      "start": 1502.28,
+      "end": 1503.84,
+      "text": "assigned to every network interface"
+    },
+    {
+      "start": 1503.84,
+      "end": 1505.56,
+      "text": "on every device in the world."
+    },
+    {
+      "start": 1505.56,
+      "end": 1508.52,
+      "text": "And part had a list of 1.2 million MAC addresses"
+    },
+    {
+      "start": 1508.52,
+      "end": 1511.44,
+      "text": "as part of the data he got from the botnet creator."
+    },
+    {
+      "start": 1511.44,
+      "end": 1513.76,
+      "text": "So I went to the IEEE and said,"
+    },
+    {
+      "start": 1513.76,
+      "end": 1515.32,
+      "text": "these are the manufacturers we have derived."
+    },
+    {
+      "start": 1515.32,
+      "end": 1519.08,
+      "text": "This is the top 10 or 10, 20, I can't remember the exact number."
+    },
+    {
+      "start": 1519.08,
+      "end": 1521.88,
+      "text": "And can you give us their contact details"
+    },
+    {
+      "start": 1521.88,
+      "end": 1523.36,
+      "text": "because I want to contact them?"
+    },
+    {
+      "start": 1526.32,
+      "end": 1528.52,
+      "text": "You should have the authoritative information on this."
+    },
+    {
+      "start": 1528.52,
+      "end": 1529.76,
+      "text": "I don't want to just go on name"
+    },
+    {
+      "start": 1529.76,
+      "end": 1532.0,
+      "text": "because a lot of corporations can share the same name"
+    },
+    {
+      "start": 1532.0,
+      "end": 1533.44,
+      "text": "or have similar names."
+    },
+    {
+      "start": 1533.44,
+      "end": 1536.08,
+      "text": "I want the authoritative info from you."
+    },
+    {
+      "start": 1536.08,
+      "end": 1539.68,
+      "text": "And if I remember correctly, they denied the request."
+    },
+    {
+      "start": 1539.68,
+      "end": 1542.32,
+      "text": "They said they can't share for privacy reasons."
+    },
+    {
+      "start": 1543.48,
+      "end": 1546.0,
+      "text": "But they said if I had something to pass on,"
+    },
+    {
+      "start": 1546.0,
+      "end": 1547.04,
+      "text": "they would pass it on."
+    },
+    {
+      "start": 1547.04,
+      "end": 1550.36,
+      "text": "So I remember writing a test letter"
+    },
+    {
+      "start": 1550.36,
+      "end": 1553.56,
+      "text": "with my contact details and saying,"
+    },
+    {
+      "start": 1553.56,
+      "end": 1554.56,
+      "text": "please reach out to me."
+    },
+    {
+      "start": 1554.56,
+      "end": 1555.88,
+      "text": "I have something to share with you."
+    },
+    {
+      "start": 1557.8,
+      "end": 1560.68,
+      "text": "And out of the 10 or 15 manufacturers"
+    },
+    {
+      "start": 1560.68,
+      "end": 1565.12,
+      "text": "I reached out to why the IEEE only won reply."
+    },
+    {
+      "start": 1565.12,
+      "end": 1567.12,
+      "text": "And that was one of the Turkish manufacturers"
+    },
+    {
+      "start": 1567.12,
+      "end": 1569.08,
+      "text": "that was quite well represented for Turkey."
+    },
+    {
+      "start": 1570.56,
+      "end": 1572.72,
+      "text": "And they contacted me asking for more details"
+    },
+    {
+      "start": 1572.72,
+      "end": 1574.0,
+      "text": "than I contacted them back."
+    },
+    {
+      "start": 1574.0,
+      "end": 1576.12,
+      "text": "And I think we did some phone calls to make sure"
+    },
+    {
+      "start": 1577.4,
+      "end": 1579.32,
+      "text": "authenticity was good."
+    },
+    {
+      "start": 1579.32,
+      "end": 1582.4,
+      "text": "And then I sent them an unonomized version of the data."
+    },
+    {
+      "start": 1582.4,
+      "end": 1585.12,
+      "text": "So I removed basically the IP addresses"
+    },
+    {
+      "start": 1585.12,
+      "end": 1587.28,
+      "text": "but I sent them just the devices"
+    },
+    {
+      "start": 1587.28,
+      "end": 1588.92,
+      "text": "that had them as a manufacturer"
+    },
+    {
+      "start": 1588.92,
+      "end": 1591.08,
+      "text": "to help them figure out which of their"
+    },
+    {
+      "start": 1591.08,
+      "end": 1594.04,
+      "text": "particular devices are actually vulnerable."
+    },
+    {
+      "start": 1594.04,
+      "end": 1597.12,
+      "text": "And I'm hoping the Turkish one ended somewhere."
+    },
+    {
+      "start": 1597.12,
+      "end": 1598.36,
+      "text": "I haven't heard from them since."
+    },
+    {
+      "start": 1598.36,
+      "end": 1601.52,
+      "text": "Like I gave the data and you know,"
+    },
+    {
+      "start": 1601.52,
+      "end": 1603.64,
+      "text": "I think it's a cost that it's only good with it."
+    },
+    {
+      "start": 1606.12,
+      "end": 1608.36,
+      "text": "With the data part collected from the Karnabonnet,"
+    },
+    {
+      "start": 1608.36,
+      "end": 1610.88,
+      "text": "he made it his mission to try to resolve this problem"
+    },
+    {
+      "start": 1610.88,
+      "end": 1613.6,
+      "text": "of so many vulnerable systems being online."
+    },
+    {
+      "start": 1613.6,
+      "end": 1615.92,
+      "text": "He thought by contacting certs in other countries"
+    },
+    {
+      "start": 1615.92,
+      "end": 1618.48,
+      "text": "he could help clean up the vulnerable devices out there."
+    },
+    {
+      "start": 1618.48,
+      "end": 1620.52,
+      "text": "And by contacting the device manufacturers,"
+    },
+    {
+      "start": 1620.52,
+      "end": 1623.8,
+      "text": "he could stop them from creating vulnerable devices."
+    },
+    {
+      "start": 1623.8,
+      "end": 1626.28,
+      "text": "But it didn't seem like very many certs or manufacturers"
+    },
+    {
+      "start": 1626.28,
+      "end": 1629.16,
+      "text": "were interested in helping solve the problem."
+    },
+    {
+      "start": 1629.16,
+      "end": 1631.48,
+      "text": "POS was having a hard time getting organizations"
+    },
+    {
+      "start": 1631.48,
+      "end": 1633.24,
+      "text": "to pay attention to this problem."
+    },
+    {
+      "start": 1634.4,
+      "end": 1636.76,
+      "text": "But there were some people who were paying attention"
+    },
+    {
+      "start": 1636.76,
+      "end": 1637.6,
+      "text": "to this data."
+    },
+    {
+      "start": 1639.04,
+      "end": 1642.0,
+      "text": "Hackers with malicious intent were seeing how the Karnabonnet"
+    },
+    {
+      "start": 1642.0,
+      "end": 1644.24,
+      "text": "was created and started making their own"
+    },
+    {
+      "start": 1644.24,
+      "end": 1646.6,
+      "text": "botnets using the exact same methods."
+    },
+    {
+      "start": 1646.6,
+      "end": 1649.24,
+      "text": "Yeah, there's been multiple, I'm sure there's"
+    },
+    {
+      "start": 1649.24,
+      "end": 1650.72,
+      "text": "hundreds of them running right now."
+    },
+    {
+      "start": 1652.56,
+      "end": 1655.6,
+      "text": "It was, so the tool called Light Aydra"
+    },
+    {
+      "start": 1655.6,
+      "end": 1657.8,
+      "text": "explored the exact same vulnerability."
+    },
+    {
+      "start": 1657.8,
+      "end": 1660.52,
+      "text": "And it was released in parallel, I think just a little earlier"
+    },
+    {
+      "start": 1660.52,
+      "end": 1662.52,
+      "text": "before the Karnabonnet data was released."
+    },
+    {
+      "start": 1662.52,
+      "end": 1664.72,
+      "text": "I think it was independently discovered."
+    },
+    {
+      "start": 1664.72,
+      "end": 1667.6,
+      "text": "I mean, it's not a complicated issue to be discovered, right?"
+    },
+    {
+      "start": 1667.6,
+      "end": 1670.28,
+      "text": "And that led other people in the community to go,"
+    },
+    {
+      "start": 1670.28,
+      "end": 1673.12,
+      "text": "hey, it's so simple, I just click on it."
+    },
+    {
+      "start": 1673.12,
+      "end": 1674.68,
+      "text": "Like I said on average,"
+    },
+    {
+      "start": 1674.68,
+      "end": 1676.84,
+      "text": "about depending on where you point on every anywhere"
+    },
+    {
+      "start": 1676.84,
+      "end": 1680.0,
+      "text": "from 10 seconds to 180 seconds,"
+    },
+    {
+      "start": 1680.0,
+      "end": 1681.92,
+      "text": "you'll definitely find an IP address."
+    },
+    {
+      "start": 1681.92,
+      "end": 1682.84,
+      "text": "That's vulnerable."
+    },
+    {
+      "start": 1682.84,
+      "end": 1684.68,
+      "text": "That's a really good hit rate."
+    },
+    {
+      "start": 1688.2,
+      "end": 1691.4,
+      "text": "What I really liked about the Karnabonnet data"
+    },
+    {
+      "start": 1691.4,
+      "end": 1696.16,
+      "text": "in hindsight is it kinda came before this became a big thing."
+    },
+    {
+      "start": 1696.16,
+      "end": 1699.16,
+      "text": "Before many of these botnets started forming,"
+    },
+    {
+      "start": 1699.16,
+      "end": 1702.16,
+      "text": "exploiting the same vulnerability over and over again."
+    },
+    {
+      "start": 1702.16,
+      "end": 1705.64,
+      "text": "And so we have, I feel like we have"
+    },
+    {
+      "start": 1705.64,
+      "end": 1710.2,
+      "text": "the largest, most accurate data"
+    },
+    {
+      "start": 1710.2,
+      "end": 1712.52,
+      "text": "before other botnets took over"
+    },
+    {
+      "start": 1712.52,
+      "end": 1714.44,
+      "text": "and started shutting down the port,"
+    },
+    {
+      "start": 1714.44,
+      "end": 1717.92,
+      "text": "tellment port, which would stop further investigation."
+    },
+    {
+      "start": 1717.92,
+      "end": 1721.48,
+      "text": "So this, to me, seemed like a really nice imprint."
+    },
+    {
+      "start": 1721.48,
+      "end": 1725.12,
+      "text": "The 1.3 million devices, wonderful worldwide,"
+    },
+    {
+      "start": 1725.12,
+      "end": 1726.6,
+      "text": "quite accurate at the time,"
+    },
+    {
+      "start": 1726.6,
+      "end": 1730.0,
+      "text": "because he did it multiple times over a course of months."
+    },
+    {
+      "start": 1730.0,
+      "end": 1731.76,
+      "text": "I'm referring to the Donald Trump researcher"
+    },
+    {
+      "start": 1731.76,
+      "end": 1734.04,
+      "text": "as he, I don't actually know if that's true."
+    },
+    {
+      "start": 1734.04,
+      "end": 1736.68,
+      "text": "For the whole year, I worked for Osset for about a year"
+    },
+    {
+      "start": 1736.68,
+      "end": 1738.8,
+      "text": "and a half, and out of that for a whole year,"
+    },
+    {
+      "start": 1738.8,
+      "end": 1741.2,
+      "text": "I was working on just this."
+    },
+    {
+      "start": 1741.2,
+      "end": 1744.04,
+      "text": "And I was very lucky, very lucky that Osset allowed me"
+    },
+    {
+      "start": 1744.04,
+      "end": 1746.0,
+      "text": "to spend that kind of time on something"
+    },
+    {
+      "start": 1746.0,
+      "end": 1747.72,
+      "text": "that wasn't actually related to Australia."
+    },
+    {
+      "start": 1747.72,
+      "end": 1749.64,
+      "text": "There were a few people in the security community"
+    },
+    {
+      "start": 1749.64,
+      "end": 1752.6,
+      "text": "that condemned the data that came out of the Karnabonnet."
+    },
+    {
+      "start": 1752.6,
+      "end": 1755.0,
+      "text": "Saying that because the data was illegally obtained,"
+    },
+    {
+      "start": 1755.0,
+      "end": 1758.32,
+      "text": "we should not use it for any legitimate research."
+    },
+    {
+      "start": 1758.32,
+      "end": 1760.16,
+      "text": "I agree it's an illegal portment."
+    },
+    {
+      "start": 1760.16,
+      "end": 1763.24,
+      "text": "I think there's no way I can disagree with that statement."
+    },
+    {
+      "start": 1763.24,
+      "end": 1765.12,
+      "text": "The use of the data, I guess,"
+    },
+    {
+      "start": 1766.12,
+      "end": 1768.48,
+      "text": "I guess obviously my position's been clear"
+    },
+    {
+      "start": 1768.48,
+      "end": 1770.72,
+      "text": "since you can see how I've used it."
+    },
+    {
+      "start": 1771.92,
+      "end": 1775.32,
+      "text": "I haven't really had any big ethical qualms about it,"
+    },
+    {
+      "start": 1775.32,
+      "end": 1777.92,
+      "text": "but in my opinion, the reason I think"
+    },
+    {
+      "start": 1777.92,
+      "end": 1780.04,
+      "text": "the researcher even bothered to give us this data"
+    },
+    {
+      "start": 1780.04,
+      "end": 1782.68,
+      "text": "is that actually he also wanted this public fixed."
+    },
+    {
+      "start": 1782.68,
+      "end": 1785.36,
+      "text": "And that's very clear by the multiple emails."
+    },
+    {
+      "start": 1785.36,
+      "end": 1786.68,
+      "text": "I sent them quite a lot of questions"
+    },
+    {
+      "start": 1786.68,
+      "end": 1788.52,
+      "text": "and he continued answering them."
+    },
+    {
+      "start": 1788.52,
+      "end": 1791.52,
+      "text": "And when I did my first presentation"
+    },
+    {
+      "start": 1791.52,
+      "end": 1794.52,
+      "text": "at the Osset conference itself, I sent them the slides"
+    },
+    {
+      "start": 1794.52,
+      "end": 1796.68,
+      "text": "and he replied, night, he replied,"
+    },
+    {
+      "start": 1796.68,
+      "end": 1798.4,
+      "text": "he was happy with that outcome."
+    },
+    {
+      "start": 1798.4,
+      "end": 1801.08,
+      "text": "And then since then he stopped communicating."
+    },
+    {
+      "start": 1801.08,
+      "end": 1803.92,
+      "text": "And my conclusion from those events is basically"
+    },
+    {
+      "start": 1803.92,
+      "end": 1804.88,
+      "text": "he got what he wanted."
+    },
+    {
+      "start": 1804.88,
+      "end": 1806.0,
+      "text": "He wanted publicity."
+    },
+    {
+      "start": 1806.0,
+      "end": 1808.0,
+      "text": "He wanted a proper analysis done"
+    },
+    {
+      "start": 1808.0,
+      "end": 1811.04,
+      "text": "from someone that has good reputation"
+    },
+    {
+      "start": 1811.04,
+      "end": 1813.36,
+      "text": "as Osset does in Australia."
+    },
+    {
+      "start": 1813.36,
+      "end": 1815.6,
+      "text": "And once he got all of those, he was happy."
+    },
+    {
+      "start": 1815.6,
+      "end": 1818.12,
+      "text": "And so I see that the reason he went into this effort"
+    },
+    {
+      "start": 1818.12,
+      "end": 1819.84,
+      "text": "to provide this data to answer these questions"
+    },
+    {
+      "start": 1819.84,
+      "end": 1821.6,
+      "text": "is because he didn't just want to,"
+    },
+    {
+      "start": 1821.6,
+      "end": 1823.32,
+      "text": "he didn't create the spotlight"
+    },
+    {
+      "start": 1823.32,
+      "end": 1825.32,
+      "text": "because he wanted to own the world"
+    },
+    {
+      "start": 1825.32,
+      "end": 1827.4,
+      "text": "and destroy things and make a profit."
+    },
+    {
+      "start": 1827.4,
+      "end": 1829.24,
+      "text": "He created it, he realized it's a problem"
+    },
+    {
+      "start": 1829.24,
+      "end": 1830.48,
+      "text": "and he wanted it fixed."
+    },
+    {
+      "start": 1830.48,
+      "end": 1832.2,
+      "text": "Pars, do you think you were the only person"
+    },
+    {
+      "start": 1832.2,
+      "end": 1833.84,
+      "text": "to contact the botnet creator?"
+    },
+    {
+      "start": 1835.12,
+      "end": 1838.68,
+      "text": "Yes, the creator said so."
+    },
+    {
+      "start": 1838.68,
+      "end": 1841.44,
+      "text": "So the last communication I had with the creator,"
+    },
+    {
+      "start": 1841.44,
+      "end": 1842.96,
+      "text": "we exchanged two, three emails."
+    },
+    {
+      "start": 1842.96,
+      "end": 1845.04,
+      "text": "And the last one, I just checked."
+    },
+    {
+      "start": 1845.08,
+      "end": 1847.76,
+      "text": "I think it was a few months after our initial contact."
+    },
+    {
+      "start": 1847.76,
+      "end": 1850.24,
+      "text": "I said, hey, has anyone contacted you yet?"
+    },
+    {
+      "start": 1850.24,
+      "end": 1852.48,
+      "text": "And the response was no, you're still the only one."
+    },
+    {
+      "start": 1852.48,
+      "end": 1855.56,
+      "text": "And then I haven't had any contact with the researcher since."
+    },
+    {
+      "start": 1855.56,
+      "end": 1857.76,
+      "text": "Still to this day, the creator remains anonymous"
+    },
+    {
+      "start": 1857.76,
+      "end": 1860.96,
+      "text": "but do you have any thoughts on who it might be?"
+    },
+    {
+      "start": 1860.96,
+      "end": 1862.44,
+      "text": "At the time in 2012,"
+    },
+    {
+      "start": 1862.44,
+      "end": 1865.52,
+      "text": "storage of nine terabytes of data was not cheap."
+    },
+    {
+      "start": 1865.52,
+      "end": 1867.88,
+      "text": "You have to store it and here to compress it"
+    },
+    {
+      "start": 1867.88,
+      "end": 1872.88,
+      "text": "using ZPAC, which is an incredibly CPU expensive."
+    },
+    {
+      "start": 1873.84,
+      "end": 1876.68,
+      "text": "So actually related to this,"
+    },
+    {
+      "start": 1876.68,
+      "end": 1879.16,
+      "text": "for the internet census part, the public data,"
+    },
+    {
+      "start": 1879.16,
+      "end": 1882.16,
+      "text": "I did my undergraduate thesis on it."
+    },
+    {
+      "start": 1883.32,
+      "end": 1885.32,
+      "text": "And I had to decompress that data"
+    },
+    {
+      "start": 1885.32,
+      "end": 1886.72,
+      "text": "to be able to access the raw data"
+    },
+    {
+      "start": 1886.72,
+      "end": 1889.84,
+      "text": "so I can index the raw data and then do some analysis on it."
+    },
+    {
+      "start": 1889.84,
+      "end": 1891.4,
+      "text": "And that took me,"
+    },
+    {
+      "start": 1891.4,
+      "end": 1896.24,
+      "text": "I, the university had a high performance computing cluster"
+    },
+    {
+      "start": 1896.24,
+      "end": 1899.84,
+      "text": "of I think 400 machines, I think 600 CPUs."
+    },
+    {
+      "start": 1900.84,
+      "end": 1903.88,
+      "text": "And even on that, it took a day to decompress all the data"
+    },
+    {
+      "start": 1903.88,
+      "end": 1907.92,
+      "text": "from 500 gigs and once you decompressed it,"
+    },
+    {
+      "start": 1907.92,
+      "end": 1909.6,
+      "text": "it became nine terabytes."
+    },
+    {
+      "start": 1909.6,
+      "end": 1912.04,
+      "text": "And that decompression took me a day"
+    },
+    {
+      "start": 1912.04,
+      "end": 1915.64,
+      "text": "on a high performance computing cluster with 300 CPUs."
+    },
+    {
+      "start": 1915.64,
+      "end": 1919.24,
+      "text": "So from my mind, I just went, whoever this is,"
+    },
+    {
+      "start": 1919.24,
+      "end": 1921.04,
+      "text": "obviously has a lot of money"
+    },
+    {
+      "start": 1921.04,
+      "end": 1924.4,
+      "text": "because the claim was deleted on the Amazon cluster."
+    },
+    {
+      "start": 1924.4,
+      "end": 1926.4,
+      "text": "This would cost ridiculous."
+    },
+    {
+      "start": 1926.4,
+      "end": 1930.0,
+      "text": "Back in 2012, with the Amazon prices,"
+    },
+    {
+      "start": 1930.0,
+      "end": 1933.84,
+      "text": "try and store it, try storing nine terabytes there"
+    },
+    {
+      "start": 1933.84,
+      "end": 1938.2,
+      "text": "for more than six months and then continuous collection"
+    },
+    {
+      "start": 1938.2,
+      "end": 1940.2,
+      "text": "and then CPU cars should compress it"
+    },
+    {
+      "start": 1940.2,
+      "end": 1942.2,
+      "text": "so you could upload 500 gigabytes."
+    },
+    {
+      "start": 1942.2,
+      "end": 1945.12,
+      "text": "I just see that there's kind of a lot of layers here"
+    },
+    {
+      "start": 1945.12,
+      "end": 1948.04,
+      "text": "where the only conclusion I could come up with was"
+    },
+    {
+      "start": 1948.04,
+      "end": 1951.52,
+      "text": "this was probably an already established researcher"
+    },
+    {
+      "start": 1951.52,
+      "end": 1953.48,
+      "text": "who was doing some private home research"
+    },
+    {
+      "start": 1954.48,
+      "end": 1958.48,
+      "text": "and didn't want that associated with his public identity."
+    },
+    {
+      "start": 1958.48,
+      "end": 1961.48,
+      "text": "That's the best I could come up with."
+    },
+    {
+      "start": 1961.48,
+      "end": 1963.48,
+      "text": "Why did you start working on this data?"
+    },
+    {
+      "start": 1963.48,
+      "end": 1966.48,
+      "text": "This is a battle that seemed like we should be able to win."
+    },
+    {
+      "start": 1966.48,
+      "end": 1970.48,
+      "text": "But I made no progress."
+    },
+    {
+      "start": 1970.48,
+      "end": 1974.48,
+      "text": "And so my focus is now actually personally has shifted"
+    },
+    {
+      "start": 1974.48,
+      "end": 1977.48,
+      "text": "towards kind of focusing on problems that I can fix at hand."
+    },
+    {
+      "start": 1977.48,
+      "end": 1980.48,
+      "text": "And whenever a kind of industry wide impacts"
+    },
+    {
+      "start": 1980.48,
+      "end": 1981.48,
+      "text": "like these are necessary,"
+    },
+    {
+      "start": 1981.48,
+      "end": 1984.48,
+      "text": "you actually have to propose a solution"
+    },
+    {
+      "start": 1984.48,
+      "end": 1987.48,
+      "text": "at a specification level."
+    },
+    {
+      "start": 1987.48,
+      "end": 1992.48,
+      "text": "So for example, Mac addresses are controlled by IEEE."
+    },
+    {
+      "start": 1992.48,
+      "end": 1995.48,
+      "text": "So if IEEE made a mandate on something,"
+    },
+    {
+      "start": 1995.48,
+      "end": 1998.48,
+      "text": "then these manufacturers will be forced to follow it."
+    },
+    {
+      "start": 1998.48,
+      "end": 2000.48,
+      "text": "Currently the IEEE is not in the business"
+    },
+    {
+      "start": 2000.48,
+      "end": 2002.48,
+      "text": "of making mandate on security."
+    },
+    {
+      "start": 2002.48,
+      "end": 2004.48,
+      "text": "And that would be an uphill battle."
+    },
+    {
+      "start": 2004.48,
+      "end": 2006.48,
+      "text": "But that's a battle that you could actually,"
+    },
+    {
+      "start": 2006.48,
+      "end": 2008.48,
+      "text": "now you actually know a specific person,"
+    },
+    {
+      "start": 2008.48,
+      "end": 2010.48,
+      "text": "a specific entity that you can get involved with"
+    },
+    {
+      "start": 2010.48,
+      "end": 2012.48,
+      "text": "in their subcommittees."
+    },
+    {
+      "start": 2012.48,
+      "end": 2014.48,
+      "text": "They're actually open to participation"
+    },
+    {
+      "start": 2014.48,
+      "end": 2016.48,
+      "text": "to a certain level of people."
+    },
+    {
+      "start": 2016.48,
+      "end": 2021.48,
+      "text": "And then now you have some hope of how you can address this systemic issue"
+    },
+    {
+      "start": 2021.48,
+      "end": 2025.48,
+      "text": "through one kind of by attaching yourself to the core problem."
+    },
+    {
+      "start": 2025.48,
+      "end": 2027.48,
+      "text": "And so for this particular example,"
+    },
+    {
+      "start": 2027.48,
+      "end": 2028.48,
+      "text": "I don't have a solution."
+    },
+    {
+      "start": 2028.48,
+      "end": 2029.48,
+      "text": "But I'm just giving an example."
+    },
+    {
+      "start": 2029.48,
+      "end": 2030.48,
+      "text": "I typically as an example."
+    },
+    {
+      "start": 2030.48,
+      "end": 2034.48,
+      "text": "One of the reasons I dropped working on this a lot."
+    },
+    {
+      "start": 2034.48,
+      "end": 2036.48,
+      "text": "I mean, I left also, that's for one thing."
+    },
+    {
+      "start": 2036.48,
+      "end": 2039.48,
+      "text": "But I also haven't spent any significant time chasing this up."
+    },
+    {
+      "start": 2039.48,
+      "end": 2042.48,
+      "text": "It's because I think this is a dead end,"
+    },
+    {
+      "start": 2042.48,
+      "end": 2046.48,
+      "text": "like addressing and trying to get manufacturer to pay attention"
+    },
+    {
+      "start": 2046.48,
+      "end": 2050.48,
+      "text": "through the public face is actually a nightmare"
+    },
+    {
+      "start": 2050.48,
+      "end": 2052.48,
+      "text": "because what matters to manufacturers most"
+    },
+    {
+      "start": 2052.48,
+      "end": 2054.48,
+      "text": "is maintaining good PR."
+    },
+    {
+      "start": 2054.48,
+      "end": 2056.48,
+      "text": "And if that's how you attack them,"
+    },
+    {
+      "start": 2056.48,
+      "end": 2057.48,
+      "text": "then they are going to be defensive."
+    },
+    {
+      "start": 2057.48,
+      "end": 2059.48,
+      "text": "So the way to get the problem fixed,"
+    },
+    {
+      "start": 2059.48,
+      "end": 2061.48,
+      "text": "if that's what you really care about,"
+    },
+    {
+      "start": 2061.48,
+      "end": 2062.48,
+      "text": "is to go through the back channels,"
+    },
+    {
+      "start": 2062.48,
+      "end": 2063.48,
+      "text": "to find the engineers,"
+    },
+    {
+      "start": 2063.48,
+      "end": 2065.48,
+      "text": "to find the people who know what it is,"
+    },
+    {
+      "start": 2065.48,
+      "end": 2067.48,
+      "text": "who actually make these designs."
+    },
+    {
+      "start": 2067.48,
+      "end": 2069.48,
+      "text": "And a lot of times what I find,"
+    },
+    {
+      "start": 2069.48,
+      "end": 2071.48,
+      "text": "this is, you know, I,"
+    },
+    {
+      "start": 2071.48,
+      "end": 2073.48,
+      "text": "there is a tendency in security to go that,"
+    },
+    {
+      "start": 2073.48,
+      "end": 2075.48,
+      "text": "oh, you know, look at these developers."
+    },
+    {
+      "start": 2075.48,
+      "end": 2076.48,
+      "text": "They don't know what they're doing."
+    },
+    {
+      "start": 2076.48,
+      "end": 2077.48,
+      "text": "They're idiots, right?"
+    },
+    {
+      "start": 2077.48,
+      "end": 2080.48,
+      "text": "But what you find a lot of times is if you talk to these engineers,"
+    },
+    {
+      "start": 2080.48,
+      "end": 2082.48,
+      "text": "who actually made these products"
+    },
+    {
+      "start": 2082.48,
+      "end": 2085.48,
+      "text": "who decided to leave talent open with default credentials,"
+    },
+    {
+      "start": 2085.48,
+      "end": 2087.48,
+      "text": "you realize that actually, you know,"
+    },
+    {
+      "start": 2087.48,
+      "end": 2089.48,
+      "text": "given the circumstances that they were in,"
+    },
+    {
+      "start": 2089.48,
+      "end": 2090.48,
+      "text": "it was not a stupid decision."
+    },
+    {
+      "start": 2090.48,
+      "end": 2092.48,
+      "text": "You know, they had deadline crunch."
+    },
+    {
+      "start": 2092.48,
+      "end": 2094.48,
+      "text": "They had all these other things that were happening."
+    },
+    {
+      "start": 2094.48,
+      "end": 2097.48,
+      "text": "And there was a, they had to leave the default codes open"
+    },
+    {
+      "start": 2097.48,
+      "end": 2099.48,
+      "text": "in case the device was set up correctly."
+    },
+    {
+      "start": 2099.48,
+      "end": 2101.48,
+      "text": "So, so help desk and dial in remotely"
+    },
+    {
+      "start": 2101.48,
+      "end": 2103.48,
+      "text": "and make sure that everything works properly"
+    },
+    {
+      "start": 2103.48,
+      "end": 2105.48,
+      "text": "for the, for the lame consumer."
+    },
+    {
+      "start": 2105.48,
+      "end": 2108.48,
+      "text": "There's all these requirements that are imposed on these engineers"
+    },
+    {
+      "start": 2108.48,
+      "end": 2109.48,
+      "text": "and they try their best to,"
+    },
+    {
+      "start": 2109.48,
+      "end": 2110.48,
+      "text": "to convey them."
+    },
+    {
+      "start": 2110.48,
+      "end": 2112.48,
+      "text": "And sometimes they don't have security backgrounds,"
+    },
+    {
+      "start": 2112.48,
+      "end": 2115.48,
+      "text": "nor are they trained to be aware of these security problems."
+    },
+    {
+      "start": 2115.48,
+      "end": 2117.48,
+      "text": "So when you actually sit down and have a chat with them"
+    },
+    {
+      "start": 2117.48,
+      "end": 2118.48,
+      "text": "or convince them,"
+    },
+    {
+      "start": 2118.48,
+      "end": 2120.48,
+      "text": "I think it's a lot easier to convince them"
+    },
+    {
+      "start": 2120.48,
+      "end": 2122.48,
+      "text": "because they, they can see problems"
+    },
+    {
+      "start": 2123.48,
+      "end": 2125.48,
+      "text": "because they have that, the same mindset."
+    },
+    {
+      "start": 2125.48,
+      "end": 2127.48,
+      "text": "And then once they see them,"
+    },
+    {
+      "start": 2127.48,
+      "end": 2130.48,
+      "text": "they start, they will start looking for a proper solution themselves."
+    },
+    {
+      "start": 2130.48,
+      "end": 2132.48,
+      "text": "And then you don't, you can exclude yourself from this problem now"
+    },
+    {
+      "start": 2132.48,
+      "end": 2135.48,
+      "text": "because you've just made the correct people aware"
+    },
+    {
+      "start": 2135.48,
+      "end": 2136.48,
+      "text": "what the problem is"
+    },
+    {
+      "start": 2136.48,
+      "end": 2139.48,
+      "text": "and that, that's kind of the lessons I've taken away."
+    },
+    {
+      "start": 2139.48,
+      "end": 2142.48,
+      "text": "This was a brutal entrance to the security industry for me."
+    },
+    {
+      "start": 2142.48,
+      "end": 2146.48,
+      "text": "It's my first, first thing I did in, in the job."
+    },
+    {
+      "start": 2146.48,
+      "end": 2148.48,
+      "text": "Like, there's nothing more I can do, right?"
+    },
+    {
+      "start": 2148.48,
+      "end": 2150.48,
+      "text": "I've tried my best."
+    },
+    {
+      "start": 2150.48,
+      "end": 2152.48,
+      "text": "It's, it's time to move on to something,"
+    },
+    {
+      "start": 2152.48,
+      "end": 2155.48,
+      "text": "something that's a, it's not as soul-crushing."
+    },
+    {
+      "start": 2163.48,
+      "end": 2165.48,
+      "text": "You've been listening to Darknet Diaries."
+    },
+    {
+      "start": 2165.48,
+      "end": 2168.48,
+      "text": "For show notes and links, check out DarknetDiaries.com."
+    },
+    {
+      "start": 2168.48,
+      "end": 2171.48,
+      "text": "There you'll find the full animated map of the internet census"
+    },
+    {
+      "start": 2171.48,
+      "end": 2173.48,
+      "text": "as well as all the research that Parth has published"
+    },
+    {
+      "start": 2173.48,
+      "end": 2175.48,
+      "text": "including his full presentation."
+    },
+    {
+      "start": 2175.48,
+      "end": 2178.48,
+      "text": "A very special thank you to Ted, Gregory, Barry, Kurt,"
+    },
+    {
+      "start": 2178.48,
+      "end": 2181.48,
+      "text": "Curtis, Jen, Shanti, Alan, Zach, Michael, and Carlos,"
+    },
+    {
+      "start": 2181.48,
+      "end": 2184.48,
+      "text": "which were the voices you heard commenting about the map."
+    },
+    {
+      "start": 2184.48,
+      "end": 2188.48,
+      "text": "This show is made entirely by me, Jack Recyder."
+    },
+    {
+      "start": 2188.48,
+      "end": 2192.48,
+      "text": "Hey, are you learning to program a Python or want to learn?"
+    },
+    {
+      "start": 2192.48,
+      "end": 2193.48,
+      "text": "I've got something for you."
+    },
+    {
+      "start": 2193.48,
+      "end": 2195.48,
+      "text": "I put together a Python cheat sheet,"
+    },
+    {
+      "start": 2195.48,
+      "end": 2198.48,
+      "text": "which is a single page of the most common Python commands."
+    },
+    {
+      "start": 2198.48,
+      "end": 2200.48,
+      "text": "It's a perfect reference guide to print out and have handy"
+    },
+    {
+      "start": 2200.48,
+      "end": 2203.48,
+      "text": "for when you need to look up to syntax of a command."
+    },
+    {
+      "start": 2203.48,
+      "end": 2206.48,
+      "text": "I made this for myself when I was learning to program a Python."
+    },
+    {
+      "start": 2206.48,
+      "end": 2208.48,
+      "text": "When I made it, I ran it by the Python community"
+    },
+    {
+      "start": 2208.48,
+      "end": 2210.48,
+      "text": "and got an overwhelming positive response."
+    },
+    {
+      "start": 2210.48,
+      "end": 2213.48,
+      "text": "I even added some of their suggestions to improve it."
+    },
+    {
+      "start": 2213.48,
+      "end": 2216.48,
+      "text": "You can download this Python cheat sheet at DarknetDiaries.com."
+    }
+  ],
+  "full_text": "There's a big list of all known security vulnerabilities for computers. And you want to know what the oldest known computer vulnerability is? The oldest I could find is weak default passwords. This has been a known vulnerability since 1969. Specifically, computers sometimes have the username admin with the password also admin. And the computer doesn't ask you to change it when you buy it. So it can stay that way for a long time, years. And many computers after that also use admin admin as the default username and password. And over the years, many hackers have been able to get into many systems that they didn't own using this basic username password. So now it's been 40 years since we became aware of this security weakness. Surely by now this weakness has been resolved, right? And there aren't any computers in the world that have this username and password anymore, right? Right? I sure hope so. This is Darknet Diaries. True stories from the dark side of the internet. I'm Jack Recyder. This episode is sponsored by Draughta. This faces it. If you're leading GRC at your organization, chances are you're drowning in a sea of spreadsheets every day, balancing security, risk and compliance in an ever-changing landscape of threats and regulatory frameworks can feel like running a never-ending marathon. Enter Draughta's agentic trust management platform designed for leaders like you. Draughta automates the tedious tasks, security questionnaires, responses, continuous evidence collection, and much more, saving you hundreds of hours each year. With Draughta, you can spend less time chasing documents and more time solving real security problems. With Draughta, you also get access to a powerful trust center, a live customizable product that supports you in expediting your never-ending security review requests in the deal process. It's perfect for sharing your security posture with stakeholders or potential customers cutting down on the back and forth questions and building trust at every interaction. Ready to modernize your GRC program and take back your time? This episode is sponsored by Vanta. What's the one thing in business that's spreading as fast as AI? AI risk. Every new tool your team signs up for, every vendor that turns on AI features, every new integration, each one is an opportunity for something to go wrong, and most security programs weren't built for AI's pace of growth. Enter Vanta. Vanta is the number one agentic trust platform used by over 16,000 fast moving companies like Ramp, Cursor, and Harvey to ensure they're always audit ready. And now Vanta is helping companies like yours watch for the risks that show up between audits. Across your vendors, your AI tools, your whole environment. Now, the Vanta agent works like a 24-7 GRC engineer in the background, finding issues drafting fixes for you and cutting vendor assessment time by up to 50%. Whether you're a fast growing startup or a global enterprise, Vanta is here to help you automate your security and compliance and earn and prove trust. Let's start it today at Vanta.com-darknet, that's spelled V-A-N-T-A. Vanta.com-darknet. In 2012, a security researcher began scanning the internet to see what computers are still running talent. Talent is a way to log into a computer remotely, but it doesn't have encryption. So when you log into a computer using talent, you send your username and password in clear text for anyone to see on the internet. The alternative is to use SSH, which does the same job, but it's encrypted. An SSH has been around since the 90s, so there's really no excuse to run talent at anymore. But while the security researcher was scanning the internet, trying to see how many systems are running talent at, they also wanted to see how many systems are using those default passwords. They used the following four, username password combinations. admin, admin with no password, root root, and root with no password. They took these four, username password combinations, and started scanning the internet to see if any systems would let them log in using talent. And they were finding unsecured systems pretty quickly, but it took them over 16 hours just to scan 100,000 IPs, and the internet had almost 4 billion IPs, so scanning the whole thing poses a big challenge. If they were to scan 10 IPs a second, it would take them 10 years to complete the scan. So the researcher thought if they had two scanners, it would go twice as fast, and 100 scanners would go 100 times faster. And since the researcher was finding all these systems on the internet that they could log into as admin, then why not put those systems to work to help scan the internet? So the researcher created a program that would scan and find unprotected systems, and then upload that same program to the systems that found, and then put that system to work scanning for more systems. They were creating a botnet. Botnet is a program running on many computers that are all working together to do the same task, but the botnet creator doesn't have permission to use any of those computers, and actually just logging into one computer as admin that they didn't own was illegal. So of course it was very illegal to do it to thousands of computers. The researcher knew this was illegal, had to stay anonymous and knock your cot, and they let this program run and propagate all over the internet all night long. The next day, the botnet had spread to 30,000 computers, and wasn't even close to finishing the full scan. After some tweaks and more testing and more scans, the botnet finished the scan of the internet, looking for all devices running townnets that had those default passwords, and the botnet discovered 1.2 million of these kinds of devices. Many of these vulnerable devices shouldn't even be on the internet. There were TVs and industrial control systems, cameras, water sprinklers, none of which should be accessible from the internet, and out of those 1.2 million vulnerable devices, a botnet got installed in 420,000 hosts. Not all the systems could run the program, and they didn't want to install it on any industrial control systems. Controlling 420,000 machines all at once was a complicated task. The researcher had to set up an elaborate system, which included middle nodes and end nodes, and each system had to be controlled individually to perform a different task. Some systems would get rebooted, and their IPs would change, and it was a constant changing environment. Now, what would you do if you had control of 420,000 computers? With that many computers, you could do a massive denial of service attack against your enemies, or try to infect the world with a terrible virus. But this person had no evil intentions as far as we can tell. They were just a security researcher that was willing to break a few laws to try to understand the internet further. They now had a new mission, which was to get a detailed scan of the entire internet. The first mission was just to see how many devices were running telnet with default password. This new mission was to use those vulnerable devices to do a full scan of the internet. Not just checking for telnet, but pinging every IP and checking the top 100 ports. In 2012, there really wasn't that much data of people scanning the entire internet, partially because it just takes so long. If you were to scan 10 IPs at a time, it would take you over 10 years to complete it. There were over 3.6 billion IPs allocated at the time. So scanning the whole internet required a lot of storage for the results, and it also required a lot of time to complete the scan. So they wanted to use this botnet to try to quickly scan the internet and see what's out there. The scan they decided to do did numerous checks to see if the IP is alive. They would ping it, end map it, and test to see if the top 100 ports were open on it. So even though the internet had almost 4 billion IPs on it, the scan would really need to make over 60 billion probes to test all these different things. But with the help of 420,000 systems, they calculated they could scan the whole internet in an hour. But this kind of creates a new problem. Storing that many scan results creates a major logistics issue. We're talking about having the ability to receive over 1 million events per second of data coming back from the scan. So the researcher built a web application using Python and PHP and used a DUP as a database. At this point, the botnet was now fully built and ready to conduct a full scan of the internet. The researcher looked at this creation and decided to call it the Karna Botnet. Botnets are sometimes named after Roman or Greek gods. Karna was the Roman goddess known to protect the vital organs of the physical body. While the researcher was setting up the botnet, they noticed something strange. We were finding someone else was also building a botnet and using the exact same vulnerabilities. And they were finding this other botnet on the same computers that the Karna botnet was installed on. It was known as the Aydra botnet. But the Aydra botnet had malicious intent. It was being used to take down computers and did bad things. The researcher was able to detect that Aydra had infected over 30,000 of the same computers as the Karna botnet. Being in this unique position, the researcher decided to block the Aydra botnet from accessing devices. They were able to remove Aydra from a system and block that IP so Aydra wouldn't come back. And so Aydra started losing numerous nodes because of this. It fascinates me to think about these two botnets out there in the world battling each other. And after the Karna botnet was built and more tests were done, it was time to conduct the full scan. The researcher gave the command for all 420,000 systems to scan the entire internet. And it worked. All public IPs in the world were scanned and the data was collected on the results. But to the researcher, that wasn't enough. After building this massive botnet and an incredible infrastructure does support it, a single scan just wasn't satisfying enough. So they decided to scan a second time, an a third, an a fourth, and in fact they continued to scan the entire internet over and over, repeating it again and again weeks after weeks, month after month. Because hour by hour and day by day the internet changes, so by conducting numerous scans of the entire internet, it would be the only way to understand exactly what's out there. After six weeks of continually scanning the internet and collecting all the data, the researcher shut down the botnet. All the programs that were on the infected hosts quietly deleted themselves and all systems were returned just to how they were before the botnet was installed. That's the end of the story for the Karna botnet. Now begins the story of the internet census. With all these billions of probes and data points collected from the Karna botnet, it was now time for the researcher to pour through all this data and try to make sense of it. The researcher called this project the internet census of 2012. Because there was so much data, it was not easy to figure out what to do with it. The researcher analyzed and calculated and reviewed the data in numerous ways. Now I think what this researcher did next was absolutely brilliant. Yes, the work they did up to this point was brilliant as well, but if they just published this data in a big spreadsheet and 40 page report, it would just probably have gone unnoticed. All this data that's in the database is interesting, but it's boring to read. It's like reading a really dry technical book that's just too long. Regions of the world are assigned a range of IP addresses. Africa gets one block, U.S. gets another, and so forth. But even more specific states and cities are also given IP address ranges. So the researcher started adding geographic locations to all the data they collected. GOIP lookups were done on every IP address to determine where that computer was in the world. Eventually, the data started to tell a story. The data was showing which IPs were online and where they were in the world. So the researcher compiled all this location data and placed it over a map of the world. And this had amazing results. The security researcher compiled all the data and published it anonymously for the world to see. This included a lot of details on how the current botnet was created, as well as how all the data was collected, and of course, the map of all the computers in the world. You know what? You've got to see this map for yourself. If you can, right now, stop what you're doing. Go to darknetdiars.com, find episode 13, and let's take a look at this map together. I'll pause for a minute for you to load it. This episode is sponsored by Ripley. Let's face it, any AI can give you business insights, but Ripley gives you AI that takes action across your global workforce. So what makes them different? Ripley AI is built on your live global workforce data. It's one platform giving you one unified source of truth, with HR, IT, and finance connected from day one. This means they can operate with the full context of your live business, surfacing insights and taking action using your org chart and comp history and device inventory even tenure and so much more. This means you can ask Ripley AI something like, who are my top performers this year? And instantly receiver reports supported by your data. It can take this report and suggest a retention strategy turning insight into action. Don't settle for AI, that's all talk. Head to ripley.ai slash darknet and get the only AI built to give you full visibility across your business and take complex actions across your entire organization. That's Ripley spelled R-I-P-P-L-I-N-G. Ripley.ai slash darknet. Sign up for exclusive access today. Okay, on the map, you'll see lots of dots. There's a dot on the map for every computer and location that was in the database and there are billions of dots. It's hard for me to describe it. It's truly a case where the data is beautiful and brilliant and magical, but that probably doesn't describe anything. So I took a trip to my local hackerspace and asked some friends to describe it. It's pretty, that's true. It is pretty. That's insane. It's pretty cool, pretty cool. Wow, there's a lot of dark areas. No real surprise. This is impressive. Pretty colors. It looks remarkably densely internet-y. Technology. The amount of technology that is on this planet just in a Columbus is insane. I didn't expect Brazil to have that much. Brazil's a lot denser than I expected it to be. It seems kind of surprising that Europe seems to have a greater concentration in the United States. Yeah, no, I would have expected the United States to be a lot more red than that. The map they're looking at has billions of dots all over the globe in regions that have a high concentration of computers online. They show up red and very bright. In the regions that have a low number of computers, they show up blue. In areas that have no computers are completely dark. The brightness of America doesn't surprise me at all. It's like half a century. Like, X Australia is like the coast to lit up. And I know that Australia is really barren in the middle, it's mostly desert. But it's still not to see how it's how tightly packed it is towards the water. New Zealand. New Zealand is amazing. It's like the whole thing. Look at the islands in the Caribbean. That I mean, they look almost like they're forming a contiguous line of lands, all the way up to Florida. I'm looking at bright spots in the middle of the water and thinking about what that means. But this map is even more amazing than just dots on the world. The researcher had so much data from scanning the internet over and over and over that they were able to create an animated map showing the daytime night time cycle. And along with this animation, we can see what hour of the day different regions of the world come online and go offline. I'm watching the sun shadow pass over the lights and matching that up. Hey, what I'm seeing is that when you look at it, you're seeing it how it lights up. It lights up and I got almost a cascade. It goes from bottom to top and it's in its wave, basically, and how it lights up. Really interesting. Well, Italy gets goes full load earlier than the rest of Europe. Yeah, it's almost like Italy is a couple hours ahead of the rest of Europe because it also, you know, it surges earlier and it drops off earlier. Middle of Australia, there's a huge area where there's no computers turning on and off. Notice how also bright that India is. I love that even you go way up north, like North Pole Greenland and stuff, you still see activity like way, way out. Everybody who I showed this map to marvel that the magnificence of the data they were looking at. Some people noticed Los Angeles comes online about the same time as New York. Some people noticed it's completely dark in North Korea. And other people saw that Canada, Russia, and the northern parts were all dark, except Scandinavia. Even at extreme northern latitudes, it's lit up. Because the security researcher created such a beautiful map to display the data collected, this map went viral, spread across the world, and everyone got to marvel at how big the internet was. This is the first map of the internet, and it amazed us all. And now, a half decade later, I still see this map pop up in my social feeds from time to time with someone new discovering it and swooning over its beauty. Most people see this map and have no idea what it took to create it. But because of how beautiful the map is, to them, it doesn't matter how it was created. It's still marvelous. And we're spending a minute to look at. The creator of this botanet remained anonymous, and nobody ever openly took credit for this. This is because even though the Carnabinet had good intentions, it was still illegal since it uploaded and ran programs on machines that weren't owned by the researcher. So the botanet creator had to stay hidden and anonymous after publishing the data. And this story probably would have ended right here, if it wasn't for one person. My name is Pat Shukla. I'm currently a security engineer at Google here in Switzerland. Previously, before Google, I used to work for Osset, the Australian computer emergency response team, based in Brisbane, Australia. When I first read about this, I had just started working for Osset. It was my first month. This is my first IT security job ever. I was still studying at the time. I still hadn't graduated. So I was the newbie. I read this thing. I went, well, this is interesting. I don't know what we're supposed to do. I'm looking for gardens from the senior people, because I'm not sure what the standard response procedure is within a company. And I think someone suggested just email the guy, and I went, what? And they're like, yeah, just email him. Maybe he'll give you something. But I think it was actually ingest. They made a joke. It was like, yeah, as if you're gonna hear back. And I'm like, okay, I guess I can do that. And so I found the email that was, I think, on the GitHub page already. And I sent him an encrypted email saying, hey, can you give us, since we're Osset, we're supposed to look up the Australian interest, can you give us the compromised IPs that you used for the botnet scan? For Australia only. And I got back a response that said, actually, you're the first person to contact me, and here is everything. I was pretty shocked. So that's how that started. When you read about the current botnet, it was one thing that stood out to him. Those 1.2 million systems that were on the internet, running talent and using default passwords. He thought there should be no reason for this many unsecured devices to be out there. And he wanted to understand that problem further. And when he asked the botnet creator for just the vulnerable devices in Australia, the researcher gave part the full list of all 1.2 million vulnerable devices. So the data itself was about 892 megs of, it was big text file that was formatted with tabs. And it's just basically contained MAC addresses, manufacturers, RAM, you name, CPU info, IPs, country codes, of all the devices approximately 1.2, 1.3 million. Path got busy trying to make sense of the data. First, he did everything he legally could do to verify the data. And he organized the data in different ways, figuring out which countries had the most vulnerable systems, and which manufacturers were responsible for creating the most vulnerable devices. And to me, these kind of, this indicated, for example, the manufacturer indicated this was like a systemic issue. They were building and shipping devices that were vulnerable from the factory and they were shipping them on mass. And that's why there were this one or two manufacturers, I think they were three really big manufacturers that were overrepresented in the data set. And for the IPs, it was a little harder because certain countries were overrepresented but they also had more devices allocated to them globally anyway. So percentage wise, they were not that bad. So actually one of the things that I did in my research paper is I try to figure out how easy it is it would have been to find a vulnerable device. So if you started scanning a random IP range, in a particular country of interest, how long would it take you? And I published a table as part of my paper of the number of seconds it would take you to find a vulnerable device given the statistics we have. So we know from all the internet registries, all the allocated devices, sorry, all the allocated IP ranges for each of the countries. We know from Khan Abortnet, all of the number of devices in each country. And so we can do some simple mats to figure out percentages, likelihoods. And I think, for example, the device, the thing for Australia, for example, what I was interested in, it would, if you started scanning randomly within just the Australian IP address range, it would take you about an hour on average to find one vulnerable device. Whereas in China, it would take you an average about 20 seconds. When Parth started realizing how vulnerable the internet was, he decided to do something about it. And the end result was that I talked to over 20 sets from different countries as I notified all the certs that had more than 10,000 devices in their countries. And I emailed them, I actually emailed them the copy of the relevant data. So for example, for the US, I would have sent them a copy of all the US compromised devices. For China, I send them all the Chinese compromised devices. And the intention there is this is kind of the job of the certs is to try and coordinate with other national agencies who would know better how to handle the situation in their local country. So the Chinese would know which manufacturers or which carriers they should go talk to and they have their own national contacts. To me, the responsibility here lies more so with the manufacturer because they sold you a device with certain promises. So for the manufacturer's sides, I actually contacted the IEEE. The IEEE is an organization that creates standards for electronic components. They are the authority figure for which manufacturer can use which MAC address. The MAC address is a local designator assigned to every network interface on every device in the world. And part had a list of 1.2 million MAC addresses as part of the data he got from the botnet creator. So I went to the IEEE and said, these are the manufacturers we have derived. This is the top 10 or 10, 20, I can't remember the exact number. And can you give us their contact details because I want to contact them? You should have the authoritative information on this. I don't want to just go on name because a lot of corporations can share the same name or have similar names. I want the authoritative info from you. And if I remember correctly, they denied the request. They said they can't share for privacy reasons. But they said if I had something to pass on, they would pass it on. So I remember writing a test letter with my contact details and saying, please reach out to me. I have something to share with you. And out of the 10 or 15 manufacturers I reached out to why the IEEE only won reply. And that was one of the Turkish manufacturers that was quite well represented for Turkey. And they contacted me asking for more details than I contacted them back. And I think we did some phone calls to make sure authenticity was good. And then I sent them an unonomized version of the data. So I removed basically the IP addresses but I sent them just the devices that had them as a manufacturer to help them figure out which of their particular devices are actually vulnerable. And I'm hoping the Turkish one ended somewhere. I haven't heard from them since. Like I gave the data and you know, I think it's a cost that it's only good with it. With the data part collected from the Karnabonnet, he made it his mission to try to resolve this problem of so many vulnerable systems being online. He thought by contacting certs in other countries he could help clean up the vulnerable devices out there. And by contacting the device manufacturers, he could stop them from creating vulnerable devices. But it didn't seem like very many certs or manufacturers were interested in helping solve the problem. POS was having a hard time getting organizations to pay attention to this problem. But there were some people who were paying attention to this data. Hackers with malicious intent were seeing how the Karnabonnet was created and started making their own botnets using the exact same methods. Yeah, there's been multiple, I'm sure there's hundreds of them running right now. It was, so the tool called Light Aydra explored the exact same vulnerability. And it was released in parallel, I think just a little earlier before the Karnabonnet data was released. I think it was independently discovered. I mean, it's not a complicated issue to be discovered, right? And that led other people in the community to go, hey, it's so simple, I just click on it. Like I said on average, about depending on where you point on every anywhere from 10 seconds to 180 seconds, you'll definitely find an IP address. That's vulnerable. That's a really good hit rate. What I really liked about the Karnabonnet data in hindsight is it kinda came before this became a big thing. Before many of these botnets started forming, exploiting the same vulnerability over and over again. And so we have, I feel like we have the largest, most accurate data before other botnets took over and started shutting down the port, tellment port, which would stop further investigation. So this, to me, seemed like a really nice imprint. The 1.3 million devices, wonderful worldwide, quite accurate at the time, because he did it multiple times over a course of months. I'm referring to the Donald Trump researcher as he, I don't actually know if that's true. For the whole year, I worked for Osset for about a year and a half, and out of that for a whole year, I was working on just this. And I was very lucky, very lucky that Osset allowed me to spend that kind of time on something that wasn't actually related to Australia. There were a few people in the security community that condemned the data that came out of the Karnabonnet. Saying that because the data was illegally obtained, we should not use it for any legitimate research. I agree it's an illegal portment. I think there's no way I can disagree with that statement. The use of the data, I guess, I guess obviously my position's been clear since you can see how I've used it. I haven't really had any big ethical qualms about it, but in my opinion, the reason I think the researcher even bothered to give us this data is that actually he also wanted this public fixed. And that's very clear by the multiple emails. I sent them quite a lot of questions and he continued answering them. And when I did my first presentation at the Osset conference itself, I sent them the slides and he replied, night, he replied, he was happy with that outcome. And then since then he stopped communicating. And my conclusion from those events is basically he got what he wanted. He wanted publicity. He wanted a proper analysis done from someone that has good reputation as Osset does in Australia. And once he got all of those, he was happy. And so I see that the reason he went into this effort to provide this data to answer these questions is because he didn't just want to, he didn't create the spotlight because he wanted to own the world and destroy things and make a profit. He created it, he realized it's a problem and he wanted it fixed. Pars, do you think you were the only person to contact the botnet creator? Yes, the creator said so. So the last communication I had with the creator, we exchanged two, three emails. And the last one, I just checked. I think it was a few months after our initial contact. I said, hey, has anyone contacted you yet? And the response was no, you're still the only one. And then I haven't had any contact with the researcher since. Still to this day, the creator remains anonymous but do you have any thoughts on who it might be? At the time in 2012, storage of nine terabytes of data was not cheap. You have to store it and here to compress it using ZPAC, which is an incredibly CPU expensive. So actually related to this, for the internet census part, the public data, I did my undergraduate thesis on it. And I had to decompress that data to be able to access the raw data so I can index the raw data and then do some analysis on it. And that took me, I, the university had a high performance computing cluster of I think 400 machines, I think 600 CPUs. And even on that, it took a day to decompress all the data from 500 gigs and once you decompressed it, it became nine terabytes. And that decompression took me a day on a high performance computing cluster with 300 CPUs. So from my mind, I just went, whoever this is, obviously has a lot of money because the claim was deleted on the Amazon cluster. This would cost ridiculous. Back in 2012, with the Amazon prices, try and store it, try storing nine terabytes there for more than six months and then continuous collection and then CPU cars should compress it so you could upload 500 gigabytes. I just see that there's kind of a lot of layers here where the only conclusion I could come up with was this was probably an already established researcher who was doing some private home research and didn't want that associated with his public identity. That's the best I could come up with. Why did you start working on this data? This is a battle that seemed like we should be able to win. But I made no progress. And so my focus is now actually personally has shifted towards kind of focusing on problems that I can fix at hand. And whenever a kind of industry wide impacts like these are necessary, you actually have to propose a solution at a specification level. So for example, Mac addresses are controlled by IEEE. So if IEEE made a mandate on something, then these manufacturers will be forced to follow it. Currently the IEEE is not in the business of making mandate on security. And that would be an uphill battle. But that's a battle that you could actually, now you actually know a specific person, a specific entity that you can get involved with in their subcommittees. They're actually open to participation to a certain level of people. And then now you have some hope of how you can address this systemic issue through one kind of by attaching yourself to the core problem. And so for this particular example, I don't have a solution. But I'm just giving an example. I typically as an example. One of the reasons I dropped working on this a lot. I mean, I left also, that's for one thing. But I also haven't spent any significant time chasing this up. It's because I think this is a dead end, like addressing and trying to get manufacturer to pay attention through the public face is actually a nightmare because what matters to manufacturers most is maintaining good PR. And if that's how you attack them, then they are going to be defensive. So the way to get the problem fixed, if that's what you really care about, is to go through the back channels, to find the engineers, to find the people who know what it is, who actually make these designs. And a lot of times what I find, this is, you know, I, there is a tendency in security to go that, oh, you know, look at these developers. They don't know what they're doing. They're idiots, right? But what you find a lot of times is if you talk to these engineers, who actually made these products who decided to leave talent open with default credentials, you realize that actually, you know, given the circumstances that they were in, it was not a stupid decision. You know, they had deadline crunch. They had all these other things that were happening. And there was a, they had to leave the default codes open in case the device was set up correctly. So, so help desk and dial in remotely and make sure that everything works properly for the, for the lame consumer. There's all these requirements that are imposed on these engineers and they try their best to, to convey them. And sometimes they don't have security backgrounds, nor are they trained to be aware of these security problems. So when you actually sit down and have a chat with them or convince them, I think it's a lot easier to convince them because they, they can see problems because they have that, the same mindset. And then once they see them, they start, they will start looking for a proper solution themselves. And then you don't, you can exclude yourself from this problem now because you've just made the correct people aware what the problem is and that, that's kind of the lessons I've taken away. This was a brutal entrance to the security industry for me. It's my first, first thing I did in, in the job. Like, there's nothing more I can do, right? I've tried my best. It's, it's time to move on to something, something that's a, it's not as soul-crushing. You've been listening to Darknet Diaries. For show notes and links, check out DarknetDiaries.com. There you'll find the full animated map of the internet census as well as all the research that Parth has published including his full presentation. A very special thank you to Ted, Gregory, Barry, Kurt, Curtis, Jen, Shanti, Alan, Zach, Michael, and Carlos, which were the voices you heard commenting about the map. This show is made entirely by me, Jack Recyder. Hey, are you learning to program a Python or want to learn? I've got something for you. I put together a Python cheat sheet, which is a single page of the most common Python commands. It's a perfect reference guide to print out and have handy for when you need to look up to syntax of a command. I made this for myself when I was learning to program a Python. When I made it, I ran it by the Python community and got an overwhelming positive response. I even added some of their suggestions to improve it. You can download this Python cheat sheet at DarknetDiaries.com."
+}

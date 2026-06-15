@@ -1,0 +1,2683 @@
+{
+  "language": "en",
+  "language_probability": 0.997,
+  "duration_sec": 3040.16,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.24,
+      "text": "This is the 10% happier podcast, I'm Dan Harris."
+    },
+    {
+      "start": 8.24,
+      "end": 13.36,
+      "text": "Hello, my fellow suffering beings."
+    },
+    {
+      "start": 13.36,
+      "end": 18.24,
+      "text": "One of the most problematic aspects of many of our lives, and certainly my life, is the"
+    },
+    {
+      "start": 18.24,
+      "end": 23.56,
+      "text": "inner critic, or as my guest today calls it, the inner tyrant."
+    },
+    {
+      "start": 23.56,
+      "end": 27.6,
+      "text": "A friend of mine once remarked to me that if anybody else in his life said to him the"
+    },
+    {
+      "start": 27.6,
+      "end": 32.52,
+      "text": "kind of things that he says to himself, he would punch that person in the face."
+    },
+    {
+      "start": 32.52,
+      "end": 34.84,
+      "text": "He was getting, of course, he's nonviolent."
+    },
+    {
+      "start": 34.84,
+      "end": 40.36,
+      "text": "Anyway, this kind of self-laceration is, in my opinion, culturally enforced."
+    },
+    {
+      "start": 40.36,
+      "end": 46.08,
+      "text": "I definitely participate in capitalism, often very happily, but there are aspects of capitalism"
+    },
+    {
+      "start": 46.08,
+      "end": 51.12,
+      "text": "that are pretty noxious, including the parts that seem to want us to feel a creeping"
+    },
+    {
+      "start": 51.12,
+      "end": 55.36,
+      "text": "sense of always-behindness and never-enoughness."
+    },
+    {
+      "start": 55.36,
+      "end": 61.88,
+      "text": "In social media, that nonstop, FOMO machine, ceaseless engine of social comparison certainly"
+    },
+    {
+      "start": 61.88,
+      "end": 62.96,
+      "text": "does not help."
+    },
+    {
+      "start": 62.96,
+      "end": 67.36,
+      "text": "So today, in the words of my guest, we're going to discuss strategies for unseeding the"
+    },
+    {
+      "start": 67.36,
+      "end": 69.08,
+      "text": "inner tyrant."
+    },
+    {
+      "start": 69.08,
+      "end": 76.28,
+      "text": "My guest is Ajahn Succito, who was raised in the UK, became a monk in 1975 in the lineage"
+    },
+    {
+      "start": 76.28,
+      "end": 79.36,
+      "text": "of the Thai forest master Ajahn Chah."
+    },
+    {
+      "start": 79.36,
+      "end": 84.32,
+      "text": "Succito later helped to establish a monastery in England, in West Sussex, to be exact, and"
+    },
+    {
+      "start": 84.32,
+      "end": 87.76,
+      "text": "he was the abbot there from 1992 through 2014."
+    },
+    {
+      "start": 87.76,
+      "end": 90.96,
+      "text": "He still lives there while traveling around the world to teach."
+    },
+    {
+      "start": 90.96,
+      "end": 96.24,
+      "text": "He's also an incredibly prolific author and deliverer of Dharma talks."
+    },
+    {
+      "start": 96.24,
+      "end": 100.76,
+      "text": "In this conversation, we talk about the strategy of addressing our inner critic in the second"
+    },
+    {
+      "start": 100.76,
+      "end": 103.48,
+      "text": "person, you, instead of me."
+    },
+    {
+      "start": 103.48,
+      "end": 109.12,
+      "text": "We talk about our body's intelligence, a capacious definition of the word heart, which, for"
+    },
+    {
+      "start": 109.12,
+      "end": 114.08,
+      "text": "me at least, is a little controversial, why we often hear the advice to feel our feet"
+    },
+    {
+      "start": 114.08,
+      "end": 120.36,
+      "text": "in meditation circles, why we should not operate at 100%, he's quite funny about this actually."
+    },
+    {
+      "start": 120.36,
+      "end": 125.6,
+      "text": "The foolishness of turning our minds into courts of law, the Buddhist precepts or ethical"
+    },
+    {
+      "start": 125.6,
+      "end": 132.56,
+      "text": "guidelines and the utility for regular folks, and the essential nature of Sangha or community."
+    },
+    {
+      "start": 132.56,
+      "end": 137.32,
+      "text": "This is a fascinating interview with a very interesting man, and we will get started"
+    },
+    {
+      "start": 137.32,
+      "end": 139.88,
+      "text": "with Ajahn Succito right after this."
+    },
+    {
+      "start": 139.88,
+      "end": 141.2,
+      "text": "Hey, it's Dan."
+    },
+    {
+      "start": 141.2,
+      "end": 144.96,
+      "text": "I just want to tell you about something I'm really proud of, the new community we are"
+    },
+    {
+      "start": 144.96,
+      "end": 150.04,
+      "text": "building over on my new app, which is called 10% with Dan Harris."
+    },
+    {
+      "start": 150.04,
+      "end": 153.28,
+      "text": "Here's something I believe with no reservation."
+    },
+    {
+      "start": 153.28,
+      "end": 156.56,
+      "text": "Taking care of your own mind is not selfish."
+    },
+    {
+      "start": 156.56,
+      "end": 160.64,
+      "text": "It's actually essential if you want to show up for the world, if you want to deal with"
+    },
+    {
+      "start": 160.64,
+      "end": 163.04,
+      "text": "the various emergencies on the planet right now."
+    },
+    {
+      "start": 163.04,
+      "end": 167.32,
+      "text": "There is, in fact, a geopolitical case for you to get your shit together."
+    },
+    {
+      "start": 167.32,
+      "end": 170.36,
+      "text": "In other words, taking care of your own mind is good citizenship."
+    },
+    {
+      "start": 170.36,
+      "end": 172.68,
+      "text": "I think about it like an upward spiral."
+    },
+    {
+      "start": 172.68,
+      "end": 177.02,
+      "text": "You train your mind that makes you happier and less reactive because you're steadier"
+    },
+    {
+      "start": 177.02,
+      "end": 181.92,
+      "text": "that improves your relationships with everybody around you, and because relationships are"
+    },
+    {
+      "start": 181.92,
+      "end": 186.12,
+      "text": "crucial to human happiness, you get even happier than your relationships get even better"
+    },
+    {
+      "start": 186.12,
+      "end": 187.12,
+      "text": "and up you go."
+    },
+    {
+      "start": 187.12,
+      "end": 191.68,
+      "text": "Our mission over at this new app is to guide you through this process with a growing library"
+    },
+    {
+      "start": 191.68,
+      "end": 196.44,
+      "text": "of meditations from world-class teachers like Seven A. Slassey and Joseph Goldstein and"
+    },
+    {
+      "start": 196.44,
+      "end": 197.44,
+      "text": "on and on."
+    },
+    {
+      "start": 197.44,
+      "end": 203.32,
+      "text": "Also, add free access to our full podcast archive, exclusive live stream events, where we"
+    },
+    {
+      "start": 203.32,
+      "end": 205.28,
+      "text": "guide meditations and take your questions."
+    },
+    {
+      "start": 205.28,
+      "end": 207.56,
+      "text": "We do those every week and much more."
+    },
+    {
+      "start": 207.56,
+      "end": 209.16,
+      "text": "Head on over to DanHarris.com."
+    },
+    {
+      "start": 209.16,
+      "end": 213.36,
+      "text": "You can try it for two weeks free, and if you cannot afford a subscription, we'll give"
+    },
+    {
+      "start": 213.36,
+      "end": 223.36,
+      "text": "you one no questions asked."
+    },
+    {
+      "start": 223.36,
+      "end": 224.36,
+      "text": "Thank you."
+    },
+    {
+      "start": 224.36,
+      "end": 230.2,
+      "text": "You know, I was preparing to do this interview with you, and there are so many things I"
+    },
+    {
+      "start": 230.2,
+      "end": 235.08,
+      "text": "could talk to you about, and I had a whole list of things, and I'm kind of just throwing"
+    },
+    {
+      "start": 235.08,
+      "end": 242.6,
+      "text": "a dart at the wall and picking a random place to start, and here's what I've chosen somewhat"
+    },
+    {
+      "start": 242.6,
+      "end": 243.6,
+      "text": "randomly."
+    },
+    {
+      "start": 243.6,
+      "end": 246.54,
+      "text": "You've written many books, and also booklets."
+    },
+    {
+      "start": 246.54,
+      "end": 251.88,
+      "text": "One of the titles of one of your booklets stuck out to me, and the title is Unseeding"
+    },
+    {
+      "start": 251.88,
+      "end": 255.28,
+      "text": "the Inner Tyrant."
+    },
+    {
+      "start": 255.28,
+      "end": 256.44,
+      "text": "What do you mean by that?"
+    },
+    {
+      "start": 256.44,
+      "end": 260.48,
+      "text": "It's amazing, isn't it?"
+    },
+    {
+      "start": 260.48,
+      "end": 266.88,
+      "text": "Everybody immediately gets it on some basic level that we have this program in our minds."
+    },
+    {
+      "start": 266.88,
+      "end": 271.32,
+      "text": "It's continually criticizing us, attacking us, putting us down, complaining about us."
+    },
+    {
+      "start": 271.8,
+      "end": 274.24,
+      "text": "Can't give us any congratulations."
+    },
+    {
+      "start": 274.24,
+      "end": 278.76,
+      "text": "No warm heartedness towards ourselves, and it's always demanding we get better."
+    },
+    {
+      "start": 278.76,
+      "end": 280.24,
+      "text": "We should be better than we are."
+    },
+    {
+      "start": 280.24,
+      "end": 281.96,
+      "text": "It's a performance-driven thing."
+    },
+    {
+      "start": 281.96,
+      "end": 282.96,
+      "text": "You can never appease it."
+    },
+    {
+      "start": 282.96,
+      "end": 286.36,
+      "text": "Every time you do something, you could have done better, somebody else has done it,"
+    },
+    {
+      "start": 286.36,
+      "end": 288.36,
+      "text": "or you did it for the wrong reasons."
+    },
+    {
+      "start": 288.36,
+      "end": 292.32,
+      "text": "It's something good because you're such an ego maniac, or you didn't do it good enough"
+    },
+    {
+      "start": 292.32,
+      "end": 296.6,
+      "text": "because you're really half-hearted, or you did it really, you know, stuck up in yourself"
+    },
+    {
+      "start": 296.6,
+      "end": 297.84,
+      "text": "being so self-obsessive."
+    },
+    {
+      "start": 298.12,
+      "end": 304.4,
+      "text": "It's always putting you down, or criticizing you, and demanding you do something better,"
+    },
+    {
+      "start": 304.4,
+      "end": 307.48,
+      "text": "which you can never achieve, so that's the Inner Tyrant."
+    },
+    {
+      "start": 307.48,
+      "end": 313.72,
+      "text": "So the booklets about clearing this thing, acknowledging it and clearing it, that's the"
+    },
+    {
+      "start": 313.72,
+      "end": 318.52,
+      "text": "nature of the book, because it's so insidious, you know, whatever I teach retreat doesn't"
+    },
+    {
+      "start": 318.52,
+      "end": 323.32,
+      "text": "matter what it is, mindfulness of breathing, loving kindness, spacious awareness."
+    },
+    {
+      "start": 323.32,
+      "end": 330.84,
+      "text": "It always comes back to people basically experiencing obsessive thinking or self-criticism."
+    },
+    {
+      "start": 330.84,
+      "end": 333.72,
+      "text": "So why don't we just deal with that?"
+    },
+    {
+      "start": 333.72,
+      "end": 339.44,
+      "text": "I'm surprised that you handled that in a booklet instead of a book, or a series of books,"
+    },
+    {
+      "start": 339.44,
+      "end": 343.52,
+      "text": "or the Encyclopedia Britannica."
+    },
+    {
+      "start": 343.52,
+      "end": 346.92,
+      "text": "How did you tackle that in a booklet?"
+    },
+    {
+      "start": 346.92,
+      "end": 351.4,
+      "text": "I think originally it came from a talk, you see, one talk I gave, which we sort of took"
+    },
+    {
+      "start": 351.4,
+      "end": 354.12,
+      "text": "out and fluffed up a bit."
+    },
+    {
+      "start": 354.12,
+      "end": 359.96,
+      "text": "So I just tried to refer to essentially cultivating the qualities of good will towards oneself,"
+    },
+    {
+      "start": 359.96,
+      "end": 364.44,
+      "text": "and if you can't start with that, then your meditation is never going to work."
+    },
+    {
+      "start": 364.44,
+      "end": 368.32,
+      "text": "If you're starting to use a meditation as a performance, you know, to get somewhere,"
+    },
+    {
+      "start": 368.32,
+      "end": 371.28,
+      "text": "then already you're off on the wrong foot."
+    },
+    {
+      "start": 371.28,
+      "end": 377.88,
+      "text": "So I tried to keep it brief, because basically nowadays, I don't know if people read long books,"
+    },
+    {
+      "start": 377.88,
+      "end": 382.84,
+      "text": "you know, people really like to pick up something they get through its per-sized, you know,"
+    },
+    {
+      "start": 382.84,
+      "end": 383.84,
+      "text": "that's what we find."
+    },
+    {
+      "start": 383.84,
+      "end": 386.32,
+      "text": "So I tried to keep it brief."
+    },
+    {
+      "start": 386.32,
+      "end": 390.76,
+      "text": "How does one cultivate good will towards oneself?"
+    },
+    {
+      "start": 390.76,
+      "end": 397.16,
+      "text": "You start off feeling connected to the ground and to the space around you, because we live"
+    },
+    {
+      "start": 397.16,
+      "end": 402.56,
+      "text": "in such a dislocated condition, we don't feel we're connected to anything, naturally,"
+    },
+    {
+      "start": 402.56,
+      "end": 406.2,
+      "text": "you know, you're connected to your job as long as they don't sack you, you're connected"
+    },
+    {
+      "start": 406.2,
+      "end": 409.88,
+      "text": "to your partner unless she leaves you, you're connected to something else because you're"
+    },
+    {
+      "start": 409.88,
+      "end": 415.0,
+      "text": "good enough, you're not naturally connected, you're not innately connected, you have to work"
+    },
+    {
+      "start": 415.0,
+      "end": 420.68,
+      "text": "to get connected, you have to be good to get connected, you have to be nice to get connected,"
+    },
+    {
+      "start": 420.68,
+      "end": 424.2,
+      "text": "then you get the connections because of your efforts."
+    },
+    {
+      "start": 424.2,
+      "end": 428.84,
+      "text": "What's necessary is to realize the connection you don't have, there's a given, it's given,"
+    },
+    {
+      "start": 428.84,
+      "end": 435.16,
+      "text": "you do breathe, you do sit, you can sit on the ground, and you can just getting that, and"
+    },
+    {
+      "start": 435.16,
+      "end": 439.68,
+      "text": "if you don't have to do anything apart of knowledge and feel the sense of connection in"
+    },
+    {
+      "start": 439.68,
+      "end": 440.68,
+      "text": "your body."
+    },
+    {
+      "start": 440.68,
+      "end": 443.44,
+      "text": "So you've got to get to your body."
+    },
+    {
+      "start": 443.44,
+      "end": 450.32,
+      "text": "Basically, you know, most of your mental stuff is very programmed, psychological program"
+    },
+    {
+      "start": 450.32,
+      "end": 457.08,
+      "text": "into performance and into trying to be somebody who's good enough, but your body isn't."
+    },
+    {
+      "start": 457.08,
+      "end": 462.16,
+      "text": "So if you get into the feeling of your body just sitting with nothing to do apart from"
+    },
+    {
+      "start": 462.16,
+      "end": 468.52,
+      "text": "you just sit and feel the ground beneath you and recognize, hey, this is a gift."
+    },
+    {
+      "start": 468.52,
+      "end": 475.32,
+      "text": "I don't have to do anything to be here, and then around me, space, I don't have to put"
+    },
+    {
+      "start": 475.32,
+      "end": 480.64,
+      "text": "on a costume, I don't have to put on a face, I don't have to shield myself against other"
+    },
+    {
+      "start": 480.64,
+      "end": 486.0,
+      "text": "people's intrusions, views, opinions, looks, I can just let it be."
+    },
+    {
+      "start": 486.0,
+      "end": 489.12,
+      "text": "And so those two are given, you don't have to do anything."
+    },
+    {
+      "start": 489.12,
+      "end": 494.72,
+      "text": "In fact, if you do something, you block it, just open up to that sense of the given."
+    },
+    {
+      "start": 494.72,
+      "end": 502.56,
+      "text": "And then it's amazing, we're pretty soon, some quality of innate benevolence arises because"
+    },
+    {
+      "start": 502.56,
+      "end": 503.88,
+      "text": "why shouldn't you?"
+    },
+    {
+      "start": 503.88,
+      "end": 507.32,
+      "text": "You know, half feels good when it's benevolent."
+    },
+    {
+      "start": 507.32,
+      "end": 513.76,
+      "text": "If it can return to a natural state, the heart's nature is benevolent."
+    },
+    {
+      "start": 513.76,
+      "end": 518.6,
+      "text": "It's getting to return to the natural state is a significant thing."
+    },
+    {
+      "start": 518.6,
+      "end": 524.56,
+      "text": "So the heart state is naturally benevolent and empathic, sympathetic, how does it feel"
+    },
+    {
+      "start": 524.56,
+      "end": 525.56,
+      "text": "to be here?"
+    },
+    {
+      "start": 525.56,
+      "end": 534.6,
+      "text": "It's okay, enjoy, enjoy, and then you can start, can you remember when somebody was good"
+    },
+    {
+      "start": 534.6,
+      "end": 535.6,
+      "text": "to you?"
+    },
+    {
+      "start": 535.6,
+      "end": 538.44,
+      "text": "Oh, yeah, how did that feel?"
+    },
+    {
+      "start": 538.44,
+      "end": 539.44,
+      "text": "Oh, yeah."
+    },
+    {
+      "start": 539.44,
+      "end": 541.92,
+      "text": "Do you remember when she gave you that?"
+    },
+    {
+      "start": 541.92,
+      "end": 545.68,
+      "text": "Oh, yeah, that was really sweet, I was very nice, you know."
+    },
+    {
+      "start": 545.68,
+      "end": 547.6,
+      "text": "Do you remember when they didn't do that?"
+    },
+    {
+      "start": 547.6,
+      "end": 548.6,
+      "text": "They forgave you for that?"
+    },
+    {
+      "start": 548.6,
+      "end": 549.6,
+      "text": "How was that?"
+    },
+    {
+      "start": 549.6,
+      "end": 550.6,
+      "text": "Oh, that was wonderful."
+    },
+    {
+      "start": 550.6,
+      "end": 554.4,
+      "text": "You remember when you really lost it, you blew it all together and somebody said, never"
+    },
+    {
+      "start": 554.4,
+      "end": 556.44,
+      "text": "mind no problem, how did that feel?"
+    },
+    {
+      "start": 556.44,
+      "end": 564.68,
+      "text": "If you start catalyzing certain perceptions or bring up the sense of being loved, not"
+    },
+    {
+      "start": 564.68,
+      "end": 571.28,
+      "text": "harmed, forgiven, accepted, and you start to linger in those."
+    },
+    {
+      "start": 571.28,
+      "end": 577.8,
+      "text": "And sometimes you start to get, the channel is open and enjoy it, and then it begins"
+    },
+    {
+      "start": 577.8,
+      "end": 580.08,
+      "text": "to open up because it's natural."
+    },
+    {
+      "start": 580.08,
+      "end": 584.96,
+      "text": "If this process was not natural, there would be no real awakening."
+    },
+    {
+      "start": 584.96,
+      "end": 592.58,
+      "text": "Let me go back to the instructions you delivered there of you sit and notice that the mere"
+    },
+    {
+      "start": 592.58,
+      "end": 600.9,
+      "text": "fact of occupying a few square feet on the planet and breathing in the air that we"
+    },
+    {
+      "start": 600.9,
+      "end": 607.2,
+      "text": "all share and that it's the same air particles, you know, breathed in by the Buddha and Aristotle"
+    },
+    {
+      "start": 607.2,
+      "end": 614.98,
+      "text": "and everybody who ever walked on the planet, you are without having to do anything connected."
+    },
+    {
+      "start": 614.98,
+      "end": 618.38,
+      "text": "I'm imagining that a lot of people will hear that and say, okay, but as soon as I sit"
+    },
+    {
+      "start": 618.38,
+      "end": 624.38,
+      "text": "down, all of these intrusive thoughts come rushing in, this nice stuff about people"
+    },
+    {
+      "start": 624.38,
+      "end": 628.18,
+      "text": "who did nice things for me or the fact that I'm innately connected, et cetera, et cetera,"
+    },
+    {
+      "start": 628.18,
+      "end": 632.42,
+      "text": "it just gets blotted out over and over and over again and I get tired."
+    },
+    {
+      "start": 632.42,
+      "end": 638.74,
+      "text": "Yeah, well, I mean, I think skip the stuff about Aristotle and the Buddha because that's"
+    },
+    {
+      "start": 638.74,
+      "end": 641.14,
+      "text": "a mental construction."
+    },
+    {
+      "start": 641.14,
+      "end": 644.06,
+      "text": "You really got to get pretty physical with it."
+    },
+    {
+      "start": 644.06,
+      "end": 652.74,
+      "text": "I mean, what helps so much is to develop the body's own awareness, the body has intelligence."
+    },
+    {
+      "start": 652.74,
+      "end": 658.26,
+      "text": "Now the simplest way to understand that is when you stand up and you try to balance,"
+    },
+    {
+      "start": 658.26,
+      "end": 663.3,
+      "text": "you can't do that through thinking only a body knows how to do that, that's the example"
+    },
+    {
+      "start": 663.3,
+      "end": 668.82,
+      "text": "of bodily intelligence, it knows how to do that, it knows in its own way."
+    },
+    {
+      "start": 668.82,
+      "end": 671.46,
+      "text": "So the body is naturally intelligent."
+    },
+    {
+      "start": 671.46,
+      "end": 678.9,
+      "text": "Now, you know, we can go to just sitting and feeling, say if you're sitting on a chair"
+    },
+    {
+      "start": 678.9,
+      "end": 683.58,
+      "text": "or in that traditional meditation position, but I wouldn't make it to contrived, just"
+    },
+    {
+      "start": 683.58,
+      "end": 690.58,
+      "text": "feeling the weight of your body resting on the earth and letting the muscles relax in"
+    },
+    {
+      "start": 690.58,
+      "end": 691.58,
+      "text": "your legs."
+    },
+    {
+      "start": 691.58,
+      "end": 697.18,
+      "text": "And you can start to visualize, so you can visualize the tree as one example of the Buddha"
+    },
+    {
+      "start": 697.18,
+      "end": 702.7,
+      "text": "you sitting at the root of a tree, so you imagine you are a tree or you're sitting underneath"
+    },
+    {
+      "start": 702.7,
+      "end": 707.22,
+      "text": "a tree, you get the sense of shelter, you get the sense of the roots of the tree, you"
+    },
+    {
+      "start": 707.22,
+      "end": 712.66,
+      "text": "get the sense of the timeless quality of the planet and just resting there."
+    },
+    {
+      "start": 712.66,
+      "end": 718.66,
+      "text": "And then around me, space, no intrusion, no obstruction, nobody bothering me."
+    },
+    {
+      "start": 718.66,
+      "end": 724.46,
+      "text": "I understand that mental stuff will come flooding in, first things keep your eyes open, that"
+    },
+    {
+      "start": 724.46,
+      "end": 731.62,
+      "text": "always tends to diminish the torrent of mental occupations, keep your eyes open."
+    },
+    {
+      "start": 731.62,
+      "end": 738.54,
+      "text": "And you even try to have a mental picture, you have to use your mind to do something, what's"
+    },
+    {
+      "start": 738.54,
+      "end": 743.1,
+      "text": "happening in my thighs, what's happening in my knees, how does it feel to be resting"
+    },
+    {
+      "start": 743.1,
+      "end": 744.1,
+      "text": "on the earth."
+    },
+    {
+      "start": 744.1,
+      "end": 748.42,
+      "text": "So you really got to get the mind to listen up to the body."
+    },
+    {
+      "start": 748.42,
+      "end": 754.66,
+      "text": "Now often, you know, what might work better is to do it standing because standing is"
+    },
+    {
+      "start": 754.66,
+      "end": 757.38,
+      "text": "much more deliberate than sitting."
+    },
+    {
+      "start": 757.38,
+      "end": 761.42,
+      "text": "And standing in your body has to wake up, although as you fall over, you're just standing"
+    },
+    {
+      "start": 761.42,
+      "end": 768.78,
+      "text": "on two feet, softening your knees and feel the earth is carrying you."
+    },
+    {
+      "start": 768.78,
+      "end": 775.1,
+      "text": "It's a little more full-on than sitting, sitting you can more or less disappear."
+    },
+    {
+      "start": 775.1,
+      "end": 777.06,
+      "text": "It's very passive."
+    },
+    {
+      "start": 777.06,
+      "end": 780.3,
+      "text": "Standing is a little more active, you've got to actually be there, otherwise you lose"
+    },
+    {
+      "start": 780.3,
+      "end": 781.3,
+      "text": "your balance."
+    },
+    {
+      "start": 781.3,
+      "end": 786.5,
+      "text": "So that again helps to upgrade the bodily aspect of it."
+    },
+    {
+      "start": 786.5,
+      "end": 791.5,
+      "text": "Starting with the inner tyrant for a second, what is the attitude you recommend we have"
+    },
+    {
+      "start": 791.5,
+      "end": 798.06,
+      "text": "given the relentlessness of discursive thinking, given that we are going to get carried away"
+    },
+    {
+      "start": 798.06,
+      "end": 803.34,
+      "text": "often by obsessive self-assessment or self-criticism."
+    },
+    {
+      "start": 803.34,
+      "end": 808.54,
+      "text": "It's a very simple call it you rather than me, it's a demon."
+    },
+    {
+      "start": 808.54,
+      "end": 809.82,
+      "text": "The tyrant is a demon."
+    },
+    {
+      "start": 809.82,
+      "end": 811.62,
+      "text": "I think it's a demon."
+    },
+    {
+      "start": 811.62,
+      "end": 814.18,
+      "text": "So otherwise, this internal program."
+    },
+    {
+      "start": 814.5,
+      "end": 821.94,
+      "text": "Yeah, yeah, you call it internal, but all you know is it's demonic, it possesses people,"
+    },
+    {
+      "start": 821.94,
+      "end": 829.98,
+      "text": "it drives people, it corrodes people, sucks people's energies out, it doesn't know good."
+    },
+    {
+      "start": 829.98,
+      "end": 835.38,
+      "text": "This one sounds exactly like me, this demon is a really smart character because he's"
+    },
+    {
+      "start": 835.38,
+      "end": 843.1,
+      "text": "taken my voice, but as a particular incessant quality to it, it's attacking something."
+    },
+    {
+      "start": 843.46,
+      "end": 851.74,
+      "text": "It's okay, if it's two of us here, the attacker, they can't both be me, so I call the attacked"
+    },
+    {
+      "start": 851.74,
+      "end": 857.86,
+      "text": "one me because that's the suffering, the other saying, I call you and say then you say,"
+    },
+    {
+      "start": 857.86,
+      "end": 862.14,
+      "text": "what do you want, tyrant, what do you want, so I'll talk into it."
+    },
+    {
+      "start": 862.14,
+      "end": 868.5,
+      "text": "I think it gives you a strategic counterbalance to the domination of that phenomenon,"
+    },
+    {
+      "start": 868.5,
+      "end": 876.34,
+      "text": "but you deliberately differentiate between your heart and this program and you address"
+    },
+    {
+      "start": 876.34,
+      "end": 883.26,
+      "text": "the program full on, somehow that some of the power is diminished."
+    },
+    {
+      "start": 883.26,
+      "end": 888.94,
+      "text": "I notice in your tone of voice, when you're in this process of unseeding the tyrant, you're"
+    },
+    {
+      "start": 888.94,
+      "end": 895.54,
+      "text": "not meeting from what I can hear, the aggression, the attack, with more aggression, you're meeting"
+    },
+    {
+      "start": 895.54,
+      "end": 897.78,
+      "text": "it with a playful mockery."
+    },
+    {
+      "start": 897.78,
+      "end": 899.9,
+      "text": "Absolutely, absolutely."
+    },
+    {
+      "start": 899.9,
+      "end": 904.98,
+      "text": "If you give anger, they feed on it, you give them good will, they starve, they can't feed"
+    },
+    {
+      "start": 904.98,
+      "end": 911.22,
+      "text": "on good will, so you start playing with it, don't pick up the same language that the tyrant's"
+    },
+    {
+      "start": 911.22,
+      "end": 916.02,
+      "text": "using, stand apart from it, this way, compassion starts."
+    },
+    {
+      "start": 916.02,
+      "end": 923.38,
+      "text": "You said there's a difference between the you here, the tyrant that you're calling you"
+    },
+    {
+      "start": 923.38,
+      "end": 929.74,
+      "text": "and me, and I think you referred to the me here as the heart."
+    },
+    {
+      "start": 929.74,
+      "end": 934.86,
+      "text": "That's a term that's always tripped me up a little bit because it sounds a little like"
+    },
+    {
+      "start": 934.86,
+      "end": 939.86,
+      "text": "something from a hallmark card, so what do you mean when you say heart?"
+    },
+    {
+      "start": 939.86,
+      "end": 946.1,
+      "text": "I mean the place that hurts, the place that rejoices, the place that feels terribly"
+    },
+    {
+      "start": 946.1,
+      "end": 955.9,
+      "text": "frightened, the place that wishes and aspires, that seeks our truth, the emotional centre"
+    },
+    {
+      "start": 955.9,
+      "end": 961.3,
+      "text": "and also the centre of our intentions, centre of pleasure and pain on the mental level"
+    },
+    {
+      "start": 961.3,
+      "end": 970.1,
+      "text": "is the heart, centre of good and bad intentions, impulses is the heart, the sense of the frightened"
+    },
+    {
+      "start": 970.1,
+      "end": 976.26,
+      "text": "is the heart, the courageous is the heart, the compassionate is the heart, the distraught"
+    },
+    {
+      "start": 976.26,
+      "end": 981.1,
+      "text": "is the heart, the enlightened is the heart."
+    },
+    {
+      "start": 981.1,
+      "end": 988.3,
+      "text": "I'm hearing it's kind of a sub-intellectual, it's everything that's not the discursive"
+    },
+    {
+      "start": 988.3,
+      "end": 989.3,
+      "text": "thinking."
+    },
+    {
+      "start": 989.3,
+      "end": 990.3,
+      "text": "Correct."
+    },
+    {
+      "start": 990.3,
+      "end": 997.1,
+      "text": "It motivates discursive thinking because it's desperate and confused, so it's seeking"
+    },
+    {
+      "start": 997.1,
+      "end": 1001.3,
+      "text": "some certainty, give me some ground, give me some security, give me some happiness,"
+    },
+    {
+      "start": 1001.3,
+      "end": 1007.1,
+      "text": "so it triggers off all its thinking stuff, the idea that would do it, so it's a called"
+    },
+    {
+      "start": 1007.1,
+      "end": 1014.86,
+      "text": "chitta, the Buddhist word for its chitta, chitta, and the intellect is another word manas,"
+    },
+    {
+      "start": 1014.86,
+      "end": 1020.34,
+      "text": "so you have this double act between chitta and manas, and I call it the boss and the secretary."
+    },
+    {
+      "start": 1020.34,
+      "end": 1024.5,
+      "text": "The boss is stuck in the office, the boss is saying, hey I'm hungry, I'm hungry, I'm hungry,"
+    },
+    {
+      "start": 1024.5,
+      "end": 1029.5,
+      "text": "I want some, so the secretary rushes out, gets some burgers, runs back in, I don't like"
+    },
+    {
+      "start": 1029.5,
+      "end": 1035.5,
+      "text": "burgers, okay, rushes off, gets some ice cream, wrong flavour ice cream, it knows basic"
+    },
+    {
+      "start": 1035.5,
+      "end": 1040.9,
+      "text": "instincts of hunger and desperation and tries to get the intellect to rush out and get"
+    },
+    {
+      "start": 1040.9,
+      "end": 1047.26,
+      "text": "something to satisfy it and it doesn't because what the chitta really wants to find"
+    },
+    {
+      "start": 1047.26,
+      "end": 1052.5,
+      "text": "is itself, that's the only thing that satisfies it when it sits in itself."
+    },
+    {
+      "start": 1052.5,
+      "end": 1060.62,
+      "text": "And it finds itself when it sits in itself, what does that look like, what does that mean?"
+    },
+    {
+      "start": 1060.62,
+      "end": 1068.34,
+      "text": "It means instead of attention going out to science and sounds, instead of intentions"
+    },
+    {
+      "start": 1068.34,
+      "end": 1074.58,
+      "text": "going out to doing and making and arriving and challenging and defeating and becoming"
+    },
+    {
+      "start": 1074.58,
+      "end": 1084.78,
+      "text": "and avoiding, intentions relax, attention turns back to the quality of heart which is then"
+    },
+    {
+      "start": 1084.78,
+      "end": 1088.38,
+      "text": "just pure knowing or awareness."
+    },
+    {
+      "start": 1088.38,
+      "end": 1096.3,
+      "text": "So intention is that directive that impulse, that searching that goes on, we want to do something"
+    },
+    {
+      "start": 1096.3,
+      "end": 1100.86,
+      "text": "and intention happens if it's even just scratch my head, there's an intention to get rid"
+    },
+    {
+      "start": 1100.86,
+      "end": 1104.34,
+      "text": "of that pain, scratch the head, that's an intention."
+    },
+    {
+      "start": 1104.34,
+      "end": 1109.3,
+      "text": "Confolitional message gets sent down the nervous system, get rid of the pain, give me the"
+    },
+    {
+      "start": 1109.3,
+      "end": 1110.3,
+      "text": "pleasure."
+    },
+    {
+      "start": 1110.3,
+      "end": 1114.7,
+      "text": "And that's happening all the time in various forms, that's intention."
+    },
+    {
+      "start": 1114.7,
+      "end": 1120.74,
+      "text": "Now as we know, okay, scratch your head but then it comes up somewhere else."
+    },
+    {
+      "start": 1120.74,
+      "end": 1128.98,
+      "text": "So it gives a temporary appeasement of restlessness, but it changes so then okay, we want something"
+    },
+    {
+      "start": 1128.98,
+      "end": 1133.78,
+      "text": "else now, so intention has to go off and find something else to arrive at this quality"
+    },
+    {
+      "start": 1133.78,
+      "end": 1143.14,
+      "text": "of satisfaction, freedom, stress and all these strategies are circumstantial and temporary."
+    },
+    {
+      "start": 1143.14,
+      "end": 1150.74,
+      "text": "The more they cultivate, meditative practices, what happens is your intention starts to shift"
+    },
+    {
+      "start": 1150.74,
+      "end": 1155.48,
+      "text": "towards rather than scratching my head, why don't I just find myself being at peace with"
+    },
+    {
+      "start": 1155.48,
+      "end": 1161.94,
+      "text": "it, I'll try and work with that, I'll think of people I know and send forth loving kind"
+    },
+    {
+      "start": 1161.94,
+      "end": 1168.38,
+      "text": "of see, intention turns back to the heart, which is going to provide a lot more richer and"
+    },
+    {
+      "start": 1168.38,
+      "end": 1174.66,
+      "text": "more satisfying food, because you don't need to go anywhere for that, you can sit on a bus"
+    },
+    {
+      "start": 1174.66,
+      "end": 1180.06,
+      "text": "and develop the quality of loving kindness, doesn't cost anything, you can be with your"
+    },
+    {
+      "start": 1180.06,
+      "end": 1184.98,
+      "text": "breathing, direct your intentions in certain ways, to aim this way, aim this way."
+    },
+    {
+      "start": 1184.98,
+      "end": 1191.38,
+      "text": "And as you do so, you begin to recognize certain kinds of intention, have a better result."
+    },
+    {
+      "start": 1191.62,
+      "end": 1197.78,
+      "text": "If I'm forceful and impatient, that doesn't work. If I'm kind of, I can't be bothered with this,"
+    },
+    {
+      "start": 1197.78,
+      "end": 1205.14,
+      "text": "doesn't work, those things to be steady and keep at it and keep not worrying about success and"
+    },
+    {
+      "start": 1205.14,
+      "end": 1211.78,
+      "text": "failure, just keep gently trying to get, yeah, gently, gently, gently rest in it, encourage it,"
+    },
+    {
+      "start": 1211.78,
+      "end": 1217.38,
+      "text": "so you begin to soften the quality of intention, and you become gentler, and gently,"
+    },
+    {
+      "start": 1217.38,
+      "end": 1225.22,
+      "text": "intention then is arriving at a place where its own quality is much more satisfying and pleasant,"
+    },
+    {
+      "start": 1225.22,
+      "end": 1232.66,
+      "text": "and gradually that quality begins to suffuse the heart, and your intention begins to be less and"
+    },
+    {
+      "start": 1232.66,
+      "end": 1238.26,
+      "text": "less and less, because you don't need to do very much, you are becoming satisfied."
+    },
+    {
+      "start": 1239.3,
+      "end": 1245.7,
+      "text": "So the intention eventually just kind of can drop away, and it's just abiding in something"
+    },
+    {
+      "start": 1246.34,
+      "end": 1254.02,
+      "text": "blissful and peaceful, and that's jitta, jitta, remove or jitta released from these outgoing"
+    },
+    {
+      "start": 1255.14,
+      "end": 1261.22,
+      "text": "compulsive reflexes, which we call that release, we call enlightenment or awakening."
+    },
+    {
+      "start": 1261.22,
+      "end": 1267.38,
+      "text": "This is not lightweight stuff, it's decades of practice, but you realize even just"
+    },
+    {
+      "start": 1267.38,
+      "end": 1274.98,
+      "text": "generally getting your intention to be going the right place, and sustainable, and making"
+    },
+    {
+      "start": 1274.98,
+      "end": 1282.42,
+      "text": "your feel, sense of dignity, and comfort, and hold your head up, and getting a little bit less reckless,"
+    },
+    {
+      "start": 1283.14,
+      "end": 1291.7,
+      "text": "less feisty, less grumpy, you know, this is good, this is good, 10% happier, it's beginning of 11%"
+    },
+    {
+      "start": 1291.7,
+      "end": 1296.74,
+      "text": "happier, 11% goes to 12%, you know, you keep adding it up, it's going to fill that glass,"
+    },
+    {
+      "start": 1297.38,
+      "end": 1304.1,
+      "text": "realize, you know, if every moment counts, it's only moment you're going into kind of irritation"
+    },
+    {
+      "start": 1304.1,
+      "end": 1310.26,
+      "text": "negativity, that's the moment your life wasted, anytime you can turn it around with compassion,"
+    },
+    {
+      "start": 1310.26,
+      "end": 1316.58,
+      "text": "equity, good humour, then there's a little bit of your life has become valuable, and it's just"
+    },
+    {
+      "start": 1316.58,
+      "end": 1321.54,
+      "text": "simple arithmetic, you know, keep adding up the value, and take away the negative points."
+    },
+    {
+      "start": 1321.94,
+      "end": 1329.06,
+      "text": "Coming up on John Tsuchito explains the seemingly ubiquitous advice in meditation circles to"
+    },
+    {
+      "start": 1329.06,
+      "end": 1335.94,
+      "text": "feel your feet, and he argues with no small amount of good humour that we should not be trying"
+    },
+    {
+      "start": 1335.94,
+      "end": 1339.62,
+      "text": "to operate at 100% all the time, that's after this."
+    },
+    {
+      "start": 1340.34,
+      "end": 1351.78,
+      "text": "Is it also true that the more moments of mindfulness, equity, friendliness,"
+    },
+    {
+      "start": 1352.34,
+      "end": 1359.54,
+      "text": "your conditioning, even more of that, whereas if you're training the mind toward irritation,"
+    },
+    {
+      "start": 1359.54,
+      "end": 1361.94,
+      "text": "it'll will, you're conditioning more of that."
+    },
+    {
+      "start": 1362.58,
+      "end": 1367.14,
+      "text": "Absolutely, absolutely. You know, I think the problem is, of course, people don't"
+    },
+    {
+      "start": 1367.7,
+      "end": 1371.22,
+      "text": "necessarily decide they want to condition their mind to be well, they just get locked,"
+    },
+    {
+      "start": 1372.1,
+      "end": 1375.46,
+      "text": "it just gets through your reflex, you know, something annoys me, I'll blast them."
+    },
+    {
+      "start": 1377.94,
+      "end": 1383.22,
+      "text": "I've got no choice, that's what I do, it's all reflex. So with mindfulness, you're building"
+    },
+    {
+      "start": 1383.22,
+      "end": 1390.18,
+      "text": "in a non-reflex, just give yourself 10 seconds, take a breath now, really what do you want to put"
+    },
+    {
+      "start": 1390.18,
+      "end": 1395.78,
+      "text": "your mind on? Do you really want to do that and go down that route again? Oh, would you like to just"
+    },
+    {
+      "start": 1395.78,
+      "end": 1405.62,
+      "text": "try to go this way, let go, yeah, breathe in, breathe out, don't mess your heart up with that corrosive"
+    },
+    {
+      "start": 1405.62,
+      "end": 1416.34,
+      "text": "stuff. And then all right, okay, one minute, thank goodness I didn't do that, that's it."
+    },
+    {
+      "start": 1417.06,
+      "end": 1421.94,
+      "text": "And it's really realizing you do have a choice, you do have a choice, we have habits,"
+    },
+    {
+      "start": 1421.94,
+      "end": 1427.38,
+      "text": "we have habits can be broken, but it does mean that, stop, remember you have a choice"
+    },
+    {
+      "start": 1428.26,
+      "end": 1433.06,
+      "text": "and make it even, it's just as simple as just feel what's happening in your feet, sometimes"
+    },
+    {
+      "start": 1433.06,
+      "end": 1437.14,
+      "text": "I recommend people say that, you know, they can't find anywhere in their mind, it's not seething,"
+    },
+    {
+      "start": 1437.7,
+      "end": 1443.62,
+      "text": "worried, anxious, negative, say okay, what's happening in your feet? Your feet are negative, are they,"
+    },
+    {
+      "start": 1443.62,
+      "end": 1451.22,
+      "text": "no, no, fine, I'll just be there for a while, feel your feet, what's happening in your feet,"
+    },
+    {
+      "start": 1451.78,
+      "end": 1460.58,
+      "text": "get into your body as simply as most direct way possible, because this is, this stuff, this negative"
+    },
+    {
+      "start": 1460.58,
+      "end": 1468.74,
+      "text": "stuff is deeply corrosive, and deeply ingrained, deeply corrosive, you do have a choice,"
+    },
+    {
+      "start": 1468.74,
+      "end": 1472.9,
+      "text": "and you might as well, I can't bring up lovely flowery thoughts or loving kindness, but I can feel"
+    },
+    {
+      "start": 1472.9,
+      "end": 1478.34,
+      "text": "the salt in my feet, okay, we'll start with that, you just need to first of all unplug, finally"
+    },
+    {
+      "start": 1478.34,
+      "end": 1484.18,
+      "text": "we have unplugging it's simple and direct, you don't have to be have a particular emotion associated"
+    },
+    {
+      "start": 1484.18,
+      "end": 1491.14,
+      "text": "with it, you just a sheer shift of attention, and then linger until you feel that wave of emotion,"
+    },
+    {
+      "start": 1491.14,
+      "end": 1498.82,
+      "text": "that wave of hostility, fear, agitation, just feel that wave of rise and surge through and move on."
+    },
+    {
+      "start": 1498.98,
+      "end": 1504.26,
+      "text": "You've brought us back to the body and looking at some of the titles of your talks that you've,"
+    },
+    {
+      "start": 1504.26,
+      "end": 1508.34,
+      "text": "your many, many talks you've given, you really do dwell on this, there's a whole talk about"
+    },
+    {
+      "start": 1508.34,
+      "end": 1512.9,
+      "text": "standing meditation, which you reference, you've given a talk called advice on walking,"
+    },
+    {
+      "start": 1513.94,
+      "end": 1519.38,
+      "text": "maybe it would make sense if you're up for it to get a little granular about your instructions"
+    },
+    {
+      "start": 1519.38,
+      "end": 1524.18,
+      "text": "for tuning into the body in meditation and in life."
+    },
+    {
+      "start": 1524.9,
+      "end": 1531.46,
+      "text": "First of all, you've got to recognize that what you see is just your visual impression of your body,"
+    },
+    {
+      "start": 1532.5,
+      "end": 1537.7,
+      "text": "right, so that's one body, that's the visual body, then you've probably got an idea of what you're"
+    },
+    {
+      "start": 1537.7,
+      "end": 1542.66,
+      "text": "looking like, which probably isn't very complimentary, that's your mental body, it's probably a suffering"
+    },
+    {
+      "start": 1542.66,
+      "end": 1548.74,
+      "text": "body, and you can recognize, say when you're really angry, you've got a heart body, or you've got"
+    },
+    {
+      "start": 1548.74,
+      "end": 1553.94,
+      "text": "a body that's really bulging up in the head and your legs have gone, and when you depress,"
+    },
+    {
+      "start": 1553.94,
+      "end": 1558.5,
+      "text": "you've got a sunken chest body, right, and when you're frightened, you've got a tight gut body,"
+    },
+    {
+      "start": 1559.22,
+      "end": 1564.42,
+      "text": "and the different bodies are the different experiences, you're looking at direct experience,"
+    },
+    {
+      "start": 1565.22,
+      "end": 1572.58,
+      "text": "rather than the general idea we have of here I am, I'm five foot ten, I'm way whenever 180 pounds,"
+    },
+    {
+      "start": 1572.58,
+      "end": 1577.86,
+      "text": "whatever it is, that's an idea, yeah, it'll work, but it's not where you live, you're living"
+    },
+    {
+      "start": 1577.86,
+      "end": 1584.1,
+      "text": "direct experience is the feeling body, isn't it, and that feeling body isn't just about physical"
+    },
+    {
+      "start": 1584.1,
+      "end": 1590.1,
+      "text": "sensations, which, yeah, that's part of it, I love it, it's very emotional and psychological pressures"
+    },
+    {
+      "start": 1590.1,
+      "end": 1599.3,
+      "text": "occurring, where you feel compressed, you feel tense, you feel relaxed, you know, so that's the"
+    },
+    {
+      "start": 1599.3,
+      "end": 1605.54,
+      "text": "body I'm talking about, you could say if you're like, it's neurology, neurological body, so let's"
+    },
+    {
+      "start": 1605.54,
+      "end": 1610.74,
+      "text": "just start to recognize, okay, well, how is it when I stand, what is this body when I stand,"
+    },
+    {
+      "start": 1612.18,
+      "end": 1619.06,
+      "text": "sensations, something I call feet, like you don't need the visual appearance at all, almost completely"
+    },
+    {
+      "start": 1619.06,
+      "end": 1626.5,
+      "text": "relevant, sensations, okay, you get the sensations, those two pretty clear areas of sensation which"
+    },
+    {
+      "start": 1626.5,
+      "end": 1634.18,
+      "text": "you call your feet, yeah, how is that, they're kind of slightly vibrant, impressions, okay,"
+    },
+    {
+      "start": 1634.18,
+      "end": 1641.22,
+      "text": "and anything else, why you can feel maybe, okay, the sense of the back comes in, you've got to"
+    },
+    {
+      "start": 1641.22,
+      "end": 1651.06,
+      "text": "spine, upright, here you're upright, okay, and what else, so now just simplify as much as possible,"
+    },
+    {
+      "start": 1651.06,
+      "end": 1657.7,
+      "text": "so you've just really got that upright axis, upright sense, and you've got the sense of the"
+    },
+    {
+      "start": 1657.7,
+      "end": 1665.22,
+      "text": "ground beneath you, okay, right, now that's direct, you could be anywhere, you could be Hawaii,"
+    },
+    {
+      "start": 1665.22,
+      "end": 1671.86,
+      "text": "New York, it doesn't matter, because it's exactly the same, in that sense, so you get stability in"
+    },
+    {
+      "start": 1671.86,
+      "end": 1677.7,
+      "text": "this, how does it get more comfortable in itself, I can feel those shoulders dropping, I don't need"
+    },
+    {
+      "start": 1677.7,
+      "end": 1686.02,
+      "text": "them to be tight, I don't need my face to be tight, so you begin to simplify until you get a very"
+    },
+    {
+      "start": 1686.02,
+      "end": 1691.78,
+      "text": "cohesive, bodily impression, and then there's some space around it, there's that, and why don't I"
+    },
+    {
+      "start": 1691.78,
+      "end": 1699.7,
+      "text": "just relax into, allow myself to fully experience the space, which is a wrap around this form,"
+    },
+    {
+      "start": 1700.9,
+      "end": 1708.42,
+      "text": "the space means the absence of pressure, no pressure, no intrusion, no achievement, nothing to"
+    },
+    {
+      "start": 1708.5,
+      "end": 1716.02,
+      "text": "become, our breath has got stronger, it's that call it breath, it's that rhythmic tide, I recognize"
+    },
+    {
+      "start": 1716.66,
+      "end": 1724.82,
+      "text": "flowing through, and that rhythmic tide, which I call breathing, has become more rhythmic, more steady,"
+    },
+    {
+      "start": 1725.46,
+      "end": 1732.26,
+      "text": "and perhaps it's slowed down a little, and how is that, how is that, agreeable, disagreeable,"
+    },
+    {
+      "start": 1732.34,
+      "end": 1740.18,
+      "text": "how is that, how's it feel, what's it like to be with that, fidgety mind, okay, just invite the"
+    },
+    {
+      "start": 1740.18,
+      "end": 1746.5,
+      "text": "fidgety, you can be part of this, you come into the steady piece, come on in, you're welcome,"
+    },
+    {
+      "start": 1746.5,
+      "end": 1751.7,
+      "text": "let me breathe into you, let me breathe through you, and then you might notice subtle things like"
+    },
+    {
+      "start": 1751.7,
+      "end": 1756.42,
+      "text": "how long should I do this for, am I supposed to do this for half an hour, will it be difficult,"
+    },
+    {
+      "start": 1757.38,
+      "end": 1766.18,
+      "text": "that's worry, feel the energy, breathing in, breathing out, so use this body as a grandmother,"
+    },
+    {
+      "start": 1767.22,
+      "end": 1778.74,
+      "text": "and just inviting, including, inviting, including, studying, all inner,"
+    },
+    {
+      "start": 1779.22,
+      "end": 1785.22,
+      "text": "agitations, and unevenness, to settle in, now is that,"
+    },
+    {
+      "start": 1786.66,
+      "end": 1792.9,
+      "text": "I think that that is a recipe for unseating the inner tyrant, at least temporarily."
+    },
+    {
+      "start": 1794.18,
+      "end": 1799.22,
+      "text": "Yeah, it finds ways back in, but that certainly throws him off guard for a while."
+    },
+    {
+      "start": 1799.7,
+      "end": 1809.38,
+      "text": "After a while in my own experience, sometimes I can notice the whiliness of my inner tyrant,"
+    },
+    {
+      "start": 1810.18,
+      "end": 1814.98,
+      "text": "or maybe it's inappropriate to even call it mine, but the inner tyrant as I experience it,"
+    },
+    {
+      "start": 1815.94,
+      "end": 1821.14,
+      "text": "I can notice the whiliness and just be impressed and laugh at it, that was clever."
+    },
+    {
+      "start": 1822.58,
+      "end": 1826.9,
+      "text": "Well, you know, whatever is necessary, really, but just to get some perspective on that,"
+    },
+    {
+      "start": 1827.46,
+      "end": 1833.14,
+      "text": "I think the other element to just keep a sort of fundamental tool is, you know, how do you feel with"
+    },
+    {
+      "start": 1833.14,
+      "end": 1841.46,
+      "text": "this? Just that question itself is already loving kindness. How do you feel? How is that for you?"
+    },
+    {
+      "start": 1842.26,
+      "end": 1846.9,
+      "text": "That already is a movement of goodwill rather than, yeah, the idiot."
+    },
+    {
+      "start": 1849.46,
+      "end": 1852.9,
+      "text": "And then once you do that, you see, it's starting to develop relationship,"
+    },
+    {
+      "start": 1853.54,
+      "end": 1861.38,
+      "text": "which again is a huge area in everybody's life, and a lot of it is really messed up."
+    },
+    {
+      "start": 1861.38,
+      "end": 1864.42,
+      "text": "To be clear, you're talking about a relationship with yourself here."
+    },
+    {
+      "start": 1864.42,
+      "end": 1869.46,
+      "text": "You name it, start with yourself, because that's your working model where you can do your"
+    },
+    {
+      "start": 1869.46,
+      "end": 1873.62,
+      "text": "workshop. And then, of course, you can start with, and then you can work with other people."
+    },
+    {
+      "start": 1873.62,
+      "end": 1878.02,
+      "text": "It's very important to get that relational sense with yourself and with others."
+    },
+    {
+      "start": 1878.42,
+      "end": 1886.02,
+      "text": "Because it means I care, I do care for yourself, and you're a good friend to yourself, or you're"
+    },
+    {
+      "start": 1886.02,
+      "end": 1892.82,
+      "text": "just trying to make yourself jump through hoops. And when a race, you know, or defend yourself against"
+    },
+    {
+      "start": 1892.82,
+      "end": 1897.86,
+      "text": "other people's views and opinions, can you be a good friend to yourself? And how does it feel?"
+    },
+    {
+      "start": 1897.86,
+      "end": 1902.74,
+      "text": "Because if you can't be a good friend to yourself, who else is going to do it? And it doesn't mean"
+    },
+    {
+      "start": 1902.74,
+      "end": 1907.46,
+      "text": "you have to say everything you do is wonderful. And you start to investigate, but always that sense of,"
+    },
+    {
+      "start": 1907.54,
+      "end": 1913.22,
+      "text": "this is for our welfare, to only understand where we lose it. How does an ignorant person get"
+    },
+    {
+      "start": 1913.22,
+      "end": 1920.74,
+      "text": "on the ignorant by asking questions? This attitude of inner and outer friendliness that we've"
+    },
+    {
+      "start": 1920.74,
+      "end": 1926.74,
+      "text": "been talking about, which I think is phenomenal, and you can talk about it in such a compelling way."
+    },
+    {
+      "start": 1926.74,
+      "end": 1932.58,
+      "text": "There's a phrase that I read from you that was something that you said that I later read"
+    },
+    {
+      "start": 1933.38,
+      "end": 1940.82,
+      "text": "that strikes me as being in the same spirit, but I could have been reading it incorrectly. So"
+    },
+    {
+      "start": 1940.82,
+      "end": 1945.46,
+      "text": "I'll give you the phrase and you'll tell me if I'm making an appropriate connection here."
+    },
+    {
+      "start": 1945.46,
+      "end": 1950.1,
+      "text": "Here's what you said. You said 80% is the new 100%."
+    },
+    {
+      "start": 1951.94,
+      "end": 1953.7,
+      "text": "I'm taking it down to 75."
+    },
+    {
+      "start": 1957.3,
+      "end": 1958.98,
+      "text": "Some people is going to be even lower than that."
+    },
+    {
+      "start": 1959.3,
+      "end": 1968.58,
+      "text": "Just over, over, before, over doing, over doing, they've been set. The nervous system,"
+    },
+    {
+      "start": 1968.58,
+      "end": 1975.22,
+      "text": "the psychology of being set to continue performance, and faster and quicker and stronger,"
+    },
+    {
+      "start": 1975.94,
+      "end": 1979.3,
+      "text": "and go to get it right sooner, not later, immediately."
+    },
+    {
+      "start": 1980.26,
+      "end": 1985.78,
+      "text": "Full energy, full energy to set to a pattern of strain. That's become the norm, the norm is"
+    },
+    {
+      "start": 1985.78,
+      "end": 1989.3,
+      "text": "strain. They don't even notice it, really become normal."
+    },
+    {
+      "start": 1991.06,
+      "end": 1997.94,
+      "text": "You see, the thing is, if you're 100% full-on, your acceptivity is about zilch percent."
+    },
+    {
+      "start": 1997.94,
+      "end": 2002.5,
+      "text": "You're just so full-on, you're not really receiving anything at all, and you see people"
+    },
+    {
+      "start": 2002.5,
+      "end": 2007.86,
+      "text": "bulldozing their way through life, follow their program, you know, often trying to do good things,"
+    },
+    {
+      "start": 2007.86,
+      "end": 2012.18,
+      "text": "but got no time because it's so busy trying to get things right, and they're maybe even very"
+    },
+    {
+      "start": 2012.18,
+      "end": 2019.3,
+      "text": "nice people in their own way, but they can't receive because receptivity is being obscured by"
+    },
+    {
+      "start": 2019.3,
+      "end": 2025.94,
+      "text": "its constant volition to do and make and become. You know, receptivity is essential,"
+    },
+    {
+      "start": 2026.42,
+      "end": 2032.74,
+      "text": "so just even receiving your own body. So, often when we go to full intention, our focus,"
+    },
+    {
+      "start": 2032.74,
+      "end": 2037.46,
+      "text": "our awareness becomes a narrowed, to only, we focus only on what we're doing,"
+    },
+    {
+      "start": 2037.46,
+      "end": 2042.9,
+      "text": "and doing becomes the important thing. Now, if there's receptivity, we widen to,"
+    },
+    {
+      "start": 2042.9,
+      "end": 2047.06,
+      "text": "you know, I'm doing something, we're also listening. I'm listening, I'm tuning in. What's happening?"
+    },
+    {
+      "start": 2047.06,
+      "end": 2053.14,
+      "text": "How is this? So, you've got something that moderates your intention. And this particularly,"
+    },
+    {
+      "start": 2053.14,
+      "end": 2056.66,
+      "text": "I mean, it stands out like a sore thumb when you're in a group of people."
+    },
+    {
+      "start": 2058.02,
+      "end": 2064.26,
+      "text": "If people are not tuned into the presence of others in a community, it's very unpleasant,"
+    },
+    {
+      "start": 2064.34,
+      "end": 2070.98,
+      "text": "but it's not pure about being a nice person, it's about resetting your psychology to one of"
+    },
+    {
+      "start": 2071.54,
+      "end": 2077.3,
+      "text": "openness because in receptivity, there's no goal in just receiving. There's no particular,"
+    },
+    {
+      "start": 2078.1,
+      "end": 2083.94,
+      "text": "I want to receive this and not that. No, you're just enjoying the quality of right now. Then,"
+    },
+    {
+      "start": 2083.94,
+      "end": 2090.98,
+      "text": "within that, you can select, okay, this particular frequency, if you like, this is where it feels"
+    },
+    {
+      "start": 2090.98,
+      "end": 2096.1,
+      "text": "more comfortable. Tune into that. This particular frequency feels more aggressive and harsh."
+    },
+    {
+      "start": 2097.38,
+      "end": 2104.82,
+      "text": "Relax that one. So, you begin to tune in to the frequencies in which your mind, your psychology is"
+    },
+    {
+      "start": 2104.82,
+      "end": 2110.82,
+      "text": "operating. For the results oriented, I don't want to talk about those people, like I'm not one of them,"
+    },
+    {
+      "start": 2111.7,
+      "end": 2116.5,
+      "text": "but for those of us who want 100% who have goals and believe in those goals,"
+    },
+    {
+      "start": 2117.38,
+      "end": 2122.18,
+      "text": "I would imagine you would argue that aiming for 75, aiming for 80 is actually"
+    },
+    {
+      "start": 2123.46,
+      "end": 2128.18,
+      "text": "more likely to be the winning strategy. But in other words, how should we do the math on this"
+    },
+    {
+      "start": 2128.18,
+      "end": 2132.42,
+      "text": "and still feel good about aiming for 80 or 75 rather than 100?"
+    },
+    {
+      "start": 2133.7,
+      "end": 2140.26,
+      "text": "Well, I mean, this is just a little phrase, a slogan, so you start to think too literally."
+    },
+    {
+      "start": 2141.22,
+      "end": 2146.18,
+      "text": "I mean, 75 or 76. I don't know. I'm not very good at math, you know."
+    },
+    {
+      "start": 2147.7,
+      "end": 2152.1,
+      "text": "I can relate having named a book 10% happier and now doing a lot of math discussions."
+    },
+    {
+      "start": 2152.1,
+      "end": 2155.14,
+      "text": "Subsequently, I can relate to this problem I've just created for you."
+    },
+    {
+      "start": 2155.7,
+      "end": 2161.46,
+      "text": "Yeah, it's just a slogan. It means that there's a little bit, something a little more playful."
+    },
+    {
+      "start": 2161.46,
+      "end": 2165.46,
+      "text": "It's a tone slightly lighter and more playful. You can feel your whole body."
+    },
+    {
+      "start": 2166.42,
+      "end": 2171.78,
+      "text": "Now, when your and your body feels comfortable, now, when you're on that kind of big target,"
+    },
+    {
+      "start": 2172.42,
+      "end": 2178.02,
+      "text": "often you're going to your head drop your body all together or your body becomes tight or you"
+    },
+    {
+      "start": 2178.02,
+      "end": 2187.22,
+      "text": "just numb out. But to maintain holistic awareness, body is there and the heart is there,"
+    },
+    {
+      "start": 2187.22,
+      "end": 2194.82,
+      "text": "I'm receptive, I'm responsive, I can decide, I can determine where I go and I'm clear. There's some"
+    },
+    {
+      "start": 2194.82,
+      "end": 2203.3,
+      "text": "clear mental faculty there, so the whole thing is there. To keep the whole thing, keep the whole"
+    },
+    {
+      "start": 2203.3,
+      "end": 2209.62,
+      "text": "thing as you sit, as you walk, keep the whole thing and then you'll find as a balance that occurs"
+    },
+    {
+      "start": 2209.62,
+      "end": 2215.54,
+      "text": "by itself, it's natural, there's a balance. When you get the whole thing, the system balances itself."
+    },
+    {
+      "start": 2216.26,
+      "end": 2220.9,
+      "text": "When we go to imbalance, what happens is one aspect, generally the thinking aspect takes over"
+    },
+    {
+      "start": 2220.9,
+      "end": 2227.7,
+      "text": "and it becomes 80% thinking. No, you don't need 80% thinking to walk on down, you eat 5% thinking."
+    },
+    {
+      "start": 2230.02,
+      "end": 2234.42,
+      "text": "So yeah, you can think a bit, but 5% plenty, because all you can do is walk up and down."
+    },
+    {
+      "start": 2236.26,
+      "end": 2242.26,
+      "text": "So, give the whole thing. Body, space around you, the earth beneath you, that's part of walking."
+    },
+    {
+      "start": 2242.26,
+      "end": 2246.02,
+      "text": "You can't walk, there's no earth beneath you. Feel the space around you, you can't walk,"
+    },
+    {
+      "start": 2246.18,
+      "end": 2251.46,
+      "text": "there's no space around you, so be aware of that. Body moving through the space around you, the"
+    },
+    {
+      "start": 2251.46,
+      "end": 2262.5,
+      "text": "ground beneath you. That's the most important bit. The heart, interested, receptive, gentle,"
+    },
+    {
+      "start": 2263.94,
+      "end": 2274.18,
+      "text": "work on that, just a little steering. I've emphasised the body because until you got into the body"
+    },
+    {
+      "start": 2274.9,
+      "end": 2280.26,
+      "text": "it's unlikely that you'll really have the heart, and this is deeply sad."
+    },
+    {
+      "start": 2281.62,
+      "end": 2287.7,
+      "text": "It's not that people don't have hearts, but they shut off because their heads take over."
+    },
+    {
+      "start": 2287.7,
+      "end": 2293.78,
+      "text": "You've got to calm into your body before you can shake off the domination of the thinking mind,"
+    },
+    {
+      "start": 2293.78,
+      "end": 2298.02,
+      "text": "and then the heart starts to peek out. How are you doing?"
+    },
+    {
+      "start": 2298.82,
+      "end": 2305.22,
+      "text": "I'm feeling, you know, I always say, is it okay to be here? Yeah, it's okay to be here."
+    },
+    {
+      "start": 2308.42,
+      "end": 2316.5,
+      "text": "You don't have to be that good, to show up. You don't have to get anywhere, just show up."
+    },
+    {
+      "start": 2316.5,
+      "end": 2322.74,
+      "text": "Nobody's going to blame you, or ask you for results, to show up, show up in your life."
+    },
+    {
+      "start": 2322.74,
+      "end": 2335.14,
+      "text": "You won't regret it because the heart always tells the truth. It tells you you're frightened,"
+    },
+    {
+      "start": 2335.14,
+      "end": 2338.66,
+      "text": "it tells you you're desperate. It doesn't necessarily suit your comfortable truth,"
+    },
+    {
+      "start": 2338.66,
+      "end": 2342.42,
+      "text": "but it would tell you straight in your thinking mind and say, it sounds so, it's because of"
+    },
+    {
+      "start": 2342.42,
+      "end": 2345.54,
+      "text": "that therefore, it sounds like it never respects me, and I'll fall right down, and then it goes"
+    },
+    {
+      "start": 2345.54,
+      "end": 2353.46,
+      "text": "again. You know, and you will say, look, all that stuff, look, get it down to one word,"
+    },
+    {
+      "start": 2354.1,
+      "end": 2356.5,
+      "text": "and I'll straighten you straight to your heart. What's the one word?"
+    },
+    {
+      "start": 2357.54,
+      "end": 2363.46,
+      "text": "Fed up, angry. Okay, you got it. You nailed it in one. Forget all the details,"
+    },
+    {
+      "start": 2364.34,
+      "end": 2370.26,
+      "text": "you're angry, you're upset. Okay, how's that? Not very nice. Okay, how's it like to be with that?"
+    },
+    {
+      "start": 2370.26,
+      "end": 2376.9,
+      "text": "It's a bit difficult, so what's necessary now? Just take a breath. Tell me more."
+    },
+    {
+      "start": 2377.94,
+      "end": 2382.26,
+      "text": "Nobody ever has been yet. Yeah, tell me more. Tell me more."
+    },
+    {
+      "start": 2383.46,
+      "end": 2389.78,
+      "text": "Whereas you could spend hours going into your head, tribunals, mother, father, boss, friends,"
+    },
+    {
+      "start": 2389.78,
+      "end": 2395.54,
+      "text": "family, wife, partner, husband, whatever, the wrongs they've done me, the wrongs I've done them,"
+    },
+    {
+      "start": 2395.54,
+      "end": 2402.66,
+      "text": "the mess the world's in, and you can be there forever, and you can be tribunals and executing"
+    },
+    {
+      "start": 2402.66,
+      "end": 2409.78,
+      "text": "people and blaming people and blaming yourself, cursing God, whatever. You just spent a whole"
+    },
+    {
+      "start": 2409.78,
+      "end": 2415.78,
+      "text": "lifetime in that law court, dishing out punishment, but you want to live in a law court?"
+    },
+    {
+      "start": 2420.26,
+      "end": 2423.46,
+      "text": "I'm laughing because I've been living in a law court a lot recently,"
+    },
+    {
+      "start": 2424.1,
+      "end": 2431.38,
+      "text": "so I'm seeing how foolish that strategy is. It's challenging to get depressed and angry."
+    },
+    {
+      "start": 2434.98,
+      "end": 2443.78,
+      "text": "Right now, this is going to do you any good? What's needed? Take your precepts about harmlessness,"
+    },
+    {
+      "start": 2444.74,
+      "end": 2452.42,
+      "text": "determine harmlessness, you know, determine honesty, stand on it, breathe in, I am harmless,"
+    },
+    {
+      "start": 2452.42,
+      "end": 2458.26,
+      "text": "I mean no harm, breathe in, breathe it out, embody it, I mean no harm."
+    },
+    {
+      "start": 2461.62,
+      "end": 2468.66,
+      "text": "True, true, true, I would tell the truth, I would try to tell the truth."
+    },
+    {
+      "start": 2469.62,
+      "end": 2478.1,
+      "text": "True, true, okay, take a stand on something you've got some say over and feel it, you know,"
+    },
+    {
+      "start": 2478.1,
+      "end": 2484.42,
+      "text": "and feel it. These aren't just ideas, you know, harmlessness, it's a sense of"
+    },
+    {
+      "start": 2486.02,
+      "end": 2495.94,
+      "text": "the urge to revenge, trash somebody, get even, this is ugly, painful stuff,"
+    },
+    {
+      "start": 2496.9,
+      "end": 2506.18,
+      "text": "feel the quality of harmlessness, just that one precept alone would save this planet,"
+    },
+    {
+      "start": 2506.82,
+      "end": 2509.06,
+      "text": "we really, really took it seriously."
+    },
+    {
+      "start": 2510.66,
+      "end": 2517.06,
+      "text": "Coming up, Succito explains the Buddhist precepts and he makes a case for the importance of"
+    },
+    {
+      "start": 2517.14,
+      "end": 2519.38,
+      "text": "Sangha or community, right after this."
+    },
+    {
+      "start": 2525.06,
+      "end": 2529.46,
+      "text": "Can you describe the precepts for people who might not know what you're referring to?"
+    },
+    {
+      "start": 2530.74,
+      "end": 2536.9,
+      "text": "Well, okay, well, I mean, you know, in Buddhism, anyway, you've got five basic precepts which"
+    },
+    {
+      "start": 2536.9,
+      "end": 2544.1,
+      "text": "is to avoid taking the life of other living creatures, breathing creatures, you can eat plants"
+    },
+    {
+      "start": 2544.1,
+      "end": 2552.34,
+      "text": "and stuff, you know, and taking anything that isn't given, so it's no sort of surreptitious"
+    },
+    {
+      "start": 2552.34,
+      "end": 2559.22,
+      "text": "dealing, swindling fraud, even taking up people's time, you know, make sure you're aware of this,"
+    },
+    {
+      "start": 2559.22,
+      "end": 2564.66,
+      "text": "I've got time, it's okay for you, yeah, don't abuse people, don't take a free ride of somebody,"
+    },
+    {
+      "start": 2566.18,
+      "end": 2570.58,
+      "text": "lack of sexual abuse, sexual respect, not just using people, it's got to be mutual,"
+    },
+    {
+      "start": 2570.58,
+      "end": 2579.78,
+      "text": "consensual, heartful, refraining from harsh speech, cursing, swearing, lying, gossiping,"
+    },
+    {
+      "start": 2580.58,
+      "end": 2592.18,
+      "text": "backbiting, slander, mindless babble, and intoxication, intoxicants, alcohol and narcotics."
+    },
+    {
+      "start": 2592.58,
+      "end": 2602.18,
+      "text": "So these aren't like commandments, these are training rules, I aspire, I undertake to train myself,"
+    },
+    {
+      "start": 2603.3,
+      "end": 2609.3,
+      "text": "it does, the harsh word does slip out, I undertake, when I've got that standard, I begin to,"
+    },
+    {
+      "start": 2611.06,
+      "end": 2615.38,
+      "text": "that wasn't said, yes, what did that happen, you know, so you're looking at some of these things"
+    },
+    {
+      "start": 2615.38,
+      "end": 2626.66,
+      "text": "rather than just condosing them, and aspire, aspire to fulfil that, because then you become someone"
+    },
+    {
+      "start": 2626.66,
+      "end": 2631.86,
+      "text": "who people couldn't rely upon, and you can rely upon yourself, people wouldn't realise this guy's"
+    },
+    {
+      "start": 2631.86,
+      "end": 2639.3,
+      "text": "not going to do a deal on me, this guy's not going to badmouth me about my back, this person"
+    },
+    {
+      "start": 2639.38,
+      "end": 2644.82,
+      "text": "is not going to cheat on me, and that makes everything much more steady, much more secure,"
+    },
+    {
+      "start": 2645.94,
+      "end": 2650.5,
+      "text": "seeing settled down, we know where we are, and it's not that complicated."
+    },
+    {
+      "start": 2652.34,
+      "end": 2658.42,
+      "text": "What I hear in there, and when I often hear when people bring up the precepts, is you said not"
+    },
+    {
+      "start": 2658.42,
+      "end": 2667.14,
+      "text": "commandments, it's not necessarily some set of externally imposed rigid rules, it really is,"
+    },
+    {
+      "start": 2667.14,
+      "end": 2672.9,
+      "text": "pursuing these trainings is in the spirit, if I understand it correctly, of friendliness and"
+    },
+    {
+      "start": 2672.9,
+      "end": 2677.78,
+      "text": "compassion towards yourself, because you feel better when you're within these guidelines."
+    },
+    {
+      "start": 2678.42,
+      "end": 2684.26,
+      "text": "Absolutely, absolutely, when they're given, there's a kind of phrase that is used after them,"
+    },
+    {
+      "start": 2684.26,
+      "end": 2691.14,
+      "text": "saying these precepts of a vehicle to happiness, a vehicle to fulfilment, a vehicle to liberation,"
+    },
+    {
+      "start": 2692.1,
+      "end": 2698.1,
+      "text": "and because they make you happier, you're freedom for regret, and you have dignity,"
+    },
+    {
+      "start": 2698.1,
+      "end": 2702.98,
+      "text": "and you have self-respect, you don't have bad memories, you don't have things you have to hide,"
+    },
+    {
+      "start": 2703.62,
+      "end": 2707.94,
+      "text": "and so does a certain happy, and also for you, you can do it, you know, you think, okay,"
+    },
+    {
+      "start": 2707.94,
+      "end": 2712.42,
+      "text": "well, I couldn't solve the world's problems, but I could actually today, you know,"
+    },
+    {
+      "start": 2712.42,
+      "end": 2716.26,
+      "text": "somebody's really unpleasant, and I didn't attack them verbally, I let them one pass."
+    },
+    {
+      "start": 2717.06,
+      "end": 2722.82,
+      "text": "Good, yeah, okay, you know, heart's getting a bit freer from these powerful,"
+    },
+    {
+      "start": 2722.82,
+      "end": 2729.22,
+      "text": "aggressive reflexes that we have as human beings, powerful manipulators, we're monkeys,"
+    },
+    {
+      "start": 2730.18,
+      "end": 2737.3,
+      "text": "we're aggressive with baboons, so we can hit that aspect of our psychology can easily take over"
+    },
+    {
+      "start": 2737.3,
+      "end": 2745.62,
+      "text": "any one of us, you know, it's why I didn't, so you know, you begin to go to another set of values"
+    },
+    {
+      "start": 2745.62,
+      "end": 2753.06,
+      "text": "that helps the energy to shift into, I hold and bear this conscience and conserve my well"
+    },
+    {
+      "start": 2753.06,
+      "end": 2761.78,
+      "text": "for your welfare, you do not need to fear me, I will not slander you, I will not put you down,"
+    },
+    {
+      "start": 2761.78,
+      "end": 2767.3,
+      "text": "you do not need to fear me, therefore trust can arise between us, this is beautiful,"
+    },
+    {
+      "start": 2767.3,
+      "end": 2771.62,
+      "text": "this is open, this is where we can really enjoy each other, this is happy."
+    },
+    {
+      "start": 2772.34,
+      "end": 2776.5,
+      "text": "I want to be sensitive to your time, let me just ask you a few questions,"
+    },
+    {
+      "start": 2776.5,
+      "end": 2782.34,
+      "text": "and this is kind of open-ended, is there something that you were hoping I would ask that I failed to ask?"
+    },
+    {
+      "start": 2784.34,
+      "end": 2786.18,
+      "text": "There's a few things I'm glad you didn't ask."
+    },
+    {
+      "start": 2788.42,
+      "end": 2792.82,
+      "text": "That's the best answer to that question I've ever heard, because I've asked it many times."
+    },
+    {
+      "start": 2792.82,
+      "end": 2798.26,
+      "text": "No, it's probably getting to the point, really, let's talk about getting honestly human beings,"
+    },
+    {
+      "start": 2799.22,
+      "end": 2804.02,
+      "text": "it's about community, I think I like to mention that, you know, one of the, what's called the"
+    },
+    {
+      "start": 2804.02,
+      "end": 2809.38,
+      "text": "triple gem in Buddhism, you've got Buddha, which means basically the quality of awakening and"
+    },
+    {
+      "start": 2809.38,
+      "end": 2815.38,
+      "text": "enlightenment, Dhamma, which is the teaching, and Sangha, which is the community of those who"
+    },
+    {
+      "start": 2815.38,
+      "end": 2823.38,
+      "text": "cultivate and practice, this is an essential, so essential, this word, Sangha, because this is our"
+    },
+    {
+      "start": 2823.38,
+      "end": 2830.34,
+      "text": "workshop, really, is the workshop of community. How are you going to see your blind spots,"
+    },
+    {
+      "start": 2830.34,
+      "end": 2835.46,
+      "text": "and there's someone compassionately points them out? How are you going to get your support,"
+    },
+    {
+      "start": 2835.46,
+      "end": 2840.58,
+      "text": "and as somebody else listens to you? How is can you enjoy your life, except you're having"
+    },
+    {
+      "start": 2840.58,
+      "end": 2845.78,
+      "text": "agreeable friends? How are you going to get on without some sense of cooperation, harmony?"
+    },
+    {
+      "start": 2846.98,
+      "end": 2852.58,
+      "text": "Sangha is an enormously important, it's not just the kind of classical Buddhist monk thing,"
+    },
+    {
+      "start": 2852.58,
+      "end": 2858.98,
+      "text": "it means the spirit of cooperation and community in right endeavor, in right precepts,"
+    },
+    {
+      "start": 2858.98,
+      "end": 2867.14,
+      "text": "in right attitude, the community of true practice in that respect, you know, and just think, if you"
+    },
+    {
+      "start": 2867.14,
+      "end": 2873.46,
+      "text": "had, like, how many billions of people are on this planet, seven, come up eight? Hey, what about if"
+    },
+    {
+      "start": 2873.46,
+      "end": 2879.86,
+      "text": "we, like, cooperated? Just like, hey, we humans, can we cooperate? We all suffer, we all struggle,"
+    },
+    {
+      "start": 2879.86,
+      "end": 2884.42,
+      "text": "we'll get frightened, we'll get annoyed, we'll get angry, yeah, we wouldn't just be happy,"
+    },
+    {
+      "start": 2884.42,
+      "end": 2890.1,
+      "text": "we want to look after our kids, let's get down to it, you know, let's get on and stop chopping it"
+    },
+    {
+      "start": 2890.1,
+      "end": 2894.74,
+      "text": "up into bits and pieces that wrangle with each other, who's best? You know, once you get into"
+    },
+    {
+      "start": 2894.74,
+      "end": 2900.9,
+      "text": "supremacy, you're deadly, you know, and that's one of the bains of human beings, is to think we're"
+    },
+    {
+      "start": 2900.9,
+      "end": 2906.74,
+      "text": "supreme, because once you get supreme, then you've got to say, who's more supreme? I'm more supreme than"
+    },
+    {
+      "start": 2906.74,
+      "end": 2911.14,
+      "text": "an earthworm, no, you're not. Earthworm is much more important to the planet than you are,"
+    },
+    {
+      "start": 2911.14,
+      "end": 2914.82,
+      "text": "a bumblebee is much more important to the world from the planet of human being, human beings are"
+    },
+    {
+      "start": 2914.82,
+      "end": 2921.46,
+      "text": "really useless, really, and all this stuff that goes on in different religions of the supreme,"
+    },
+    {
+      "start": 2921.46,
+      "end": 2929.54,
+      "text": "and it always creates murder and abuse, and so could you just give up the idea of supremacy and"
+    },
+    {
+      "start": 2929.54,
+      "end": 2936.42,
+      "text": "just say, look, I'm just a worm like you and let's get on. And this is a really powerful"
+    },
+    {
+      "start": 2936.42,
+      "end": 2942.98,
+      "text": "thing because you just really have been so attuned to the best, being the best, getting on top,"
+    },
+    {
+      "start": 2943.86,
+      "end": 2951.54,
+      "text": "and this is deadly stuff, and it's so pervasive, it just corrods the true beauty of the heart to"
+    },
+    {
+      "start": 2951.54,
+      "end": 2959.3,
+      "text": "embrace compassion, embracing, enjoying each other for what we are. One last question for you,"
+    },
+    {
+      "start": 2959.3,
+      "end": 2963.7,
+      "text": "if people want to learn more about you, read your books, booklets, listen to your talks,"
+    },
+    {
+      "start": 2964.66,
+      "end": 2969.78,
+      "text": "maybe go on a retreat with you when retreats are back in action in a more robust way, where can they"
+    },
+    {
+      "start": 2969.78,
+      "end": 2977.38,
+      "text": "look? Well, you can look at my website, agensichito.org, that's my website, that's where I put things"
+    },
+    {
+      "start": 2977.38,
+      "end": 2984.02,
+      "text": "where I'm going and being, and really, you know, it's important they know more about themselves,"
+    },
+    {
+      "start": 2984.02,
+      "end": 2987.78,
+      "text": "they don't really know too much about me, but if I can help them to know themselves,"
+    },
+    {
+      "start": 2988.74,
+      "end": 2994.74,
+      "text": "that's a privilege. Well, it's been a privilege to spend some time with you. I'm very grateful"
+    },
+    {
+      "start": 2994.74,
+      "end": 3000.74,
+      "text": "to you for making yourself available. Thank you. Okay, wonderful, Daniel, great. Well,"
+    },
+    {
+      "start": 3000.74,
+      "end": 3005.62,
+      "text": "let 10% must have gone up to 11% for all by now. Keep working at it, you're getting there."
+    },
+    {
+      "start": 3006.9,
+      "end": 3011.7,
+      "text": "But 80's definitely good enough, you don't want to get too happy. I promise you, it's not going"
+    },
+    {
+      "start": 3011.7,
+      "end": 3017.14,
+      "text": "to go north of Haiti. Thanks again to Ajahn Sujito, really appreciate that. Thank you as well to"
+    },
+    {
+      "start": 3017.14,
+      "end": 3021.46,
+      "text": "all the people who work so hard on this show. Samuel Johns, Gabrielle Zuckerman, DJ Cashmere,"
+    },
+    {
+      "start": 3021.46,
+      "end": 3028.1,
+      "text": "Justin Davy, Kim Baikama, Maria Wartelle, and Jen Pliant, with our audio engineering aces"
+    },
+    {
+      "start": 3028.1,
+      "end": 3033.46,
+      "text": "over at ultraviolet audio. We'll see you all on Wednesday, and we're going to talk about a really"
+    },
+    {
+      "start": 3033.46,
+      "end": 3043.78,
+      "text": "deep approach to time management."
+    }
+  ],
+  "full_text": "This is the 10% happier podcast, I'm Dan Harris. Hello, my fellow suffering beings. One of the most problematic aspects of many of our lives, and certainly my life, is the inner critic, or as my guest today calls it, the inner tyrant. A friend of mine once remarked to me that if anybody else in his life said to him the kind of things that he says to himself, he would punch that person in the face. He was getting, of course, he's nonviolent. Anyway, this kind of self-laceration is, in my opinion, culturally enforced. I definitely participate in capitalism, often very happily, but there are aspects of capitalism that are pretty noxious, including the parts that seem to want us to feel a creeping sense of always-behindness and never-enoughness. In social media, that nonstop, FOMO machine, ceaseless engine of social comparison certainly does not help. So today, in the words of my guest, we're going to discuss strategies for unseeding the inner tyrant. My guest is Ajahn Succito, who was raised in the UK, became a monk in 1975 in the lineage of the Thai forest master Ajahn Chah. Succito later helped to establish a monastery in England, in West Sussex, to be exact, and he was the abbot there from 1992 through 2014. He still lives there while traveling around the world to teach. He's also an incredibly prolific author and deliverer of Dharma talks. In this conversation, we talk about the strategy of addressing our inner critic in the second person, you, instead of me. We talk about our body's intelligence, a capacious definition of the word heart, which, for me at least, is a little controversial, why we often hear the advice to feel our feet in meditation circles, why we should not operate at 100%, he's quite funny about this actually. The foolishness of turning our minds into courts of law, the Buddhist precepts or ethical guidelines and the utility for regular folks, and the essential nature of Sangha or community. This is a fascinating interview with a very interesting man, and we will get started with Ajahn Succito right after this. Hey, it's Dan. I just want to tell you about something I'm really proud of, the new community we are building over on my new app, which is called 10% with Dan Harris. Here's something I believe with no reservation. Taking care of your own mind is not selfish. It's actually essential if you want to show up for the world, if you want to deal with the various emergencies on the planet right now. There is, in fact, a geopolitical case for you to get your shit together. In other words, taking care of your own mind is good citizenship. I think about it like an upward spiral. You train your mind that makes you happier and less reactive because you're steadier that improves your relationships with everybody around you, and because relationships are crucial to human happiness, you get even happier than your relationships get even better and up you go. Our mission over at this new app is to guide you through this process with a growing library of meditations from world-class teachers like Seven A. Slassey and Joseph Goldstein and on and on. Also, add free access to our full podcast archive, exclusive live stream events, where we guide meditations and take your questions. We do those every week and much more. Head on over to DanHarris.com. You can try it for two weeks free, and if you cannot afford a subscription, we'll give you one no questions asked. Thank you. You know, I was preparing to do this interview with you, and there are so many things I could talk to you about, and I had a whole list of things, and I'm kind of just throwing a dart at the wall and picking a random place to start, and here's what I've chosen somewhat randomly. You've written many books, and also booklets. One of the titles of one of your booklets stuck out to me, and the title is Unseeding the Inner Tyrant. What do you mean by that? It's amazing, isn't it? Everybody immediately gets it on some basic level that we have this program in our minds. It's continually criticizing us, attacking us, putting us down, complaining about us. Can't give us any congratulations. No warm heartedness towards ourselves, and it's always demanding we get better. We should be better than we are. It's a performance-driven thing. You can never appease it. Every time you do something, you could have done better, somebody else has done it, or you did it for the wrong reasons. It's something good because you're such an ego maniac, or you didn't do it good enough because you're really half-hearted, or you did it really, you know, stuck up in yourself being so self-obsessive. It's always putting you down, or criticizing you, and demanding you do something better, which you can never achieve, so that's the Inner Tyrant. So the booklets about clearing this thing, acknowledging it and clearing it, that's the nature of the book, because it's so insidious, you know, whatever I teach retreat doesn't matter what it is, mindfulness of breathing, loving kindness, spacious awareness. It always comes back to people basically experiencing obsessive thinking or self-criticism. So why don't we just deal with that? I'm surprised that you handled that in a booklet instead of a book, or a series of books, or the Encyclopedia Britannica. How did you tackle that in a booklet? I think originally it came from a talk, you see, one talk I gave, which we sort of took out and fluffed up a bit. So I just tried to refer to essentially cultivating the qualities of good will towards oneself, and if you can't start with that, then your meditation is never going to work. If you're starting to use a meditation as a performance, you know, to get somewhere, then already you're off on the wrong foot. So I tried to keep it brief, because basically nowadays, I don't know if people read long books, you know, people really like to pick up something they get through its per-sized, you know, that's what we find. So I tried to keep it brief. How does one cultivate good will towards oneself? You start off feeling connected to the ground and to the space around you, because we live in such a dislocated condition, we don't feel we're connected to anything, naturally, you know, you're connected to your job as long as they don't sack you, you're connected to your partner unless she leaves you, you're connected to something else because you're good enough, you're not naturally connected, you're not innately connected, you have to work to get connected, you have to be good to get connected, you have to be nice to get connected, then you get the connections because of your efforts. What's necessary is to realize the connection you don't have, there's a given, it's given, you do breathe, you do sit, you can sit on the ground, and you can just getting that, and if you don't have to do anything apart of knowledge and feel the sense of connection in your body. So you've got to get to your body. Basically, you know, most of your mental stuff is very programmed, psychological program into performance and into trying to be somebody who's good enough, but your body isn't. So if you get into the feeling of your body just sitting with nothing to do apart from you just sit and feel the ground beneath you and recognize, hey, this is a gift. I don't have to do anything to be here, and then around me, space, I don't have to put on a costume, I don't have to put on a face, I don't have to shield myself against other people's intrusions, views, opinions, looks, I can just let it be. And so those two are given, you don't have to do anything. In fact, if you do something, you block it, just open up to that sense of the given. And then it's amazing, we're pretty soon, some quality of innate benevolence arises because why shouldn't you? You know, half feels good when it's benevolent. If it can return to a natural state, the heart's nature is benevolent. It's getting to return to the natural state is a significant thing. So the heart state is naturally benevolent and empathic, sympathetic, how does it feel to be here? It's okay, enjoy, enjoy, and then you can start, can you remember when somebody was good to you? Oh, yeah, how did that feel? Oh, yeah. Do you remember when she gave you that? Oh, yeah, that was really sweet, I was very nice, you know. Do you remember when they didn't do that? They forgave you for that? How was that? Oh, that was wonderful. You remember when you really lost it, you blew it all together and somebody said, never mind no problem, how did that feel? If you start catalyzing certain perceptions or bring up the sense of being loved, not harmed, forgiven, accepted, and you start to linger in those. And sometimes you start to get, the channel is open and enjoy it, and then it begins to open up because it's natural. If this process was not natural, there would be no real awakening. Let me go back to the instructions you delivered there of you sit and notice that the mere fact of occupying a few square feet on the planet and breathing in the air that we all share and that it's the same air particles, you know, breathed in by the Buddha and Aristotle and everybody who ever walked on the planet, you are without having to do anything connected. I'm imagining that a lot of people will hear that and say, okay, but as soon as I sit down, all of these intrusive thoughts come rushing in, this nice stuff about people who did nice things for me or the fact that I'm innately connected, et cetera, et cetera, it just gets blotted out over and over and over again and I get tired. Yeah, well, I mean, I think skip the stuff about Aristotle and the Buddha because that's a mental construction. You really got to get pretty physical with it. I mean, what helps so much is to develop the body's own awareness, the body has intelligence. Now the simplest way to understand that is when you stand up and you try to balance, you can't do that through thinking only a body knows how to do that, that's the example of bodily intelligence, it knows how to do that, it knows in its own way. So the body is naturally intelligent. Now, you know, we can go to just sitting and feeling, say if you're sitting on a chair or in that traditional meditation position, but I wouldn't make it to contrived, just feeling the weight of your body resting on the earth and letting the muscles relax in your legs. And you can start to visualize, so you can visualize the tree as one example of the Buddha you sitting at the root of a tree, so you imagine you are a tree or you're sitting underneath a tree, you get the sense of shelter, you get the sense of the roots of the tree, you get the sense of the timeless quality of the planet and just resting there. And then around me, space, no intrusion, no obstruction, nobody bothering me. I understand that mental stuff will come flooding in, first things keep your eyes open, that always tends to diminish the torrent of mental occupations, keep your eyes open. And you even try to have a mental picture, you have to use your mind to do something, what's happening in my thighs, what's happening in my knees, how does it feel to be resting on the earth. So you really got to get the mind to listen up to the body. Now often, you know, what might work better is to do it standing because standing is much more deliberate than sitting. And standing in your body has to wake up, although as you fall over, you're just standing on two feet, softening your knees and feel the earth is carrying you. It's a little more full-on than sitting, sitting you can more or less disappear. It's very passive. Standing is a little more active, you've got to actually be there, otherwise you lose your balance. So that again helps to upgrade the bodily aspect of it. Starting with the inner tyrant for a second, what is the attitude you recommend we have given the relentlessness of discursive thinking, given that we are going to get carried away often by obsessive self-assessment or self-criticism. It's a very simple call it you rather than me, it's a demon. The tyrant is a demon. I think it's a demon. So otherwise, this internal program. Yeah, yeah, you call it internal, but all you know is it's demonic, it possesses people, it drives people, it corrodes people, sucks people's energies out, it doesn't know good. This one sounds exactly like me, this demon is a really smart character because he's taken my voice, but as a particular incessant quality to it, it's attacking something. It's okay, if it's two of us here, the attacker, they can't both be me, so I call the attacked one me because that's the suffering, the other saying, I call you and say then you say, what do you want, tyrant, what do you want, so I'll talk into it. I think it gives you a strategic counterbalance to the domination of that phenomenon, but you deliberately differentiate between your heart and this program and you address the program full on, somehow that some of the power is diminished. I notice in your tone of voice, when you're in this process of unseeding the tyrant, you're not meeting from what I can hear, the aggression, the attack, with more aggression, you're meeting it with a playful mockery. Absolutely, absolutely. If you give anger, they feed on it, you give them good will, they starve, they can't feed on good will, so you start playing with it, don't pick up the same language that the tyrant's using, stand apart from it, this way, compassion starts. You said there's a difference between the you here, the tyrant that you're calling you and me, and I think you referred to the me here as the heart. That's a term that's always tripped me up a little bit because it sounds a little like something from a hallmark card, so what do you mean when you say heart? I mean the place that hurts, the place that rejoices, the place that feels terribly frightened, the place that wishes and aspires, that seeks our truth, the emotional centre and also the centre of our intentions, centre of pleasure and pain on the mental level is the heart, centre of good and bad intentions, impulses is the heart, the sense of the frightened is the heart, the courageous is the heart, the compassionate is the heart, the distraught is the heart, the enlightened is the heart. I'm hearing it's kind of a sub-intellectual, it's everything that's not the discursive thinking. Correct. It motivates discursive thinking because it's desperate and confused, so it's seeking some certainty, give me some ground, give me some security, give me some happiness, so it triggers off all its thinking stuff, the idea that would do it, so it's a called chitta, the Buddhist word for its chitta, chitta, and the intellect is another word manas, so you have this double act between chitta and manas, and I call it the boss and the secretary. The boss is stuck in the office, the boss is saying, hey I'm hungry, I'm hungry, I'm hungry, I want some, so the secretary rushes out, gets some burgers, runs back in, I don't like burgers, okay, rushes off, gets some ice cream, wrong flavour ice cream, it knows basic instincts of hunger and desperation and tries to get the intellect to rush out and get something to satisfy it and it doesn't because what the chitta really wants to find is itself, that's the only thing that satisfies it when it sits in itself. And it finds itself when it sits in itself, what does that look like, what does that mean? It means instead of attention going out to science and sounds, instead of intentions going out to doing and making and arriving and challenging and defeating and becoming and avoiding, intentions relax, attention turns back to the quality of heart which is then just pure knowing or awareness. So intention is that directive that impulse, that searching that goes on, we want to do something and intention happens if it's even just scratch my head, there's an intention to get rid of that pain, scratch the head, that's an intention. Confolitional message gets sent down the nervous system, get rid of the pain, give me the pleasure. And that's happening all the time in various forms, that's intention. Now as we know, okay, scratch your head but then it comes up somewhere else. So it gives a temporary appeasement of restlessness, but it changes so then okay, we want something else now, so intention has to go off and find something else to arrive at this quality of satisfaction, freedom, stress and all these strategies are circumstantial and temporary. The more they cultivate, meditative practices, what happens is your intention starts to shift towards rather than scratching my head, why don't I just find myself being at peace with it, I'll try and work with that, I'll think of people I know and send forth loving kind of see, intention turns back to the heart, which is going to provide a lot more richer and more satisfying food, because you don't need to go anywhere for that, you can sit on a bus and develop the quality of loving kindness, doesn't cost anything, you can be with your breathing, direct your intentions in certain ways, to aim this way, aim this way. And as you do so, you begin to recognize certain kinds of intention, have a better result. If I'm forceful and impatient, that doesn't work. If I'm kind of, I can't be bothered with this, doesn't work, those things to be steady and keep at it and keep not worrying about success and failure, just keep gently trying to get, yeah, gently, gently, gently rest in it, encourage it, so you begin to soften the quality of intention, and you become gentler, and gently, intention then is arriving at a place where its own quality is much more satisfying and pleasant, and gradually that quality begins to suffuse the heart, and your intention begins to be less and less and less, because you don't need to do very much, you are becoming satisfied. So the intention eventually just kind of can drop away, and it's just abiding in something blissful and peaceful, and that's jitta, jitta, remove or jitta released from these outgoing compulsive reflexes, which we call that release, we call enlightenment or awakening. This is not lightweight stuff, it's decades of practice, but you realize even just generally getting your intention to be going the right place, and sustainable, and making your feel, sense of dignity, and comfort, and hold your head up, and getting a little bit less reckless, less feisty, less grumpy, you know, this is good, this is good, 10% happier, it's beginning of 11% happier, 11% goes to 12%, you know, you keep adding it up, it's going to fill that glass, realize, you know, if every moment counts, it's only moment you're going into kind of irritation negativity, that's the moment your life wasted, anytime you can turn it around with compassion, equity, good humour, then there's a little bit of your life has become valuable, and it's just simple arithmetic, you know, keep adding up the value, and take away the negative points. Coming up on John Tsuchito explains the seemingly ubiquitous advice in meditation circles to feel your feet, and he argues with no small amount of good humour that we should not be trying to operate at 100% all the time, that's after this. Is it also true that the more moments of mindfulness, equity, friendliness, your conditioning, even more of that, whereas if you're training the mind toward irritation, it'll will, you're conditioning more of that. Absolutely, absolutely. You know, I think the problem is, of course, people don't necessarily decide they want to condition their mind to be well, they just get locked, it just gets through your reflex, you know, something annoys me, I'll blast them. I've got no choice, that's what I do, it's all reflex. So with mindfulness, you're building in a non-reflex, just give yourself 10 seconds, take a breath now, really what do you want to put your mind on? Do you really want to do that and go down that route again? Oh, would you like to just try to go this way, let go, yeah, breathe in, breathe out, don't mess your heart up with that corrosive stuff. And then all right, okay, one minute, thank goodness I didn't do that, that's it. And it's really realizing you do have a choice, you do have a choice, we have habits, we have habits can be broken, but it does mean that, stop, remember you have a choice and make it even, it's just as simple as just feel what's happening in your feet, sometimes I recommend people say that, you know, they can't find anywhere in their mind, it's not seething, worried, anxious, negative, say okay, what's happening in your feet? Your feet are negative, are they, no, no, fine, I'll just be there for a while, feel your feet, what's happening in your feet, get into your body as simply as most direct way possible, because this is, this stuff, this negative stuff is deeply corrosive, and deeply ingrained, deeply corrosive, you do have a choice, and you might as well, I can't bring up lovely flowery thoughts or loving kindness, but I can feel the salt in my feet, okay, we'll start with that, you just need to first of all unplug, finally we have unplugging it's simple and direct, you don't have to be have a particular emotion associated with it, you just a sheer shift of attention, and then linger until you feel that wave of emotion, that wave of hostility, fear, agitation, just feel that wave of rise and surge through and move on. You've brought us back to the body and looking at some of the titles of your talks that you've, your many, many talks you've given, you really do dwell on this, there's a whole talk about standing meditation, which you reference, you've given a talk called advice on walking, maybe it would make sense if you're up for it to get a little granular about your instructions for tuning into the body in meditation and in life. First of all, you've got to recognize that what you see is just your visual impression of your body, right, so that's one body, that's the visual body, then you've probably got an idea of what you're looking like, which probably isn't very complimentary, that's your mental body, it's probably a suffering body, and you can recognize, say when you're really angry, you've got a heart body, or you've got a body that's really bulging up in the head and your legs have gone, and when you depress, you've got a sunken chest body, right, and when you're frightened, you've got a tight gut body, and the different bodies are the different experiences, you're looking at direct experience, rather than the general idea we have of here I am, I'm five foot ten, I'm way whenever 180 pounds, whatever it is, that's an idea, yeah, it'll work, but it's not where you live, you're living direct experience is the feeling body, isn't it, and that feeling body isn't just about physical sensations, which, yeah, that's part of it, I love it, it's very emotional and psychological pressures occurring, where you feel compressed, you feel tense, you feel relaxed, you know, so that's the body I'm talking about, you could say if you're like, it's neurology, neurological body, so let's just start to recognize, okay, well, how is it when I stand, what is this body when I stand, sensations, something I call feet, like you don't need the visual appearance at all, almost completely relevant, sensations, okay, you get the sensations, those two pretty clear areas of sensation which you call your feet, yeah, how is that, they're kind of slightly vibrant, impressions, okay, and anything else, why you can feel maybe, okay, the sense of the back comes in, you've got to spine, upright, here you're upright, okay, and what else, so now just simplify as much as possible, so you've just really got that upright axis, upright sense, and you've got the sense of the ground beneath you, okay, right, now that's direct, you could be anywhere, you could be Hawaii, New York, it doesn't matter, because it's exactly the same, in that sense, so you get stability in this, how does it get more comfortable in itself, I can feel those shoulders dropping, I don't need them to be tight, I don't need my face to be tight, so you begin to simplify until you get a very cohesive, bodily impression, and then there's some space around it, there's that, and why don't I just relax into, allow myself to fully experience the space, which is a wrap around this form, the space means the absence of pressure, no pressure, no intrusion, no achievement, nothing to become, our breath has got stronger, it's that call it breath, it's that rhythmic tide, I recognize flowing through, and that rhythmic tide, which I call breathing, has become more rhythmic, more steady, and perhaps it's slowed down a little, and how is that, how is that, agreeable, disagreeable, how is that, how's it feel, what's it like to be with that, fidgety mind, okay, just invite the fidgety, you can be part of this, you come into the steady piece, come on in, you're welcome, let me breathe into you, let me breathe through you, and then you might notice subtle things like how long should I do this for, am I supposed to do this for half an hour, will it be difficult, that's worry, feel the energy, breathing in, breathing out, so use this body as a grandmother, and just inviting, including, inviting, including, studying, all inner, agitations, and unevenness, to settle in, now is that, I think that that is a recipe for unseating the inner tyrant, at least temporarily. Yeah, it finds ways back in, but that certainly throws him off guard for a while. After a while in my own experience, sometimes I can notice the whiliness of my inner tyrant, or maybe it's inappropriate to even call it mine, but the inner tyrant as I experience it, I can notice the whiliness and just be impressed and laugh at it, that was clever. Well, you know, whatever is necessary, really, but just to get some perspective on that, I think the other element to just keep a sort of fundamental tool is, you know, how do you feel with this? Just that question itself is already loving kindness. How do you feel? How is that for you? That already is a movement of goodwill rather than, yeah, the idiot. And then once you do that, you see, it's starting to develop relationship, which again is a huge area in everybody's life, and a lot of it is really messed up. To be clear, you're talking about a relationship with yourself here. You name it, start with yourself, because that's your working model where you can do your workshop. And then, of course, you can start with, and then you can work with other people. It's very important to get that relational sense with yourself and with others. Because it means I care, I do care for yourself, and you're a good friend to yourself, or you're just trying to make yourself jump through hoops. And when a race, you know, or defend yourself against other people's views and opinions, can you be a good friend to yourself? And how does it feel? Because if you can't be a good friend to yourself, who else is going to do it? And it doesn't mean you have to say everything you do is wonderful. And you start to investigate, but always that sense of, this is for our welfare, to only understand where we lose it. How does an ignorant person get on the ignorant by asking questions? This attitude of inner and outer friendliness that we've been talking about, which I think is phenomenal, and you can talk about it in such a compelling way. There's a phrase that I read from you that was something that you said that I later read that strikes me as being in the same spirit, but I could have been reading it incorrectly. So I'll give you the phrase and you'll tell me if I'm making an appropriate connection here. Here's what you said. You said 80% is the new 100%. I'm taking it down to 75. Some people is going to be even lower than that. Just over, over, before, over doing, over doing, they've been set. The nervous system, the psychology of being set to continue performance, and faster and quicker and stronger, and go to get it right sooner, not later, immediately. Full energy, full energy to set to a pattern of strain. That's become the norm, the norm is strain. They don't even notice it, really become normal. You see, the thing is, if you're 100% full-on, your acceptivity is about zilch percent. You're just so full-on, you're not really receiving anything at all, and you see people bulldozing their way through life, follow their program, you know, often trying to do good things, but got no time because it's so busy trying to get things right, and they're maybe even very nice people in their own way, but they can't receive because receptivity is being obscured by its constant volition to do and make and become. You know, receptivity is essential, so just even receiving your own body. So, often when we go to full intention, our focus, our awareness becomes a narrowed, to only, we focus only on what we're doing, and doing becomes the important thing. Now, if there's receptivity, we widen to, you know, I'm doing something, we're also listening. I'm listening, I'm tuning in. What's happening? How is this? So, you've got something that moderates your intention. And this particularly, I mean, it stands out like a sore thumb when you're in a group of people. If people are not tuned into the presence of others in a community, it's very unpleasant, but it's not pure about being a nice person, it's about resetting your psychology to one of openness because in receptivity, there's no goal in just receiving. There's no particular, I want to receive this and not that. No, you're just enjoying the quality of right now. Then, within that, you can select, okay, this particular frequency, if you like, this is where it feels more comfortable. Tune into that. This particular frequency feels more aggressive and harsh. Relax that one. So, you begin to tune in to the frequencies in which your mind, your psychology is operating. For the results oriented, I don't want to talk about those people, like I'm not one of them, but for those of us who want 100% who have goals and believe in those goals, I would imagine you would argue that aiming for 75, aiming for 80 is actually more likely to be the winning strategy. But in other words, how should we do the math on this and still feel good about aiming for 80 or 75 rather than 100? Well, I mean, this is just a little phrase, a slogan, so you start to think too literally. I mean, 75 or 76. I don't know. I'm not very good at math, you know. I can relate having named a book 10% happier and now doing a lot of math discussions. Subsequently, I can relate to this problem I've just created for you. Yeah, it's just a slogan. It means that there's a little bit, something a little more playful. It's a tone slightly lighter and more playful. You can feel your whole body. Now, when your and your body feels comfortable, now, when you're on that kind of big target, often you're going to your head drop your body all together or your body becomes tight or you just numb out. But to maintain holistic awareness, body is there and the heart is there, I'm receptive, I'm responsive, I can decide, I can determine where I go and I'm clear. There's some clear mental faculty there, so the whole thing is there. To keep the whole thing, keep the whole thing as you sit, as you walk, keep the whole thing and then you'll find as a balance that occurs by itself, it's natural, there's a balance. When you get the whole thing, the system balances itself. When we go to imbalance, what happens is one aspect, generally the thinking aspect takes over and it becomes 80% thinking. No, you don't need 80% thinking to walk on down, you eat 5% thinking. So yeah, you can think a bit, but 5% plenty, because all you can do is walk up and down. So, give the whole thing. Body, space around you, the earth beneath you, that's part of walking. You can't walk, there's no earth beneath you. Feel the space around you, you can't walk, there's no space around you, so be aware of that. Body moving through the space around you, the ground beneath you. That's the most important bit. The heart, interested, receptive, gentle, work on that, just a little steering. I've emphasised the body because until you got into the body it's unlikely that you'll really have the heart, and this is deeply sad. It's not that people don't have hearts, but they shut off because their heads take over. You've got to calm into your body before you can shake off the domination of the thinking mind, and then the heart starts to peek out. How are you doing? I'm feeling, you know, I always say, is it okay to be here? Yeah, it's okay to be here. You don't have to be that good, to show up. You don't have to get anywhere, just show up. Nobody's going to blame you, or ask you for results, to show up, show up in your life. You won't regret it because the heart always tells the truth. It tells you you're frightened, it tells you you're desperate. It doesn't necessarily suit your comfortable truth, but it would tell you straight in your thinking mind and say, it sounds so, it's because of that therefore, it sounds like it never respects me, and I'll fall right down, and then it goes again. You know, and you will say, look, all that stuff, look, get it down to one word, and I'll straighten you straight to your heart. What's the one word? Fed up, angry. Okay, you got it. You nailed it in one. Forget all the details, you're angry, you're upset. Okay, how's that? Not very nice. Okay, how's it like to be with that? It's a bit difficult, so what's necessary now? Just take a breath. Tell me more. Nobody ever has been yet. Yeah, tell me more. Tell me more. Whereas you could spend hours going into your head, tribunals, mother, father, boss, friends, family, wife, partner, husband, whatever, the wrongs they've done me, the wrongs I've done them, the mess the world's in, and you can be there forever, and you can be tribunals and executing people and blaming people and blaming yourself, cursing God, whatever. You just spent a whole lifetime in that law court, dishing out punishment, but you want to live in a law court? I'm laughing because I've been living in a law court a lot recently, so I'm seeing how foolish that strategy is. It's challenging to get depressed and angry. Right now, this is going to do you any good? What's needed? Take your precepts about harmlessness, determine harmlessness, you know, determine honesty, stand on it, breathe in, I am harmless, I mean no harm, breathe in, breathe it out, embody it, I mean no harm. True, true, true, I would tell the truth, I would try to tell the truth. True, true, okay, take a stand on something you've got some say over and feel it, you know, and feel it. These aren't just ideas, you know, harmlessness, it's a sense of the urge to revenge, trash somebody, get even, this is ugly, painful stuff, feel the quality of harmlessness, just that one precept alone would save this planet, we really, really took it seriously. Coming up, Succito explains the Buddhist precepts and he makes a case for the importance of Sangha or community, right after this. Can you describe the precepts for people who might not know what you're referring to? Well, okay, well, I mean, you know, in Buddhism, anyway, you've got five basic precepts which is to avoid taking the life of other living creatures, breathing creatures, you can eat plants and stuff, you know, and taking anything that isn't given, so it's no sort of surreptitious dealing, swindling fraud, even taking up people's time, you know, make sure you're aware of this, I've got time, it's okay for you, yeah, don't abuse people, don't take a free ride of somebody, lack of sexual abuse, sexual respect, not just using people, it's got to be mutual, consensual, heartful, refraining from harsh speech, cursing, swearing, lying, gossiping, backbiting, slander, mindless babble, and intoxication, intoxicants, alcohol and narcotics. So these aren't like commandments, these are training rules, I aspire, I undertake to train myself, it does, the harsh word does slip out, I undertake, when I've got that standard, I begin to, that wasn't said, yes, what did that happen, you know, so you're looking at some of these things rather than just condosing them, and aspire, aspire to fulfil that, because then you become someone who people couldn't rely upon, and you can rely upon yourself, people wouldn't realise this guy's not going to do a deal on me, this guy's not going to badmouth me about my back, this person is not going to cheat on me, and that makes everything much more steady, much more secure, seeing settled down, we know where we are, and it's not that complicated. What I hear in there, and when I often hear when people bring up the precepts, is you said not commandments, it's not necessarily some set of externally imposed rigid rules, it really is, pursuing these trainings is in the spirit, if I understand it correctly, of friendliness and compassion towards yourself, because you feel better when you're within these guidelines. Absolutely, absolutely, when they're given, there's a kind of phrase that is used after them, saying these precepts of a vehicle to happiness, a vehicle to fulfilment, a vehicle to liberation, and because they make you happier, you're freedom for regret, and you have dignity, and you have self-respect, you don't have bad memories, you don't have things you have to hide, and so does a certain happy, and also for you, you can do it, you know, you think, okay, well, I couldn't solve the world's problems, but I could actually today, you know, somebody's really unpleasant, and I didn't attack them verbally, I let them one pass. Good, yeah, okay, you know, heart's getting a bit freer from these powerful, aggressive reflexes that we have as human beings, powerful manipulators, we're monkeys, we're aggressive with baboons, so we can hit that aspect of our psychology can easily take over any one of us, you know, it's why I didn't, so you know, you begin to go to another set of values that helps the energy to shift into, I hold and bear this conscience and conserve my well for your welfare, you do not need to fear me, I will not slander you, I will not put you down, you do not need to fear me, therefore trust can arise between us, this is beautiful, this is open, this is where we can really enjoy each other, this is happy. I want to be sensitive to your time, let me just ask you a few questions, and this is kind of open-ended, is there something that you were hoping I would ask that I failed to ask? There's a few things I'm glad you didn't ask. That's the best answer to that question I've ever heard, because I've asked it many times. No, it's probably getting to the point, really, let's talk about getting honestly human beings, it's about community, I think I like to mention that, you know, one of the, what's called the triple gem in Buddhism, you've got Buddha, which means basically the quality of awakening and enlightenment, Dhamma, which is the teaching, and Sangha, which is the community of those who cultivate and practice, this is an essential, so essential, this word, Sangha, because this is our workshop, really, is the workshop of community. How are you going to see your blind spots, and there's someone compassionately points them out? How are you going to get your support, and as somebody else listens to you? How is can you enjoy your life, except you're having agreeable friends? How are you going to get on without some sense of cooperation, harmony? Sangha is an enormously important, it's not just the kind of classical Buddhist monk thing, it means the spirit of cooperation and community in right endeavor, in right precepts, in right attitude, the community of true practice in that respect, you know, and just think, if you had, like, how many billions of people are on this planet, seven, come up eight? Hey, what about if we, like, cooperated? Just like, hey, we humans, can we cooperate? We all suffer, we all struggle, we'll get frightened, we'll get annoyed, we'll get angry, yeah, we wouldn't just be happy, we want to look after our kids, let's get down to it, you know, let's get on and stop chopping it up into bits and pieces that wrangle with each other, who's best? You know, once you get into supremacy, you're deadly, you know, and that's one of the bains of human beings, is to think we're supreme, because once you get supreme, then you've got to say, who's more supreme? I'm more supreme than an earthworm, no, you're not. Earthworm is much more important to the planet than you are, a bumblebee is much more important to the world from the planet of human being, human beings are really useless, really, and all this stuff that goes on in different religions of the supreme, and it always creates murder and abuse, and so could you just give up the idea of supremacy and just say, look, I'm just a worm like you and let's get on. And this is a really powerful thing because you just really have been so attuned to the best, being the best, getting on top, and this is deadly stuff, and it's so pervasive, it just corrods the true beauty of the heart to embrace compassion, embracing, enjoying each other for what we are. One last question for you, if people want to learn more about you, read your books, booklets, listen to your talks, maybe go on a retreat with you when retreats are back in action in a more robust way, where can they look? Well, you can look at my website, agensichito.org, that's my website, that's where I put things where I'm going and being, and really, you know, it's important they know more about themselves, they don't really know too much about me, but if I can help them to know themselves, that's a privilege. Well, it's been a privilege to spend some time with you. I'm very grateful to you for making yourself available. Thank you. Okay, wonderful, Daniel, great. Well, let 10% must have gone up to 11% for all by now. Keep working at it, you're getting there. But 80's definitely good enough, you don't want to get too happy. I promise you, it's not going to go north of Haiti. Thanks again to Ajahn Sujito, really appreciate that. Thank you as well to all the people who work so hard on this show. Samuel Johns, Gabrielle Zuckerman, DJ Cashmere, Justin Davy, Kim Baikama, Maria Wartelle, and Jen Pliant, with our audio engineering aces over at ultraviolet audio. We'll see you all on Wednesday, and we're going to talk about a really deep approach to time management."
+}

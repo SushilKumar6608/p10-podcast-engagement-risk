@@ -1,0 +1,963 @@
+{
+  "language": "en",
+  "language_probability": 0.997,
+  "duration_sec": 841.5,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.72,
+      "text": "It's just before dawn in a February morning in a quiet residential neighborhood in Karachi,"
+    },
+    {
+      "start": 5.72,
+      "end": 8.2,
+      "text": "the city in Pakistan."
+    },
+    {
+      "start": 8.2,
+      "end": 12.16,
+      "text": "Pakistan's Chief Intelligence Officer, Mir Mizar Jabar, is walking towards the home"
+    },
+    {
+      "start": 12.16,
+      "end": 15.8,
+      "text": "of a hacker who he's been tracking for over two years."
+    },
+    {
+      "start": 15.8,
+      "end": 18.96,
+      "text": "Behind Jabar is a team of Pakistani police officers."
+    },
+    {
+      "start": 18.96,
+      "end": 21.2,
+      "text": "Jabar arrives at the front door and knocks."
+    },
+    {
+      "start": 21.2,
+      "end": 27.68,
+      "text": "You're probably already aware the FBI has a top 10 most wanted criminal's list, but what"
+    },
+    {
+      "start": 27.68,
+      "end": 33.0,
+      "text": "you may not know is the FBI also puts out a cyber's most wanted list, which is a list"
+    },
+    {
+      "start": 33.0,
+      "end": 35.76,
+      "text": "of FBI's most wanted hackers."
+    },
+    {
+      "start": 35.76,
+      "end": 41.4,
+      "text": "Jabar and his team are about to raid the house of one of FBI's cyber's most wanted."
+    },
+    {
+      "start": 41.4,
+      "end": 42.84,
+      "text": "Just then the door opens."
+    },
+    {
+      "start": 42.84,
+      "end": 55.68,
+      "text": "Jabar and his team forcefully push the door open and raid the house."
+    },
+    {
+      "start": 55.68,
+      "end": 60.24,
+      "text": "This is Darknet Diaries, true stories from the dark side of the internet."
+    },
+    {
+      "start": 60.24,
+      "end": 68.04,
+      "text": "I'm Jack Recyder."
+    },
+    {
+      "start": 68.04,
+      "end": 71.84,
+      "text": "They did the whole thing in a single weekend when nobody was in the office."
+    },
+    {
+      "start": 71.84,
+      "end": 74.88,
+      "text": "That's Adam Finch, a victim to one of these types of attacks."
+    },
+    {
+      "start": 74.88,
+      "end": 78.48,
+      "text": "We didn't even know about it until a month later when we got the bill."
+    },
+    {
+      "start": 78.48,
+      "end": 80.32,
+      "text": "He's talking about his phone bill."
+    },
+    {
+      "start": 80.32,
+      "end": 84.72,
+      "text": "The bill was $24,000 more than normal."
+    },
+    {
+      "start": 84.72,
+      "end": 86.2,
+      "text": "Why was it so high?"
+    },
+    {
+      "start": 86.2,
+      "end": 91.84,
+      "text": "The bill said we had called multiple pay per minute numbers, like 1,900 sex and psychic"
+    },
+    {
+      "start": 91.84,
+      "end": 92.84,
+      "text": "chatlines."
+    },
+    {
+      "start": 92.84,
+      "end": 95.92,
+      "text": "Exactly."
+    },
+    {
+      "start": 95.92,
+      "end": 100.68,
+      "text": "We tried to refute the charges with the telephone company, telling them we didn't make"
+    },
+    {
+      "start": 100.68,
+      "end": 102.68,
+      "text": "these calls."
+    },
+    {
+      "start": 102.68,
+      "end": 103.68,
+      "text": "What did they say?"
+    },
+    {
+      "start": 103.68,
+      "end": 109.04,
+      "text": "They basically said tough luck, pay up."
+    },
+    {
+      "start": 109.04,
+      "end": 116.72,
+      "text": "We did go to the police, but they didn't seem to care and ultimately gave us no help."
+    },
+    {
+      "start": 116.72,
+      "end": 121.24,
+      "text": "Adam didn't want me to reveal what company he works for, because it's embarrassing for"
+    },
+    {
+      "start": 121.24,
+      "end": 122.24,
+      "text": "the company."
+    },
+    {
+      "start": 122.24,
+      "end": 132.08,
+      "text": "Adam's company did pay the charges, though, because there was no other option."
+    },
+    {
+      "start": 132.08,
+      "end": 136.08,
+      "text": "You may be wondering why somebody would break into an office and rack up an enormous phone"
+    },
+    {
+      "start": 136.08,
+      "end": 138.24,
+      "text": "bill for someone else."
+    },
+    {
+      "start": 138.24,
+      "end": 140.6,
+      "text": "Here's the crux of the hack."
+    },
+    {
+      "start": 140.6,
+      "end": 144.84,
+      "text": "The hackers were dialing pay per minute numbers that they owned."
+    },
+    {
+      "start": 144.84,
+      "end": 152.56,
+      "text": "With this attack, they literally are turning other people's phones into ATMs."
+    },
+    {
+      "start": 152.56,
+      "end": 155.84,
+      "text": "There are two main methods hackers use to do this."
+    },
+    {
+      "start": 155.84,
+      "end": 156.84,
+      "text": "Method 1."
+    },
+    {
+      "start": 156.84,
+      "end": 164.44,
+      "text": "The hacker will call a desk phone in a random office, but it's 7 pm and it's Friday, so nobody"
+    },
+    {
+      "start": 164.44,
+      "end": 165.44,
+      "text": "picks up."
+    },
+    {
+      "start": 166.0,
+      "end": 170.76,
+      "text": "The call goes to voicemail, but some phones have the ability to check voicemail remotely."
+    },
+    {
+      "start": 170.76,
+      "end": 179.56,
+      "text": "The hacker will first try the last four digits of the phone number."
+    },
+    {
+      "start": 179.56,
+      "end": 183.88,
+      "text": "This is usually the default pin for a voicemail box."
+    },
+    {
+      "start": 183.88,
+      "end": 193.28,
+      "text": "Once they get into voicemail, they're looking for a specific configuration option."
+    },
+    {
+      "start": 193.28,
+      "end": 194.28,
+      "text": "Bingo."
+    },
+    {
+      "start": 194.28,
+      "end": 201.6,
+      "text": "The hacker sets the call forwarding number to be the number of their pay per minute line."
+    },
+    {
+      "start": 201.6,
+      "end": 205.96,
+      "text": "Now the next time anyone dials the phone, it will place a new call to the pay per minute"
+    },
+    {
+      "start": 205.96,
+      "end": 206.96,
+      "text": "line."
+    },
+    {
+      "start": 206.96,
+      "end": 211.64,
+      "text": "Method 2."
+    },
+    {
+      "start": 211.64,
+      "end": 214.32,
+      "text": "This method is a little bit more involved."
+    },
+    {
+      "start": 214.32,
+      "end": 218.8,
+      "text": "Many companies are adopting voice over IP or VoIP phones in their office."
+    },
+    {
+      "start": 218.8,
+      "end": 223.04,
+      "text": "This is where the phone plugs into the regular office network and not the plain old telephone"
+    },
+    {
+      "start": 223.12,
+      "end": 224.92,
+      "text": "system."
+    },
+    {
+      "start": 224.92,
+      "end": 227.6,
+      "text": "Most of the VoIP phones are dumb."
+    },
+    {
+      "start": 227.6,
+      "end": 231.44,
+      "text": "They don't know what to do without the help of another system."
+    },
+    {
+      "start": 231.44,
+      "end": 237.08,
+      "text": "That other system is called a private branch exchange or PBX."
+    },
+    {
+      "start": 237.08,
+      "end": 241.28,
+      "text": "When someone picks up the handset of a phone, the phone freaks out and says to the PBX,"
+    },
+    {
+      "start": 241.28,
+      "end": 242.28,
+      "text": "help!"
+    },
+    {
+      "start": 242.28,
+      "end": 243.28,
+      "text": "Someone just picked up the handset."
+    },
+    {
+      "start": 243.28,
+      "end": 244.28,
+      "text": "What do I do?"
+    },
+    {
+      "start": 244.28,
+      "end": 249.44,
+      "text": "The PBX is very friendly and says calm down, just play a dial tone."
+    },
+    {
+      "start": 250.44,
+      "end": 254.84,
+      "text": "And when the user pushes a number, the phone panics again and asks for help again."
+    },
+    {
+      "start": 254.84,
+      "end": 258.92,
+      "text": "And the PBX says don't worry, just play a digital tone."
+    },
+    {
+      "start": 258.92,
+      "end": 263.4,
+      "text": "And this continues until the user pushes enough numbers and the PBX connects the call."
+    },
+    {
+      "start": 263.4,
+      "end": 270.52,
+      "text": "But the problem is, the PBX is sometimes too helpful."
+    },
+    {
+      "start": 270.52,
+      "end": 273.08,
+      "text": "Nobody taught it who can and can't make calls."
+    },
+    {
+      "start": 273.08,
+      "end": 276.8,
+      "text": "It wasn't properly secured."
+    },
+    {
+      "start": 276.8,
+      "end": 282.0,
+      "text": "Anyone who knows the IP address of an insecure PBX can make phone calls that originate from"
+    },
+    {
+      "start": 282.0,
+      "end": 285.6,
+      "text": "that office."
+    },
+    {
+      "start": 285.6,
+      "end": 291.04,
+      "text": "With this method, hackers find the IP address of PBX's and try to make a call using that"
+    },
+    {
+      "start": 291.04,
+      "end": 292.04,
+      "text": "PBX."
+    },
+    {
+      "start": 292.04,
+      "end": 297.24,
+      "text": "They can figure their phone, pick up the handset, and check for a dial tone."
+    },
+    {
+      "start": 297.24,
+      "end": 301.24,
+      "text": "This takes patience by the hacker because they have to hunt and poke into the darkness"
+    },
+    {
+      "start": 301.24,
+      "end": 305.16,
+      "text": "of the internet."
+    },
+    {
+      "start": 305.16,
+      "end": 309.2,
+      "text": "Eventually, they pick up the phone and hear a dial tone."
+    },
+    {
+      "start": 309.2,
+      "end": 314.36,
+      "text": "To a PBX hacker, that is the sound of money."
+    },
+    {
+      "start": 314.36,
+      "end": 320.2,
+      "text": "Now the hacker begins making calls to the paper minute numbers, and they use robodilers,"
+    },
+    {
+      "start": 320.2,
+      "end": 324.8,
+      "text": "dialing hundreds of times a day, or thousands of times a weekend."
+    },
+    {
+      "start": 324.8,
+      "end": 330.36,
+      "text": "Calls are made to Guinea, East Timor, Lithuania, and for every minute connected results in"
+    },
+    {
+      "start": 330.36,
+      "end": 332.72,
+      "text": "more money for the hacker."
+    },
+    {
+      "start": 332.72,
+      "end": 336.48,
+      "text": "More and more calls are made, more and more minutes are racked up."
+    },
+    {
+      "start": 336.48,
+      "end": 344.96,
+      "text": "And this continues until someone, somewhere, notices the calls, and stops them."
+    },
+    {
+      "start": 344.96,
+      "end": 349.56,
+      "text": "I guess my first question is, why can't the victim go to the phone company to refund"
+    },
+    {
+      "start": 349.56,
+      "end": 350.56,
+      "text": "the charges?"
+    },
+    {
+      "start": 350.56,
+      "end": 354.36,
+      "text": "Because the phone company doesn't cover accounts of bunch of lobsters."
+    },
+    {
+      "start": 354.36,
+      "end": 359.84,
+      "text": "My name is Paul Bern, a worker company called UC Defense, which I founded to mitigate"
+    },
+    {
+      "start": 359.84,
+      "end": 364.8,
+      "text": "the tretto, the crime of toll costs, our otherwise commonly known as PBX hacking."
+    },
+    {
+      "start": 364.8,
+      "end": 369.08,
+      "text": "Paul has been protecting companies from PBX hackers since 2012."
+    },
+    {
+      "start": 369.08,
+      "end": 373.92,
+      "text": "He says the phone companies have a legal right to collect any fees or customers accrue."
+    },
+    {
+      "start": 373.92,
+      "end": 376.28,
+      "text": "This is usually spelled out in the contract."
+    },
+    {
+      "start": 376.28,
+      "end": 379.32,
+      "text": "So yeah, the victim tends to be found liable."
+    },
+    {
+      "start": 379.32,
+      "end": 383.36,
+      "text": "But most importantly, the PBX is not property of the telecon."
+    },
+    {
+      "start": 383.36,
+      "end": 385.16,
+      "text": "It's owned by the victim."
+    },
+    {
+      "start": 385.16,
+      "end": 389.8,
+      "text": "It was the victim's own negligence of security that resulted in this attack."
+    },
+    {
+      "start": 389.8,
+      "end": 393.88,
+      "text": "Just like when an ISP gives a company an internet connection, they aren't liable if that"
+    },
+    {
+      "start": 393.88,
+      "end": 396.08,
+      "text": "company gets hacked."
+    },
+    {
+      "start": 396.08,
+      "end": 399.8,
+      "text": "How much is PBX hacking costing people yearly?"
+    },
+    {
+      "start": 399.8,
+      "end": 404.92,
+      "text": "The best evidence is from the communication fraud control association."
+    },
+    {
+      "start": 404.92,
+      "end": 411.44,
+      "text": "They have to make PBX hacking is costing business community in excess of $10 billion per"
+    },
+    {
+      "start": 411.44,
+      "end": 412.44,
+      "text": "hour."
+    },
+    {
+      "start": 412.44,
+      "end": 415.88,
+      "text": "That number, $10 billion, has doubled in the last four years."
+    },
+    {
+      "start": 415.88,
+      "end": 420.44,
+      "text": "There's absolutely no doubt that the fraud is on the right and it's primarily due to"
+    },
+    {
+      "start": 420.44,
+      "end": 423.0,
+      "text": "the vulnerabilities around voice."
+    },
+    {
+      "start": 423.0,
+      "end": 426.76,
+      "text": "These void vulnerabilities are simply that companies aren't taking the steps to secure"
+    },
+    {
+      "start": 426.76,
+      "end": 429.0,
+      "text": "their PBX correctly."
+    },
+    {
+      "start": 429.0,
+      "end": 432.76,
+      "text": "Often a business doesn't have anyone capable of configuring a PBX, so they outsource"
+    },
+    {
+      "start": 432.76,
+      "end": 434.96,
+      "text": "the job to a contractor."
+    },
+    {
+      "start": 434.96,
+      "end": 439.32,
+      "text": "But they often go with the cheapest contractor to save money, which results in an insecure"
+    },
+    {
+      "start": 439.32,
+      "end": 443.12,
+      "text": "or hastily configured PBX."
+    },
+    {
+      "start": 443.12,
+      "end": 446.44,
+      "text": "It's not an easy task to properly secure a PBX."
+    },
+    {
+      "start": 446.44,
+      "end": 450.64,
+      "text": "Since the PBX must be on the internet to receive incoming calls, you can't simply"
+    },
+    {
+      "start": 450.64,
+      "end": 453.24,
+      "text": "block all incoming access to it."
+    },
+    {
+      "start": 453.24,
+      "end": 457.76,
+      "text": "To further complicate things, some offices have mobile workers who have their office desk"
+    },
+    {
+      "start": 457.76,
+      "end": 459.76,
+      "text": "phone at home."
+    },
+    {
+      "start": 459.76,
+      "end": 465.4,
+      "text": "So now a PBX needs to be configured to allow calls initiated from the internet."
+    },
+    {
+      "start": 465.4,
+      "end": 470.2,
+      "text": "It's a delicate balance between what's allowed and what's not allowed."
+    },
+    {
+      "start": 470.2,
+      "end": 472.12,
+      "text": "What's the average bill for a victim?"
+    },
+    {
+      "start": 472.44,
+      "end": 477.24,
+      "text": "What we're seeing is the company with an average of 100 users on the phone system."
+    },
+    {
+      "start": 477.24,
+      "end": 481.92,
+      "text": "They get compromised on a Friday night on Monday morning, their phone bill will be in"
+    },
+    {
+      "start": 481.92,
+      "end": 484.2,
+      "text": "the range of 60,000 euros."
+    },
+    {
+      "start": 484.2,
+      "end": 487.44,
+      "text": "Are the police able to help victims of this crime?"
+    },
+    {
+      "start": 487.44,
+      "end": 491.0,
+      "text": "No, the police aren't aware of it."
+    },
+    {
+      "start": 491.0,
+      "end": 495.24,
+      "text": "They're used to prototype the crimes, you know, how to investigate, but when they"
+    },
+    {
+      "start": 495.24,
+      "end": 499.68,
+      "text": "tend to then the current, they don't have to resources to even understand what the crime"
+    },
+    {
+      "start": 499.68,
+      "end": 503.48,
+      "text": "means of how they would go about investigating it."
+    },
+    {
+      "start": 503.48,
+      "end": 507.64,
+      "text": "As Paul said, the police just aren't equipped to handle international crimes."
+    },
+    {
+      "start": 507.64,
+      "end": 512.92,
+      "text": "Calls are almost always going to foreign countries, such as East Timor, Cuba, Latvia,"
+    },
+    {
+      "start": 512.92,
+      "end": 514.64,
+      "text": "even Zimbabwe."
+    },
+    {
+      "start": 514.64,
+      "end": 520.36,
+      "text": "Many of these crimes don't get reported."
+    },
+    {
+      "start": 520.36,
+      "end": 527.64,
+      "text": "Companies fear bad publicity if they say they've been hacked."
+    },
+    {
+      "start": 527.64,
+      "end": 532.6,
+      "text": "These victims contact the FBI, but the FBI is usually only interested in threats against"
+    },
+    {
+      "start": 532.6,
+      "end": 538.8,
+      "text": "the government or the country, or crimes that were over $1 million in damages."
+    },
+    {
+      "start": 538.8,
+      "end": 543.48,
+      "text": "And most of this PBX hacking is in the tens of thousands."
+    },
+    {
+      "start": 543.48,
+      "end": 548.16,
+      "text": "The FBI does appreciate when people report the crime since it helps them collect data to"
+    },
+    {
+      "start": 548.16,
+      "end": 550.16,
+      "text": "build a case."
+    },
+    {
+      "start": 550.16,
+      "end": 556.76,
+      "text": "In 2012, the FBI did receive enough reports about PBX hacking that they began looking at"
+    },
+    {
+      "start": 556.76,
+      "end": 557.76,
+      "text": "the data."
+    },
+    {
+      "start": 557.76,
+      "end": 563.28,
+      "text": "And somehow, they were able to track down who was making these phone calls."
+    },
+    {
+      "start": 563.28,
+      "end": 568.28,
+      "text": "While looking at the data, patterns began emerging, which eventually led them to two men,"
+    },
+    {
+      "start": 568.28,
+      "end": 573.76,
+      "text": "Farhan Ashad, and Nura Azizadun."
+    },
+    {
+      "start": 573.76,
+      "end": 580.04,
+      "text": "Somehow, the FBI found out that the two men were on a flight to Kuala Lumpur in Malaysia."
+    },
+    {
+      "start": 580.04,
+      "end": 586.72,
+      "text": "So, the FBI contacted Interpol to arrest the two men, and within hours of the two hackers"
+    },
+    {
+      "start": 586.84,
+      "end": 592.56,
+      "text": "arriving in Kuala Lumpur, Interpol raided their hotel and arrested both of them."
+    },
+    {
+      "start": 592.56,
+      "end": 600.64,
+      "text": "The FBI was thrilled and began sending extradition requests to Malaysia."
+    },
+    {
+      "start": 600.64,
+      "end": 610.52,
+      "text": "After being held for 60 days, the Malaysian Attorney General let them both go free."
+    },
+    {
+      "start": 610.52,
+      "end": 614.12,
+      "text": "According to the official report, the Malaysian Attorney General said,"
+    },
+    {
+      "start": 614.6,
+      "end": 619.16,
+      "text": "the arrest warrant obtained by Malaysian home ministry violated the technicalities involved"
+    },
+    {
+      "start": 619.16,
+      "end": 623.52,
+      "text": "in the requirements of the extradition act of 1992."
+    },
+    {
+      "start": 623.52,
+      "end": 628.0,
+      "text": "Malaysia believed they had arrested these two men illegally."
+    },
+    {
+      "start": 628.0,
+      "end": 632.04,
+      "text": "Farhan and Udden both immediately fled the country, got out of Malaysia and went back"
+    },
+    {
+      "start": 632.04,
+      "end": 634.24,
+      "text": "to Pakistan."
+    },
+    {
+      "start": 634.24,
+      "end": 642.24,
+      "text": "The very next month, the FBI indicted both men, and they added them to the cyber's most"
+    },
+    {
+      "start": 642.24,
+      "end": 647.76,
+      "text": "wanted list, and offered a $50,000 bounty for any information leading to the rest of"
+    },
+    {
+      "start": 647.76,
+      "end": 651.16,
+      "text": "either one of them."
+    },
+    {
+      "start": 651.16,
+      "end": 654.96,
+      "text": "I'm looking at the indictment form now, and it shows a list of victims that were targeted"
+    },
+    {
+      "start": 654.96,
+      "end": 659.6,
+      "text": "by these hackers, and I want to share with you the top three highest charges that I see"
+    },
+    {
+      "start": 659.6,
+      "end": 661.4,
+      "text": "on this list."
+    },
+    {
+      "start": 661.4,
+      "end": 667.16,
+      "text": "A company in Carlstad, New Jersey, is claiming that they lost $78,000."
+    },
+    {
+      "start": 667.16,
+      "end": 673.36,
+      "text": "A company in Anglewood, New Jersey, is claiming they lost $83,000."
+    },
+    {
+      "start": 673.36,
+      "end": 679.36,
+      "text": "But the highest one on the list is the township of Parcipony Troy Hills in New Jersey."
+    },
+    {
+      "start": 679.36,
+      "end": 688.84,
+      "text": "They're claiming these hackers racked up a phone bill of $395,000."
+    },
+    {
+      "start": 688.84,
+      "end": 694.72,
+      "text": "According to the indictment report, the FBI claims these men dialed for 13 million minutes"
+    },
+    {
+      "start": 694.72,
+      "end": 698.2,
+      "text": "from 4,800 different hacked phone numbers."
+    },
+    {
+      "start": 698.2,
+      "end": 702.96,
+      "text": "But once the FBI had a warrant for their arrest, they notified Pakistan, which is where they"
+    },
+    {
+      "start": 702.96,
+      "end": 704.84,
+      "text": "thought these two men were living."
+    },
+    {
+      "start": 704.84,
+      "end": 708.28,
+      "text": "In a Pakistan, the FIA began researching it."
+    },
+    {
+      "start": 708.28,
+      "end": 714.48,
+      "text": "The FIA is the Federal Investigation Agency, similar to the CIA in the US."
+    },
+    {
+      "start": 714.48,
+      "end": 720.88,
+      "text": "The chief security officer of the FIA is Mir Mazar Jabar, and for years, the FIA had"
+    },
+    {
+      "start": 720.88,
+      "end": 724.64,
+      "text": "no leads towards catching these two individuals."
+    },
+    {
+      "start": 724.64,
+      "end": 729.56,
+      "text": "When the FIA got a tip, somebody had claimed they knew the cell phone number of a din."
+    },
+    {
+      "start": 729.56,
+      "end": 734.24,
+      "text": "The FIA then worked with the telephone company to track down the GPS coordinates of that"
+    },
+    {
+      "start": 734.24,
+      "end": 735.88,
+      "text": "cell phone."
+    },
+    {
+      "start": 735.88,
+      "end": 741.12,
+      "text": "And that's when Jabar raided the home of a din."
+    },
+    {
+      "start": 741.12,
+      "end": 744.88,
+      "text": "Not only did he catch a din, but Arshad was there in the house too, and both men were"
+    },
+    {
+      "start": 744.88,
+      "end": 748.44,
+      "text": "arrested on February 14, 2015."
+    },
+    {
+      "start": 748.44,
+      "end": 754.44,
+      "text": "As ironic, don't you think, these two phone hackers were brought down because their phone"
+    },
+    {
+      "start": 754.44,
+      "end": 756.8,
+      "text": "number became known?"
+    },
+    {
+      "start": 756.8,
+      "end": 761.68,
+      "text": "In total, the FBI claims they cost $50 million in damages."
+    },
+    {
+      "start": 761.68,
+      "end": 763.48,
+      "text": "What did Udden do with the money?"
+    },
+    {
+      "start": 763.48,
+      "end": 769.04,
+      "text": "He purchased about 50 plots of land around Karachi, his hometown of Pakistan, and was even"
+    },
+    {
+      "start": 769.04,
+      "end": 773.84,
+      "text": "investing about $400,000 in various local business ventures."
+    },
+    {
+      "start": 773.84,
+      "end": 780.28,
+      "text": "And now, two years later, both men continued to sit in a prison in Pakistan, still awaiting"
+    },
+    {
+      "start": 780.28,
+      "end": 783.84,
+      "text": "their trial and sentencing."
+    },
+    {
+      "start": 783.84,
+      "end": 788.68,
+      "text": "These two men were arrested for PBX hacking, but there are thousands of other PBX hackers"
+    },
+    {
+      "start": 788.68,
+      "end": 790.88,
+      "text": "that haven't been caught."
+    },
+    {
+      "start": 790.88,
+      "end": 795.48,
+      "text": "And even though we don't know who they are or where they are, we do know one thing is"
+    },
+    {
+      "start": 795.48,
+      "end": 816.72,
+      "text": "for certain, PBX hacking will continue until security improves."
+    },
+    {
+      "start": 816.72,
+      "end": 818.84,
+      "text": "You've been listening to Darknet Diaries."
+    },
+    {
+      "start": 818.84,
+      "end": 822.76,
+      "text": "For show notes and links, check out DarknetDiaries.com."
+    },
+    {
+      "start": 822.76,
+      "end": 837.6,
+      "text": "The link is provided by Ian Alex Mack, SRO, Haikam Cahidi, and Paddington Bear."
+    },
+    {
+      "start": 837.6,
+      "end": 841.32,
+      "text": "Say 1-B2-C-3-D4-E5-F6-G7-H8."
+    }
+  ],
+  "full_text": "It's just before dawn in a February morning in a quiet residential neighborhood in Karachi, the city in Pakistan. Pakistan's Chief Intelligence Officer, Mir Mizar Jabar, is walking towards the home of a hacker who he's been tracking for over two years. Behind Jabar is a team of Pakistani police officers. Jabar arrives at the front door and knocks. You're probably already aware the FBI has a top 10 most wanted criminal's list, but what you may not know is the FBI also puts out a cyber's most wanted list, which is a list of FBI's most wanted hackers. Jabar and his team are about to raid the house of one of FBI's cyber's most wanted. Just then the door opens. Jabar and his team forcefully push the door open and raid the house. This is Darknet Diaries, true stories from the dark side of the internet. I'm Jack Recyder. They did the whole thing in a single weekend when nobody was in the office. That's Adam Finch, a victim to one of these types of attacks. We didn't even know about it until a month later when we got the bill. He's talking about his phone bill. The bill was $24,000 more than normal. Why was it so high? The bill said we had called multiple pay per minute numbers, like 1,900 sex and psychic chatlines. Exactly. We tried to refute the charges with the telephone company, telling them we didn't make these calls. What did they say? They basically said tough luck, pay up. We did go to the police, but they didn't seem to care and ultimately gave us no help. Adam didn't want me to reveal what company he works for, because it's embarrassing for the company. Adam's company did pay the charges, though, because there was no other option. You may be wondering why somebody would break into an office and rack up an enormous phone bill for someone else. Here's the crux of the hack. The hackers were dialing pay per minute numbers that they owned. With this attack, they literally are turning other people's phones into ATMs. There are two main methods hackers use to do this. Method 1. The hacker will call a desk phone in a random office, but it's 7 pm and it's Friday, so nobody picks up. The call goes to voicemail, but some phones have the ability to check voicemail remotely. The hacker will first try the last four digits of the phone number. This is usually the default pin for a voicemail box. Once they get into voicemail, they're looking for a specific configuration option. Bingo. The hacker sets the call forwarding number to be the number of their pay per minute line. Now the next time anyone dials the phone, it will place a new call to the pay per minute line. Method 2. This method is a little bit more involved. Many companies are adopting voice over IP or VoIP phones in their office. This is where the phone plugs into the regular office network and not the plain old telephone system. Most of the VoIP phones are dumb. They don't know what to do without the help of another system. That other system is called a private branch exchange or PBX. When someone picks up the handset of a phone, the phone freaks out and says to the PBX, help! Someone just picked up the handset. What do I do? The PBX is very friendly and says calm down, just play a dial tone. And when the user pushes a number, the phone panics again and asks for help again. And the PBX says don't worry, just play a digital tone. And this continues until the user pushes enough numbers and the PBX connects the call. But the problem is, the PBX is sometimes too helpful. Nobody taught it who can and can't make calls. It wasn't properly secured. Anyone who knows the IP address of an insecure PBX can make phone calls that originate from that office. With this method, hackers find the IP address of PBX's and try to make a call using that PBX. They can figure their phone, pick up the handset, and check for a dial tone. This takes patience by the hacker because they have to hunt and poke into the darkness of the internet. Eventually, they pick up the phone and hear a dial tone. To a PBX hacker, that is the sound of money. Now the hacker begins making calls to the paper minute numbers, and they use robodilers, dialing hundreds of times a day, or thousands of times a weekend. Calls are made to Guinea, East Timor, Lithuania, and for every minute connected results in more money for the hacker. More and more calls are made, more and more minutes are racked up. And this continues until someone, somewhere, notices the calls, and stops them. I guess my first question is, why can't the victim go to the phone company to refund the charges? Because the phone company doesn't cover accounts of bunch of lobsters. My name is Paul Bern, a worker company called UC Defense, which I founded to mitigate the tretto, the crime of toll costs, our otherwise commonly known as PBX hacking. Paul has been protecting companies from PBX hackers since 2012. He says the phone companies have a legal right to collect any fees or customers accrue. This is usually spelled out in the contract. So yeah, the victim tends to be found liable. But most importantly, the PBX is not property of the telecon. It's owned by the victim. It was the victim's own negligence of security that resulted in this attack. Just like when an ISP gives a company an internet connection, they aren't liable if that company gets hacked. How much is PBX hacking costing people yearly? The best evidence is from the communication fraud control association. They have to make PBX hacking is costing business community in excess of $10 billion per hour. That number, $10 billion, has doubled in the last four years. There's absolutely no doubt that the fraud is on the right and it's primarily due to the vulnerabilities around voice. These void vulnerabilities are simply that companies aren't taking the steps to secure their PBX correctly. Often a business doesn't have anyone capable of configuring a PBX, so they outsource the job to a contractor. But they often go with the cheapest contractor to save money, which results in an insecure or hastily configured PBX. It's not an easy task to properly secure a PBX. Since the PBX must be on the internet to receive incoming calls, you can't simply block all incoming access to it. To further complicate things, some offices have mobile workers who have their office desk phone at home. So now a PBX needs to be configured to allow calls initiated from the internet. It's a delicate balance between what's allowed and what's not allowed. What's the average bill for a victim? What we're seeing is the company with an average of 100 users on the phone system. They get compromised on a Friday night on Monday morning, their phone bill will be in the range of 60,000 euros. Are the police able to help victims of this crime? No, the police aren't aware of it. They're used to prototype the crimes, you know, how to investigate, but when they tend to then the current, they don't have to resources to even understand what the crime means of how they would go about investigating it. As Paul said, the police just aren't equipped to handle international crimes. Calls are almost always going to foreign countries, such as East Timor, Cuba, Latvia, even Zimbabwe. Many of these crimes don't get reported. Companies fear bad publicity if they say they've been hacked. These victims contact the FBI, but the FBI is usually only interested in threats against the government or the country, or crimes that were over $1 million in damages. And most of this PBX hacking is in the tens of thousands. The FBI does appreciate when people report the crime since it helps them collect data to build a case. In 2012, the FBI did receive enough reports about PBX hacking that they began looking at the data. And somehow, they were able to track down who was making these phone calls. While looking at the data, patterns began emerging, which eventually led them to two men, Farhan Ashad, and Nura Azizadun. Somehow, the FBI found out that the two men were on a flight to Kuala Lumpur in Malaysia. So, the FBI contacted Interpol to arrest the two men, and within hours of the two hackers arriving in Kuala Lumpur, Interpol raided their hotel and arrested both of them. The FBI was thrilled and began sending extradition requests to Malaysia. After being held for 60 days, the Malaysian Attorney General let them both go free. According to the official report, the Malaysian Attorney General said, the arrest warrant obtained by Malaysian home ministry violated the technicalities involved in the requirements of the extradition act of 1992. Malaysia believed they had arrested these two men illegally. Farhan and Udden both immediately fled the country, got out of Malaysia and went back to Pakistan. The very next month, the FBI indicted both men, and they added them to the cyber's most wanted list, and offered a $50,000 bounty for any information leading to the rest of either one of them. I'm looking at the indictment form now, and it shows a list of victims that were targeted by these hackers, and I want to share with you the top three highest charges that I see on this list. A company in Carlstad, New Jersey, is claiming that they lost $78,000. A company in Anglewood, New Jersey, is claiming they lost $83,000. But the highest one on the list is the township of Parcipony Troy Hills in New Jersey. They're claiming these hackers racked up a phone bill of $395,000. According to the indictment report, the FBI claims these men dialed for 13 million minutes from 4,800 different hacked phone numbers. But once the FBI had a warrant for their arrest, they notified Pakistan, which is where they thought these two men were living. In a Pakistan, the FIA began researching it. The FIA is the Federal Investigation Agency, similar to the CIA in the US. The chief security officer of the FIA is Mir Mazar Jabar, and for years, the FIA had no leads towards catching these two individuals. When the FIA got a tip, somebody had claimed they knew the cell phone number of a din. The FIA then worked with the telephone company to track down the GPS coordinates of that cell phone. And that's when Jabar raided the home of a din. Not only did he catch a din, but Arshad was there in the house too, and both men were arrested on February 14, 2015. As ironic, don't you think, these two phone hackers were brought down because their phone number became known? In total, the FBI claims they cost $50 million in damages. What did Udden do with the money? He purchased about 50 plots of land around Karachi, his hometown of Pakistan, and was even investing about $400,000 in various local business ventures. And now, two years later, both men continued to sit in a prison in Pakistan, still awaiting their trial and sentencing. These two men were arrested for PBX hacking, but there are thousands of other PBX hackers that haven't been caught. And even though we don't know who they are or where they are, we do know one thing is for certain, PBX hacking will continue until security improves. You've been listening to Darknet Diaries. For show notes and links, check out DarknetDiaries.com. The link is provided by Ian Alex Mack, SRO, Haikam Cahidi, and Paddington Bear. Say 1-B2-C-3-D4-E5-F6-G7-H8."
+}

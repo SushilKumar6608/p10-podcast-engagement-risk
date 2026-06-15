@@ -1,0 +1,938 @@
+{
+  "language": "en",
+  "language_probability": 0.992,
+  "duration_sec": 1072.43,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 9.24,
+      "text": "Welcome to the Moth podcast. I'm your host for this week, Kate Tellers. This week's episode"
+    },
+    {
+      "start": 9.24,
+      "end": 14.84,
+      "text": "is about parenting. A word that, according to Miriam Webster, is a noun, but I would certainly"
+    },
+    {
+      "start": 14.84,
+      "end": 19.92,
+      "text": "argue is a verb. During the summer that I was 14, my parents were getting divorced. My"
+    },
+    {
+      "start": 19.92,
+      "end": 25.36,
+      "text": "Aunt Mary, who sensed that we could use a getaway, invited my dad, my sister, and I to stay"
+    },
+    {
+      "start": 25.36,
+      "end": 30.36,
+      "text": "with her in her time sharing Vermont. It was at the top of a mountain in the trap family"
+    },
+    {
+      "start": 30.36,
+      "end": 35.32,
+      "text": "lodge. Yes, of the sound of music. We drove for a half day from Pittsburgh, and when we finally"
+    },
+    {
+      "start": 35.32,
+      "end": 39.92,
+      "text": "got to the base of the mountain, my father pulled the car over, locked eyes with me, and then"
+    },
+    {
+      "start": 39.92,
+      "end": 47.08,
+      "text": "my sister and said, roll down your windows. Then he shoved the tape, he cut up into the"
+    },
+    {
+      "start": 47.08,
+      "end": 53.2,
+      "text": "deck and sang along with the voice of Julie Andrews, dialed up to 11. The hills are alive"
+    },
+    {
+      "start": 53.2,
+      "end": 60.64,
+      "text": "as we made our upward climb. For years, this was our go-to. Dad is such a dad story, but"
+    },
+    {
+      "start": 60.64,
+      "end": 65.32,
+      "text": "now that story reminds me of how hard my father was trying to keep his two girls happy during"
+    },
+    {
+      "start": 65.32,
+      "end": 72.82,
+      "text": "a really tough summer. To the exuberant dads everywhere, I see you, and thank you. On that"
+    },
+    {
+      "start": 72.82,
+      "end": 78.16,
+      "text": "note, our first story this week is from Caroline Connolly. Caroline told this story at a"
+    },
+    {
+      "start": 78.16,
+      "end": 83.6,
+      "text": "story slam in Boston, where the theme of the night was Rhodes. Here's Caroline Connolly,"
+    },
+    {
+      "start": 83.6,
+      "end": 86.4,
+      "text": "live at the mouth."
+    },
+    {
+      "start": 86.4,
+      "end": 99.34,
+      "text": "So the distance between my hometown of Newbury Port, Massachusetts and New York City is about"
+    },
+    {
+      "start": 99.34,
+      "end": 104.56,
+      "text": "250 miles. When you're 11 years old and strapped in the way backseat of a Volvo station wagon"
+    },
+    {
+      "start": 104.56,
+      "end": 108.8,
+      "text": "with your sisters, that is enough time to be assaulted by a sibling into declared your"
+    },
+    {
+      "start": 108.8,
+      "end": 113.44,
+      "text": "conservative Catholic parents that you no longer believe in God. And I honestly feel"
+    },
+    {
+      "start": 113.44,
+      "end": 118.64,
+      "text": "like that might be why Volvo made a way backseat because it is in the literal trunk of a car,"
+    },
+    {
+      "start": 118.64,
+      "end": 123.4,
+      "text": "and faces away from everybody else inside the car. It's like where a kidnapper might put"
+    },
+    {
+      "start": 123.4,
+      "end": 129.24,
+      "text": "a victim, except suburban moms were like, jump in, it's going to be so fun. And honestly,"
+    },
+    {
+      "start": 129.24,
+      "end": 133.88,
+      "text": "my parents had kind of earned this right to do that to us. On this particular occasion,"
+    },
+    {
+      "start": 133.88,
+      "end": 138.36,
+      "text": "my mom had sacrificed her birthday to take us all to see Lucy Lawless debut in Greece"
+    },
+    {
+      "start": 138.36,
+      "end": 143.44,
+      "text": "on Broadway. She was the actress who played Zena the Warrior Princess. And my sister and"
+    },
+    {
+      "start": 143.44,
+      "end": 147.52,
+      "text": "I were huge Zena fans and Greece fans. So this was like the greatest gift she could ever"
+    },
+    {
+      "start": 147.52,
+      "end": 151.72,
+      "text": "give us. And the first part of the ride was relatively unremarkable. My mom would give"
+    },
+    {
+      "start": 151.72,
+      "end": 158.0,
+      "text": "us little fistfuls of drama mean that to this day, she swears who are non-drowsy. And"
+    },
+    {
+      "start": 158.0,
+      "end": 163.36,
+      "text": "I'm not going to call my mother a liar or a drug dealer on this stage. But we had some"
+    },
+    {
+      "start": 163.36,
+      "end": 169.8,
+      "text": "very foggy car rides as kids. But this one was pretty clear because about two hours into"
+    },
+    {
+      "start": 169.8,
+      "end": 173.04,
+      "text": "it, my dad is driving down the highway and he's looking for a McDonald's so that he can"
+    },
+    {
+      "start": 173.04,
+      "end": 177.28,
+      "text": "get a large vanilla milkshake as he always like to do. And my mom says to him, hey, where"
+    },
+    {
+      "start": 177.28,
+      "end": 182.36,
+      "text": "are the tickets? When he responds with his benign, what tickets? As if he has no idea why"
+    },
+    {
+      "start": 182.36,
+      "end": 187.36,
+      "text": "we're all in the Volvo heading to New York City. And she's like, the tickets. Well, no"
+    },
+    {
+      "start": 187.36,
+      "end": 192.08,
+      "text": "one had the tickets because this was like 1997, inexplicably. The only solution to this"
+    },
+    {
+      "start": 192.08,
+      "end": 196.76,
+      "text": "problem was to turn the around and drive all the way back to Newbury Port to get the tickets"
+    },
+    {
+      "start": 196.76,
+      "end": 200.8,
+      "text": "for the show that night. So by the time we start our second trip to New York City, the"
+    },
+    {
+      "start": 200.8,
+      "end": 206.32,
+      "text": "drama mean has started to wear off. And it was if like three feral cats had come alive"
+    },
+    {
+      "start": 206.32,
+      "end": 211.24,
+      "text": "in the back seat of my parents, Volvo. So my little sister suddenly bursts into tears"
+    },
+    {
+      "start": 211.24,
+      "end": 215.88,
+      "text": "because she's starving. And my older sister suddenly remembers that I exist. And apparently"
+    },
+    {
+      "start": 215.88,
+      "end": 221.8,
+      "text": "my leg had shifted to her side of the way back seat, which was a crime punishable by"
+    },
+    {
+      "start": 221.8,
+      "end": 228.36,
+      "text": "a swift punch to the side of my head. And because I was smaller, but no less insane."
+    },
+    {
+      "start": 228.36,
+      "end": 232.36,
+      "text": "My only recourse was to take her Nintendo Game Boy and hold it up and threaten to lick"
+    },
+    {
+      "start": 232.36,
+      "end": 239.24,
+      "text": "all of the buttons on the surface, which is gross but super effective because she let out"
+    },
+    {
+      "start": 239.24,
+      "end": 244.32,
+      "text": "this blood-curdling scream which prompted my mother to whip around and issue a threat"
+    },
+    {
+      "start": 244.32,
+      "end": 249.0,
+      "text": "that she loved to give us at this time in our lives, which was girls. God is watching"
+    },
+    {
+      "start": 249.0,
+      "end": 256.24,
+      "text": "you. And because I was in the way back seat and separated from my mom by like an entire"
+    },
+    {
+      "start": 256.24,
+      "end": 262.8,
+      "text": "row, I turned around and I was like, well, good thing I don't believe in God. Well, we"
+    },
+    {
+      "start": 262.8,
+      "end": 268.2,
+      "text": "pulled over really quickly after that. Adam McDonald's and my dad jumps out of the car"
+    },
+    {
+      "start": 268.2,
+      "end": 274.08,
+      "text": "because he had no interest in this portion of parenting. And so my mom comes around"
+    },
+    {
+      "start": 274.08,
+      "end": 277.8,
+      "text": "to the back seat where I was and gets really close to my face and she says, you better"
+    },
+    {
+      "start": 277.88,
+      "end": 283.92,
+      "text": "apologize for that. Or I am telling sister Ruth what you said. And if you have ever been"
+    },
+    {
+      "start": 283.92,
+      "end": 288.28,
+      "text": "a kid since a Catholic school, you know the threat of a sister is way worse than like whatever"
+    },
+    {
+      "start": 288.28,
+      "end": 293.76,
+      "text": "your mother or God could ever do to you. So I was like, I am so sorry. I love God and"
+    },
+    {
+      "start": 293.76,
+      "end": 300.2,
+      "text": "Jesus and like everybody up there with them. And once that was settled, we went inside"
+    },
+    {
+      "start": 300.2,
+      "end": 305.92,
+      "text": "the McDonald's and we found my dad finally ordering his large vanilla milkshake and he"
+    },
+    {
+      "start": 305.92,
+      "end": 310.08,
+      "text": "gets us some happy meals and we all go out to the car and get back in and he places his"
+    },
+    {
+      "start": 310.08,
+      "end": 314.64,
+      "text": "shake down in the driver's seat and comes around to the back. Very calmly as he always"
+    },
+    {
+      "start": 314.64,
+      "end": 321.24,
+      "text": "is says to us, look, could you guys please just get along for the remainder of this ride?"
+    },
+    {
+      "start": 321.24,
+      "end": 326.56,
+      "text": "It's your mother's birthday after all. And he gets back in the front and he sits down"
+    },
+    {
+      "start": 326.56,
+      "end": 334.24,
+      "text": "right on top of that large vanilla milkshake which causes this like explosion of dairy"
+    },
+    {
+      "start": 334.32,
+      "end": 340.48,
+      "text": "on the steering wheel and the windshield and my mom. And I was at an age where like I knew"
+    },
+    {
+      "start": 340.48,
+      "end": 345.68,
+      "text": "what swear words were but I had never heard one delivered super well just yet. And so he dropped"
+    },
+    {
+      "start": 345.68,
+      "end": 350.48,
+      "text": "with force, a slew of expletives. And I remember my sisters and I looked at each other like,"
+    },
+    {
+      "start": 350.48,
+      "end": 357.12,
+      "text": "did we just break dad? And so we drove the rest of the way in silence because nobody wanted to"
+    },
+    {
+      "start": 357.12,
+      "end": 361.84,
+      "text": "cross him and we get to New York City and we check into this fancy hotel my mom had booked and we"
+    },
+    {
+      "start": 361.84,
+      "end": 366.0,
+      "text": "go see Lucy Lawless and she's amazing and we go back to the fancy hotel and it's actually"
+    },
+    {
+      "start": 366.0,
+      "end": 371.36,
+      "text": "a pretty fabulous night in New York City for our family. Next morning we all pile into the Volvo"
+    },
+    {
+      "start": 371.36,
+      "end": 376.0,
+      "text": "again and everybody is on their best behavior today. The only thing my sisters and I were complaining"
+    },
+    {
+      "start": 376.0,
+      "end": 379.76,
+      "text": "about was that we thought the beds at the fancy hotel were kind of itchy and we're like scratching"
+    },
+    {
+      "start": 379.76,
+      "end": 386.32,
+      "text": "ourselves on morning. It would be a few hours and a couple hundred miles later before my mother"
+    },
+    {
+      "start": 386.32,
+      "end": 393.84,
+      "text": "realized we had all contracted lice at the hotel. And you would think that after like several"
+    },
+    {
+      "start": 393.84,
+      "end": 400.64,
+      "text": "freezing cold light shampoo baths with a mom and dad and these three girls no one would want to"
+    },
+    {
+      "start": 400.64,
+      "end": 406.48,
+      "text": "take a road trip ever again. But we've actually got on dozens more and we still go on them today"
+    },
+    {
+      "start": 406.48,
+      "end": 412.0,
+      "text": "and my dad is in his seventies now and he still demands a vanilla milkshake on the way there"
+    },
+    {
+      "start": 412.0,
+      "end": 415.68,
+      "text": "and I'm the way back in for whatever reason we're all still in a Volvo station wagon."
+    },
+    {
+      "start": 418.08,
+      "end": 421.52,
+      "text": "But truthfully we would we would have it in another way. Thanks."
+    },
+    {
+      "start": 429.2,
+      "end": 435.04,
+      "text": "That was Caroline Connelly. Caroline Connelly is a reporter who lives and works in Boston."
+    },
+    {
+      "start": 435.04,
+      "end": 440.32,
+      "text": "She enjoys horror films as well as a good romantic comedy montage. When she's not telling stories"
+    },
+    {
+      "start": 440.32,
+      "end": 446.32,
+      "text": "she loves to run and likes the idea of cooking. When we followed up with Caroline she said"
+    },
+    {
+      "start": 446.32,
+      "end": 451.28,
+      "text": "our last family trip was a visit to the Berkshires a few years ago. Even though my sisters and I are"
+    },
+    {
+      "start": 451.28,
+      "end": 457.28,
+      "text": "now adults living in different cities our mom insisted we all drive together. I spent four hours"
+    },
+    {
+      "start": 457.28,
+      "end": 461.36,
+      "text": "in the back seat listening to my father snore and my mother asked if any of us thought we would be"
+    },
+    {
+      "start": 461.36,
+      "end": 464.72,
+      "text": "married soon. We were of course in a Volvo station wagon."
+    },
+    {
+      "start": 465.04,
+      "end": 474.32,
+      "text": "I'm Caroline Woods. I'm Nigel Pore. We're the hosts and creators of Ear Hustle from PRX's"
+    },
+    {
+      "start": 474.32,
+      "end": 478.96,
+      "text": "Radiotopia. When we met I was doing time at San Quentin State Prison in California."
+    },
+    {
+      "start": 478.96,
+      "end": 485.04,
+      "text": "And I was coming in as a volunteer. The stories we tell are probably not what people expect from"
+    },
+    {
+      "start": 485.04,
+      "end": 490.24,
+      "text": "a prison podcast. Like cooking meals in a prison cell, keeping little pets, prison nicknames,"
+    },
+    {
+      "start": 490.24,
+      "end": 495.76,
+      "text": "and trying to be a parent from inside. Stories about life on the inside. Shared by those who live it."
+    },
+    {
+      "start": 495.76,
+      "end": 498.08,
+      "text": "Find Ear Hustle wherever you get your podcasts."
+    },
+    {
+      "start": 502.24,
+      "end": 507.52,
+      "text": "Okay the jig is up. I said this was a podcast themed on parenting and it's really a very niche"
+    },
+    {
+      "start": 507.52,
+      "end": 513.2,
+      "text": "podcast about my family obsession with Broadway as nurtured by my dad. Our next storyteller also made"
+    },
+    {
+      "start": 513.2,
+      "end": 518.48,
+      "text": "it to Broadway. Christopher Monchio Torres told this at a Moss Storieslam in New York City where the"
+    },
+    {
+      "start": 518.48,
+      "end": 522.24,
+      "text": "theme of the night was home. Here's Christopher live at the man."
+    },
+    {
+      "start": 529.28,
+      "end": 535.04,
+      "text": "August 2004. I'm 19. I'm at the doorway of what's going to be my new bedroom,"
+    },
+    {
+      "start": 535.92,
+      "end": 539.2,
+      "text": "which I'm sharing with my dad who I haven't seen since I was two."
+    },
+    {
+      "start": 540.16,
+      "end": 545.76,
+      "text": "And left side of the bedroom is super clean. It's got a mattress that he stole from me."
+    },
+    {
+      "start": 546.64,
+      "end": 553.52,
+      "text": "On the right side is his side that's mostly Western Union receipts, ripped up scratch off lottery"
+    },
+    {
+      "start": 553.52,
+      "end": 560.32,
+      "text": "cards, lots of movies all over the ground. But every night he always watches the same movie,"
+    },
+    {
+      "start": 560.32,
+      "end": 567.12,
+      "text": "not Terminator, not die hard, but filler on the roof. I can't tell you why this Ecuadorian man loved"
+    },
+    {
+      "start": 567.12,
+      "end": 572.56,
+      "text": "filler on the roof, but he watched it every night and he would ask me, his strange son, come watch"
+    },
+    {
+      "start": 572.64,
+      "end": 577.84,
+      "text": "filler on the roof with me. And I was like, no. The size of fact that it's like a three and a half"
+    },
+    {
+      "start": 577.84,
+      "end": 583.52,
+      "text": "hour or however many hours like saga, I at that time just didn't feel comfortable being in this"
+    },
+    {
+      "start": 583.52,
+      "end": 587.84,
+      "text": "very small room. When I say small, you know, like the back of a U-Haul, like the tiny truck that you"
+    },
+    {
+      "start": 587.84,
+      "end": 593.12,
+      "text": "could probably afford, like small in that. So I would usually be in the living room and I would"
+    },
+    {
+      "start": 593.12,
+      "end": 597.36,
+      "text": "actually sleep in the living room of this apartment. So he was renting a room from this lady friend"
+    },
+    {
+      "start": 597.36,
+      "end": 601.36,
+      "text": "that he knew. It's actually not too far from here, like 39th place in Queens Boulevard, so a couple"
+    },
+    {
+      "start": 601.36,
+      "end": 608.88,
+      "text": "blocks away. And I kind of felt bad after just always saying no that serendipously in October,"
+    },
+    {
+      "start": 609.44,
+      "end": 614.64,
+      "text": "same year, filler on the roof was on Broadway. Alpha Malena was playing the lead and I was like,"
+    },
+    {
+      "start": 614.64,
+      "end": 620.24,
+      "text": "I'll surprise him, I'll get tickets. Now here's the thing, I have kind of a language barrier,"
+    },
+    {
+      "start": 620.24,
+      "end": 626.24,
+      "text": "like yes, father, son, language barrier, but like my espagnol is like very muimalo if you catch my"
+    },
+    {
+      "start": 626.88,
+      "end": 634.88,
+      "text": "drift. So I told dad, hey, vamos salir outside. Let's go. And I have like a little translation book"
+    },
+    {
+      "start": 634.88,
+      "end": 638.32,
+      "text": "that's like not working for me. And he's just like, and whatever Spanish you're about to hear right now"
+    },
+    {
+      "start": 638.32,
+      "end": 642.4,
+      "text": "is like very rehearsed. No, me, okay. And I'm gonna say like, I said just to just stay home."
+    },
+    {
+      "start": 642.4,
+      "end": 647.44,
+      "text": "Like, you know, let's watch filler on the roof. And I'm like, no, let's go. I'll pay for everything."
+    },
+    {
+      "start": 647.44,
+      "end": 653.84,
+      "text": "He's like, great, let's go. The trip there, super anxious. My father likes a smoke in between the"
+    },
+    {
+      "start": 653.84,
+      "end": 658.96,
+      "text": "train carts of the seven train. And he also likes to like stop, not like walk a talk. He likes to"
+    },
+    {
+      "start": 658.96,
+      "end": 663.28,
+      "text": "stop and tell you a story. Imagine doing that in Times Square. So we finally get there, but we're like"
+    },
+    {
+      "start": 663.28,
+      "end": 668.8,
+      "text": "super late. And but like just enough to hear the opening song and tradition for those who know,"
+    },
+    {
+      "start": 670.0,
+      "end": 675.92,
+      "text": "that's like the big number. And it gives the whole story of the town and this Jewish family. And"
+    },
+    {
+      "start": 677.52,
+      "end": 681.44,
+      "text": "I look and I'm like, oh man, he's probably gonna be super excited. He's gonna be moved. He's gonna"
+    },
+    {
+      "start": 681.44,
+      "end": 686.0,
+      "text": "be amazing. He hasn't been saying anything since we got in. I don't really think he understood what we are."
+    },
+    {
+      "start": 690.88,
+      "end": 696.8,
+      "text": "Dead. He's asleep. Hi, my little like abandoned child heartbroken. I nudge him. And he's just like,"
+    },
+    {
+      "start": 701.68,
+      "end": 706.08,
+      "text": "rest of the show sleeping. He really woke up for like, if I were a rich man, he'd love that song."
+    },
+    {
+      "start": 706.32,
+      "end": 712.72,
+      "text": "And there is this one song. I think maybe if anybody knows it, but if you love me,"
+    },
+    {
+      "start": 714.4,
+      "end": 719.12,
+      "text": "husbands asking the wife, if you love me, and she's just like, you're an idiot, more or less,"
+    },
+    {
+      "start": 719.76,
+      "end": 723.44,
+      "text": "because like, I've been with you for like 20 some odd years. Why are you gonna ask me that question?"
+    },
+    {
+      "start": 723.44,
+      "end": 727.36,
+      "text": "But he keeps asking. So Melina, out from Melina, when he was doing this, he just kind of took"
+    },
+    {
+      "start": 727.36,
+      "end": 732.56,
+      "text": "these really long beats in asking this question and one of those really long beats. Mind you,"
+    },
+    {
+      "start": 732.56,
+      "end": 738.24,
+      "text": "we're like in the balcony because it's all I could afford looking at Cuny tuition. And it's super"
+    },
+    {
+      "start": 738.24,
+      "end": 744.08,
+      "text": "quiet. And suddenly I hear, but do you love me? And my dad says the line. And I was like, oh,"
+    },
+    {
+      "start": 744.08,
+      "end": 747.84,
+      "text": "that's cool. And people are gonna start laughing, but like in a really quiet theater, like how"
+    },
+    {
+      "start": 747.84,
+      "end": 751.84,
+      "text": "everyone's quiet right now, like, it's really loud and you laugh. And so after Melina, like,"
+    },
+    {
+      "start": 751.84,
+      "end": 756.72,
+      "text": "looked in our direction. And like my father, who like for me was like the Latin Paul bunion of my"
+    },
+    {
+      "start": 756.72,
+      "end": 766.24,
+      "text": "life, like shrunk. And Melina just like continues with the song. The show's over. I will say this"
+    },
+    {
+      "start": 766.24,
+      "end": 770.48,
+      "text": "much. We did cry both at that far from the home I love, I think is one of those songs."
+    },
+    {
+      "start": 771.6,
+      "end": 777.04,
+      "text": "So we're outside. He's taking a photo with a big poster, you know, tevias arms are big up in the air."
+    },
+    {
+      "start": 777.04,
+      "end": 781.92,
+      "text": "And then I hear from the backstage, Jessica's door, like some ruckus I turn around. And like,"
+    },
+    {
+      "start": 781.92,
+      "end": 785.68,
+      "text": "I'm new to Broadway. I don't grow up with theater, but I'm like, oh, I think people get signatures"
+    },
+    {
+      "start": 785.68,
+      "end": 789.68,
+      "text": "from these people. I was like, that let's go do this. And you know, my dad's just like, you know,"
+    },
+    {
+      "start": 789.68,
+      "end": 794.0,
+      "text": "me home. I was like, let's go home. I was like, why? And I figured, oh, maybe he's scared. Maybe"
+    },
+    {
+      "start": 794.0,
+      "end": 798.56,
+      "text": "he's embarrassed. I grabbed him by his sleeve. Like he's my kid. And I'm like, hey, Mr. Melina,"
+    },
+    {
+      "start": 799.12,
+      "end": 803.28,
+      "text": "you know, we love your show. My dad, I'm like, right dad, like my dad loves the movies. The first"
+    },
+    {
+      "start": 803.28,
+      "end": 810.96,
+      "text": "time he's seen this live. And my dad's like shaking his head. And Melina is like, oh, that's"
+    },
+    {
+      "start": 811.04,
+      "end": 815.36,
+      "text": "beautiful. And then I recount what happened in the balcony. And he didn't laugh."
+    },
+    {
+      "start": 817.76,
+      "end": 821.52,
+      "text": "But then he like, he's got big thick eyebrows. I feel like he just moved me with them. And he"
+    },
+    {
+      "start": 821.52,
+      "end": 825.84,
+      "text": "just looks at my father. He's like, is that true? Did you say my line? And my dad's like shakes his"
+    },
+    {
+      "start": 825.84,
+      "end": 831.28,
+      "text": "head. Yes. And he takes his huge arm and he puts on his shoulder. And like, he grabs my dad."
+    },
+    {
+      "start": 831.28,
+      "end": 835.84,
+      "text": "And Melina's the tall dude. He's like, good job. You made your Broadway debut. Congratulations."
+    },
+    {
+      "start": 835.84,
+      "end": 839.52,
+      "text": "His way to go. And my dad's like, yeah, yeah, yeah, yeah, yeah, yeah. Grab him. He's like,"
+    },
+    {
+      "start": 839.52,
+      "end": 844.48,
+      "text": "don't move. Photo, take a photo. And I'm like, okay, cool. Take the photo. We're on our way home."
+    },
+    {
+      "start": 844.48,
+      "end": 849.92,
+      "text": "And my dad's just enamored with this photo. And he just keeps just looking at it. And I kind"
+    },
+    {
+      "start": 849.92,
+      "end": 855.28,
+      "text": "of figured out in my own interpretation, like, oh, you're these dude in this story. This is the"
+    },
+    {
+      "start": 855.28,
+      "end": 861.2,
+      "text": "first time I had ever seen it. It's just immigrant man far away from his family. And he's trying to"
+    },
+    {
+      "start": 861.2,
+      "end": 865.44,
+      "text": "hold it together. At this point, me and my dad are trying to like figure out who we are to each"
+    },
+    {
+      "start": 865.44,
+      "end": 870.96,
+      "text": "other. And I tell him all this. He doesn't understand a word of it. But he just says,"
+    },
+    {
+      "start": 870.96,
+      "end": 874.72,
+      "text": "me whole good night. This was a good night. He goes in between the train carts. He's smoking in"
+    },
+    {
+      "start": 874.72,
+      "end": 877.52,
+      "text": "the cigarette. He looks like the fill on the roof because it's like in the shadows."
+    },
+    {
+      "start": 877.52,
+      "end": 882.96,
+      "text": "Is it returning to Queensborough Plaza? And then when we get home, like, I actually that night was"
+    },
+    {
+      "start": 882.96,
+      "end": 886.32,
+      "text": "the first time I slept in the room with him together. Thank you."
+    },
+    {
+      "start": 886.8,
+      "end": 899.04,
+      "text": "That was Christopher Moncayo Torres. Christopher is an Ecuadorian-American playwright, teaching"
+    },
+    {
+      "start": 899.04,
+      "end": 904.32,
+      "text": "artist and live storyteller, born and bred in Queens, New York. He first practiced creative writing"
+    },
+    {
+      "start": 904.32,
+      "end": 910.0,
+      "text": "while pretending to study for his forensic psychology degree. He since founded Fail Better NYC,"
+    },
+    {
+      "start": 910.0,
+      "end": 914.88,
+      "text": "a BIPOC-centered artist community where he produces and hosts a monthly storytelling workshop"
+    },
+    {
+      "start": 915.6,
+      "end": 920.96,
+      "text": "Fail Better Storytime. We followed up with Christopher about his relationship with his father now."
+    },
+    {
+      "start": 920.96,
+      "end": 921.76,
+      "text": "Here's Christopher."
+    },
+    {
+      "start": 926.24,
+      "end": 929.6,
+      "text": "I wish I could tell you the follow-up is that we have more nights like that"
+    },
+    {
+      "start": 930.32,
+      "end": 938.48,
+      "text": "that we remain connected and I really wish we did. But it feels sincere and not what storytelling is"
+    },
+    {
+      "start": 938.48,
+      "end": 945.52,
+      "text": "for me if I gave some sweet button at the end. You see him and I haven't spoken in a year."
+    },
+    {
+      "start": 947.6,
+      "end": 953.12,
+      "text": "The most I can say that feels like a realistic follow-up is that my relationship with my"
+    },
+    {
+      "start": 953.12,
+      "end": 957.44,
+      "text": "father is in itself like a fill on the roof. At least to how Tevi explains it."
+    },
+    {
+      "start": 958.16,
+      "end": 962.88,
+      "text": "Fathers are hard. I figure sons are just as difficult."
+    },
+    {
+      "start": 962.88,
+      "end": 968.96,
+      "text": "Relationships between the strange father and son has felt like a pretty high roof to me."
+    },
+    {
+      "start": 970.96,
+      "end": 979.04,
+      "text": "I'm not sure even till now if him and I know how to keep our balance. But we tried and now we've"
+    },
+    {
+      "start": 979.04,
+      "end": 984.08,
+      "text": "fallen off that roof. So hearing from the mouth about my gesture of love from the night, especially"
+    },
+    {
+      "start": 984.08,
+      "end": 990.48,
+      "text": "when I've been thinking a lot about him these days feels like a sign and I am very big on signs."
+    },
+    {
+      "start": 991.36,
+      "end": 996.4,
+      "text": "I haven't been sure how to start the conversation with him after not talking with him for this long"
+    },
+    {
+      "start": 997.2,
+      "end": 1006.0,
+      "text": "but maybe I can present this gesture to him. We packaged that our first story together is going"
+    },
+    {
+      "start": 1006.0,
+      "end": 1011.04,
+      "text": "to be shared with the world and maybe that can help us try again to keep that balance."
+    },
+    {
+      "start": 1011.92,
+      "end": 1020.8,
+      "text": "That was Christopher Moncchio Torres. There is no one way to parent. There is no one way to show"
+    },
+    {
+      "start": 1020.8,
+      "end": 1027.52,
+      "text": "love to a parent. There is no one way to love anyone. In my family though, it often includes a"
+    },
+    {
+      "start": 1027.52,
+      "end": 1035.04,
+      "text": "sing along. Okay all right kiddos. We're going to say it one two three. Can we say it together?"
+    },
+    {
+      "start": 1036.4,
+      "end": 1045.92,
+      "text": "Have a story worthy week. Let's try again. Ready? Have a story worthy week."
+    },
+    {
+      "start": 1048.48,
+      "end": 1054.0,
+      "text": "That was Kate Tellers and her children. Kate Tellers is a storyteller host and director of"
+    },
+    {
+      "start": 1054.0,
+      "end": 1060.32,
+      "text": "Mothworks of the Moth. Her story but also bring cheese is featured in the moths all these wonders"
+    },
+    {
+      "start": 1060.32,
+      "end": 1066.16,
+      "text": "true stories about facing the unknown and her writing has appeared on McSweeney's and The New Yorker."
+    }
+  ],
+  "full_text": "Welcome to the Moth podcast. I'm your host for this week, Kate Tellers. This week's episode is about parenting. A word that, according to Miriam Webster, is a noun, but I would certainly argue is a verb. During the summer that I was 14, my parents were getting divorced. My Aunt Mary, who sensed that we could use a getaway, invited my dad, my sister, and I to stay with her in her time sharing Vermont. It was at the top of a mountain in the trap family lodge. Yes, of the sound of music. We drove for a half day from Pittsburgh, and when we finally got to the base of the mountain, my father pulled the car over, locked eyes with me, and then my sister and said, roll down your windows. Then he shoved the tape, he cut up into the deck and sang along with the voice of Julie Andrews, dialed up to 11. The hills are alive as we made our upward climb. For years, this was our go-to. Dad is such a dad story, but now that story reminds me of how hard my father was trying to keep his two girls happy during a really tough summer. To the exuberant dads everywhere, I see you, and thank you. On that note, our first story this week is from Caroline Connolly. Caroline told this story at a story slam in Boston, where the theme of the night was Rhodes. Here's Caroline Connolly, live at the mouth. So the distance between my hometown of Newbury Port, Massachusetts and New York City is about 250 miles. When you're 11 years old and strapped in the way backseat of a Volvo station wagon with your sisters, that is enough time to be assaulted by a sibling into declared your conservative Catholic parents that you no longer believe in God. And I honestly feel like that might be why Volvo made a way backseat because it is in the literal trunk of a car, and faces away from everybody else inside the car. It's like where a kidnapper might put a victim, except suburban moms were like, jump in, it's going to be so fun. And honestly, my parents had kind of earned this right to do that to us. On this particular occasion, my mom had sacrificed her birthday to take us all to see Lucy Lawless debut in Greece on Broadway. She was the actress who played Zena the Warrior Princess. And my sister and I were huge Zena fans and Greece fans. So this was like the greatest gift she could ever give us. And the first part of the ride was relatively unremarkable. My mom would give us little fistfuls of drama mean that to this day, she swears who are non-drowsy. And I'm not going to call my mother a liar or a drug dealer on this stage. But we had some very foggy car rides as kids. But this one was pretty clear because about two hours into it, my dad is driving down the highway and he's looking for a McDonald's so that he can get a large vanilla milkshake as he always like to do. And my mom says to him, hey, where are the tickets? When he responds with his benign, what tickets? As if he has no idea why we're all in the Volvo heading to New York City. And she's like, the tickets. Well, no one had the tickets because this was like 1997, inexplicably. The only solution to this problem was to turn the around and drive all the way back to Newbury Port to get the tickets for the show that night. So by the time we start our second trip to New York City, the drama mean has started to wear off. And it was if like three feral cats had come alive in the back seat of my parents, Volvo. So my little sister suddenly bursts into tears because she's starving. And my older sister suddenly remembers that I exist. And apparently my leg had shifted to her side of the way back seat, which was a crime punishable by a swift punch to the side of my head. And because I was smaller, but no less insane. My only recourse was to take her Nintendo Game Boy and hold it up and threaten to lick all of the buttons on the surface, which is gross but super effective because she let out this blood-curdling scream which prompted my mother to whip around and issue a threat that she loved to give us at this time in our lives, which was girls. God is watching you. And because I was in the way back seat and separated from my mom by like an entire row, I turned around and I was like, well, good thing I don't believe in God. Well, we pulled over really quickly after that. Adam McDonald's and my dad jumps out of the car because he had no interest in this portion of parenting. And so my mom comes around to the back seat where I was and gets really close to my face and she says, you better apologize for that. Or I am telling sister Ruth what you said. And if you have ever been a kid since a Catholic school, you know the threat of a sister is way worse than like whatever your mother or God could ever do to you. So I was like, I am so sorry. I love God and Jesus and like everybody up there with them. And once that was settled, we went inside the McDonald's and we found my dad finally ordering his large vanilla milkshake and he gets us some happy meals and we all go out to the car and get back in and he places his shake down in the driver's seat and comes around to the back. Very calmly as he always is says to us, look, could you guys please just get along for the remainder of this ride? It's your mother's birthday after all. And he gets back in the front and he sits down right on top of that large vanilla milkshake which causes this like explosion of dairy on the steering wheel and the windshield and my mom. And I was at an age where like I knew what swear words were but I had never heard one delivered super well just yet. And so he dropped with force, a slew of expletives. And I remember my sisters and I looked at each other like, did we just break dad? And so we drove the rest of the way in silence because nobody wanted to cross him and we get to New York City and we check into this fancy hotel my mom had booked and we go see Lucy Lawless and she's amazing and we go back to the fancy hotel and it's actually a pretty fabulous night in New York City for our family. Next morning we all pile into the Volvo again and everybody is on their best behavior today. The only thing my sisters and I were complaining about was that we thought the beds at the fancy hotel were kind of itchy and we're like scratching ourselves on morning. It would be a few hours and a couple hundred miles later before my mother realized we had all contracted lice at the hotel. And you would think that after like several freezing cold light shampoo baths with a mom and dad and these three girls no one would want to take a road trip ever again. But we've actually got on dozens more and we still go on them today and my dad is in his seventies now and he still demands a vanilla milkshake on the way there and I'm the way back in for whatever reason we're all still in a Volvo station wagon. But truthfully we would we would have it in another way. Thanks. That was Caroline Connelly. Caroline Connelly is a reporter who lives and works in Boston. She enjoys horror films as well as a good romantic comedy montage. When she's not telling stories she loves to run and likes the idea of cooking. When we followed up with Caroline she said our last family trip was a visit to the Berkshires a few years ago. Even though my sisters and I are now adults living in different cities our mom insisted we all drive together. I spent four hours in the back seat listening to my father snore and my mother asked if any of us thought we would be married soon. We were of course in a Volvo station wagon. I'm Caroline Woods. I'm Nigel Pore. We're the hosts and creators of Ear Hustle from PRX's Radiotopia. When we met I was doing time at San Quentin State Prison in California. And I was coming in as a volunteer. The stories we tell are probably not what people expect from a prison podcast. Like cooking meals in a prison cell, keeping little pets, prison nicknames, and trying to be a parent from inside. Stories about life on the inside. Shared by those who live it. Find Ear Hustle wherever you get your podcasts. Okay the jig is up. I said this was a podcast themed on parenting and it's really a very niche podcast about my family obsession with Broadway as nurtured by my dad. Our next storyteller also made it to Broadway. Christopher Monchio Torres told this at a Moss Storieslam in New York City where the theme of the night was home. Here's Christopher live at the man. August 2004. I'm 19. I'm at the doorway of what's going to be my new bedroom, which I'm sharing with my dad who I haven't seen since I was two. And left side of the bedroom is super clean. It's got a mattress that he stole from me. On the right side is his side that's mostly Western Union receipts, ripped up scratch off lottery cards, lots of movies all over the ground. But every night he always watches the same movie, not Terminator, not die hard, but filler on the roof. I can't tell you why this Ecuadorian man loved filler on the roof, but he watched it every night and he would ask me, his strange son, come watch filler on the roof with me. And I was like, no. The size of fact that it's like a three and a half hour or however many hours like saga, I at that time just didn't feel comfortable being in this very small room. When I say small, you know, like the back of a U-Haul, like the tiny truck that you could probably afford, like small in that. So I would usually be in the living room and I would actually sleep in the living room of this apartment. So he was renting a room from this lady friend that he knew. It's actually not too far from here, like 39th place in Queens Boulevard, so a couple blocks away. And I kind of felt bad after just always saying no that serendipously in October, same year, filler on the roof was on Broadway. Alpha Malena was playing the lead and I was like, I'll surprise him, I'll get tickets. Now here's the thing, I have kind of a language barrier, like yes, father, son, language barrier, but like my espagnol is like very muimalo if you catch my drift. So I told dad, hey, vamos salir outside. Let's go. And I have like a little translation book that's like not working for me. And he's just like, and whatever Spanish you're about to hear right now is like very rehearsed. No, me, okay. And I'm gonna say like, I said just to just stay home. Like, you know, let's watch filler on the roof. And I'm like, no, let's go. I'll pay for everything. He's like, great, let's go. The trip there, super anxious. My father likes a smoke in between the train carts of the seven train. And he also likes to like stop, not like walk a talk. He likes to stop and tell you a story. Imagine doing that in Times Square. So we finally get there, but we're like super late. And but like just enough to hear the opening song and tradition for those who know, that's like the big number. And it gives the whole story of the town and this Jewish family. And I look and I'm like, oh man, he's probably gonna be super excited. He's gonna be moved. He's gonna be amazing. He hasn't been saying anything since we got in. I don't really think he understood what we are. Dead. He's asleep. Hi, my little like abandoned child heartbroken. I nudge him. And he's just like, rest of the show sleeping. He really woke up for like, if I were a rich man, he'd love that song. And there is this one song. I think maybe if anybody knows it, but if you love me, husbands asking the wife, if you love me, and she's just like, you're an idiot, more or less, because like, I've been with you for like 20 some odd years. Why are you gonna ask me that question? But he keeps asking. So Melina, out from Melina, when he was doing this, he just kind of took these really long beats in asking this question and one of those really long beats. Mind you, we're like in the balcony because it's all I could afford looking at Cuny tuition. And it's super quiet. And suddenly I hear, but do you love me? And my dad says the line. And I was like, oh, that's cool. And people are gonna start laughing, but like in a really quiet theater, like how everyone's quiet right now, like, it's really loud and you laugh. And so after Melina, like, looked in our direction. And like my father, who like for me was like the Latin Paul bunion of my life, like shrunk. And Melina just like continues with the song. The show's over. I will say this much. We did cry both at that far from the home I love, I think is one of those songs. So we're outside. He's taking a photo with a big poster, you know, tevias arms are big up in the air. And then I hear from the backstage, Jessica's door, like some ruckus I turn around. And like, I'm new to Broadway. I don't grow up with theater, but I'm like, oh, I think people get signatures from these people. I was like, that let's go do this. And you know, my dad's just like, you know, me home. I was like, let's go home. I was like, why? And I figured, oh, maybe he's scared. Maybe he's embarrassed. I grabbed him by his sleeve. Like he's my kid. And I'm like, hey, Mr. Melina, you know, we love your show. My dad, I'm like, right dad, like my dad loves the movies. The first time he's seen this live. And my dad's like shaking his head. And Melina is like, oh, that's beautiful. And then I recount what happened in the balcony. And he didn't laugh. But then he like, he's got big thick eyebrows. I feel like he just moved me with them. And he just looks at my father. He's like, is that true? Did you say my line? And my dad's like shakes his head. Yes. And he takes his huge arm and he puts on his shoulder. And like, he grabs my dad. And Melina's the tall dude. He's like, good job. You made your Broadway debut. Congratulations. His way to go. And my dad's like, yeah, yeah, yeah, yeah, yeah, yeah. Grab him. He's like, don't move. Photo, take a photo. And I'm like, okay, cool. Take the photo. We're on our way home. And my dad's just enamored with this photo. And he just keeps just looking at it. And I kind of figured out in my own interpretation, like, oh, you're these dude in this story. This is the first time I had ever seen it. It's just immigrant man far away from his family. And he's trying to hold it together. At this point, me and my dad are trying to like figure out who we are to each other. And I tell him all this. He doesn't understand a word of it. But he just says, me whole good night. This was a good night. He goes in between the train carts. He's smoking in the cigarette. He looks like the fill on the roof because it's like in the shadows. Is it returning to Queensborough Plaza? And then when we get home, like, I actually that night was the first time I slept in the room with him together. Thank you. That was Christopher Moncayo Torres. Christopher is an Ecuadorian-American playwright, teaching artist and live storyteller, born and bred in Queens, New York. He first practiced creative writing while pretending to study for his forensic psychology degree. He since founded Fail Better NYC, a BIPOC-centered artist community where he produces and hosts a monthly storytelling workshop Fail Better Storytime. We followed up with Christopher about his relationship with his father now. Here's Christopher. I wish I could tell you the follow-up is that we have more nights like that that we remain connected and I really wish we did. But it feels sincere and not what storytelling is for me if I gave some sweet button at the end. You see him and I haven't spoken in a year. The most I can say that feels like a realistic follow-up is that my relationship with my father is in itself like a fill on the roof. At least to how Tevi explains it. Fathers are hard. I figure sons are just as difficult. Relationships between the strange father and son has felt like a pretty high roof to me. I'm not sure even till now if him and I know how to keep our balance. But we tried and now we've fallen off that roof. So hearing from the mouth about my gesture of love from the night, especially when I've been thinking a lot about him these days feels like a sign and I am very big on signs. I haven't been sure how to start the conversation with him after not talking with him for this long but maybe I can present this gesture to him. We packaged that our first story together is going to be shared with the world and maybe that can help us try again to keep that balance. That was Christopher Moncchio Torres. There is no one way to parent. There is no one way to show love to a parent. There is no one way to love anyone. In my family though, it often includes a sing along. Okay all right kiddos. We're going to say it one two three. Can we say it together? Have a story worthy week. Let's try again. Ready? Have a story worthy week. That was Kate Tellers and her children. Kate Tellers is a storyteller host and director of Mothworks of the Moth. Her story but also bring cheese is featured in the moths all these wonders true stories about facing the unknown and her writing has appeared on McSweeney's and The New Yorker."
+}

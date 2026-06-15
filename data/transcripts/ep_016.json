@@ -1,0 +1,923 @@
+{
+  "language": "en",
+  "language_probability": 0.993,
+  "duration_sec": 942.99,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.84,
+      "text": "This is our glass. On this American life, one thing we like is a good mystery. Sometimes"
+    },
+    {
+      "start": 5.84,
+      "end": 11.04,
+      "text": "about really big things, but most times, the little mysteries are the best. Our lost and"
+    },
+    {
+      "start": 11.04,
+      "end": 16.96,
+      "text": "found is currently filled with pants. I don't know, I've never seen this happen. This is true."
+    },
+    {
+      "start": 16.96,
+      "end": 22.76,
+      "text": "This is true. Mysteries have every size, each week, this American life, wherever you"
+    },
+    {
+      "start": 22.76,
+      "end": 29.32,
+      "text": "get your podcasts. Hey there, it's Susan Davis from the NPR Politics Podcast and Atlanta. Come"
+    },
+    {
+      "start": 29.32,
+      "end": 36.12,
+      "text": "see us live. Join me, Mara Laisen, Osmo Halle, Tamara Keith, Miles Parks, Georgia Public"
+    },
+    {
+      "start": 36.12,
+      "end": 42.28,
+      "text": "Broadcasting, Steven Fowler, and W-A-B-E Israel O'Bolly as we do our show live at the Buckhead"
+    },
+    {
+      "start": 42.28,
+      "end": 47.64,
+      "text": "Theater Thursday, October 20th at 8 p.m. You can find more information about tickets,"
+    },
+    {
+      "start": 47.64,
+      "end": 53.08,
+      "text": "including student ones at mprpresents.org. Thanks to our partners at Georgia Public Broadcasting,"
+    },
+    {
+      "start": 53.08,
+      "end": 59.16,
+      "text": "W-A-B-E and W-C-L-K-J as. We hope to see you there. Hi, it's Claire and Matt and our dog,"
+    },
+    {
+      "start": 59.16,
+      "end": 64.6,
+      "text": "Gleasel. We're camping in Lancaster County, Pennsylvania. This show was recorded at"
+    },
+    {
+      "start": 65.16,
+      "end": 71.48,
+      "text": "1.08 p.m. Eastern on Thursday the 6th of October. Things may have changed by the time you hear this,"
+    },
+    {
+      "start": 71.48,
+      "end": 76.36,
+      "text": "but hopefully we'll still be out here enjoying the great outdoors. Okay, here's the show."
+    },
+    {
+      "start": 78.6,
+      "end": 87.0,
+      "text": "Well, that's one way of getting away from the campaign ads. Where's the dog? I think we were mostly"
+    },
+    {
+      "start": 87.0,
+      "end": 91.72,
+      "text": "just hearing the fire. But, you know, like truly in Pennsylvania, if you want to get away from the"
+    },
+    {
+      "start": 91.72,
+      "end": 97.48,
+      "text": "campaign ads, you have to go camping. They're everywhere. Hey there, it's the NPR Politics podcast."
+    },
+    {
+      "start": 97.48,
+      "end": 102.68,
+      "text": "I'm Tamara Keith. I cover the White House. And I'm Mara Laisen, National Political Correspondent."
+    },
+    {
+      "start": 102.68,
+      "end": 107.24,
+      "text": "And we are joined by David Gura from NPR's Business Desk. Hey David."
+    },
+    {
+      "start": 107.32,
+      "end": 112.68,
+      "text": "Hey everybody. You're with us from New York, you know, the center of the financial universe,"
+    },
+    {
+      "start": 113.56,
+      "end": 119.48,
+      "text": "which is convenient because we're talking about the economy. And the financial world is going"
+    },
+    {
+      "start": 119.48,
+      "end": 125.32,
+      "text": "through some pretty uncertain times. The major stock indices are down in a big way. There are"
+    },
+    {
+      "start": 125.32,
+      "end": 130.84,
+      "text": "questions about whether the Fed can stick a soft landing as it raises interest rates to slow"
+    },
+    {
+      "start": 130.84,
+      "end": 136.36,
+      "text": "inflation. And this isn't just academic. This is affecting people in tangible ways."
+    },
+    {
+      "start": 136.36,
+      "end": 140.76,
+      "text": "And the midterm elections are just a month away. So David, I want to start with you."
+    },
+    {
+      "start": 141.72,
+      "end": 146.44,
+      "text": "We keep getting these mixed messages. The economy is recovering. Jobs are great. Things are"
+    },
+    {
+      "start": 146.44,
+      "end": 151.8,
+      "text": "looking up. The pandemic is over. And also inflation is up. And the stock market is down."
+    },
+    {
+      "start": 153.24,
+      "end": 158.68,
+      "text": "Can all of these things be true at the same time? They can. And it is super confusing and"
+    },
+    {
+      "start": 158.68,
+      "end": 162.28,
+      "text": "extremely difficult to divine any sense from the stock market right now. But let's look at"
+    },
+    {
+      "start": 162.28,
+      "end": 166.6,
+      "text": "these two things and compliment we can start with the economy. And as you say, there is so much"
+    },
+    {
+      "start": 166.6,
+      "end": 171.0,
+      "text": "about it that's still doing pretty well. There are so many signs of strength. And I think first and"
+    },
+    {
+      "start": 171.0,
+      "end": 175.24,
+      "text": "foremost is the jobs market. And we'll get a new read on that on Friday morning. We'll get a look"
+    },
+    {
+      "start": 175.24,
+      "end": 179.48,
+      "text": "at sort of how it's performed in September. That'll be important to see if we're seeing sort of"
+    },
+    {
+      "start": 179.48,
+      "end": 183.24,
+      "text": "these trickle down effects that we're beginning to see from companies that are announcing hiring"
+    },
+    {
+      "start": 183.24,
+      "end": 187.88,
+      "text": "freezes and layoffs, especially in the tech sector. There really hasn't been a whole lot of"
+    },
+    {
+      "start": 187.88,
+      "end": 192.36,
+      "text": "movement in the jobs market yet. So that remains really strong. But inflation is still really"
+    },
+    {
+      "start": 192.36,
+      "end": 197.08,
+      "text": "worrisome. It's still extremely high and still so far from what the Federal Reserve wants to see."
+    },
+    {
+      "start": 197.08,
+      "end": 201.4,
+      "text": "So there's a lot of work to do to bring that down and pivoting to the markets. I mean that's"
+    },
+    {
+      "start": 201.4,
+      "end": 206.36,
+      "text": "what's weighing on investors right now is stocks had a terrible month and I'll put that in a"
+    },
+    {
+      "start": 206.36,
+      "end": 211.4,
+      "text": "bigger perspective. It's been like a really awful year for stocks overall. The Federal Reserve"
+    },
+    {
+      "start": 211.4,
+      "end": 215.8,
+      "text": "came out last month, raised rates once again, and signaled it's going to keep doing that. And that"
+    },
+    {
+      "start": 216.52,
+      "end": 220.76,
+      "text": "really disappointed Wall Street for a couple of reasons. One, there was this kind of blind faith"
+    },
+    {
+      "start": 220.76,
+      "end": 225.8,
+      "text": "that maybe the Fed was going to do this pivot not based on a whole lot more than just the fact that"
+    },
+    {
+      "start": 225.8,
+      "end": 228.6,
+      "text": "there are all these sort of exogenous events happening around the world. Maybe it's going to"
+    },
+    {
+      "start": 228.6,
+      "end": 233.4,
+      "text": "slow things down just a little bit. That hasn't happened. And then there's then this sort of"
+    },
+    {
+      "start": 233.4,
+      "end": 236.44,
+      "text": "faith on the part of the Fed policymakers that they can do all of this as you mentioned,"
+    },
+    {
+      "start": 236.44,
+      "end": 241.16,
+      "text": "Wall sticking this soft landing while avoiding a recession. And I think that investors feel like"
+    },
+    {
+      "start": 241.16,
+      "end": 245.96,
+      "text": "that is less and less likely that the odds are higher that we're going to get a deep downturn"
+    },
+    {
+      "start": 245.96,
+      "end": 251.56,
+      "text": "or a recession. So that's what's kind of been driving really volatile trading that we've seen"
+    },
+    {
+      "start": 251.56,
+      "end": 259.08,
+      "text": "on stock markets in the US and around the world. And it is, as you say, a really confusing picture."
+    },
+    {
+      "start": 259.08,
+      "end": 262.68,
+      "text": "And in many ways a kind of bleak picture despite the fact that there are these bright spots in the"
+    },
+    {
+      "start": 262.68,
+      "end": 269.72,
+      "text": "economy. So David is kind of doom and boom instead of doom and gloom. I guess I have a question"
+    },
+    {
+      "start": 269.72,
+      "end": 276.2,
+      "text": "about this because politically the out party says that inflation is the fault of the party in charge."
+    },
+    {
+      "start": 276.2,
+      "end": 280.52,
+      "text": "But is that true? I mean, it sounds like this is a global problem."
+    },
+    {
+      "start": 281.32,
+      "end": 285.72,
+      "text": "Yeah. I mean, I think you see Republicans pointing the finger at the White House and the Democrats"
+    },
+    {
+      "start": 285.72,
+      "end": 289.4,
+      "text": "and they can point to the stimulus package most recently passage, which was sizable. But as you say,"
+    },
+    {
+      "start": 289.4,
+      "end": 294.36,
+      "text": "this is a global phenomenon and it has been won now for many months coming out of the pandemic. We"
+    },
+    {
+      "start": 295.32,
+      "end": 299.08,
+      "text": "saw a lot of difficulty with supply chains and from looking at companies earnings reports."
+    },
+    {
+      "start": 299.72,
+      "end": 303.32,
+      "text": "That persists. We're still having a lot of sluggishness in supply chains."
+    },
+    {
+      "start": 303.32,
+      "end": 307.0,
+      "text": "Obviously what's happened in Europe, what's going on in Ukraine is having an effect on"
+    },
+    {
+      "start": 307.0,
+      "end": 311.48,
+      "text": "inflation around the world. There were parts of Asia that had severe COVID lockdowns that continue"
+    },
+    {
+      "start": 311.48,
+      "end": 315.96,
+      "text": "till just a few weeks or months ago. That continues to weigh on the economy broadly. So it is"
+    },
+    {
+      "start": 315.96,
+      "end": 320.44,
+      "text": "a global phenomenon. You have Republicans pointing finger, but to your point, it is limited in terms"
+    },
+    {
+      "start": 320.52,
+      "end": 325.64,
+      "text": "of what any politician in the US can do at this point. That's a frustration I know to the party"
+    },
+    {
+      "start": 325.64,
+      "end": 330.52,
+      "text": "in power and to the White House. We're Republicans to win a majority in November. It would be a"
+    },
+    {
+      "start": 330.52,
+      "end": 335.64,
+      "text": "frustration for them as well, I think. Yeah. And I think, Mara, the political point is, sure,"
+    },
+    {
+      "start": 335.64,
+      "end": 341.08,
+      "text": "it's a global phenomena. Tell that to somebody in Ohio filling up their gas tank or whatever,"
+    },
+    {
+      "start": 341.08,
+      "end": 346.68,
+      "text": "like somebody shopping for groceries in Washington State. Oh, absolutely. Look, inflation is the"
+    },
+    {
+      "start": 346.68,
+      "end": 353.4,
+      "text": "most important political economic indicator. Because like you said, people can see it every single"
+    },
+    {
+      "start": 353.4,
+      "end": 358.28,
+      "text": "day when they go shopping. And especially gas prices, I think gasoline is the only thing where"
+    },
+    {
+      "start": 358.28,
+      "end": 366.12,
+      "text": "the price is posted in gigantic letters outside the stores. Hard to avoid, you just can't avoid it."
+    },
+    {
+      "start": 366.12,
+      "end": 372.2,
+      "text": "And inflation defeats presidents. So while we're talking about gas prices,"
+    },
+    {
+      "start": 372.2,
+      "end": 378.36,
+      "text": "there was news on that front this week. Saudi Arabia and Russia agreed that they would cut oil"
+    },
+    {
+      "start": 378.36,
+      "end": 383.8,
+      "text": "production in an effort to boost oil prices. There are leaders of what's known as the OPEC plus"
+    },
+    {
+      "start": 383.8,
+      "end": 390.2,
+      "text": "energy cartel. So if you guys have been hearing about OPEC plus, that's who it is. And this production"
+    },
+    {
+      "start": 390.2,
+      "end": 397.8,
+      "text": "cut could very easily down the line lead to higher gas prices. Western leaders, President Biden,"
+    },
+    {
+      "start": 398.28,
+      "end": 402.04,
+      "text": "they've desperately been trying to avoid this lobbying OPEC members."
+    },
+    {
+      "start": 402.92,
+      "end": 407.08,
+      "text": "David, can you explain what exactly they're doing and what it might mean?"
+    },
+    {
+      "start": 407.8,
+      "end": 412.76,
+      "text": "So they're making a really sizable cut. And as you say, it could do some damage down the line."
+    },
+    {
+      "start": 412.76,
+      "end": 416.76,
+      "text": "It's going to raise prices. We've already seen prices come up. And you look at how the White House"
+    },
+    {
+      "start": 416.76,
+      "end": 420.6,
+      "text": "has responded to this thus far, the president's national security advisor and economic advisor"
+    },
+    {
+      "start": 420.6,
+      "end": 424.12,
+      "text": "are out with this joint statement saying the White House is not happy with what's happened here"
+    },
+    {
+      "start": 424.12,
+      "end": 427.48,
+      "text": "with what OPEC plus has done. They've called this a really short-sighted decision and they're"
+    },
+    {
+      "start": 427.48,
+      "end": 433.72,
+      "text": "making this argument in the context of what's happening to the economy broadly. The open"
+    },
+    {
+      "start": 433.72,
+      "end": 437.48,
+      "text": "question is how does the U.S. respond to this? Of course, the U.S. is not a part of OPEC plus."
+    },
+    {
+      "start": 437.48,
+      "end": 441.56,
+      "text": "And it's been critical of this cartel and the friends of the cartel who are included in this"
+    },
+    {
+      "start": 441.56,
+      "end": 445.8,
+      "text": "broader one. And the president says he's going to dip into the strategic petroleum reserve once"
+    },
+    {
+      "start": 445.8,
+      "end": 451.16,
+      "text": "again. From my vantage, it's been fascinating to watch oil prices, which just a couple of weeks back"
+    },
+    {
+      "start": 451.16,
+      "end": 454.2,
+      "text": "were coming back to the level that they were at at the beginning of the year. And that's pretty"
+    },
+    {
+      "start": 454.2,
+      "end": 458.84,
+      "text": "extraordinary because in the summertime, we were up to like $120 a barrel that had really spiked."
+    },
+    {
+      "start": 461.24,
+      "end": 466.28,
+      "text": "You can't look at this without going back to July when President Biden made this trip to Saudi"
+    },
+    {
+      "start": 466.28,
+      "end": 471.48,
+      "text": "Arabia. And there was of course, so much speculation and hand-ranging and criticism ahead of that"
+    },
+    {
+      "start": 471.48,
+      "end": 478.6,
+      "text": "trip while he was there and afterward. And part of that was to get Saudi Arabia to see eye-to-eye"
+    },
+    {
+      "start": 478.6,
+      "end": 483.0,
+      "text": "with the U.S. when it comes to energy prices. And on the heels of that trip,"
+    },
+    {
+      "start": 483.0,
+      "end": 488.68,
+      "text": "Saudi Arabia did increase production, but in a very small way. It highlights this divide"
+    },
+    {
+      "start": 489.8,
+      "end": 494.04,
+      "text": "that has existed and is deepened here. And again, I think it will just be really fascinating to see"
+    },
+    {
+      "start": 494.04,
+      "end": 500.36,
+      "text": "how it plays out to Mars point. It is an issue that so many of us care about and affect so many of us."
+    },
+    {
+      "start": 500.36,
+      "end": 504.2,
+      "text": "I think the White House is acutely aware of how poisonous politically this is likely to be."
+    },
+    {
+      "start": 504.2,
+      "end": 508.52,
+      "text": "Yeah, and I guess we should say that like there are domestic politics here. There are also global"
+    },
+    {
+      "start": 508.52,
+      "end": 515.56,
+      "text": "politics and Russia's war in Ukraine is a big factor affecting the sort of thinking on global"
+    },
+    {
+      "start": 515.56,
+      "end": 521.96,
+      "text": "energy right now. In the long run, it incentivizes the West to wean itself off of fossil fuels."
+    },
+    {
+      "start": 521.96,
+      "end": 524.84,
+      "text": "But in the short run, it's politically very difficult."
+    },
+    {
+      "start": 524.84,
+      "end": 530.84,
+      "text": "Right, we are going to take a quick break and when we get back, the dollar is strong. What does that mean?"
+    },
+    {
+      "start": 531.4,
+      "end": 538.68,
+      "text": "Every episode of it's been a minute, NPR's What's Happening in Culture Podcast starts by asking"
+    },
+    {
+      "start": 538.68,
+      "end": 544.92,
+      "text": "three questions. Who? How? Why now? If the culture is asking it, we're talking about it. At NPR,"
+    },
+    {
+      "start": 544.92,
+      "end": 550.12,
+      "text": "we stand for your right to be curious and indulge your cultural curiosity. Follow it's been a minute"
+    },
+    {
+      "start": 550.12,
+      "end": 554.44,
+      "text": "wherever you get your podcasts and we'll break down the zeitgeist topics that are filling your feed."
+    },
+    {
+      "start": 554.44,
+      "end": 565.48,
+      "text": "And we're back and David, I want to talk to you about this idea of the strong dollar."
+    },
+    {
+      "start": 565.48,
+      "end": 570.2,
+      "text": "What does that mean for American consumers? What does that mean for American businesses?"
+    },
+    {
+      "start": 571.48,
+      "end": 575.72,
+      "text": "So the dollar is incredibly strong right now. The strongest that it's been in two decades and"
+    },
+    {
+      "start": 576.44,
+      "end": 582.36,
+      "text": "the US has been and is the global reserve currency. Countries around the world see the US as a"
+    },
+    {
+      "start": 582.36,
+      "end": 587.24,
+      "text": "safe place to stash their money and that has contributed to the strength of the dollar. When you look"
+    },
+    {
+      "start": 587.24,
+      "end": 592.36,
+      "text": "at currencies, you look at them in pairs. So as one strengthens the other weakens and the US"
+    },
+    {
+      "start": 593.32,
+      "end": 597.4,
+      "text": "is enjoying this period of strength because so many of the countries that have these other currencies"
+    },
+    {
+      "start": 597.4,
+      "end": 600.92,
+      "text": "aren't doing well. So take Europe, for instance, there is so much fear in Europe right now of a"
+    },
+    {
+      "start": 600.92,
+      "end": 605.64,
+      "text": "recession and what the fall it is going to be from the energy crisis. Europe finds itself in"
+    },
+    {
+      "start": 605.64,
+      "end": 610.76,
+      "text": "that's weakened to the euro. The UK is dealing with its own political travails, certainly the"
+    },
+    {
+      "start": 610.76,
+      "end": 615.48,
+      "text": "prospect of there being these tax cuts that's led to the pound getting to its weakest level against"
+    },
+    {
+      "start": 615.48,
+      "end": 621.24,
+      "text": "the dollar ever. So it's enjoying the spirit of real strength. As a traveler, it's great news."
+    },
+    {
+      "start": 621.24,
+      "end": 626.52,
+      "text": "If you're a US traveler looking to go to Europe or to the UK, you know, in the UK, you're approaching"
+    },
+    {
+      "start": 626.52,
+      "end": 632.36,
+      "text": "parity, which is such a crazy thing to think about. That's never happened before and the euro and"
+    },
+    {
+      "start": 632.36,
+      "end": 636.04,
+      "text": "the dollar are pretty much there. I mean parity, meaning one dollar equals one euro. Exactly,"
+    },
+    {
+      "start": 636.12,
+      "end": 640.2,
+      "text": "one euro or one pound. So the buying power of Americans traveling abroad is much higher,"
+    },
+    {
+      "start": 640.2,
+      "end": 644.84,
+      "text": "but it has huge implications for trade and I think that that's where this gets incredibly"
+    },
+    {
+      "start": 644.84,
+      "end": 649.64,
+      "text": "complicated. I mean, it's good for US importers. They're getting goods made overseas for less,"
+    },
+    {
+      "start": 649.64,
+      "end": 654.2,
+      "text": "provided those transactions are denominated in dollars and a lot of them are. And that also"
+    },
+    {
+      "start": 654.2,
+      "end": 657.88,
+      "text": "helps with inflation in a way, which is kind of fascinating. It's muting some of the effects of"
+    },
+    {
+      "start": 657.88,
+      "end": 662.92,
+      "text": "these price increases that we're seeing across the US economy. But at the same token, it's bad for"
+    },
+    {
+      "start": 662.92,
+      "end": 668.04,
+      "text": "most US exporters because now in many of these countries, US made goods are more expensive and"
+    },
+    {
+      "start": 668.04,
+      "end": 673.16,
+      "text": "to go back to that point that I just made. Those countries see it as the US importing inflation. We"
+    },
+    {
+      "start": 673.16,
+      "end": 678.28,
+      "text": "were talking about inflation as this global phenomenon. Now you have prices going up in these other"
+    },
+    {
+      "start": 678.28,
+      "end": 682.36,
+      "text": "countries as they're bringing in US goods that are costing more money as well. So those inflation"
+    },
+    {
+      "start": 682.36,
+      "end": 687.32,
+      "text": "concerns seem even harsher, even more acute. But David, it seems like it's politically impossible"
+    },
+    {
+      "start": 687.32,
+      "end": 692.6,
+      "text": "for any American president to say they want a weaker dollar. It has been impossible for so long,"
+    },
+    {
+      "start": 692.6,
+      "end": 696.36,
+      "text": "so you think going back to the Clinton administration to when Robert Rubin was the Treasury Secretary,"
+    },
+    {
+      "start": 696.36,
+      "end": 699.88,
+      "text": "there was this policy of there wanting to be a strong dollar for the US. And I think a lot of"
+    },
+    {
+      "start": 699.88,
+      "end": 705.56,
+      "text": "that comes from this notion that a strong dollar reinforces the sense of safety. I was talking"
+    },
+    {
+      "start": 705.56,
+      "end": 709.48,
+      "text": "about just a moment ago that the dollar is the strongest currency in the world and a safe place"
+    },
+    {
+      "start": 709.48,
+      "end": 714.92,
+      "text": "to put your money. But as I was just mentioning, I think it cuts in so many different ways. And I"
+    },
+    {
+      "start": 714.92,
+      "end": 719.0,
+      "text": "think that it's such a complicated question, particularly at this moment, when we're dealing with"
+    },
+    {
+      "start": 719.0,
+      "end": 724.84,
+      "text": "high inflation in the US and around the world. And another factor, Mara, that's going to be"
+    },
+    {
+      "start": 724.84,
+      "end": 728.52,
+      "text": "really complicated as a result of this. We're seeing it from some big companies that are reporting"
+    },
+    {
+      "start": 728.52,
+      "end": 735.08,
+      "text": "their earnings is if a big multinational company based in the US does business in Japan or in"
+    },
+    {
+      "start": 735.08,
+      "end": 740.44,
+      "text": "Europe or the UK, they're selling their products in those currencies. When they have to bring it back"
+    },
+    {
+      "start": 740.44,
+      "end": 744.04,
+      "text": "to dollars, that's hitting their bottom line pretty hard. And I think that's a phenomenon that's"
+    },
+    {
+      "start": 744.04,
+      "end": 747.96,
+      "text": "going to continue to accelerate here as it persists. And there are no signs that it's going to slow"
+    },
+    {
+      "start": 747.96,
+      "end": 752.12,
+      "text": "down anytime soon. A lot of the phenomena that have made the dollar so strong, including"
+    },
+    {
+      "start": 752.12,
+      "end": 755.48,
+      "text": "interest rates going up here in the US are only going to continue."
+    },
+    {
+      "start": 755.48,
+      "end": 760.52,
+      "text": "I'm glad you brought up interest rates because you had a tweet that you put out in the last week"
+    },
+    {
+      "start": 760.52,
+      "end": 765.32,
+      "text": "that was so stunning to me that I read it out loud to my husband, which I'm not one of those"
+    },
+    {
+      "start": 765.32,
+      "end": 772.12,
+      "text": "like tweet readers. So it was, it really stood out. And it was about what these interest rate hikes"
+    },
+    {
+      "start": 772.12,
+      "end": 776.2,
+      "text": "mean for people trying to buy a house. So I'll give credit to Michael McDonough,"
+    },
+    {
+      "start": 776.2,
+      "end": 780.28,
+      "text": "who works at Bloomberg where I used to work. And he kind of did the math to the calculation on"
+    },
+    {
+      "start": 780.28,
+      "end": 786.84,
+      "text": "this. But the the thrust of the tweet was that in early 2021, if you put 20% down and had a mortgage"
+    },
+    {
+      "start": 786.84,
+      "end": 794.28,
+      "text": "payment of $2,500, you could afford a house that's roughly $750,000. And today with the average rate"
+    },
+    {
+      "start": 794.28,
+      "end": 798.76,
+      "text": "on a 30 year fixed rate mortgage at 6.7%, I guess it's gone down just a little bit, you could afford a"
+    },
+    {
+      "start": 798.76,
+      "end": 804.92,
+      "text": "house that costs about $475,000. So we're talking about a difference of 37%. And I think that"
+    },
+    {
+      "start": 805.48,
+      "end": 810.36,
+      "text": "this is a story that's like on the horizon and is going to become more worrisome as the weeks and"
+    },
+    {
+      "start": 810.36,
+      "end": 816.76,
+      "text": "months drag on. And we just think back a year ago, the average rate on a 30 year fixed rate mortgage"
+    },
+    {
+      "start": 816.76,
+      "end": 822.04,
+      "text": "was less than 3%. So it's really gone up dramatically. And as a result in going back to that tweet,"
+    },
+    {
+      "start": 822.04,
+      "end": 828.04,
+      "text": "it's really hurting everyone's buying power what they're able to afford. And I think the question"
+    },
+    {
+      "start": 828.04,
+      "end": 832.04,
+      "text": "that's looming is what's this going to mean for housing prices in this country? Of course,"
+    },
+    {
+      "start": 832.04,
+      "end": 836.6,
+      "text": "the Fed's goal is we've been talking about is to bring down inflation. This is part of that."
+    },
+    {
+      "start": 836.6,
+      "end": 839.72,
+      "text": "The Fed's share, Jerome Powell has been very explicit about this. He thinks that the housing"
+    },
+    {
+      "start": 839.72,
+      "end": 844.6,
+      "text": "market is probably due for a correction after many years of mortgage rates being very low and"
+    },
+    {
+      "start": 844.6,
+      "end": 849.32,
+      "text": "these crazy bidding wars that we were seeing for houses. But with that comes a lot of pain. And I"
+    },
+    {
+      "start": 849.32,
+      "end": 853.24,
+      "text": "think that that's going to be worrisome for a lot of people. It's going to be disappointing for"
+    },
+    {
+      "start": 853.24,
+      "end": 858.04,
+      "text": "a lot of people who had been hoping to buy a house or buy an apartment. And it's going to lead to"
+    },
+    {
+      "start": 858.04,
+      "end": 863.88,
+      "text": "some fundamental restructuring of the housing landscape in this country. And I'll say lastly,"
+    },
+    {
+      "start": 863.88,
+      "end": 868.04,
+      "text": "I don't think that we're back in 2008. I mean, the factors that led to the housing crisis then"
+    },
+    {
+      "start": 868.04,
+      "end": 872.44,
+      "text": "were so different. There weren't enough houses for one thing. And we didn't have people who were"
+    },
+    {
+      "start": 872.44,
+      "end": 877.56,
+      "text": "really overextended on their mortgages now as we did back then. But I do think that this is going"
+    },
+    {
+      "start": 877.56,
+      "end": 883.32,
+      "text": "to be a big crunch and a big thing to watch again in the months ahead. Well, housing sales are"
+    },
+    {
+      "start": 883.32,
+      "end": 888.44,
+      "text": "already coming down, right? Yes, the market is slowing dramatically and as those rates have"
+    },
+    {
+      "start": 888.44,
+      "end": 892.2,
+      "text": "gone up, people are getting stepping. If not to the sidelines, they're taking their time,"
+    },
+    {
+      "start": 892.2,
+      "end": 896.76,
+      "text": "they're approaching it more deliberately, probably wisely just to see how all this shakes out."
+    },
+    {
+      "start": 897.48,
+      "end": 901.8,
+      "text": "All right, David, we are going to leave it there for today. David Gura, thank you so much for"
+    },
+    {
+      "start": 901.8,
+      "end": 905.96,
+      "text": "coming on the pod. It was a pleasure. Thank you. I'm Tamara Keith. I cover the White House."
+    },
+    {
+      "start": 905.96,
+      "end": 910.6,
+      "text": "And I'm Mara Laias and National Political Correspondent. And thank you for listening to the NPR"
+    },
+    {
+      "start": 910.6,
+      "end": 911.56,
+      "text": "Politics podcast."
+    },
+    {
+      "start": 919.64,
+      "end": 926.52,
+      "text": "Every story from shortwave NPR Science podcast starts with a question. Like, why do we have nightmares?"
+    },
+    {
+      "start": 926.52,
+      "end": 933.48,
+      "text": "How does AI affect my energy bill? At NPR, we are here for your right to be curious about the world"
+    },
+    {
+      "start": 933.48,
+      "end": 939.32,
+      "text": "around you. Follow shortwave wherever you get your podcasts because the more you ask, the more"
+    },
+    {
+      "start": 939.32,
+      "end": 941.32,
+      "text": "interesting the world gets."
+    }
+  ],
+  "full_text": "This is our glass. On this American life, one thing we like is a good mystery. Sometimes about really big things, but most times, the little mysteries are the best. Our lost and found is currently filled with pants. I don't know, I've never seen this happen. This is true. This is true. Mysteries have every size, each week, this American life, wherever you get your podcasts. Hey there, it's Susan Davis from the NPR Politics Podcast and Atlanta. Come see us live. Join me, Mara Laisen, Osmo Halle, Tamara Keith, Miles Parks, Georgia Public Broadcasting, Steven Fowler, and W-A-B-E Israel O'Bolly as we do our show live at the Buckhead Theater Thursday, October 20th at 8 p.m. You can find more information about tickets, including student ones at mprpresents.org. Thanks to our partners at Georgia Public Broadcasting, W-A-B-E and W-C-L-K-J as. We hope to see you there. Hi, it's Claire and Matt and our dog, Gleasel. We're camping in Lancaster County, Pennsylvania. This show was recorded at 1.08 p.m. Eastern on Thursday the 6th of October. Things may have changed by the time you hear this, but hopefully we'll still be out here enjoying the great outdoors. Okay, here's the show. Well, that's one way of getting away from the campaign ads. Where's the dog? I think we were mostly just hearing the fire. But, you know, like truly in Pennsylvania, if you want to get away from the campaign ads, you have to go camping. They're everywhere. Hey there, it's the NPR Politics podcast. I'm Tamara Keith. I cover the White House. And I'm Mara Laisen, National Political Correspondent. And we are joined by David Gura from NPR's Business Desk. Hey David. Hey everybody. You're with us from New York, you know, the center of the financial universe, which is convenient because we're talking about the economy. And the financial world is going through some pretty uncertain times. The major stock indices are down in a big way. There are questions about whether the Fed can stick a soft landing as it raises interest rates to slow inflation. And this isn't just academic. This is affecting people in tangible ways. And the midterm elections are just a month away. So David, I want to start with you. We keep getting these mixed messages. The economy is recovering. Jobs are great. Things are looking up. The pandemic is over. And also inflation is up. And the stock market is down. Can all of these things be true at the same time? They can. And it is super confusing and extremely difficult to divine any sense from the stock market right now. But let's look at these two things and compliment we can start with the economy. And as you say, there is so much about it that's still doing pretty well. There are so many signs of strength. And I think first and foremost is the jobs market. And we'll get a new read on that on Friday morning. We'll get a look at sort of how it's performed in September. That'll be important to see if we're seeing sort of these trickle down effects that we're beginning to see from companies that are announcing hiring freezes and layoffs, especially in the tech sector. There really hasn't been a whole lot of movement in the jobs market yet. So that remains really strong. But inflation is still really worrisome. It's still extremely high and still so far from what the Federal Reserve wants to see. So there's a lot of work to do to bring that down and pivoting to the markets. I mean that's what's weighing on investors right now is stocks had a terrible month and I'll put that in a bigger perspective. It's been like a really awful year for stocks overall. The Federal Reserve came out last month, raised rates once again, and signaled it's going to keep doing that. And that really disappointed Wall Street for a couple of reasons. One, there was this kind of blind faith that maybe the Fed was going to do this pivot not based on a whole lot more than just the fact that there are all these sort of exogenous events happening around the world. Maybe it's going to slow things down just a little bit. That hasn't happened. And then there's then this sort of faith on the part of the Fed policymakers that they can do all of this as you mentioned, Wall sticking this soft landing while avoiding a recession. And I think that investors feel like that is less and less likely that the odds are higher that we're going to get a deep downturn or a recession. So that's what's kind of been driving really volatile trading that we've seen on stock markets in the US and around the world. And it is, as you say, a really confusing picture. And in many ways a kind of bleak picture despite the fact that there are these bright spots in the economy. So David is kind of doom and boom instead of doom and gloom. I guess I have a question about this because politically the out party says that inflation is the fault of the party in charge. But is that true? I mean, it sounds like this is a global problem. Yeah. I mean, I think you see Republicans pointing the finger at the White House and the Democrats and they can point to the stimulus package most recently passage, which was sizable. But as you say, this is a global phenomenon and it has been won now for many months coming out of the pandemic. We saw a lot of difficulty with supply chains and from looking at companies earnings reports. That persists. We're still having a lot of sluggishness in supply chains. Obviously what's happened in Europe, what's going on in Ukraine is having an effect on inflation around the world. There were parts of Asia that had severe COVID lockdowns that continue till just a few weeks or months ago. That continues to weigh on the economy broadly. So it is a global phenomenon. You have Republicans pointing finger, but to your point, it is limited in terms of what any politician in the US can do at this point. That's a frustration I know to the party in power and to the White House. We're Republicans to win a majority in November. It would be a frustration for them as well, I think. Yeah. And I think, Mara, the political point is, sure, it's a global phenomena. Tell that to somebody in Ohio filling up their gas tank or whatever, like somebody shopping for groceries in Washington State. Oh, absolutely. Look, inflation is the most important political economic indicator. Because like you said, people can see it every single day when they go shopping. And especially gas prices, I think gasoline is the only thing where the price is posted in gigantic letters outside the stores. Hard to avoid, you just can't avoid it. And inflation defeats presidents. So while we're talking about gas prices, there was news on that front this week. Saudi Arabia and Russia agreed that they would cut oil production in an effort to boost oil prices. There are leaders of what's known as the OPEC plus energy cartel. So if you guys have been hearing about OPEC plus, that's who it is. And this production cut could very easily down the line lead to higher gas prices. Western leaders, President Biden, they've desperately been trying to avoid this lobbying OPEC members. David, can you explain what exactly they're doing and what it might mean? So they're making a really sizable cut. And as you say, it could do some damage down the line. It's going to raise prices. We've already seen prices come up. And you look at how the White House has responded to this thus far, the president's national security advisor and economic advisor are out with this joint statement saying the White House is not happy with what's happened here with what OPEC plus has done. They've called this a really short-sighted decision and they're making this argument in the context of what's happening to the economy broadly. The open question is how does the U.S. respond to this? Of course, the U.S. is not a part of OPEC plus. And it's been critical of this cartel and the friends of the cartel who are included in this broader one. And the president says he's going to dip into the strategic petroleum reserve once again. From my vantage, it's been fascinating to watch oil prices, which just a couple of weeks back were coming back to the level that they were at at the beginning of the year. And that's pretty extraordinary because in the summertime, we were up to like $120 a barrel that had really spiked. You can't look at this without going back to July when President Biden made this trip to Saudi Arabia. And there was of course, so much speculation and hand-ranging and criticism ahead of that trip while he was there and afterward. And part of that was to get Saudi Arabia to see eye-to-eye with the U.S. when it comes to energy prices. And on the heels of that trip, Saudi Arabia did increase production, but in a very small way. It highlights this divide that has existed and is deepened here. And again, I think it will just be really fascinating to see how it plays out to Mars point. It is an issue that so many of us care about and affect so many of us. I think the White House is acutely aware of how poisonous politically this is likely to be. Yeah, and I guess we should say that like there are domestic politics here. There are also global politics and Russia's war in Ukraine is a big factor affecting the sort of thinking on global energy right now. In the long run, it incentivizes the West to wean itself off of fossil fuels. But in the short run, it's politically very difficult. Right, we are going to take a quick break and when we get back, the dollar is strong. What does that mean? Every episode of it's been a minute, NPR's What's Happening in Culture Podcast starts by asking three questions. Who? How? Why now? If the culture is asking it, we're talking about it. At NPR, we stand for your right to be curious and indulge your cultural curiosity. Follow it's been a minute wherever you get your podcasts and we'll break down the zeitgeist topics that are filling your feed. And we're back and David, I want to talk to you about this idea of the strong dollar. What does that mean for American consumers? What does that mean for American businesses? So the dollar is incredibly strong right now. The strongest that it's been in two decades and the US has been and is the global reserve currency. Countries around the world see the US as a safe place to stash their money and that has contributed to the strength of the dollar. When you look at currencies, you look at them in pairs. So as one strengthens the other weakens and the US is enjoying this period of strength because so many of the countries that have these other currencies aren't doing well. So take Europe, for instance, there is so much fear in Europe right now of a recession and what the fall it is going to be from the energy crisis. Europe finds itself in that's weakened to the euro. The UK is dealing with its own political travails, certainly the prospect of there being these tax cuts that's led to the pound getting to its weakest level against the dollar ever. So it's enjoying the spirit of real strength. As a traveler, it's great news. If you're a US traveler looking to go to Europe or to the UK, you know, in the UK, you're approaching parity, which is such a crazy thing to think about. That's never happened before and the euro and the dollar are pretty much there. I mean parity, meaning one dollar equals one euro. Exactly, one euro or one pound. So the buying power of Americans traveling abroad is much higher, but it has huge implications for trade and I think that that's where this gets incredibly complicated. I mean, it's good for US importers. They're getting goods made overseas for less, provided those transactions are denominated in dollars and a lot of them are. And that also helps with inflation in a way, which is kind of fascinating. It's muting some of the effects of these price increases that we're seeing across the US economy. But at the same token, it's bad for most US exporters because now in many of these countries, US made goods are more expensive and to go back to that point that I just made. Those countries see it as the US importing inflation. We were talking about inflation as this global phenomenon. Now you have prices going up in these other countries as they're bringing in US goods that are costing more money as well. So those inflation concerns seem even harsher, even more acute. But David, it seems like it's politically impossible for any American president to say they want a weaker dollar. It has been impossible for so long, so you think going back to the Clinton administration to when Robert Rubin was the Treasury Secretary, there was this policy of there wanting to be a strong dollar for the US. And I think a lot of that comes from this notion that a strong dollar reinforces the sense of safety. I was talking about just a moment ago that the dollar is the strongest currency in the world and a safe place to put your money. But as I was just mentioning, I think it cuts in so many different ways. And I think that it's such a complicated question, particularly at this moment, when we're dealing with high inflation in the US and around the world. And another factor, Mara, that's going to be really complicated as a result of this. We're seeing it from some big companies that are reporting their earnings is if a big multinational company based in the US does business in Japan or in Europe or the UK, they're selling their products in those currencies. When they have to bring it back to dollars, that's hitting their bottom line pretty hard. And I think that's a phenomenon that's going to continue to accelerate here as it persists. And there are no signs that it's going to slow down anytime soon. A lot of the phenomena that have made the dollar so strong, including interest rates going up here in the US are only going to continue. I'm glad you brought up interest rates because you had a tweet that you put out in the last week that was so stunning to me that I read it out loud to my husband, which I'm not one of those like tweet readers. So it was, it really stood out. And it was about what these interest rate hikes mean for people trying to buy a house. So I'll give credit to Michael McDonough, who works at Bloomberg where I used to work. And he kind of did the math to the calculation on this. But the the thrust of the tweet was that in early 2021, if you put 20% down and had a mortgage payment of $2,500, you could afford a house that's roughly $750,000. And today with the average rate on a 30 year fixed rate mortgage at 6.7%, I guess it's gone down just a little bit, you could afford a house that costs about $475,000. So we're talking about a difference of 37%. And I think that this is a story that's like on the horizon and is going to become more worrisome as the weeks and months drag on. And we just think back a year ago, the average rate on a 30 year fixed rate mortgage was less than 3%. So it's really gone up dramatically. And as a result in going back to that tweet, it's really hurting everyone's buying power what they're able to afford. And I think the question that's looming is what's this going to mean for housing prices in this country? Of course, the Fed's goal is we've been talking about is to bring down inflation. This is part of that. The Fed's share, Jerome Powell has been very explicit about this. He thinks that the housing market is probably due for a correction after many years of mortgage rates being very low and these crazy bidding wars that we were seeing for houses. But with that comes a lot of pain. And I think that that's going to be worrisome for a lot of people. It's going to be disappointing for a lot of people who had been hoping to buy a house or buy an apartment. And it's going to lead to some fundamental restructuring of the housing landscape in this country. And I'll say lastly, I don't think that we're back in 2008. I mean, the factors that led to the housing crisis then were so different. There weren't enough houses for one thing. And we didn't have people who were really overextended on their mortgages now as we did back then. But I do think that this is going to be a big crunch and a big thing to watch again in the months ahead. Well, housing sales are already coming down, right? Yes, the market is slowing dramatically and as those rates have gone up, people are getting stepping. If not to the sidelines, they're taking their time, they're approaching it more deliberately, probably wisely just to see how all this shakes out. All right, David, we are going to leave it there for today. David Gura, thank you so much for coming on the pod. It was a pleasure. Thank you. I'm Tamara Keith. I cover the White House. And I'm Mara Laias and National Political Correspondent. And thank you for listening to the NPR Politics podcast. Every story from shortwave NPR Science podcast starts with a question. Like, why do we have nightmares? How does AI affect my energy bill? At NPR, we are here for your right to be curious about the world around you. Follow shortwave wherever you get your podcasts because the more you ask, the more interesting the world gets."
+}

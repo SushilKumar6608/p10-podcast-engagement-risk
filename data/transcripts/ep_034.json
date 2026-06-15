@@ -1,0 +1,833 @@
+{
+  "language": "en",
+  "language_probability": 0.989,
+  "duration_sec": 716.77,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 9.64,
+      "text": "Hey, it's Jeffrey Kraner here to tell you that my friend and co-creator of Welcome to"
+    },
+    {
+      "start": 9.64,
+      "end": 13.68,
+      "text": "Night Vale has a new horror novella coming September 1st."
+    },
+    {
+      "start": 13.68,
+      "end": 18.44,
+      "text": "Yep, Joseph Fink wrote a brilliant and frightening new story in the tradition of Stephen King"
+    },
+    {
+      "start": 18.44,
+      "end": 19.44,
+      "text": "or Shirley Jackson."
+    },
+    {
+      "start": 19.44,
+      "end": 22.96,
+      "text": "It's about a wounded man who checks into a roadside hotel."
+    },
+    {
+      "start": 22.96,
+      "end": 25.64,
+      "text": "He's running from something, but it's the story unfolds."
+    },
+    {
+      "start": 25.64,
+      "end": 29.28,
+      "text": "He begins to question if he's run far enough."
+    },
+    {
+      "start": 29.28,
+      "end": 32.08,
+      "text": "Please please please pre-order your copy now."
+    },
+    {
+      "start": 32.08,
+      "end": 36.12,
+      "text": "Pre-order all of your books, if you can, because all those early sales really helped those"
+    },
+    {
+      "start": 36.12,
+      "end": 39.84,
+      "text": "books get more attention from sellers and media alike."
+    },
+    {
+      "start": 39.84,
+      "end": 44.6,
+      "text": "The print version of the Nudge will feature terrifying illustrations by Jessica Hayworth."
+    },
+    {
+      "start": 44.6,
+      "end": 49.72,
+      "text": "Again, the tradition of like those infamous drawings from stories to tell in the dark,"
+    },
+    {
+      "start": 49.72,
+      "end": 54.2,
+      "text": "and the audiobook version will be read by Kevin R. Frey and Cecil Baldwin."
+    },
+    {
+      "start": 54.2,
+      "end": 57.92,
+      "text": "Pre-order the Nudge by Joseph Fink now, wherever you get your books."
+    },
+    {
+      "start": 57.92,
+      "end": 59.96,
+      "text": "Back to Night Vale and books."
+    },
+    {
+      "start": 59.96,
+      "end": 64.08,
+      "text": "You should think about joining the Night Vale Patreon, that's patreon.com slash welcome"
+    },
+    {
+      "start": 64.08,
+      "end": 65.08,
+      "text": "to Night Vale."
+    },
+    {
+      "start": 65.08,
+      "end": 66.44,
+      "text": "We have ongoing book clubs."
+    },
+    {
+      "start": 66.44,
+      "end": 70.72,
+      "text": "We also have monthly hangouts with me and Joseph, quarterly bonus episodes, ad free"
+    },
+    {
+      "start": 70.72,
+      "end": 72.72,
+      "text": "feeds, and much, much more."
+    },
+    {
+      "start": 72.72,
+      "end": 75.88,
+      "text": "Our Patreon is what keeps this podcast going."
+    },
+    {
+      "start": 75.88,
+      "end": 80.48,
+      "text": "So consider a five or ten dollar membership or more and get so much more Night Vale in"
+    },
+    {
+      "start": 80.48,
+      "end": 81.48,
+      "text": "your life."
+    },
+    {
+      "start": 81.48,
+      "end": 82.48,
+      "text": "And hey, thanks."
+    },
+    {
+      "start": 82.48,
+      "end": 85.16,
+      "text": "Hi, I'm Joseph Fink."
+    },
+    {
+      "start": 85.16,
+      "end": 91.24,
+      "text": "But you're about to hear our two clips from our last touring live show, The Investigators,"
+    },
+    {
+      "start": 91.24,
+      "end": 98.72,
+      "text": "which is now available right now for sale at nightvail.bamcamp.com and will be available"
+    },
+    {
+      "start": 98.72,
+      "end": 103.12,
+      "text": "on iTunes soon, or it might be already depending on when you're listening to this."
+    },
+    {
+      "start": 103.12,
+      "end": 109.72,
+      "text": "This is over two hours of brand new Night Vale with live music and a ton of guest stars,"
+    },
+    {
+      "start": 109.72,
+      "end": 114.64,
+      "text": "plus ten bonus tracks of guest stars that we couldn't fit into the main recording."
+    },
+    {
+      "start": 114.64,
+      "end": 121.08,
+      "text": "So even if you saw this show live, there is a ton of stuff in here you have never heard."
+    },
+    {
+      "start": 121.08,
+      "end": 125.56,
+      "text": "Also available on Bandcamp and iTunes, our previous four live recordings and the welcome"
+    },
+    {
+      "start": 125.56,
+      "end": 127.52,
+      "text": "to Night Vale audiobook."
+    },
+    {
+      "start": 127.52,
+      "end": 128.52,
+      "text": "Check those out."
+    },
+    {
+      "start": 128.52,
+      "end": 134.36,
+      "text": "And we will see you with our brand new live script, Ghost Stories in the US and July."
+    },
+    {
+      "start": 134.36,
+      "end": 138.2,
+      "text": "And in Europe and October, I can't wait to enjoy."
+    },
+    {
+      "start": 138.2,
+      "end": 142.44,
+      "text": "And now an update on last week's power outages."
+    },
+    {
+      "start": 142.44,
+      "end": 147.32,
+      "text": "The Night Vale Electric Utility announced today that there may be more power outages in"
+    },
+    {
+      "start": 147.32,
+      "end": 148.64,
+      "text": "coming weeks."
+    },
+    {
+      "start": 148.64,
+      "end": 152.36,
+      "text": "This time due to sadness."
+    },
+    {
+      "start": 152.36,
+      "end": 154.32,
+      "text": "We've just been sad this week."
+    },
+    {
+      "start": 154.32,
+      "end": 158.68,
+      "text": "The Electric Utility said, not for any reason, just sometimes we get sad."
+    },
+    {
+      "start": 158.68,
+      "end": 160.56,
+      "text": "What do we need a reason for?"
+    },
+    {
+      "start": 160.56,
+      "end": 166.04,
+      "text": "Last week we were feeling vengeful, so power outages."
+    },
+    {
+      "start": 166.04,
+      "end": 169.6,
+      "text": "This week we're feeling sad and we're going to continue expressing ourselves through"
+    },
+    {
+      "start": 169.6,
+      "end": 173.56,
+      "text": "the medium of power outages."
+    },
+    {
+      "start": 173.56,
+      "end": 178.56,
+      "text": "Now power outages were, of course, certified by the Supreme Court as a protected form of"
+    },
+    {
+      "start": 178.56,
+      "end": 180.36,
+      "text": "free speech."
+    },
+    {
+      "start": 180.36,
+      "end": 189.8,
+      "text": "In the 1973 case of the Hayworth Electric Company versus the Hayworth Hospital."
+    },
+    {
+      "start": 189.8,
+      "end": 195.08,
+      "text": "And the court stated that reasonable causes for a power outage include a celebration of"
+    },
+    {
+      "start": 195.08,
+      "end": 198.84,
+      "text": "a special someone's birthday."
+    },
+    {
+      "start": 198.84,
+      "end": 203.48,
+      "text": "A celebration of undirected anger at an intransigent political system."
+    },
+    {
+      "start": 203.48,
+      "end": 206.68,
+      "text": "And periods of just feeling sad for no reason."
+    },
+    {
+      "start": 206.68,
+      "end": 213.24,
+      "text": "But the Night Vale Electric Utility would like me to remind you that power outages are"
+    },
+    {
+      "start": 213.24,
+      "end": 216.52,
+      "text": "no excuse not to pay your electric bill."
+    },
+    {
+      "start": 216.52,
+      "end": 221.52,
+      "text": "I mean electricity is after all a privilege, not a right."
+    },
+    {
+      "start": 221.52,
+      "end": 228.28,
+      "text": "Failure to pay your electric bill may result in localized lightning storms, shrouded"
+    },
+    {
+      "start": 228.28,
+      "end": 239.28,
+      "text": "figures standing silently in the back of familiar TV shows, and gout."
+    },
+    {
+      "start": 239.28,
+      "end": 244.72,
+      "text": "So a spokesperson from the Sheriff's Secret Police has just handed me a note, explaining"
+    },
+    {
+      "start": 244.72,
+      "end": 251.16,
+      "text": "that I am not required to attend the murder mystery dinner theater."
+    },
+    {
+      "start": 251.16,
+      "end": 254.96,
+      "text": "As I was here in my booth broadcasting during the time of the murder."
+    },
+    {
+      "start": 254.96,
+      "end": 255.96,
+      "text": "Oh."
+    },
+    {
+      "start": 255.96,
+      "end": 262.56,
+      "text": "They just handed me another note, but it reads, we don't know where that scientist is."
+    },
+    {
+      "start": 262.56,
+      "end": 267.56,
+      "text": "Please let the scientist know he is required to attend."
+    },
+    {
+      "start": 267.56,
+      "end": 271.56,
+      "text": "Now look."
+    },
+    {
+      "start": 271.56,
+      "end": 278.04,
+      "text": "Carlos has been busy all day in his science lab, sighing."
+    },
+    {
+      "start": 278.04,
+      "end": 284.76,
+      "text": "If he were even able to leave the lab, he would certainly not just murder a stranger without"
+    },
+    {
+      "start": 284.76,
+      "end": 296.4,
+      "text": "stopping by the radio station to say hello to me first."
+    },
+    {
+      "start": 296.4,
+      "end": 299.4,
+      "text": "I'm going to call Carlos right now."
+    },
+    {
+      "start": 299.4,
+      "end": 308.4,
+      "text": "Hey you, I was just thinking of you."
+    },
+    {
+      "start": 308.4,
+      "end": 314.04,
+      "text": "Hi, I'm so sorry to bother you, but I've received some bad news from the Secret Police."
+    },
+    {
+      "start": 314.76,
+      "end": 317.32,
+      "text": "I knew this would eventually happen."
+    },
+    {
+      "start": 317.32,
+      "end": 321.88,
+      "text": "They discovered that my team of scientists is studying geology, right?"
+    },
+    {
+      "start": 321.88,
+      "end": 325.64,
+      "text": "I know, I know, it's illegal."
+    },
+    {
+      "start": 325.64,
+      "end": 330.48,
+      "text": "And as Francis got key wrote in his famous poem, Rocks are just rocks, mind your own business"
+    },
+    {
+      "start": 330.48,
+      "end": 331.48,
+      "text": "pal."
+    },
+    {
+      "start": 331.48,
+      "end": 334.36,
+      "text": "But I find geology so scientifically interesting."
+    },
+    {
+      "start": 334.36,
+      "end": 338.84,
+      "text": "I cannot believe that it's not that it's there's been a murder."
+    },
+    {
+      "start": 338.84,
+      "end": 343.92,
+      "text": "And the sheriff's secret police need you to attend the mandatory murder mystery dinner"
+    },
+    {
+      "start": 343.92,
+      "end": 345.92,
+      "text": "theater."
+    },
+    {
+      "start": 345.92,
+      "end": 354.76,
+      "text": "Oh, but that is great news."
+    },
+    {
+      "start": 354.76,
+      "end": 358.8,
+      "text": "I love dinner theaters."
+    },
+    {
+      "start": 358.8,
+      "end": 365.28,
+      "text": "I took some theater in college, you know, so I can play like a bunch of different roles."
+    },
+    {
+      "start": 365.28,
+      "end": 366.28,
+      "text": "Oh really?"
+    },
+    {
+      "start": 366.28,
+      "end": 370.52,
+      "text": "So the part that everyone wants to play in a murder mystery dinner theater, you know"
+    },
+    {
+      "start": 370.52,
+      "end": 372.44,
+      "text": "who it is, it's the butler."
+    },
+    {
+      "start": 372.44,
+      "end": 378.52,
+      "text": "Because the butler gets to wear pastel tuxedos and carry this pet rat, and I can do like"
+    },
+    {
+      "start": 378.52,
+      "end": 382.24,
+      "text": "a really, really good snooty British accent."
+    },
+    {
+      "start": 382.24,
+      "end": 392.08,
+      "text": "Hey, I would never murder anyone."
+    },
+    {
+      "start": 392.08,
+      "end": 404.08,
+      "text": "Not a baps, take your coat, sir."
+    },
+    {
+      "start": 404.08,
+      "end": 406.64,
+      "text": "I don't know if that's really a British accent."
+    },
+    {
+      "start": 406.64,
+      "end": 407.64,
+      "text": "Baby, it is."
+    },
+    {
+      "start": 407.64,
+      "end": 408.64,
+      "text": "Oh, is it?"
+    },
+    {
+      "start": 408.64,
+      "end": 409.64,
+      "text": "All right."
+    },
+    {
+      "start": 409.64,
+      "end": 415.08,
+      "text": "So like another great role in the murder mystery dinner theater is the Rich Eris."
+    },
+    {
+      "start": 415.08,
+      "end": 416.08,
+      "text": "Oh, the Rich Eris."
+    },
+    {
+      "start": 416.08,
+      "end": 417.08,
+      "text": "Okay."
+    },
+    {
+      "start": 417.08,
+      "end": 422.76,
+      "text": "She gets to wear this like tight black dress and pearls and a feathered boa, which you know,"
+    },
+    {
+      "start": 422.76,
+      "end": 424.96,
+      "text": "I look amazing in."
+    },
+    {
+      "start": 424.96,
+      "end": 425.96,
+      "text": "I do."
+    },
+    {
+      "start": 425.96,
+      "end": 426.96,
+      "text": "I do."
+    },
+    {
+      "start": 426.96,
+      "end": 432.2,
+      "text": "So the rich Eris, of course she seems like the murderer, because she always carries around"
+    },
+    {
+      "start": 432.2,
+      "end": 436.08,
+      "text": "this old blood stained axe, but that's the thing."
+    },
+    {
+      "start": 436.08,
+      "end": 441.2,
+      "text": "She only carries the axe because her mother was the owner of the world's biggest axe"
+    },
+    {
+      "start": 441.2,
+      "end": 447.12,
+      "text": "manufacturing conglomerate, and their family made a great fortune by chopping up people"
+    },
+    {
+      "start": 447.12,
+      "end": 450.6,
+      "text": "and taking all their money anyway."
+    },
+    {
+      "start": 450.6,
+      "end": 458.44,
+      "text": "The rich Eris has this glorious and smooth Romanian accent."
+    },
+    {
+      "start": 458.44,
+      "end": 465.44,
+      "text": "Listen, though, and I will never murder anyone, now go give me another drink, don't chop,"
+    },
+    {
+      "start": 465.44,
+      "end": 469.44,
+      "text": "chop, I'm kidding."
+    },
+    {
+      "start": 469.44,
+      "end": 483.96,
+      "text": "Oh, now I've never been to Romania."
+    },
+    {
+      "start": 483.96,
+      "end": 484.96,
+      "text": "It's a dead-on accent."
+    },
+    {
+      "start": 484.96,
+      "end": 485.96,
+      "text": "Oh, okay."
+    },
+    {
+      "start": 485.96,
+      "end": 486.96,
+      "text": "All right."
+    },
+    {
+      "start": 486.96,
+      "end": 491.12,
+      "text": "Now, listen Carlos, I'm actually really surprised to hear this side of you."
+    },
+    {
+      "start": 491.12,
+      "end": 494.96,
+      "text": "I mean, I had no idea that you were such a theater nerd."
+    },
+    {
+      "start": 494.96,
+      "end": 495.96,
+      "text": "Yeah."
+    },
+    {
+      "start": 495.96,
+      "end": 504.16,
+      "text": "Like, I'm a scientist, sure, but that's not all I am, you know, like getting to act"
+    },
+    {
+      "start": 504.16,
+      "end": 511.8,
+      "text": "in a murder mystery dinner theater would give me the chance to be not a scientist anymore,"
+    },
+    {
+      "start": 511.8,
+      "end": 513.8,
+      "text": "you know?"
+    },
+    {
+      "start": 513.8,
+      "end": 523.08,
+      "text": "Like I could be anyone, like a train conductor, and I'd shout, all aboard, or a pizza maker,"
+    },
+    {
+      "start": 523.08,
+      "end": 531.36,
+      "text": "and I would shout, all aboard at this pizza, or I don't know, like, oh, like a writer,"
+    },
+    {
+      "start": 531.36,
+      "end": 543.6,
+      "text": "and I'd shout, I am alone, so terribly alone!"
+    },
+    {
+      "start": 543.6,
+      "end": 548.6,
+      "text": "The Carlos, I think the idea is that everybody is just themselves, so that way the police"
+    },
+    {
+      "start": 548.6,
+      "end": 552.24,
+      "text": "can easily scan the crowd and find out who looks the most guilty."
+    },
+    {
+      "start": 552.24,
+      "end": 556.56,
+      "text": "I mean, I don't think that murder mystery dinner theater is ever supposed to be fun."
+    },
+    {
+      "start": 556.56,
+      "end": 561.24,
+      "text": "They are grueling exercises in abrupt and arbitrary justice."
+    },
+    {
+      "start": 561.24,
+      "end": 562.44,
+      "text": "You know who I want to play?"
+    },
+    {
+      "start": 562.44,
+      "end": 563.92,
+      "text": "I want to play a librarian."
+    },
+    {
+      "start": 563.92,
+      "end": 569.6,
+      "text": "Oh, I don't think that's a very interesting and young adult sci-fi adventure novels."
+    },
+    {
+      "start": 569.6,
+      "end": 576.28,
+      "text": "But I recommend get what's yours, the secret to maxing out your social security by John"
+    },
+    {
+      "start": 576.28,
+      "end": 577.28,
+      "text": "Grisham."
+    },
+    {
+      "start": 577.28,
+      "end": 581.24,
+      "text": "That felt really good."
+    },
+    {
+      "start": 581.24,
+      "end": 582.24,
+      "text": "It sounded good."
+    },
+    {
+      "start": 582.24,
+      "end": 583.24,
+      "text": "Thank you."
+    },
+    {
+      "start": 583.24,
+      "end": 587.72,
+      "text": "But I would really, really need to work with the director, you know, on how to get the"
+    },
+    {
+      "start": 587.72,
+      "end": 591.44,
+      "text": "pincers and all the long hairy legs just right."
+    },
+    {
+      "start": 591.44,
+      "end": 597.76,
+      "text": "Ooh, and we would really need to rig up a police system so that I could fly around the room"
+    },
+    {
+      "start": 597.76,
+      "end": 602.2,
+      "text": "and then descend from the ceiling like a normal librarian."
+    },
+    {
+      "start": 602.2,
+      "end": 611.36,
+      "text": "Oh, Carlos, I was just handed another note from the secret police that reads, no more, please."
+    },
+    {
+      "start": 611.36,
+      "end": 624.48,
+      "text": "Tell him he doesn't have to come to the dinner theater at all."
+    },
+    {
+      "start": 624.48,
+      "end": 626.32,
+      "text": "But I wanted to come."
+    },
+    {
+      "start": 626.32,
+      "end": 630.84,
+      "text": "Oh, that's no bother."
+    },
+    {
+      "start": 630.84,
+      "end": 637.88,
+      "text": "Well, we will just have to put on our own murder mystery dinner theater this weekend."
+    },
+    {
+      "start": 637.88,
+      "end": 638.88,
+      "text": "Okay."
+    },
+    {
+      "start": 639.88,
+      "end": 640.88,
+      "text": "Yeah."
+    },
+    {
+      "start": 640.88,
+      "end": 641.88,
+      "text": "I love you."
+    },
+    {
+      "start": 641.88,
+      "end": 642.88,
+      "text": "All right."
+    },
+    {
+      "start": 642.88,
+      "end": 643.88,
+      "text": "I love you, too."
+    },
+    {
+      "start": 643.88,
+      "end": 644.88,
+      "text": "Ooh, you want to hear my Stu Kurzburg impression?"
+    },
+    {
+      "start": 644.88,
+      "end": 645.88,
+      "text": "Goodbye, Carlos."
+    },
+    {
+      "start": 645.88,
+      "end": 648.88,
+      "text": "Oh, you don't."
+    },
+    {
+      "start": 648.88,
+      "end": 664.56,
+      "text": "NightVale.bandcamp.com, two hours of brand new NightVale, and go to welcometonightvale.com"
+    },
+    {
+      "start": 664.56,
+      "end": 683.12,
+      "text": "and click on live shows to see our upcoming tour dates."
+    },
+    {
+      "start": 683.12,
+      "end": 684.28,
+      "text": "Hi, we're Meg Bashmanor."
+    },
+    {
+      "start": 684.28,
+      "end": 685.28,
+      "text": "And Joseph Fink."
+    },
+    {
+      "start": 685.28,
+      "end": 690.2,
+      "text": "Of welcometonightvale, and on our new show, the best worst, we explore the golden age of"
+    },
+    {
+      "start": 690.2,
+      "end": 691.2,
+      "text": "television."
+    },
+    {
+      "start": 691.2,
+      "end": 696.92,
+      "text": "To do that, we're watching the IMDB viewer rated best and worst episodes of classic TV"
+    },
+    {
+      "start": 696.92,
+      "end": 697.92,
+      "text": "shows."
+    },
+    {
+      "start": 697.92,
+      "end": 700.76,
+      "text": "The episode of Star Trek, where Beverly Crusher has sex with a ghost."
+    },
+    {
+      "start": 700.76,
+      "end": 704.48,
+      "text": "The episode of the X-Files, where Scully gets attacked by a vicious house cat."
+    },
+    {
+      "start": 704.48,
+      "end": 706.52,
+      "text": "And also, the really good episodes, too."
+    },
+    {
+      "start": 706.52,
+      "end": 709.16,
+      "text": "What can we learn from the best and worst of great television?"
+    },
+    {
+      "start": 709.16,
+      "end": 712.68,
+      "text": "Like, for example, is it really a bad episode or do people just hate women?"
+    },
+    {
+      "start": 712.68,
+      "end": 716.52,
+      "text": "The best worst, available wherever you get your podcasts."
+    }
+  ],
+  "full_text": "Hey, it's Jeffrey Kraner here to tell you that my friend and co-creator of Welcome to Night Vale has a new horror novella coming September 1st. Yep, Joseph Fink wrote a brilliant and frightening new story in the tradition of Stephen King or Shirley Jackson. It's about a wounded man who checks into a roadside hotel. He's running from something, but it's the story unfolds. He begins to question if he's run far enough. Please please please pre-order your copy now. Pre-order all of your books, if you can, because all those early sales really helped those books get more attention from sellers and media alike. The print version of the Nudge will feature terrifying illustrations by Jessica Hayworth. Again, the tradition of like those infamous drawings from stories to tell in the dark, and the audiobook version will be read by Kevin R. Frey and Cecil Baldwin. Pre-order the Nudge by Joseph Fink now, wherever you get your books. Back to Night Vale and books. You should think about joining the Night Vale Patreon, that's patreon.com slash welcome to Night Vale. We have ongoing book clubs. We also have monthly hangouts with me and Joseph, quarterly bonus episodes, ad free feeds, and much, much more. Our Patreon is what keeps this podcast going. So consider a five or ten dollar membership or more and get so much more Night Vale in your life. And hey, thanks. Hi, I'm Joseph Fink. But you're about to hear our two clips from our last touring live show, The Investigators, which is now available right now for sale at nightvail.bamcamp.com and will be available on iTunes soon, or it might be already depending on when you're listening to this. This is over two hours of brand new Night Vale with live music and a ton of guest stars, plus ten bonus tracks of guest stars that we couldn't fit into the main recording. So even if you saw this show live, there is a ton of stuff in here you have never heard. Also available on Bandcamp and iTunes, our previous four live recordings and the welcome to Night Vale audiobook. Check those out. And we will see you with our brand new live script, Ghost Stories in the US and July. And in Europe and October, I can't wait to enjoy. And now an update on last week's power outages. The Night Vale Electric Utility announced today that there may be more power outages in coming weeks. This time due to sadness. We've just been sad this week. The Electric Utility said, not for any reason, just sometimes we get sad. What do we need a reason for? Last week we were feeling vengeful, so power outages. This week we're feeling sad and we're going to continue expressing ourselves through the medium of power outages. Now power outages were, of course, certified by the Supreme Court as a protected form of free speech. In the 1973 case of the Hayworth Electric Company versus the Hayworth Hospital. And the court stated that reasonable causes for a power outage include a celebration of a special someone's birthday. A celebration of undirected anger at an intransigent political system. And periods of just feeling sad for no reason. But the Night Vale Electric Utility would like me to remind you that power outages are no excuse not to pay your electric bill. I mean electricity is after all a privilege, not a right. Failure to pay your electric bill may result in localized lightning storms, shrouded figures standing silently in the back of familiar TV shows, and gout. So a spokesperson from the Sheriff's Secret Police has just handed me a note, explaining that I am not required to attend the murder mystery dinner theater. As I was here in my booth broadcasting during the time of the murder. Oh. They just handed me another note, but it reads, we don't know where that scientist is. Please let the scientist know he is required to attend. Now look. Carlos has been busy all day in his science lab, sighing. If he were even able to leave the lab, he would certainly not just murder a stranger without stopping by the radio station to say hello to me first. I'm going to call Carlos right now. Hey you, I was just thinking of you. Hi, I'm so sorry to bother you, but I've received some bad news from the Secret Police. I knew this would eventually happen. They discovered that my team of scientists is studying geology, right? I know, I know, it's illegal. And as Francis got key wrote in his famous poem, Rocks are just rocks, mind your own business pal. But I find geology so scientifically interesting. I cannot believe that it's not that it's there's been a murder. And the sheriff's secret police need you to attend the mandatory murder mystery dinner theater. Oh, but that is great news. I love dinner theaters. I took some theater in college, you know, so I can play like a bunch of different roles. Oh really? So the part that everyone wants to play in a murder mystery dinner theater, you know who it is, it's the butler. Because the butler gets to wear pastel tuxedos and carry this pet rat, and I can do like a really, really good snooty British accent. Hey, I would never murder anyone. Not a baps, take your coat, sir. I don't know if that's really a British accent. Baby, it is. Oh, is it? All right. So like another great role in the murder mystery dinner theater is the Rich Eris. Oh, the Rich Eris. Okay. She gets to wear this like tight black dress and pearls and a feathered boa, which you know, I look amazing in. I do. I do. So the rich Eris, of course she seems like the murderer, because she always carries around this old blood stained axe, but that's the thing. She only carries the axe because her mother was the owner of the world's biggest axe manufacturing conglomerate, and their family made a great fortune by chopping up people and taking all their money anyway. The rich Eris has this glorious and smooth Romanian accent. Listen, though, and I will never murder anyone, now go give me another drink, don't chop, chop, I'm kidding. Oh, now I've never been to Romania. It's a dead-on accent. Oh, okay. All right. Now, listen Carlos, I'm actually really surprised to hear this side of you. I mean, I had no idea that you were such a theater nerd. Yeah. Like, I'm a scientist, sure, but that's not all I am, you know, like getting to act in a murder mystery dinner theater would give me the chance to be not a scientist anymore, you know? Like I could be anyone, like a train conductor, and I'd shout, all aboard, or a pizza maker, and I would shout, all aboard at this pizza, or I don't know, like, oh, like a writer, and I'd shout, I am alone, so terribly alone! The Carlos, I think the idea is that everybody is just themselves, so that way the police can easily scan the crowd and find out who looks the most guilty. I mean, I don't think that murder mystery dinner theater is ever supposed to be fun. They are grueling exercises in abrupt and arbitrary justice. You know who I want to play? I want to play a librarian. Oh, I don't think that's a very interesting and young adult sci-fi adventure novels. But I recommend get what's yours, the secret to maxing out your social security by John Grisham. That felt really good. It sounded good. Thank you. But I would really, really need to work with the director, you know, on how to get the pincers and all the long hairy legs just right. Ooh, and we would really need to rig up a police system so that I could fly around the room and then descend from the ceiling like a normal librarian. Oh, Carlos, I was just handed another note from the secret police that reads, no more, please. Tell him he doesn't have to come to the dinner theater at all. But I wanted to come. Oh, that's no bother. Well, we will just have to put on our own murder mystery dinner theater this weekend. Okay. Yeah. I love you. All right. I love you, too. Ooh, you want to hear my Stu Kurzburg impression? Goodbye, Carlos. Oh, you don't. NightVale.bandcamp.com, two hours of brand new NightVale, and go to welcometonightvale.com and click on live shows to see our upcoming tour dates. Hi, we're Meg Bashmanor. And Joseph Fink. Of welcometonightvale, and on our new show, the best worst, we explore the golden age of television. To do that, we're watching the IMDB viewer rated best and worst episodes of classic TV shows. The episode of Star Trek, where Beverly Crusher has sex with a ghost. The episode of the X-Files, where Scully gets attacked by a vicious house cat. And also, the really good episodes, too. What can we learn from the best and worst of great television? Like, for example, is it really a bad episode or do people just hate women? The best worst, available wherever you get your podcasts."
+}

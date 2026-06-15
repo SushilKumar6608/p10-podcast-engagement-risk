@@ -1,0 +1,853 @@
+{
+  "language": "en",
+  "language_probability": 0.986,
+  "duration_sec": 943.6,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.84,
+      "text": "This is our glass. On this American life, one thing we like is a good mystery. Sometimes"
+    },
+    {
+      "start": 5.84,
+      "end": 10.56,
+      "text": "about really big things, but most times, the little mysteries are the best."
+    },
+    {
+      "start": 10.56,
+      "end": 15.88,
+      "text": "Our lost and found is currently filled with pants. I don't know, I've never seen this happen."
+    },
+    {
+      "start": 15.88,
+      "end": 17.88,
+      "text": "This is true."
+    },
+    {
+      "start": 17.88,
+      "end": 24.36,
+      "text": "Mysteries have every size, each week, this American life, wherever you get your podcasts."
+    },
+    {
+      "start": 24.36,
+      "end": 29.48,
+      "text": "Today USA, it's miles, and Mellon, calling in from sunny Sydney, where we're about to"
+    },
+    {
+      "start": 29.48,
+      "end": 31.0,
+      "text": "drive to the beach."
+    },
+    {
+      "start": 31.0,
+      "end": 37.12,
+      "text": "This podcast was recorded at 108 PM Eastern time on Wednesday, August 11th."
+    },
+    {
+      "start": 37.12,
+      "end": 40.48,
+      "text": "Things may have changed since this podcast was whilst recorded, like the sand between"
+    },
+    {
+      "start": 40.48,
+      "end": 42.72,
+      "text": "our toes and the saltwater and our skin."
+    },
+    {
+      "start": 42.72,
+      "end": 48.16,
+      "text": "But no matter what, remember this. We're all in this together. Stay safe. Okay, enjoy"
+    },
+    {
+      "start": 48.16,
+      "end": 49.16,
+      "text": "the show."
+    },
+    {
+      "start": 50.16,
+      "end": 58.08,
+      "text": "Good for you, fellas. I guess. I can't tell if they're trolling us by their, like,"
+    },
+    {
+      "start": 58.08,
+      "end": 63.28,
+      "text": "luxurious time on the beach. We'll be sitting here in the sear. Either way, though, it sounds"
+    },
+    {
+      "start": 63.28,
+      "end": 64.28,
+      "text": "like fun."
+    },
+    {
+      "start": 64.28,
+      "end": 69.04,
+      "text": "Hey there, it's the NPR politics podcast. I'm Asma Khalid. I cover the White House. And"
+    },
+    {
+      "start": 69.04,
+      "end": 72.0,
+      "text": "I'm Danielle Kurtz-Layman. I cover demographics and culture."
+    },
+    {
+      "start": 72.0,
+      "end": 75.76,
+      "text": "And today on the show, we're going to be talking about New York Governor Andrew Cuomo,"
+    },
+    {
+      "start": 75.76,
+      "end": 80.88,
+      "text": "frankly, the shocking news that he'll be resigning. I say shocking, because this announcement"
+    },
+    {
+      "start": 80.88,
+      "end": 86.28,
+      "text": "comes after the governor had been defiantly refusing to step down despite a damning"
+    },
+    {
+      "start": 86.28,
+      "end": 89.04,
+      "text": "report of sexual harassment allegations."
+    },
+    {
+      "start": 89.04,
+      "end": 99.0,
+      "text": "New York tough means New York loving. And I love New York. And I love you. And everything"
+    },
+    {
+      "start": 99.0,
+      "end": 107.56,
+      "text": "I have ever done has been motivated by that love. And I would never want to be unhelpful"
+    },
+    {
+      "start": 107.56,
+      "end": 118.32,
+      "text": "in any way. And I think that given the circumstances, the best way I can help now is if I step aside"
+    },
+    {
+      "start": 118.32,
+      "end": 121.2,
+      "text": "and let government get back to governing."
+    },
+    {
+      "start": 121.2,
+      "end": 125.8,
+      "text": "So we are no New York political experts. So we invited one of our friends from New York"
+    },
+    {
+      "start": 125.92,
+      "end": 129.56,
+      "text": "state public radio Karen Dewitt on the show. Hey there, Karen."
+    },
+    {
+      "start": 129.56,
+      "end": 134.96,
+      "text": "Hey, and Karen, thank you for joining us. You have covered the governor and the Cuomo family"
+    },
+    {
+      "start": 134.96,
+      "end": 136.6,
+      "text": "for a long time."
+    },
+    {
+      "start": 136.6,
+      "end": 140.52,
+      "text": "Yes, I certainly have. I've been on the speak for 30 years."
+    },
+    {
+      "start": 140.52,
+      "end": 145.36,
+      "text": "You know, to those of us around the country, to non-New Yorkers, a lot of people really"
+    },
+    {
+      "start": 145.36,
+      "end": 149.68,
+      "text": "got to know Governor Cuomo through those snazzy press conferences he held during the early"
+    },
+    {
+      "start": 149.68,
+      "end": 154.92,
+      "text": "days of the pandemic. And you know, some Democrats thought of him as a hero last year."
+    },
+    {
+      "start": 154.92,
+      "end": 160.28,
+      "text": "And now here he's fallen. I mean, rather dramatically. Did his resignation surprise you?"
+    },
+    {
+      "start": 160.28,
+      "end": 164.8,
+      "text": "You know, not completely. We knew it was going to have to come in the next couple of months"
+    },
+    {
+      "start": 164.8,
+      "end": 169.64,
+      "text": "as it became clear that he wasn't going to be able to win this political fight. I mean,"
+    },
+    {
+      "start": 169.64,
+      "end": 174.68,
+      "text": "the Attorney General's report was just so scathing. I thought he was maybe going to hang on"
+    },
+    {
+      "start": 174.68,
+      "end": 178.76,
+      "text": "until just before the assembly drafted their articles of impeachment because they were"
+    },
+    {
+      "start": 178.76,
+      "end": 184.44,
+      "text": "headed down that road. And the governor might seek a face-saving deal, maybe no impeachment."
+    },
+    {
+      "start": 184.68,
+      "end": 189.08,
+      "text": "I won't seek a fourth term in office, but on Monday, the assembly speaker said absolutely"
+    },
+    {
+      "start": 189.08,
+      "end": 194.04,
+      "text": "not. No deals. And I think then the handwriting was on the wall. And he knew that there was"
+    },
+    {
+      "start": 194.04,
+      "end": 198.44,
+      "text": "just too much political weight. And it was better to leave now than to just be dragged through"
+    },
+    {
+      "start": 198.44,
+      "end": 204.2,
+      "text": "an impeachment fight that he was not going to win. So I want people to understand the scope"
+    },
+    {
+      "start": 204.2,
+      "end": 210.04,
+      "text": "of the allegations against Governor Cuomo. Let's take a listen to what New York's Attorney General"
+    },
+    {
+      "start": 210.04,
+      "end": 213.96,
+      "text": "Tish James said, detailing the findings of the Independent Investigation."
+    },
+    {
+      "start": 213.96,
+      "end": 218.52,
+      "text": "The Independent's investigation found that Governor Cuomo sexually harassed multiple women,"
+    },
+    {
+      "start": 220.12,
+      "end": 227.96,
+      "text": "many of whom were young women by engaging in unwanted groping, kisses, hugging,"
+    },
+    {
+      "start": 228.84,
+      "end": 235.16,
+      "text": "and by making inappropriate comments. Further, the governor and his senior team took"
+    },
+    {
+      "start": 235.24,
+      "end": 243.56,
+      "text": "actions to retaliate against at least one former employee for coming forward with her story, her truth."
+    },
+    {
+      "start": 244.2,
+      "end": 249.16,
+      "text": "The Attorney General went on to say that the governor's office was a toxic work environment"
+    },
+    {
+      "start": 249.16,
+      "end": 255.4,
+      "text": "that enabled harassment and made people feel uncomfortable voicing complaints. He has flat out"
+    },
+    {
+      "start": 255.4,
+      "end": 262.04,
+      "text": "denied some of the accusations, but a lot of his response has been essentially saying that his"
+    },
+    {
+      "start": 262.04,
+      "end": 267.8,
+      "text": "intentions were misinterpreted by these women. And yet he's decided to resign under pressure anyway."
+    },
+    {
+      "start": 268.92,
+      "end": 275.0,
+      "text": "Karen, allegations, the first allegations, we should say, surfaced months ago. So how was the"
+    },
+    {
+      "start": 275.0,
+      "end": 280.68,
+      "text": "governor able to hold on to his job for so long? Well, he said, wait for the report. He said,"
+    },
+    {
+      "start": 280.68,
+      "end": 286.04,
+      "text": "I trust Attorney General Tish James, at least he said that initially. At one point, he predicted"
+    },
+    {
+      "start": 286.04,
+      "end": 292.36,
+      "text": "he'd be exonerated. And then as the report was going on in the final weeks, he started imputing"
+    },
+    {
+      "start": 292.36,
+      "end": 298.44,
+      "text": "the motives of Attorney General Tish James and her investigators saying it was all political."
+    },
+    {
+      "start": 298.44,
+      "end": 304.44,
+      "text": "But really, he was a very powerful guy. People were afraid. And you have people like union leaders"
+    },
+    {
+      "start": 304.44,
+      "end": 309.56,
+      "text": "who needed things from him. He also was really good in the last few months of building back his"
+    },
+    {
+      "start": 309.56,
+      "end": 314.44,
+      "text": "reputation. He first started appearing at events with key allies who were still sticking with him."
+    },
+    {
+      "start": 314.44,
+      "end": 319.56,
+      "text": "And then he kept building out. He was appearing with politicians who had already asked him"
+    },
+    {
+      "start": 319.56,
+      "end": 325.64,
+      "text": "to resign. So it seemed like that strategy was working at least until we saw the contents of"
+    },
+    {
+      "start": 325.64,
+      "end": 331.32,
+      "text": "that report. You know, with these allegations first surfaced, I will say, you know, there were"
+    },
+    {
+      "start": 331.32,
+      "end": 337.88,
+      "text": "certainly some of us who watch national politics who thought that Governor Cuomo might kind of fight"
+    },
+    {
+      "start": 337.88,
+      "end": 344.36,
+      "text": "to the death that he would hang on. And in seeing his resignation, do you interpret that"
+    },
+    {
+      "start": 344.36,
+      "end": 350.28,
+      "text": "the line of what kind of behavior politicians can be held accountable for has shifted?"
+    },
+    {
+      "start": 350.28,
+      "end": 357.8,
+      "text": "I'm not sure about that. I think it's really, really hard to draw huge conclusions about,"
+    },
+    {
+      "start": 357.8,
+      "end": 363.48,
+      "text": "you know, how effective it has the me to movement band. Does this mean that now politicians can be"
+    },
+    {
+      "start": 363.56,
+      "end": 369.72,
+      "text": "ousted for XYZ? Like it's hard to draw anything too big from that, but one very important thing"
+    },
+    {
+      "start": 369.72,
+      "end": 374.6,
+      "text": "that I want to get at here that this all has made me think of is about that line between"
+    },
+    {
+      "start": 374.6,
+      "end": 379.8,
+      "text": "your personal and your professional life, right? Because this is a thing that we have been"
+    },
+    {
+      "start": 379.8,
+      "end": 385.8,
+      "text": "discussing, talking about obsessing over for a, for decades, if not longer. I mean,"
+    },
+    {
+      "start": 385.8,
+      "end": 392.2,
+      "text": "this all made me think of Bill Clinton because Bill Clinton back in 1998, one of his defenses about"
+    },
+    {
+      "start": 392.2,
+      "end": 398.28,
+      "text": "Monica Lewinsky about his affair with her was, well, to quote him directly, nothing is more"
+    },
+    {
+      "start": 398.28,
+      "end": 402.84,
+      "text": "important to me personally, but it is private and I intend to reclaim my family life for my family."
+    },
+    {
+      "start": 402.84,
+      "end": 409.08,
+      "text": "It's nobody's business but ours. Even presidents have private lives. He was saying, look, my behavior,"
+    },
+    {
+      "start": 409.08,
+      "end": 414.12,
+      "text": "my bad behavior on the side does not affect my professional life. Well, recently as a culture,"
+    },
+    {
+      "start": 414.12,
+      "end": 420.28,
+      "text": "we have been reassessing Bill Clinton. And one of the things that many critics of his have said is"
+    },
+    {
+      "start": 420.44,
+      "end": 426.44,
+      "text": "no, look, you had power and you abused that power. Well, similarly, this has come up with Cuomo,"
+    },
+    {
+      "start": 426.44,
+      "end": 432.44,
+      "text": "right? Because what made me think of this was an interaction at a press conference with Joe Biden"
+    },
+    {
+      "start": 432.44,
+      "end": 439.16,
+      "text": "yesterday when reporter Ed O'Keefe asked him this question. He was someone who supported your"
+    },
+    {
+      "start": 439.16,
+      "end": 444.6,
+      "text": "campaign early on. No, you call him to resign. No, you condemn to the alleged behavior. But"
+    },
+    {
+      "start": 444.6,
+      "end": 450.04,
+      "text": "you're someone who spends a lot of time with mayors and governors. How would you assess his 10-and-a-half"
+    },
+    {
+      "start": 450.04,
+      "end": 455.88,
+      "text": "years as governor of the state? In terms of personal behavior or what he's done as a governor."
+    },
+    {
+      "start": 455.88,
+      "end": 463.32,
+      "text": "He's done as a governor. But he's done a hell of a job. But he's done a hell of a job. And I mean,"
+    },
+    {
+      "start": 463.32,
+      "end": 470.28,
+      "text": "both on everything from access to voting to infrastructure to a whole range of things. That's why it's so"
+    },
+    {
+      "start": 471.16,
+      "end": 477.72,
+      "text": "Biden separated out the personal from the political and this created an argument with Caitlin Collins"
+    },
+    {
+      "start": 477.72,
+      "end": 483.16,
+      "text": "of CNN. Can you really say that he has done the quote, he's accused of sexually harassing"
+    },
+    {
+      "start": 483.16,
+      "end": 488.52,
+      "text": "him? Look, he has two more questions. I asked the substantive, should he remain as governor as one"
+    },
+    {
+      "start": 488.52,
+      "end": 494.04,
+      "text": "question? And women should be believed when they make accusations that are able to on the face of"
+    },
+    {
+      "start": 494.04,
+      "end": 498.52,
+      "text": "them make sense and investigate it, they're investigated and the judgment was made that what they"
+    },
+    {
+      "start": 498.52,
+      "end": 504.44,
+      "text": "said was correct. That's one thing. The question is, did he do a good job in infrastructure?"
+    },
+    {
+      "start": 505.0,
+      "end": 510.68,
+      "text": "How's the question? He did. Look, I think that we are wrestling with that question much more"
+    },
+    {
+      "start": 510.68,
+      "end": 516.36,
+      "text": "intensely now than perhaps we used to and not and not only in the political realm. I mean, look,"
+    },
+    {
+      "start": 517.48,
+      "end": 522.12,
+      "text": "the allegations are not at all the same, but this to me is similar to something that we've been talking"
+    },
+    {
+      "start": 522.2,
+      "end": 528.04,
+      "text": "about in arts and pop culture, you know, can you like a Woody Allen movie, even if you believe"
+    },
+    {
+      "start": 528.04,
+      "end": 534.04,
+      "text": "the allegations against him are abhorrent? Similarly, can you appreciate Cuomo's role in getting gay"
+    },
+    {
+      "start": 534.04,
+      "end": 539.0,
+      "text": "marriage passed, even if you really find his allegations abhorrent? I think this is another"
+    },
+    {
+      "start": 539.0,
+      "end": 544.84,
+      "text": "flavor of that. And this is something that we are finding newer and newer, unfortunately,"
+    },
+    {
+      "start": 544.84,
+      "end": 550.2,
+      "text": "newer cases to have to wrestle with this question. And on a related point, how Republicans and"
+    },
+    {
+      "start": 550.2,
+      "end": 555.64,
+      "text": "Democrats feel about allegations of sexual harassment, the broader Me Too movement,"
+    },
+    {
+      "start": 555.64,
+      "end": 562.12,
+      "text": "differs. I mean, a lot of this has become another partisan line in a big broad partisan fight"
+    },
+    {
+      "start": 562.12,
+      "end": 566.28,
+      "text": "about a lot of things. Absolutely. All right, Danielle, thank you as always for joining us."
+    },
+    {
+      "start": 566.28,
+      "end": 570.92,
+      "text": "Yes, absolutely. Thank you. We're going to take a quick break and we'll have lots more to talk about"
+    },
+    {
+      "start": 570.92,
+      "end": 577.96,
+      "text": "in a minute. Every episode of It's Been a Minute, NPR's What's Happening in Culture Podcast starts by"
+    },
+    {
+      "start": 577.96,
+      "end": 583.88,
+      "text": "asking three questions. Who? How? Why now? If the culture is asking it, we're talking about it."
+    },
+    {
+      "start": 583.88,
+      "end": 589.32,
+      "text": "At NPR, we stand for your right to be curious and indulge your cultural curiosity. Follow It's"
+    },
+    {
+      "start": 589.32,
+      "end": 593.24,
+      "text": "been a minute wherever you get your podcasts and we'll break down the zeitgeist topics that are"
+    },
+    {
+      "start": 593.24,
+      "end": 599.32,
+      "text": "filling your feed. NPR's Planet Money Summer School is now in session."
+    },
+    {
+      "start": 600.92,
+      "end": 606.52,
+      "text": "Everything you want to know about investing from expert guest professors. New classes every"
+    },
+    {
+      "start": 606.52,
+      "end": 612.36,
+      "text": "Wednesday till Labor Day and the Planet Money Podcast feed. And we're back. And joining us now"
+    },
+    {
+      "start": 612.36,
+      "end": 617.08,
+      "text": "is Senior Political Editor in Correspondent, Dominico Montanaro. Hey, Dominico. Great to be with you,"
+    },
+    {
+      "start": 617.08,
+      "end": 624.12,
+      "text": "Asma. So let's talk about what is next in New York politics. When does Governor Cuomo officially"
+    },
+    {
+      "start": 624.12,
+      "end": 629.64,
+      "text": "leave and who takes over for him? Well, he said that he's out in the next 14 days,"
+    },
+    {
+      "start": 630.68,
+      "end": 635.48,
+      "text": "his resignation effective 14 days from yesterday. And who will take over will be his Lieutenant"
+    },
+    {
+      "start": 635.48,
+      "end": 645.16,
+      "text": "Governor, Kathy Hochel, who interestingly got her start after a scandal where she ran in 2011 in"
+    },
+    {
+      "start": 645.16,
+      "end": 649.72,
+      "text": "a special election after you might remember the name Chris Lee, who was an upstate New York Senator"
+    },
+    {
+      "start": 649.72,
+      "end": 655.88,
+      "text": "who was pushed out by Speaker John Banner. He was a Republican who had sent a shirtless photo"
+    },
+    {
+      "start": 655.88,
+      "end": 661.64,
+      "text": "of himself. And that is how she wound up running in a special election and winning that seat to"
+    },
+    {
+      "start": 661.64,
+      "end": 668.12,
+      "text": "want her. Oh my goodness, even I don't remember that. Kathy Hochel is from Buffalo in Western New"
+    },
+    {
+      "start": 668.12,
+      "end": 674.2,
+      "text": "York. It's unusual for her to be now going to be governor because usually the governors are from"
+    },
+    {
+      "start": 674.2,
+      "end": 680.36,
+      "text": "Downstate. She's also, at least was more conservative than most of the Democrats in New York state"
+    },
+    {
+      "start": 680.36,
+      "end": 684.84,
+      "text": "are now. She once got an a rating from the NRA when she was running for one of her elections."
+    },
+    {
+      "start": 684.84,
+      "end": 690.68,
+      "text": "She also held a lot of local offices, but now she's pro a gun control. And she was chosen by Cuomo"
+    },
+    {
+      "start": 690.68,
+      "end": 696.44,
+      "text": "in 2014 to balance the ticket. And since then, she's pretty much been a cheerleader for Cuomo,"
+    },
+    {
+      "start": 696.44,
+      "end": 702.68,
+      "text": "traveling the state, going sometimes starting in Buffalo, going to New York City in between Rochester"
+    },
+    {
+      "start": 702.68,
+      "end": 708.76,
+      "text": "and Syracuse and just, you know, singing his praises and, you know, promoting his programs. But"
+    },
+    {
+      "start": 708.76,
+      "end": 713.96,
+      "text": "doing that, she made a lot of connections that are going to serve her really well, I think, right now."
+    },
+    {
+      "start": 713.96,
+      "end": 718.52,
+      "text": "So even though she's not a household name at all, she's well-known about in the movers and"
+    },
+    {
+      "start": 718.52,
+      "end": 723.56,
+      "text": "shakers of New York. But one important point, she is not part of Andrew Cuomo's inner circle."
+    },
+    {
+      "start": 723.56,
+      "end": 729.16,
+      "text": "You might remember you almost never saw her at the COVID briefings of all the ones that he did."
+    },
+    {
+      "start": 729.16,
+      "end": 733.8,
+      "text": "Maybe she was there twice. So she has not had a close relationship with him. She hasn't spoken"
+    },
+    {
+      "start": 733.8,
+      "end": 738.52,
+      "text": "to him in months. And I think that's probably in her favor right now. And notably, she'll be the"
+    },
+    {
+      "start": 738.52,
+      "end": 743.56,
+      "text": "first woman to be governor of New York state, which is pretty remarkable considering New York's,"
+    },
+    {
+      "start": 744.44,
+      "end": 749.4,
+      "text": "you know, liberal legacy. And, you know, presumably, she is temporarily stepping in, but there will"
+    },
+    {
+      "start": 749.4,
+      "end": 756.04,
+      "text": "eventually be an election here. Right. November 2022. And it seems like Hoko should be the front"
+    },
+    {
+      "start": 756.04,
+      "end": 760.76,
+      "text": "runner. I mean, she'll have been in office as long as everything goes, right? For one and almost"
+    },
+    {
+      "start": 760.76,
+      "end": 766.36,
+      "text": "one and a half years by then, and assuming that she does a good job, I think that she would definitely"
+    },
+    {
+      "start": 766.36,
+      "end": 771.32,
+      "text": "be someone to beat. Of course, the other name mentioned is Attorney General Tish James, who we"
+    },
+    {
+      "start": 771.32,
+      "end": 776.6,
+      "text": "discussed earlier. She's a potential candidate, but she has not said at this point whether she's"
+    },
+    {
+      "start": 776.6,
+      "end": 783.08,
+      "text": "running or not, which is part of why Cuomo was trying to dismiss her investigation before he wasn't."
+    },
+    {
+      "start": 783.08,
+      "end": 791.24,
+      "text": "Right. I mean, this all feels striking and just how hard of a fall this was for governor Cuomo"
+    },
+    {
+      "start": 791.24,
+      "end": 797.4,
+      "text": "in politics, maybe more broadly, the Cuomo family legacy in New York state politics. But, you know,"
+    },
+    {
+      "start": 797.4,
+      "end": 802.68,
+      "text": "in thinking of the governor, right, you look back to less than a year ago, he won an Emmy for his"
+    },
+    {
+      "start": 802.68,
+      "end": 808.2,
+      "text": "COVID briefings. He had this book on leadership. Democrats were talking about his future on the"
+    },
+    {
+      "start": 808.2,
+      "end": 814.52,
+      "text": "national, possibly even presidential stage. And here we are today. Huge reversal of fortune. I mean,"
+    },
+    {
+      "start": 814.52,
+      "end": 819.08,
+      "text": "I think the daily COVID briefings where the nation got to know him really played to his strengths."
+    },
+    {
+      "start": 819.08,
+      "end": 824.52,
+      "text": "He was in charge at a time when federal leadership was lacking. He had his dad jokes and stories."
+    },
+    {
+      "start": 824.52,
+      "end": 829.08,
+      "text": "Personally, I was kind of happy for him after covering him for so long because he's never"
+    },
+    {
+      "start": 829.08,
+      "end": 834.68,
+      "text": "been well liked. But, you know, as we know now and those of us who covered him knew he has another"
+    },
+    {
+      "start": 834.68,
+      "end": 841.0,
+      "text": "side and that's very controlling, bullying and intimidating. You know, I think Andrew Cuomo, his"
+    },
+    {
+      "start": 841.0,
+      "end": 848.28,
+      "text": "legacy, seeing the Cuomo name kind of, you know, solid in this way. He's leaving in disgrace. It's a"
+    },
+    {
+      "start": 848.28,
+      "end": 852.92,
+      "text": "big shock for a lot of New Yorkers. It's it's not something that they ever saw coming. It's a"
+    },
+    {
+      "start": 852.92,
+      "end": 857.32,
+      "text": "shock to a lot of different communities, especially the Italian American community. For example,"
+    },
+    {
+      "start": 857.32,
+      "end": 861.96,
+      "text": "in New York State where they saw Mario Cuomo take the community and really make it feel like"
+    },
+    {
+      "start": 861.96,
+      "end": 869.24,
+      "text": "it was on a national level that wasn't a second-tier community. And, you know, to see this kind of fall"
+    },
+    {
+      "start": 869.24,
+      "end": 875.0,
+      "text": "apart, I think is disheartening for a lot of New Yorkers who thought that he was doing a good job on"
+    },
+    {
+      "start": 875.0,
+      "end": 881.08,
+      "text": "policy and didn't realize his personal side and what he was doing behind the scenes. And, you know,"
+    },
+    {
+      "start": 881.08,
+      "end": 886.6,
+      "text": "to see what's going to happen next for New York State, a place that, you know, really tries to"
+    },
+    {
+      "start": 886.6,
+      "end": 891.64,
+      "text": "be at the forefront of, you know, these kind of liberal policy making. What's going to happen there?"
+    },
+    {
+      "start": 892.36,
+      "end": 896.84,
+      "text": "I think it's a whole new generation that's coming forward. All right. Well, let's leave it there"
+    },
+    {
+      "start": 896.84,
+      "end": 901.72,
+      "text": "for today. Karen DeWayne of New York State Public Radio. Thank you so much for coming on. You're welcome."
+    },
+    {
+      "start": 902.92,
+      "end": 907.24,
+      "text": "I'm Asma Khaled. I cover the White House. And I'm Domenico Montenora, Senior Political Editor and"
+    },
+    {
+      "start": 907.24,
+      "end": 912.12,
+      "text": "Corresponding. And thank you all, as always, for listening to the NPR Politics Podcast."
+    },
+    {
+      "start": 920.44,
+      "end": 926.52,
+      "text": "Each story you hear on Planet Money starts with a question. What happens if we refund tariffs?"
+    },
+    {
+      "start": 927.16,
+      "end": 933.88,
+      "text": "Why are groceries so expensive? At NPR, we stand for your right to be curious because the"
+    },
+    {
+      "start": 933.88,
+      "end": 940.44,
+      "text": "forces shaping our world can be hard to see. Follow NPR's Planet Money wherever you get your podcasts"
+    },
+    {
+      "start": 940.44,
+      "end": 949.8,
+      "text": "and start seeing how the economy really works."
+    }
+  ],
+  "full_text": "This is our glass. On this American life, one thing we like is a good mystery. Sometimes about really big things, but most times, the little mysteries are the best. Our lost and found is currently filled with pants. I don't know, I've never seen this happen. This is true. Mysteries have every size, each week, this American life, wherever you get your podcasts. Today USA, it's miles, and Mellon, calling in from sunny Sydney, where we're about to drive to the beach. This podcast was recorded at 108 PM Eastern time on Wednesday, August 11th. Things may have changed since this podcast was whilst recorded, like the sand between our toes and the saltwater and our skin. But no matter what, remember this. We're all in this together. Stay safe. Okay, enjoy the show. Good for you, fellas. I guess. I can't tell if they're trolling us by their, like, luxurious time on the beach. We'll be sitting here in the sear. Either way, though, it sounds like fun. Hey there, it's the NPR politics podcast. I'm Asma Khalid. I cover the White House. And I'm Danielle Kurtz-Layman. I cover demographics and culture. And today on the show, we're going to be talking about New York Governor Andrew Cuomo, frankly, the shocking news that he'll be resigning. I say shocking, because this announcement comes after the governor had been defiantly refusing to step down despite a damning report of sexual harassment allegations. New York tough means New York loving. And I love New York. And I love you. And everything I have ever done has been motivated by that love. And I would never want to be unhelpful in any way. And I think that given the circumstances, the best way I can help now is if I step aside and let government get back to governing. So we are no New York political experts. So we invited one of our friends from New York state public radio Karen Dewitt on the show. Hey there, Karen. Hey, and Karen, thank you for joining us. You have covered the governor and the Cuomo family for a long time. Yes, I certainly have. I've been on the speak for 30 years. You know, to those of us around the country, to non-New Yorkers, a lot of people really got to know Governor Cuomo through those snazzy press conferences he held during the early days of the pandemic. And you know, some Democrats thought of him as a hero last year. And now here he's fallen. I mean, rather dramatically. Did his resignation surprise you? You know, not completely. We knew it was going to have to come in the next couple of months as it became clear that he wasn't going to be able to win this political fight. I mean, the Attorney General's report was just so scathing. I thought he was maybe going to hang on until just before the assembly drafted their articles of impeachment because they were headed down that road. And the governor might seek a face-saving deal, maybe no impeachment. I won't seek a fourth term in office, but on Monday, the assembly speaker said absolutely not. No deals. And I think then the handwriting was on the wall. And he knew that there was just too much political weight. And it was better to leave now than to just be dragged through an impeachment fight that he was not going to win. So I want people to understand the scope of the allegations against Governor Cuomo. Let's take a listen to what New York's Attorney General Tish James said, detailing the findings of the Independent Investigation. The Independent's investigation found that Governor Cuomo sexually harassed multiple women, many of whom were young women by engaging in unwanted groping, kisses, hugging, and by making inappropriate comments. Further, the governor and his senior team took actions to retaliate against at least one former employee for coming forward with her story, her truth. The Attorney General went on to say that the governor's office was a toxic work environment that enabled harassment and made people feel uncomfortable voicing complaints. He has flat out denied some of the accusations, but a lot of his response has been essentially saying that his intentions were misinterpreted by these women. And yet he's decided to resign under pressure anyway. Karen, allegations, the first allegations, we should say, surfaced months ago. So how was the governor able to hold on to his job for so long? Well, he said, wait for the report. He said, I trust Attorney General Tish James, at least he said that initially. At one point, he predicted he'd be exonerated. And then as the report was going on in the final weeks, he started imputing the motives of Attorney General Tish James and her investigators saying it was all political. But really, he was a very powerful guy. People were afraid. And you have people like union leaders who needed things from him. He also was really good in the last few months of building back his reputation. He first started appearing at events with key allies who were still sticking with him. And then he kept building out. He was appearing with politicians who had already asked him to resign. So it seemed like that strategy was working at least until we saw the contents of that report. You know, with these allegations first surfaced, I will say, you know, there were certainly some of us who watch national politics who thought that Governor Cuomo might kind of fight to the death that he would hang on. And in seeing his resignation, do you interpret that the line of what kind of behavior politicians can be held accountable for has shifted? I'm not sure about that. I think it's really, really hard to draw huge conclusions about, you know, how effective it has the me to movement band. Does this mean that now politicians can be ousted for XYZ? Like it's hard to draw anything too big from that, but one very important thing that I want to get at here that this all has made me think of is about that line between your personal and your professional life, right? Because this is a thing that we have been discussing, talking about obsessing over for a, for decades, if not longer. I mean, this all made me think of Bill Clinton because Bill Clinton back in 1998, one of his defenses about Monica Lewinsky about his affair with her was, well, to quote him directly, nothing is more important to me personally, but it is private and I intend to reclaim my family life for my family. It's nobody's business but ours. Even presidents have private lives. He was saying, look, my behavior, my bad behavior on the side does not affect my professional life. Well, recently as a culture, we have been reassessing Bill Clinton. And one of the things that many critics of his have said is no, look, you had power and you abused that power. Well, similarly, this has come up with Cuomo, right? Because what made me think of this was an interaction at a press conference with Joe Biden yesterday when reporter Ed O'Keefe asked him this question. He was someone who supported your campaign early on. No, you call him to resign. No, you condemn to the alleged behavior. But you're someone who spends a lot of time with mayors and governors. How would you assess his 10-and-a-half years as governor of the state? In terms of personal behavior or what he's done as a governor. He's done as a governor. But he's done a hell of a job. But he's done a hell of a job. And I mean, both on everything from access to voting to infrastructure to a whole range of things. That's why it's so Biden separated out the personal from the political and this created an argument with Caitlin Collins of CNN. Can you really say that he has done the quote, he's accused of sexually harassing him? Look, he has two more questions. I asked the substantive, should he remain as governor as one question? And women should be believed when they make accusations that are able to on the face of them make sense and investigate it, they're investigated and the judgment was made that what they said was correct. That's one thing. The question is, did he do a good job in infrastructure? How's the question? He did. Look, I think that we are wrestling with that question much more intensely now than perhaps we used to and not and not only in the political realm. I mean, look, the allegations are not at all the same, but this to me is similar to something that we've been talking about in arts and pop culture, you know, can you like a Woody Allen movie, even if you believe the allegations against him are abhorrent? Similarly, can you appreciate Cuomo's role in getting gay marriage passed, even if you really find his allegations abhorrent? I think this is another flavor of that. And this is something that we are finding newer and newer, unfortunately, newer cases to have to wrestle with this question. And on a related point, how Republicans and Democrats feel about allegations of sexual harassment, the broader Me Too movement, differs. I mean, a lot of this has become another partisan line in a big broad partisan fight about a lot of things. Absolutely. All right, Danielle, thank you as always for joining us. Yes, absolutely. Thank you. We're going to take a quick break and we'll have lots more to talk about in a minute. Every episode of It's Been a Minute, NPR's What's Happening in Culture Podcast starts by asking three questions. Who? How? Why now? If the culture is asking it, we're talking about it. At NPR, we stand for your right to be curious and indulge your cultural curiosity. Follow It's been a minute wherever you get your podcasts and we'll break down the zeitgeist topics that are filling your feed. NPR's Planet Money Summer School is now in session. Everything you want to know about investing from expert guest professors. New classes every Wednesday till Labor Day and the Planet Money Podcast feed. And we're back. And joining us now is Senior Political Editor in Correspondent, Dominico Montanaro. Hey, Dominico. Great to be with you, Asma. So let's talk about what is next in New York politics. When does Governor Cuomo officially leave and who takes over for him? Well, he said that he's out in the next 14 days, his resignation effective 14 days from yesterday. And who will take over will be his Lieutenant Governor, Kathy Hochel, who interestingly got her start after a scandal where she ran in 2011 in a special election after you might remember the name Chris Lee, who was an upstate New York Senator who was pushed out by Speaker John Banner. He was a Republican who had sent a shirtless photo of himself. And that is how she wound up running in a special election and winning that seat to want her. Oh my goodness, even I don't remember that. Kathy Hochel is from Buffalo in Western New York. It's unusual for her to be now going to be governor because usually the governors are from Downstate. She's also, at least was more conservative than most of the Democrats in New York state are now. She once got an a rating from the NRA when she was running for one of her elections. She also held a lot of local offices, but now she's pro a gun control. And she was chosen by Cuomo in 2014 to balance the ticket. And since then, she's pretty much been a cheerleader for Cuomo, traveling the state, going sometimes starting in Buffalo, going to New York City in between Rochester and Syracuse and just, you know, singing his praises and, you know, promoting his programs. But doing that, she made a lot of connections that are going to serve her really well, I think, right now. So even though she's not a household name at all, she's well-known about in the movers and shakers of New York. But one important point, she is not part of Andrew Cuomo's inner circle. You might remember you almost never saw her at the COVID briefings of all the ones that he did. Maybe she was there twice. So she has not had a close relationship with him. She hasn't spoken to him in months. And I think that's probably in her favor right now. And notably, she'll be the first woman to be governor of New York state, which is pretty remarkable considering New York's, you know, liberal legacy. And, you know, presumably, she is temporarily stepping in, but there will eventually be an election here. Right. November 2022. And it seems like Hoko should be the front runner. I mean, she'll have been in office as long as everything goes, right? For one and almost one and a half years by then, and assuming that she does a good job, I think that she would definitely be someone to beat. Of course, the other name mentioned is Attorney General Tish James, who we discussed earlier. She's a potential candidate, but she has not said at this point whether she's running or not, which is part of why Cuomo was trying to dismiss her investigation before he wasn't. Right. I mean, this all feels striking and just how hard of a fall this was for governor Cuomo in politics, maybe more broadly, the Cuomo family legacy in New York state politics. But, you know, in thinking of the governor, right, you look back to less than a year ago, he won an Emmy for his COVID briefings. He had this book on leadership. Democrats were talking about his future on the national, possibly even presidential stage. And here we are today. Huge reversal of fortune. I mean, I think the daily COVID briefings where the nation got to know him really played to his strengths. He was in charge at a time when federal leadership was lacking. He had his dad jokes and stories. Personally, I was kind of happy for him after covering him for so long because he's never been well liked. But, you know, as we know now and those of us who covered him knew he has another side and that's very controlling, bullying and intimidating. You know, I think Andrew Cuomo, his legacy, seeing the Cuomo name kind of, you know, solid in this way. He's leaving in disgrace. It's a big shock for a lot of New Yorkers. It's it's not something that they ever saw coming. It's a shock to a lot of different communities, especially the Italian American community. For example, in New York State where they saw Mario Cuomo take the community and really make it feel like it was on a national level that wasn't a second-tier community. And, you know, to see this kind of fall apart, I think is disheartening for a lot of New Yorkers who thought that he was doing a good job on policy and didn't realize his personal side and what he was doing behind the scenes. And, you know, to see what's going to happen next for New York State, a place that, you know, really tries to be at the forefront of, you know, these kind of liberal policy making. What's going to happen there? I think it's a whole new generation that's coming forward. All right. Well, let's leave it there for today. Karen DeWayne of New York State Public Radio. Thank you so much for coming on. You're welcome. I'm Asma Khaled. I cover the White House. And I'm Domenico Montenora, Senior Political Editor and Corresponding. And thank you all, as always, for listening to the NPR Politics Podcast. Each story you hear on Planet Money starts with a question. What happens if we refund tariffs? Why are groceries so expensive? At NPR, we stand for your right to be curious because the forces shaping our world can be hard to see. Follow NPR's Planet Money wherever you get your podcasts and start seeing how the economy really works."
+}

@@ -1,0 +1,1698 @@
+{
+  "language": "en",
+  "language_probability": 0.997,
+  "duration_sec": 1484.03,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.04,
+      "text": "Ah Vegas, home of swinging jazz, drunken mischief, and the dream of getting rich, slot"
+    },
+    {
+      "start": 8.04,
+      "end": 13.26,
+      "text": "machines all around with the constant echo of people winning money everywhere."
+    },
+    {
+      "start": 13.26,
+      "end": 16.12,
+      "text": "But the thing is, the casino always wins."
+    },
+    {
+      "start": 16.12,
+      "end": 19.88,
+      "text": "The machines and the games are built in such a way that, in the long run, the player will"
+    },
+    {
+      "start": 19.88,
+      "end": 22.36,
+      "text": "eventually lose."
+    },
+    {
+      "start": 22.36,
+      "end": 27.16,
+      "text": "Almost every single bat you can place in Vegas has the odds in the house's favor."
+    },
+    {
+      "start": 27.16,
+      "end": 30.96,
+      "text": "But millions of people play, looking for ways they can cheat the system."
+    },
+    {
+      "start": 30.96,
+      "end": 36.6,
+      "text": "But what if you found a way to actually swing the odds in your favor, and let you win whenever"
+    },
+    {
+      "start": 36.6,
+      "end": 41.36,
+      "text": "you want it?"
+    },
+    {
+      "start": 41.36,
+      "end": 47.44,
+      "text": "These are true stories from the dark side of the internet."
+    },
+    {
+      "start": 47.44,
+      "end": 50.72,
+      "text": "I'm Jack Recyder."
+    },
+    {
+      "start": 50.72,
+      "end": 68.56,
+      "text": "This is Dark Net Diaries."
+    },
+    {
+      "start": 68.56,
+      "end": 70.88,
+      "text": "This episode is sponsored by DRAWDA."
+    },
+    {
+      "start": 70.88,
+      "end": 75.04,
+      "text": "Let's face it, if you're leading GRC at your organization, chances are you're drowning"
+    },
+    {
+      "start": 75.04,
+      "end": 80.02,
+      "text": "in a sea of spreadsheets every day, balancing security, risk, and compliance in an ever"
+    },
+    {
+      "start": 80.02,
+      "end": 84.62,
+      "text": "changing landscape of threats and regulatory frameworks can feel like running a never-ending"
+    },
+    {
+      "start": 84.62,
+      "end": 85.62,
+      "text": "marathon."
+    },
+    {
+      "start": 85.62,
+      "end": 90.58,
+      "text": "Enter DRAWDA's agentic trust management platform designed for leaders like you."
+    },
+    {
+      "start": 90.58,
+      "end": 95.26,
+      "text": "DRAWDA automates the tedious tasks, security questionnaires, responses, continuous evidence"
+    },
+    {
+      "start": 95.26,
+      "end": 99.42,
+      "text": "collection, and much more, saving you hundreds of hours each year."
+    },
+    {
+      "start": 99.42,
+      "end": 103.38,
+      "text": "With DRAWDA, you can spend less time chasing documents and more time solving real security"
+    },
+    {
+      "start": 103.38,
+      "end": 104.38,
+      "text": "problems."
+    },
+    {
+      "start": 104.38,
+      "end": 108.86,
+      "text": "With DRAWDA, you also get access to a powerful trust center, a live customizable product"
+    },
+    {
+      "start": 108.86,
+      "end": 114.1,
+      "text": "that supports you in expediting your never-ending security review requests in the deal process."
+    },
+    {
+      "start": 114.1,
+      "end": 118.22,
+      "text": "It's perfect for sharing your security posture with stakeholders or potential customers"
+    },
+    {
+      "start": 118.22,
+      "end": 122.58,
+      "text": "cutting down on the back and forth questions and building trust at every interaction."
+    },
+    {
+      "start": 122.58,
+      "end": 126.54,
+      "text": "Ready to modernize your GRC program and take back your time?"
+    },
+    {
+      "start": 126.54,
+      "end": 130.06,
+      "text": "Visit DRAWDA.com slash darknet diaries to learn more."
+    },
+    {
+      "start": 130.06,
+      "end": 133.5,
+      "text": "That's DRAWDA spelled D-R-A-T-A."
+    },
+    {
+      "start": 133.5,
+      "end": 136.26,
+      "text": "DRAWDA.com slash darknet diaries."
+    },
+    {
+      "start": 139.42,
+      "end": 143.62,
+      "text": "This episode is sponsored by Vanta."
+    },
+    {
+      "start": 143.62,
+      "end": 147.42,
+      "text": "What's the one thing in business that's spreading as fast as AI?"
+    },
+    {
+      "start": 147.42,
+      "end": 149.18,
+      "text": "AI risk."
+    },
+    {
+      "start": 149.18,
+      "end": 153.82,
+      "text": "Every new tool your team signs up for, every vendor that turns on AI features, every new"
+    },
+    {
+      "start": 153.82,
+      "end": 158.66,
+      "text": "integration, each one is an opportunity for something to go wrong, and most security"
+    },
+    {
+      "start": 158.66,
+      "end": 161.94,
+      "text": "programs weren't built for AI's pace of growth."
+    },
+    {
+      "start": 161.94,
+      "end": 162.94,
+      "text": "Enter Vanta."
+    },
+    {
+      "start": 162.94,
+      "end": 168.66,
+      "text": "Vanta is the number one agentic trust platform used by over 16,000 fast moving companies"
+    },
+    {
+      "start": 168.66,
+      "end": 172.98,
+      "text": "like Ramp, Cursor, and Harvey to ensure they're always audit ready."
+    },
+    {
+      "start": 172.98,
+      "end": 177.38,
+      "text": "And now Vanta is helping companies like yours watch for the risks that show up between"
+    },
+    {
+      "start": 177.38,
+      "end": 181.74,
+      "text": "audits across your vendors, your AI tools, your whole environment."
+    },
+    {
+      "start": 181.74,
+      "end": 182.74,
+      "text": "How?"
+    },
+    {
+      "start": 182.74,
+      "end": 187.94,
+      "text": "The Vanta agent works like a 24-7 GRC engineer in the background, finding issues, drafting"
+    },
+    {
+      "start": 187.94,
+      "end": 192.7,
+      "text": "fixes for you, and cutting vendor assessment time by up to 50%."
+    },
+    {
+      "start": 192.7,
+      "end": 196.94,
+      "text": "Whether you're a fast growing startup or a global enterprise, Vanta is here to help you automate"
+    },
+    {
+      "start": 196.94,
+      "end": 200.18,
+      "text": "your security and compliance and earn and prove trust."
+    },
+    {
+      "start": 200.18,
+      "end": 203.02,
+      "text": "Get started today at Vanta.com-size-darknet."
+    },
+    {
+      "start": 203.02,
+      "end": 211.74,
+      "text": "That's spelled V-A-N-T-A-Vanta.com-slash-darknet."
+    },
+    {
+      "start": 211.74,
+      "end": 216.34,
+      "text": "For a short while in my life, I was a craft dealer in Las Vegas, Nevada, and it always intrigued"
+    },
+    {
+      "start": 216.34,
+      "end": 220.22,
+      "text": "me to see the different bedding systems people would use, thinking they found a method"
+    },
+    {
+      "start": 220.22,
+      "end": 221.22,
+      "text": "for winning."
+    },
+    {
+      "start": 221.22,
+      "end": 225.26,
+      "text": "While walking around the casino floor, you can see some of these in action."
+    },
+    {
+      "start": 225.34,
+      "end": 229.18,
+      "text": "I've seen people play some lucky coin on their slot machine or wave a special feather"
+    },
+    {
+      "start": 229.18,
+      "end": 231.46,
+      "text": "in the air on every roll of the dice."
+    },
+    {
+      "start": 231.46,
+      "end": 236.26,
+      "text": "I've seen people count cards and write down all of their spins and outcomes."
+    },
+    {
+      "start": 236.26,
+      "end": 239.98,
+      "text": "Each are looking for a way to move that edge in their favor to give them a long-term"
+    },
+    {
+      "start": 239.98,
+      "end": 241.46,
+      "text": "winning strategy."
+    },
+    {
+      "start": 241.46,
+      "end": 243.62,
+      "text": "Some people take this very seriously."
+    },
+    {
+      "start": 243.62,
+      "end": 247.3,
+      "text": "Most of the series slot machine hackers will purchase the machine and try rigging it"
+    },
+    {
+      "start": 247.3,
+      "end": 248.3,
+      "text": "at home."
+    },
+    {
+      "start": 248.3,
+      "end": 252.06,
+      "text": "They play around with adding various objects to the machine to attempt to make it malfunction"
+    },
+    {
+      "start": 252.06,
+      "end": 253.26,
+      "text": "and to spit out cash."
+    },
+    {
+      "start": 253.46,
+      "end": 256.9,
+      "text": "There are loads of slot machine hacking devices that exist today."
+    },
+    {
+      "start": 256.9,
+      "end": 260.34,
+      "text": "One is called the monkey paw, and it's a device that has a little light in it that you"
+    },
+    {
+      "start": 260.34,
+      "end": 262.66,
+      "text": "stick up the coin hopper of the machine."
+    },
+    {
+      "start": 262.66,
+      "end": 267.14,
+      "text": "In this trick the machine to think that when the payout occurred, the coin never fell."
+    },
+    {
+      "start": 267.14,
+      "end": 269.1,
+      "text": "Thus, making another coin fall."
+    },
+    {
+      "start": 269.1,
+      "end": 273.38,
+      "text": "A slot thief can steal all the coins of the slot machine in just a few minutes."
+    },
+    {
+      "start": 273.38,
+      "end": 276.3,
+      "text": "Another common slot machine hacking tool is the old EMP."
+    },
+    {
+      "start": 276.3,
+      "end": 280.5,
+      "text": "By placing an electromagnetic pulse around certain slot machines, it can cause the machine"
+    },
+    {
+      "start": 280.5,
+      "end": 285.02,
+      "text": "to behave abnormally and do things like give you instant credits or payout more than"
+    },
+    {
+      "start": 285.02,
+      "end": 286.02,
+      "text": "it should."
+    },
+    {
+      "start": 286.02,
+      "end": 289.9,
+      "text": "But being caught using devices like this is almost immediate prison time."
+    },
+    {
+      "start": 289.9,
+      "end": 295.54,
+      "text": "The penalties are harsh and strict, and it's a big risk for thieves."
+    },
+    {
+      "start": 295.54,
+      "end": 301.42,
+      "text": "John Kane is a virtuoso pianist."
+    },
+    {
+      "start": 301.42,
+      "end": 307.22,
+      "text": "Now at 50 years old, he's been an expert pianist for the last 40 years, playing for large audiences,"
+    },
+    {
+      "start": 307.22,
+      "end": 310.02,
+      "text": "teaching piano, selling his recordings."
+    },
+    {
+      "start": 310.02,
+      "end": 313.94,
+      "text": "He lives in Las Vegas and runs a management consulting firm, which claims to have 30"
+    },
+    {
+      "start": 313.94,
+      "end": 316.98,
+      "text": "of the Fortune 100 companies as his clients."
+    },
+    {
+      "start": 316.98,
+      "end": 321.86,
+      "text": "By 2005, John's business was lucrative, he was living in a large house in the northeast"
+    },
+    {
+      "start": 321.86,
+      "end": 327.5,
+      "text": "end of Vegas, in it he had three Steinway grand pianos, and one of his hobbies was model"
+    },
+    {
+      "start": 327.5,
+      "end": 328.82,
+      "text": "railroad trains."
+    },
+    {
+      "start": 328.82,
+      "end": 332.58,
+      "text": "One of his spare bedrooms showcased an entire miniature town with a model train running"
+    },
+    {
+      "start": 332.58,
+      "end": 336.18,
+      "text": "through it with exquisite attention to detail."
+    },
+    {
+      "start": 336.18,
+      "end": 343.34,
+      "text": "Besides loving the piano and building model trains, he also loved the thrill of gambling."
+    },
+    {
+      "start": 343.34,
+      "end": 348.38,
+      "text": "This went on for years, but by 2006, he was severely addicted."
+    },
+    {
+      "start": 348.38,
+      "end": 354.38,
+      "text": "That year he blew through $500,000 in gambling, often at the Boulder Station Casino."
+    },
+    {
+      "start": 354.38,
+      "end": 356.82,
+      "text": "His favorite game is Videopoker."
+    },
+    {
+      "start": 356.82,
+      "end": 361.02,
+      "text": "Videopoker is a simple yet exciting game, you're given five cards with the option of throwing"
+    },
+    {
+      "start": 361.02,
+      "end": 365.94,
+      "text": "out any of those cards to get a new one, and the goal is to get the best hair possible."
+    },
+    {
+      "start": 365.94,
+      "end": 371.46,
+      "text": "One can win anywhere from the one set you put in the machine to $1,000 on the jackpot."
+    },
+    {
+      "start": 371.46,
+      "end": 375.86,
+      "text": "John spent a large amount of time playing a Videopoker game called Game King, made by"
+    },
+    {
+      "start": 375.86,
+      "end": 376.86,
+      "text": "IGT."
+    },
+    {
+      "start": 376.86,
+      "end": 379.26,
+      "text": "This is the most popular video slot in Vegas."
+    },
+    {
+      "start": 379.26,
+      "end": 385.26,
+      "text": "It contains such games as Duce's Wild, Jacks or Better, Triple Play, and Bonus Poker."
+    },
+    {
+      "start": 385.26,
+      "end": 389.26,
+      "text": "His penis hands would grace the buttons of the machine with style and elegance."
+    },
+    {
+      "start": 389.26,
+      "end": 394.66,
+      "text": "We play for hours at a time, and thousands of games of poker."
+    },
+    {
+      "start": 394.66,
+      "end": 398.34,
+      "text": "One day, something weird happened."
+    },
+    {
+      "start": 398.34,
+      "end": 403.3,
+      "text": "In April 2009, he was playing the Game King Videopoker machine at the Fremont Casino in"
+    },
+    {
+      "start": 403.3,
+      "end": 408.46,
+      "text": "downtown Las Vegas, and he was trying to change his bet and hit some wrong buttons, and"
+    },
+    {
+      "start": 408.46,
+      "end": 413.94,
+      "text": "all of a sudden his machine was indicating that he had won over $1,000, without even placing"
+    },
+    {
+      "start": 413.94,
+      "end": 415.14,
+      "text": "a bet."
+    },
+    {
+      "start": 415.14,
+      "end": 418.34,
+      "text": "He knew right away this wasn't right, and the game malfunctioned on him."
+    },
+    {
+      "start": 418.34,
+      "end": 422.3,
+      "text": "His payout was so big that Casino attendant had to deliver it by hand."
+    },
+    {
+      "start": 422.3,
+      "end": 425.5,
+      "text": "He told the attendant he thinks that there was an error, but the attendant just thought"
+    },
+    {
+      "start": 425.5,
+      "end": 427.66,
+      "text": "he was joking and paid it anyways."
+    },
+    {
+      "start": 427.66,
+      "end": 429.38,
+      "text": "He tried replicating the issue."
+    },
+    {
+      "start": 429.38,
+      "end": 434.06,
+      "text": "He spent hours more playing, and trying to make this strange behavior happen again."
+    },
+    {
+      "start": 434.06,
+      "end": 437.46,
+      "text": "John phoned a friend."
+    },
+    {
+      "start": 437.46,
+      "end": 441.06,
+      "text": "Years earlier, John had gambling friend named Andre Nester."
+    },
+    {
+      "start": 441.06,
+      "end": 444.18,
+      "text": "Andre and John met through an AOL chat room for Vegas locals."
+    },
+    {
+      "start": 444.18,
+      "end": 448.58,
+      "text": "They shared the same addiction to gambling, and would often sit side by side playing various"
+    },
+    {
+      "start": 448.58,
+      "end": 449.58,
+      "text": "slots."
+    },
+    {
+      "start": 449.62,
+      "end": 453.94,
+      "text": "Andre was 13 years younger than John, and worked answering phones for a bank."
+    },
+    {
+      "start": 453.94,
+      "end": 458.94,
+      "text": "He made considerably less than John, but still managed to lose about $20,000 a year gambling"
+    },
+    {
+      "start": 458.94,
+      "end": 461.62,
+      "text": "for the six years he lived in Vegas."
+    },
+    {
+      "start": 461.62,
+      "end": 465.7,
+      "text": "After that, he called it quits, and moved to quiet town in Pennsylvania, where he'd only"
+    },
+    {
+      "start": 465.7,
+      "end": 467.5,
+      "text": "occasionally play the lottery."
+    },
+    {
+      "start": 467.5,
+      "end": 470.66,
+      "text": "An Andre had been living in Pennsylvania for the last two years."
+    },
+    {
+      "start": 470.66,
+      "end": 474.78,
+      "text": "John called Andre and told him about this bug he found in the Videopoker machine, and that"
+    },
+    {
+      "start": 474.78,
+      "end": 477.22,
+      "text": "he thinks he might be able to replicate it."
+    },
+    {
+      "start": 477.22,
+      "end": 479.46,
+      "text": "Andre was immediately interested."
+    },
+    {
+      "start": 479.46,
+      "end": 483.74,
+      "text": "He drove to the airport that night, and waited all night until the next flight to Vegas."
+    },
+    {
+      "start": 483.74,
+      "end": 488.02,
+      "text": "John picked Andre up in the Karen Airport, grabbed breakfast, and then went right back"
+    },
+    {
+      "start": 488.02,
+      "end": 493.18,
+      "text": "to the freemark, and sat side by side on the two game-king Videopoker machines."
+    },
+    {
+      "start": 493.18,
+      "end": 497.34,
+      "text": "John had some ideas on how to trigger the bug, but he didn't know for sure how to reliably"
+    },
+    {
+      "start": 497.34,
+      "end": 498.34,
+      "text": "do it."
+    },
+    {
+      "start": 498.34,
+      "end": 501.58,
+      "text": "He explained to Andre what he thought was the method, and the two got to work looking for"
+    },
+    {
+      "start": 501.58,
+      "end": 502.58,
+      "text": "the bug."
+    },
+    {
+      "start": 502.58,
+      "end": 506.34,
+      "text": "He would try various biting strategies, different games, combination of button pushing"
+    },
+    {
+      "start": 506.34,
+      "end": 507.46,
+      "text": "and different bad levels."
+    },
+    {
+      "start": 507.98,
+      "end": 511.74,
+      "text": "And every now and then, they were able to trigger the bug, but it wasn't consistent."
+    },
+    {
+      "start": 511.74,
+      "end": 515.3,
+      "text": "The game they were playing would let them bet anywhere from one cent to fifty cents a"
+    },
+    {
+      "start": 515.3,
+      "end": 516.3,
+      "text": "hand."
+    },
+    {
+      "start": 516.3,
+      "end": 520.18,
+      "text": "The bug they found would let them change their bet after the win."
+    },
+    {
+      "start": 520.18,
+      "end": 523.9,
+      "text": "So they could play for hours losing only pennies, but then when a big hand would show up"
+    },
+    {
+      "start": 523.9,
+      "end": 528.62,
+      "text": "like four of a kind, they could change their bet to fifty cents, and immediately they'd"
+    },
+    {
+      "start": 528.62,
+      "end": 533.1,
+      "text": "get the winnings for a fifty cent wager instead of a one cent wager."
+    },
+    {
+      "start": 533.1,
+      "end": 536.54,
+      "text": "This would result in thousands of dollars for a win like this."
+    },
+    {
+      "start": 536.54,
+      "end": 540.58,
+      "text": "After hours of playing side by side, they figured out the exact sequence that would need"
+    },
+    {
+      "start": 540.58,
+      "end": 543.5,
+      "text": "to be done for an extra large payout to happen."
+    },
+    {
+      "start": 543.5,
+      "end": 549.94,
+      "text": "They hit numerous jackpots at night, and left to have a celebratory dinner."
+    },
+    {
+      "start": 549.94,
+      "end": 551.78,
+      "text": "The two started mapping out their plans."
+    },
+    {
+      "start": 551.78,
+      "end": 556.74,
+      "text": "Fortunately for them, the Game King Videopoker machine is very popular in Vegas."
+    },
+    {
+      "start": 556.74,
+      "end": 561.22,
+      "text": "It's not only in casinos, but it's also in diners and gas stations and pretty much everywhere."
+    },
+    {
+      "start": 561.22,
+      "end": 564.98,
+      "text": "They knew if they hit the same machine every night, they'd come under suspicion, so they"
+    },
+    {
+      "start": 564.98,
+      "end": 569.42,
+      "text": "planned out how they'd make their way across town, hitting different casinos."
+    },
+    {
+      "start": 569.42,
+      "end": 571.14,
+      "text": "John was worried about Andre, though."
+    },
+    {
+      "start": 571.14,
+      "end": 575.08,
+      "text": "He feared that even if Andre had won a lot of money, he'd just give it right back on"
+    },
+    {
+      "start": 575.08,
+      "end": 577.22,
+      "text": "the red light or blackjack tables."
+    },
+    {
+      "start": 577.22,
+      "end": 581.82,
+      "text": "So John asked Andre, if you had a million dollars, what ten things would you do, and"
+    },
+    {
+      "start": 581.82,
+      "end": 584.42,
+      "text": "asked Andre to really think about it?"
+    },
+    {
+      "start": 584.42,
+      "end": 587.78,
+      "text": "The two went back to John Towns for the night."
+    },
+    {
+      "start": 587.78,
+      "end": 591.22,
+      "text": "They spent another day at the Fremont to make sure their strategy worked, and sure enough"
+    },
+    {
+      "start": 591.22,
+      "end": 594.46,
+      "text": "it worked great."
+    },
+    {
+      "start": 594.46,
+      "end": 599.62,
+      "text": "Then they made their way to another casino, same game, same strategy, but the exploit didn't"
+    },
+    {
+      "start": 599.62,
+      "end": 600.62,
+      "text": "work."
+    },
+    {
+      "start": 600.62,
+      "end": 604.92,
+      "text": "They tried numerous other casinos, they hilted, hard rock, lucksore, stratosphere, and"
+    },
+    {
+      "start": 604.92,
+      "end": 605.92,
+      "text": "tropicana."
+    },
+    {
+      "start": 605.92,
+      "end": 609.42,
+      "text": "None of the Game King Videopoker games would produce the same exploit."
+    },
+    {
+      "start": 609.42,
+      "end": 613.7,
+      "text": "They went back to the Fremont, but sure enough, it worked great there."
+    },
+    {
+      "start": 613.7,
+      "end": 618.02,
+      "text": "The two were baffled, so Andre decided to head back to the airport and fly back home"
+    },
+    {
+      "start": 618.02,
+      "end": 619.02,
+      "text": "to Pennsylvania."
+    },
+    {
+      "start": 619.02,
+      "end": 624.34,
+      "text": "And at the airport, Andre lost another $700 gambling at the Videopoker machine's there."
+    },
+    {
+      "start": 624.34,
+      "end": 627.98,
+      "text": "And Andre still left with $8,000 more than what he came with."
+    },
+    {
+      "start": 627.98,
+      "end": 632.18,
+      "text": "John went back to the Fremont, and sat at another neon signs with the 90s top 40 music"
+    },
+    {
+      "start": 632.18,
+      "end": 637.94,
+      "text": "playing, and smokes whirling all around, and he continued playing poker."
+    },
+    {
+      "start": 637.94,
+      "end": 641.14,
+      "text": "He kept winning, and kept playing, and kept winning."
+    },
+    {
+      "start": 641.14,
+      "end": 645.26,
+      "text": "And the slot manager noticed the Game King Videopoker machines were all losing a lot"
+    },
+    {
+      "start": 645.26,
+      "end": 647.1,
+      "text": "of money for the casino."
+    },
+    {
+      "start": 647.1,
+      "end": 651.38,
+      "text": "The slot manager told John that they are disabling the double up feature on these machines."
+    },
+    {
+      "start": 651.38,
+      "end": 654.62,
+      "text": "This feature allowed players to double their winnings or lose everything."
+    },
+    {
+      "start": 654.62,
+      "end": 658.74,
+      "text": "John was using this feature every time he could, and the slot manager knew it."
+    },
+    {
+      "start": 658.74,
+      "end": 662.26,
+      "text": "John was not too worried that the feature would be disabled since it was the bug that would"
+    },
+    {
+      "start": 662.26,
+      "end": 666.82,
+      "text": "let him win, and not the double up feature, but when John returned the next day to play"
+    },
+    {
+      "start": 666.82,
+      "end": 670.74,
+      "text": "at the Fremont, the bug wouldn't work."
+    },
+    {
+      "start": 670.74,
+      "end": 674.86,
+      "text": "John was baffled, and he called Andre up to explain, and Andre immediately realized"
+    },
+    {
+      "start": 674.86,
+      "end": 678.02,
+      "text": "the missing link to their exploit was the double up feature."
+    },
+    {
+      "start": 678.02,
+      "end": 681.7,
+      "text": "With it on, the exploit worked, and with it off, it didn't."
+    },
+    {
+      "start": 681.7,
+      "end": 687.46,
+      "text": "So Andre jumped on another plane and headed back to Vegas."
+    },
+    {
+      "start": 687.46,
+      "end": 690.98,
+      "text": "The double up feature on these games had been turned off because many players don't like"
+    },
+    {
+      "start": 690.98,
+      "end": 695.34,
+      "text": "that feature, but you can ask the gaming attendant to enable the feature, and sometimes they'll"
+    },
+    {
+      "start": 695.34,
+      "end": 696.34,
+      "text": "do it for you."
+    },
+    {
+      "start": 696.34,
+      "end": 700.1,
+      "text": "So John and Andre went to a new casino, and asked the attendant to enable the double up"
+    },
+    {
+      "start": 700.1,
+      "end": 702.5,
+      "text": "feature in a way they went."
+    },
+    {
+      "start": 702.5,
+      "end": 707.1,
+      "text": "Andre started playing, and he hit four of a kind which awarded him $500, and he tapped"
+    },
+    {
+      "start": 707.1,
+      "end": 713.54,
+      "text": "the magic button sequence, and she said, his $500 instantly became a $10,000 jackpot."
+    },
+    {
+      "start": 713.54,
+      "end": 717.78,
+      "text": "They cracked the code, and realized they could go to any casino now, and make their money."
+    },
+    {
+      "start": 717.78,
+      "end": 722.54,
+      "text": "The plan was working, they were unstoppable, they had almost endless amounts of machines"
+    },
+    {
+      "start": 722.54,
+      "end": 726.74,
+      "text": "they could exploit now, with tens of thousands of jackpot winnings we had."
+    },
+    {
+      "start": 726.74,
+      "end": 730.9,
+      "text": "Andre was looking at a whole new life, had been living on welfare checks, and is now dreaming"
+    },
+    {
+      "start": 730.9,
+      "end": 735.1,
+      "text": "of owning a home, buying nice clothes, and giving gifts to his friends."
+    },
+    {
+      "start": 735.1,
+      "end": 739.3,
+      "text": "They kept exploiting the bug all around town, and stumbled upon an even better version"
+    },
+    {
+      "start": 739.3,
+      "end": 740.3,
+      "text": "of the bug."
+    },
+    {
+      "start": 740.3,
+      "end": 744.46,
+      "text": "They found they can trigger the payout twice with the same hand, in fact they can trigger"
+    },
+    {
+      "start": 744.46,
+      "end": 749.42,
+      "text": "the payout over and over with the same hand without even drawing more cards."
+    },
+    {
+      "start": 749.42,
+      "end": 754.58,
+      "text": "This would be risky to exploit though since having the attendant payout $4,000 over and over"
+    },
+    {
+      "start": 754.58,
+      "end": 758.58,
+      "text": "on the same hand would surely be noticed, so they would swap seats when one would hit the"
+    },
+    {
+      "start": 758.58,
+      "end": 763.58,
+      "text": "jackpot like that and then leave the casino."
+    },
+    {
+      "start": 763.58,
+      "end": 765.9,
+      "text": "This episode is sponsored by Ripley."
+    },
+    {
+      "start": 765.9,
+      "end": 770.46,
+      "text": "Let's face it, any AI can give you business insights, but Ripley gives you AI that takes"
+    },
+    {
+      "start": 770.46,
+      "end": 772.94,
+      "text": "action across your global workforce."
+    },
+    {
+      "start": 772.94,
+      "end": 774.94,
+      "text": "So what makes them different?"
+    },
+    {
+      "start": 774.94,
+      "end": 778.7,
+      "text": "Ripley AI is built on your live global workforce data."
+    },
+    {
+      "start": 778.7,
+      "end": 784.18,
+      "text": "It's one platform giving you one unified source of truth, with HR, IT, and finance connected"
+    },
+    {
+      "start": 784.18,
+      "end": 785.66,
+      "text": "from day one."
+    },
+    {
+      "start": 785.66,
+      "end": 790.42,
+      "text": "This means they can operate with the full context of your live business, surfacing insights"
+    },
+    {
+      "start": 790.42,
+      "end": 795.86,
+      "text": "and taking action using your org chart and comp history and device inventory even tenure"
+    },
+    {
+      "start": 795.86,
+      "end": 797.1,
+      "text": "and so much more."
+    },
+    {
+      "start": 797.1,
+      "end": 801.22,
+      "text": "This means you can ask Ripley AI something like, who am I top performers this year?"
+    },
+    {
+      "start": 801.22,
+      "end": 804.74,
+      "text": "And instantly receiver reports supported by your data."
+    },
+    {
+      "start": 804.74,
+      "end": 809.54,
+      "text": "It can take this report and suggest a retention strategy turning insight into action."
+    },
+    {
+      "start": 809.54,
+      "end": 811.9,
+      "text": "Don't settle for AI that's all talk."
+    },
+    {
+      "start": 811.9,
+      "end": 817.54,
+      "text": "Head to Ripley.ai slash darknet and get the only AI built to give you full visibility"
+    },
+    {
+      "start": 817.54,
+      "end": 822.1,
+      "text": "across your business and take complex actions across your entire organization."
+    },
+    {
+      "start": 822.1,
+      "end": 826.42,
+      "text": "That's Ripley spelled R-I-P-P-L-I-N-G."
+    },
+    {
+      "start": 826.42,
+      "end": 829.62,
+      "text": "Ripley.ai slash darknet."
+    },
+    {
+      "start": 829.62,
+      "end": 832.42,
+      "text": "Sign up for exclusive access today."
+    },
+    {
+      "start": 835.38,
+      "end": 837.62,
+      "text": "Andre and John had mastered their system."
+    },
+    {
+      "start": 837.62,
+      "end": 839.62,
+      "text": "They didn't even see it as gambling anymore."
+    },
+    {
+      "start": 839.62,
+      "end": 843.78,
+      "text": "They basically were able to weigh in however much they wanted, whenever they wanted."
+    },
+    {
+      "start": 843.86,
+      "end": 848.58,
+      "text": "Andre worked out he could make $500,000 a day if he really wanted."
+    },
+    {
+      "start": 848.58,
+      "end": 850.26,
+      "text": "So the exploit worked like this."
+    },
+    {
+      "start": 852.1,
+      "end": 856.9,
+      "text": "Step 1. Find a game king, video poker machine, and allow different betting levels."
+    },
+    {
+      "start": 856.9,
+      "end": 860.9,
+      "text": "Step 2. Ask the slot attendant to enable the double up option and people light and"
+    },
+    {
+      "start": 860.9,
+      "end": 866.34,
+      "text": "courteous as they make the changes. Step 3. Add money to the machine and select the lowest bet level"
+    },
+    {
+      "start": 866.34,
+      "end": 872.74,
+      "text": "you can't. Step 4. Play with the lowest bet level until you win a big hand, say four of a kind"
+    },
+    {
+      "start": 872.74,
+      "end": 878.02,
+      "text": "or a royal flush. Step 5. When the royal flush is showing on the screen, don't cash out."
+    },
+    {
+      "start": 878.02,
+      "end": 881.86,
+      "text": "Instead, hit the more games button and select a different game variant."
+    },
+    {
+      "start": 881.86,
+      "end": 886.5,
+      "text": "Play it until you win there, anyway. This sets up the double up option."
+    },
+    {
+      "start": 886.5,
+      "end": 891.7,
+      "text": "Now your next win will be doubled in normal. Step 6. Add more money to the machine."
+    },
+    {
+      "start": 892.42,
+      "end": 897.46,
+      "text": "Step 7. Touch the more games button again, now select maximum bet level,"
+    },
+    {
+      "start": 897.46,
+      "end": 900.02,
+      "text": "and go back to the game variant you hit the royal flush on."
+    },
+    {
+      "start": 900.98,
+      "end": 905.38,
+      "text": "Step 8. Hit the cash out button and bingo, jackpot."
+    },
+    {
+      "start": 905.94,
+      "end": 910.18,
+      "text": "You win up to 10 times more than what your original royal flush had awarded you."
+    },
+    {
+      "start": 911.86,
+      "end": 915.7,
+      "text": "John wanted a cut of the earnings since he told Andre about the exploit."
+    },
+    {
+      "start": 916.26,
+      "end": 920.58,
+      "text": "The two argued over this and eventually made Andre go out and play on his own."
+    },
+    {
+      "start": 920.58,
+      "end": 928.26,
+      "text": "Over the course of his few days in Vegas, Andre pulled in $152,000 from places like the win and the"
+    },
+    {
+      "start": 928.26,
+      "end": 934.18,
+      "text": "Rio. Andre flew back to Pennsylvania. John went on a winning streak of his own, visiting eight"
+    },
+    {
+      "start": 934.18,
+      "end": 941.38,
+      "text": "different casinos and pulling in over $500,000, hitting jackpot after jackpot night after night."
+    },
+    {
+      "start": 942.02,
+      "end": 946.9,
+      "text": "John played with a straight-faced business type of attitude. Back home in Pennsylvania,"
+    },
+    {
+      "start": 946.9,
+      "end": 950.58,
+      "text": "Andre found a nearby casino that had the Game King video poker game."
+    },
+    {
+      "start": 951.62,
+      "end": 956.34,
+      "text": "And Andre would bring an entourage with him to the casino. First would be a bodyguard,"
+    },
+    {
+      "start": 956.34,
+      "end": 960.5,
+      "text": "a retired cop to watch over Andre. Second would be a friend of his."
+    },
+    {
+      "start": 960.5,
+      "end": 965.7,
+      "text": "It was a server at Red Lobster to sit and collect the winnings so it would go on his taxes and not"
+    },
+    {
+      "start": 965.7,
+      "end": 972.34,
+      "text": "Andre's. Andre continued to win another $50,000 in the casino. John had continued his exploits"
+    },
+    {
+      "start": 972.34,
+      "end": 976.74,
+      "text": "across Vegas. He went over to the Silverton casino. The one that has the mermaids swimming in the"
+    },
+    {
+      "start": 976.74,
+      "end": 981.62,
+      "text": "aquarium, he went into the high-limit room and found a Game King video poker machine."
+    },
+    {
+      "start": 982.26,
+      "end": 987.54,
+      "text": "He got the attendant to enable the double-up feature and began hitting jackpot after jackpot."
+    },
+    {
+      "start": 987.54,
+      "end": 996.34,
+      "text": "First, $4,300, then $28,000, and $4,100. Then a few more, each win required an attendant to come"
+    },
+    {
+      "start": 996.34,
+      "end": 1001.78,
+      "text": "and pay the jackpot and cash and sell it in IRS form to declare the winnings. Then he hit a seventh"
+    },
+    {
+      "start": 1001.78,
+      "end": 1011.38,
+      "text": "jackpot of $10,400 and then eighth jackpot of $8,200. But this time, the attendant"
+    },
+    {
+      "start": 1011.38,
+      "end": 1017.38,
+      "text": "didn't come right away. John waited impatiently. An attendant came but told John to wait. John"
+    },
+    {
+      "start": 1017.38,
+      "end": 1022.02,
+      "text": "complained. John's winning streak had caught the attention of the casino surveillance."
+    },
+    {
+      "start": 1023.3,
+      "end": 1028.18,
+      "text": "It thought this guy was either incredibly lucky or was cheating until they had security come"
+    },
+    {
+      "start": 1028.18,
+      "end": 1033.94,
+      "text": "whisk him away into the back room. He was handcuffed and they froze his machine. John was taken to"
+    },
+    {
+      "start": 1033.94,
+      "end": 1038.58,
+      "text": "the Clark County detention center on suspension of theft and spent the night in jail."
+    },
+    {
+      "start": 1039.54,
+      "end": 1045.46,
+      "text": "The next day, he was released and immediately called Andre to warn him not to go back to the casino"
+    },
+    {
+      "start": 1045.46,
+      "end": 1050.26,
+      "text": "as they know about the bug now. But Andre didn't listen. Thinking John was just trying to keep the"
+    },
+    {
+      "start": 1050.26,
+      "end": 1055.54,
+      "text": "bug to himself so he continued to visit his local casino, was entourage and kept winning."
+    },
+    {
+      "start": 1056.26,
+      "end": 1061.3,
+      "text": "A few days later, the Nevada gaming control board visited the Silverton casino. They examined"
+    },
+    {
+      "start": 1061.3,
+      "end": 1066.02,
+      "text": "the game and found no evidence of tampering. They pulled the game's memory and took the surveillance"
+    },
+    {
+      "start": 1066.66,
+      "end": 1070.9,
+      "text": "tapes. They went back to the lab with the surveillance tapes and they were able to duplicate the bug."
+    },
+    {
+      "start": 1072.82,
+      "end": 1077.22,
+      "text": "This would be the first bug like this found on Game King. The gaming control board immediately"
+    },
+    {
+      "start": 1077.22,
+      "end": 1083.62,
+      "text": "notified IGT, the makers of Game King. IGT had a long reputation of having a reliable and bug-free"
+    },
+    {
+      "start": 1083.62,
+      "end": 1088.1,
+      "text": "games. Both the gaming control board and the IGT have strict audits to make sure nothing like"
+    },
+    {
+      "start": 1088.1,
+      "end": 1093.78,
+      "text": "this ever gets into the wild. And after further review, IGT had discovered this bug was present"
+    },
+    {
+      "start": 1093.78,
+      "end": 1098.26,
+      "text": "for seven years and nobody knew it was there on thousands of games around the world."
+    },
+    {
+      "start": 1098.82,
+      "end": 1103.86,
+      "text": "So IGT immediately issued a notification to all its customers indicating to disable the"
+    },
+    {
+      "start": 1103.86,
+      "end": 1109.86,
+      "text": "double up feature immediately and that the patch would be available soon. Andre had no idea how much"
+    },
+    {
+      "start": 1109.86,
+      "end": 1114.9,
+      "text": "the gaming board knew and thought John was just telling a lie in order to keep the exploit to himself."
+    },
+    {
+      "start": 1114.9,
+      "end": 1120.74,
+      "text": "So Andre continued visiting his local casino and was able to win more than $480,000."
+    },
+    {
+      "start": 1121.46,
+      "end": 1126.9,
+      "text": "Eventually the casino refused to pay a jackpot and Andre left and when he got to the parking garage,"
+    },
+    {
+      "start": 1126.9,
+      "end": 1127.86,
+      "text": "he ran out of there."
+    },
+    {
+      "start": 1130.42,
+      "end": 1136.42,
+      "text": "At 1pm on August 6th 2009, Andre was sleeping on the couch in his condo and all of a sudden"
+    },
+    {
+      "start": 1136.42,
+      "end": 1141.54,
+      "text": "there was shout to the door. State police opened up. The battering ramp started hitting the front"
+    },
+    {
+      "start": 1141.54,
+      "end": 1146.66,
+      "text": "door. The door splintered open and the police raided his condo. Andre started for the stairs which"
+    },
+    {
+      "start": 1146.74,
+      "end": 1151.06,
+      "text": "is when he saw a trooper in full riot gear pointing an AR-15 rifle at Andre shouting,"
+    },
+    {
+      "start": 1151.06,
+      "end": 1155.54,
+      "text": "get on the floor! Andre laid on the floor, the cops grabbed him, lifted him up,"
+    },
+    {
+      "start": 1155.54,
+      "end": 1160.42,
+      "text": "handcuffed him to a chair. Andre watched for two hours as the troopers turned everything over in"
+    },
+    {
+      "start": 1160.42,
+      "end": 1165.46,
+      "text": "his house. He flipped the mattresses, opened drawers, tore down parts of the ceiling and went through"
+    },
+    {
+      "start": 1165.46,
+      "end": 1170.1,
+      "text": "his PC. Andre's friend who was part of his entourage came over to see Andre but was immediately"
+    },
+    {
+      "start": 1170.1,
+      "end": 1175.46,
+      "text": "arrested too for being an accomplice. The cops seized every penny they found in the condo and turned"
+    },
+    {
+      "start": 1175.62,
+      "end": 1182.18,
+      "text": "it over to the district attorney. Andre was charged with 698 felony counts, ranging from theft"
+    },
+    {
+      "start": 1182.18,
+      "end": 1188.18,
+      "text": "to criminal conspiracy. Andre spent 10 days in jail and he was determined to fight this case,"
+    },
+    {
+      "start": 1188.18,
+      "end": 1193.22,
+      "text": "thinking a jury was surely side with him. And that's when the FBI stepped in. They took him out"
+    },
+    {
+      "start": 1193.22,
+      "end": 1198.9,
+      "text": "of the Pennsylvania courtroom. He was in and extradited him to Las Vegas. Him and John were now being"
+    },
+    {
+      "start": 1198.9,
+      "end": 1204.58,
+      "text": "charged with federal offenses. As the FBI agents walked him to the car, a local news crew had a chance"
+    },
+    {
+      "start": 1204.58,
+      "end": 1209.38,
+      "text": "to interview Andre. Here's a clip from that interview. I'm being arrested federally now."
+    },
+    {
+      "start": 1209.38,
+      "end": 1216.74,
+      "text": "They're winning on a slow machine. Let everybody see the surveillance tapes. I pressed buttons on"
+    },
+    {
+      "start": 1216.74,
+      "end": 1222.5,
+      "text": "the machine on the casino. That's all I did. So now winning is apparently illegal."
+    },
+    {
+      "start": 1224.18,
+      "end": 1230.82,
+      "text": "It's unbelievable. I have 700 felonies. A message is being sent to everybody that if you play and"
+    },
+    {
+      "start": 1230.82,
+      "end": 1236.1,
+      "text": "you win at the casino and then they later determined that their machines weren't completely set"
+    },
+    {
+      "start": 1236.1,
+      "end": 1242.66,
+      "text": "up to take your money and you win, then you're going to be arrested. It's not right. And I think"
+    },
+    {
+      "start": 1242.66,
+      "end": 1248.74,
+      "text": "the people really need to hear everything that I said today. I talked to gaming attorneys in Nevada."
+    },
+    {
+      "start": 1248.74,
+      "end": 1254.66,
+      "text": "They say I didn't do anything wrong. The philosophy is if a casino puts a machine on the floor"
+    },
+    {
+      "start": 1254.74,
+      "end": 1260.82,
+      "text": "that pays out more than what is normally expected and a person figures it out and takes"
+    },
+    {
+      "start": 1260.82,
+      "end": 1266.18,
+      "text": "advantage of it. As long as they don't use devices or counterfeit money of any kind,"
+    },
+    {
+      "start": 1266.18,
+      "end": 1270.5,
+      "text": "then there's nothing illegal if it's a matter between the casino and the maker of that machine."
+    },
+    {
+      "start": 1271.22,
+      "end": 1276.34,
+      "text": "John and Andre were charged with conspiracy and violation of the computer fraud and abuse act"
+    },
+    {
+      "start": 1276.34,
+      "end": 1283.3,
+      "text": "of 1986. The CFA was enacted to punish hackers who illegally broke into government and banks."
+    },
+    {
+      "start": 1283.3,
+      "end": 1287.7,
+      "text": "The FBI was stating the knowingly exploited a bug that went beyond their allowable level to"
+    },
+    {
+      "start": 1287.7,
+      "end": 1292.42,
+      "text": "access the video poker machine and that it was contrary to the rules of poker. However,"
+    },
+    {
+      "start": 1292.42,
+      "end": 1296.66,
+      "text": "their defense attorney argued that anything the game allowed them to do should be considered"
+    },
+    {
+      "start": 1296.66,
+      "end": 1302.42,
+      "text": "allowable access. Most slot machine hacking is done using extra devices like magnets or electrical"
+    },
+    {
+      "start": 1302.42,
+      "end": 1307.7,
+      "text": "pulses, but Andre and John only use the in-game features to manipulate the game to play how they"
+    },
+    {
+      "start": 1308.66,
+      "end": 1313.06,
+      "text": "wanted. The defense attorney stated, all these guys did is push the sequence of buttons that"
+    },
+    {
+      "start": 1313.06,
+      "end": 1318.1,
+      "text": "they were legally entitled to push. The case dragged on for 18 months. During that time,"
+    },
+    {
+      "start": 1318.1,
+      "end": 1323.62,
+      "text": "a few other cases of violations of the CFA came before the courts. One was Aaron Schwartz,"
+    },
+    {
+      "start": 1323.62,
+      "end": 1328.26,
+      "text": "who was arrested for downloading academic articles without permission. The other was about leaking"
+    },
+    {
+      "start": 1328.26,
+      "end": 1333.22,
+      "text": "a database to another employee. The prosecution didn't weigh in either of these cases."
+    },
+    {
+      "start": 1333.3,
+      "end": 1339.22,
+      "text": "The CFA was not looking like a strong law, so with John and Andre's case, the CFA law was being"
+    },
+    {
+      "start": 1339.22,
+      "end": 1344.5,
+      "text": "scrutinized heavily. The courts were unsure if this law would even cover their behavior. On"
+    },
+    {
+      "start": 1344.5,
+      "end": 1351.3,
+      "text": "December 3rd, 2013, the feds gave them both the same deal. If one was to testify against the other,"
+    },
+    {
+      "start": 1351.3,
+      "end": 1356.34,
+      "text": "they'd get no jail time and only probation. The deal was only for the first to testify."
+    },
+    {
+      "start": 1356.34,
+      "end": 1360.82,
+      "text": "This is known as the prisoner's dilemma. John and Andre weren't able to speak to each other,"
+    },
+    {
+      "start": 1360.82,
+      "end": 1366.26,
+      "text": "so they had to take the only option you can in this situation, and they decided not to testify."
+    },
+    {
+      "start": 1366.26,
+      "end": 1371.54,
+      "text": "The prosecution didn't have much to use against the two, so they ultimately dropped the charges"
+    },
+    {
+      "start": 1371.54,
+      "end": 1373.3,
+      "text": "and let them both go free."
+    },
+    {
+      "start": 1380.98,
+      "end": 1385.14,
+      "text": "Andre's money was seized and returned back to the casino in Pennsylvania, where he wanted."
+    },
+    {
+      "start": 1385.14,
+      "end": 1391.78,
+      "text": "However, the IRS has stating he owes $239,000 in back taxes from his winnings, which he doesn't have."
+    },
+    {
+      "start": 1391.78,
+      "end": 1396.9,
+      "text": "Andre feels bad that the money got between John and him and cost arguments. John and Andre"
+    },
+    {
+      "start": 1396.9,
+      "end": 1401.78,
+      "text": "haven't spoken much since they were arrested in 2009, and they were both banned from the casinos"
+    },
+    {
+      "start": 1401.78,
+      "end": 1406.34,
+      "text": "they've won in, but there was no court evidence that suggests John winnings were confiscated"
+    },
+    {
+      "start": 1406.34,
+      "end": 1411.62,
+      "text": "or returned. It's unknown what happened to his money. John went back to playing piano"
+    },
+    {
+      "start": 1411.7,
+      "end": 1416.74,
+      "text": "when recording songs. The vulnerable slot machines are still being patched to this day."
+    },
+    {
+      "start": 1416.74,
+      "end": 1421.86,
+      "text": "It's not as easy as simply clicking update because the systems aren't connected to the internet,"
+    },
+    {
+      "start": 1421.86,
+      "end": 1426.1,
+      "text": "applying patches to them is more complicated, and there are thousands of these games spread"
+    },
+    {
+      "start": 1426.1,
+      "end": 1431.14,
+      "text": "all across the world. Not all of them are managed by a casino, which applies to latest patches."
+    },
+    {
+      "start": 1432.02,
+      "end": 1435.62,
+      "text": "There's a good chance that most of the machines are patched, though, so it's best to keep your"
+    },
+    {
+      "start": 1435.62,
+      "end": 1440.82,
+      "text": "quarters in your pocket. In the end, the casinos were hardly bothered by the winning streak John and"
+    },
+    {
+      "start": 1440.82,
+      "end": 1446.74,
+      "text": "Andre hit, because it was just dozens of casinos and only hit by two guys. If this exploit had leaked"
+    },
+    {
+      "start": 1446.74,
+      "end": 1451.54,
+      "text": "into the wild, where hundreds of people all heard about it at once, it would have been a terrible"
+    },
+    {
+      "start": 1451.54,
+      "end": 1457.3,
+      "text": "nightmare for casinos around the world. So it's lucky for the casino that these two kept this exploit"
+    },
+    {
+      "start": 1457.3,
+      "end": 1466.58,
+      "text": "secret. You've been listening to Dark Knight Diaries, big thanks to Kevin Polson over at Wired"
+    },
+    {
+      "start": 1467.06,
+      "end": 1470.58,
+      "text": "Magazine for covering the story in depth and getting all the juicy details. You can find links to"
+    },
+    {
+      "start": 1470.58,
+      "end": 1476.42,
+      "text": "his articles at darknetdiaries.com. This episode is made by me, Jack Recyder. The music is created"
+    },
+    {
+      "start": 1476.42,
+      "end": 1479.94,
+      "text": "by the mysterious and talented brake master cylinder."
+    }
+  ],
+  "full_text": "Ah Vegas, home of swinging jazz, drunken mischief, and the dream of getting rich, slot machines all around with the constant echo of people winning money everywhere. But the thing is, the casino always wins. The machines and the games are built in such a way that, in the long run, the player will eventually lose. Almost every single bat you can place in Vegas has the odds in the house's favor. But millions of people play, looking for ways they can cheat the system. But what if you found a way to actually swing the odds in your favor, and let you win whenever you want it? These are true stories from the dark side of the internet. I'm Jack Recyder. This is Dark Net Diaries. This episode is sponsored by DRAWDA. Let's face it, if you're leading GRC at your organization, chances are you're drowning in a sea of spreadsheets every day, balancing security, risk, and compliance in an ever changing landscape of threats and regulatory frameworks can feel like running a never-ending marathon. Enter DRAWDA's agentic trust management platform designed for leaders like you. DRAWDA automates the tedious tasks, security questionnaires, responses, continuous evidence collection, and much more, saving you hundreds of hours each year. With DRAWDA, you can spend less time chasing documents and more time solving real security problems. With DRAWDA, you also get access to a powerful trust center, a live customizable product that supports you in expediting your never-ending security review requests in the deal process. It's perfect for sharing your security posture with stakeholders or potential customers cutting down on the back and forth questions and building trust at every interaction. Ready to modernize your GRC program and take back your time? Visit DRAWDA.com slash darknet diaries to learn more. That's DRAWDA spelled D-R-A-T-A. DRAWDA.com slash darknet diaries. This episode is sponsored by Vanta. What's the one thing in business that's spreading as fast as AI? AI risk. Every new tool your team signs up for, every vendor that turns on AI features, every new integration, each one is an opportunity for something to go wrong, and most security programs weren't built for AI's pace of growth. Enter Vanta. Vanta is the number one agentic trust platform used by over 16,000 fast moving companies like Ramp, Cursor, and Harvey to ensure they're always audit ready. And now Vanta is helping companies like yours watch for the risks that show up between audits across your vendors, your AI tools, your whole environment. How? The Vanta agent works like a 24-7 GRC engineer in the background, finding issues, drafting fixes for you, and cutting vendor assessment time by up to 50%. Whether you're a fast growing startup or a global enterprise, Vanta is here to help you automate your security and compliance and earn and prove trust. Get started today at Vanta.com-size-darknet. That's spelled V-A-N-T-A-Vanta.com-slash-darknet. For a short while in my life, I was a craft dealer in Las Vegas, Nevada, and it always intrigued me to see the different bedding systems people would use, thinking they found a method for winning. While walking around the casino floor, you can see some of these in action. I've seen people play some lucky coin on their slot machine or wave a special feather in the air on every roll of the dice. I've seen people count cards and write down all of their spins and outcomes. Each are looking for a way to move that edge in their favor to give them a long-term winning strategy. Some people take this very seriously. Most of the series slot machine hackers will purchase the machine and try rigging it at home. They play around with adding various objects to the machine to attempt to make it malfunction and to spit out cash. There are loads of slot machine hacking devices that exist today. One is called the monkey paw, and it's a device that has a little light in it that you stick up the coin hopper of the machine. In this trick the machine to think that when the payout occurred, the coin never fell. Thus, making another coin fall. A slot thief can steal all the coins of the slot machine in just a few minutes. Another common slot machine hacking tool is the old EMP. By placing an electromagnetic pulse around certain slot machines, it can cause the machine to behave abnormally and do things like give you instant credits or payout more than it should. But being caught using devices like this is almost immediate prison time. The penalties are harsh and strict, and it's a big risk for thieves. John Kane is a virtuoso pianist. Now at 50 years old, he's been an expert pianist for the last 40 years, playing for large audiences, teaching piano, selling his recordings. He lives in Las Vegas and runs a management consulting firm, which claims to have 30 of the Fortune 100 companies as his clients. By 2005, John's business was lucrative, he was living in a large house in the northeast end of Vegas, in it he had three Steinway grand pianos, and one of his hobbies was model railroad trains. One of his spare bedrooms showcased an entire miniature town with a model train running through it with exquisite attention to detail. Besides loving the piano and building model trains, he also loved the thrill of gambling. This went on for years, but by 2006, he was severely addicted. That year he blew through $500,000 in gambling, often at the Boulder Station Casino. His favorite game is Videopoker. Videopoker is a simple yet exciting game, you're given five cards with the option of throwing out any of those cards to get a new one, and the goal is to get the best hair possible. One can win anywhere from the one set you put in the machine to $1,000 on the jackpot. John spent a large amount of time playing a Videopoker game called Game King, made by IGT. This is the most popular video slot in Vegas. It contains such games as Duce's Wild, Jacks or Better, Triple Play, and Bonus Poker. His penis hands would grace the buttons of the machine with style and elegance. We play for hours at a time, and thousands of games of poker. One day, something weird happened. In April 2009, he was playing the Game King Videopoker machine at the Fremont Casino in downtown Las Vegas, and he was trying to change his bet and hit some wrong buttons, and all of a sudden his machine was indicating that he had won over $1,000, without even placing a bet. He knew right away this wasn't right, and the game malfunctioned on him. His payout was so big that Casino attendant had to deliver it by hand. He told the attendant he thinks that there was an error, but the attendant just thought he was joking and paid it anyways. He tried replicating the issue. He spent hours more playing, and trying to make this strange behavior happen again. John phoned a friend. Years earlier, John had gambling friend named Andre Nester. Andre and John met through an AOL chat room for Vegas locals. They shared the same addiction to gambling, and would often sit side by side playing various slots. Andre was 13 years younger than John, and worked answering phones for a bank. He made considerably less than John, but still managed to lose about $20,000 a year gambling for the six years he lived in Vegas. After that, he called it quits, and moved to quiet town in Pennsylvania, where he'd only occasionally play the lottery. An Andre had been living in Pennsylvania for the last two years. John called Andre and told him about this bug he found in the Videopoker machine, and that he thinks he might be able to replicate it. Andre was immediately interested. He drove to the airport that night, and waited all night until the next flight to Vegas. John picked Andre up in the Karen Airport, grabbed breakfast, and then went right back to the freemark, and sat side by side on the two game-king Videopoker machines. John had some ideas on how to trigger the bug, but he didn't know for sure how to reliably do it. He explained to Andre what he thought was the method, and the two got to work looking for the bug. He would try various biting strategies, different games, combination of button pushing and different bad levels. And every now and then, they were able to trigger the bug, but it wasn't consistent. The game they were playing would let them bet anywhere from one cent to fifty cents a hand. The bug they found would let them change their bet after the win. So they could play for hours losing only pennies, but then when a big hand would show up like four of a kind, they could change their bet to fifty cents, and immediately they'd get the winnings for a fifty cent wager instead of a one cent wager. This would result in thousands of dollars for a win like this. After hours of playing side by side, they figured out the exact sequence that would need to be done for an extra large payout to happen. They hit numerous jackpots at night, and left to have a celebratory dinner. The two started mapping out their plans. Fortunately for them, the Game King Videopoker machine is very popular in Vegas. It's not only in casinos, but it's also in diners and gas stations and pretty much everywhere. They knew if they hit the same machine every night, they'd come under suspicion, so they planned out how they'd make their way across town, hitting different casinos. John was worried about Andre, though. He feared that even if Andre had won a lot of money, he'd just give it right back on the red light or blackjack tables. So John asked Andre, if you had a million dollars, what ten things would you do, and asked Andre to really think about it? The two went back to John Towns for the night. They spent another day at the Fremont to make sure their strategy worked, and sure enough it worked great. Then they made their way to another casino, same game, same strategy, but the exploit didn't work. They tried numerous other casinos, they hilted, hard rock, lucksore, stratosphere, and tropicana. None of the Game King Videopoker games would produce the same exploit. They went back to the Fremont, but sure enough, it worked great there. The two were baffled, so Andre decided to head back to the airport and fly back home to Pennsylvania. And at the airport, Andre lost another $700 gambling at the Videopoker machine's there. And Andre still left with $8,000 more than what he came with. John went back to the Fremont, and sat at another neon signs with the 90s top 40 music playing, and smokes whirling all around, and he continued playing poker. He kept winning, and kept playing, and kept winning. And the slot manager noticed the Game King Videopoker machines were all losing a lot of money for the casino. The slot manager told John that they are disabling the double up feature on these machines. This feature allowed players to double their winnings or lose everything. John was using this feature every time he could, and the slot manager knew it. John was not too worried that the feature would be disabled since it was the bug that would let him win, and not the double up feature, but when John returned the next day to play at the Fremont, the bug wouldn't work. John was baffled, and he called Andre up to explain, and Andre immediately realized the missing link to their exploit was the double up feature. With it on, the exploit worked, and with it off, it didn't. So Andre jumped on another plane and headed back to Vegas. The double up feature on these games had been turned off because many players don't like that feature, but you can ask the gaming attendant to enable the feature, and sometimes they'll do it for you. So John and Andre went to a new casino, and asked the attendant to enable the double up feature in a way they went. Andre started playing, and he hit four of a kind which awarded him $500, and he tapped the magic button sequence, and she said, his $500 instantly became a $10,000 jackpot. They cracked the code, and realized they could go to any casino now, and make their money. The plan was working, they were unstoppable, they had almost endless amounts of machines they could exploit now, with tens of thousands of jackpot winnings we had. Andre was looking at a whole new life, had been living on welfare checks, and is now dreaming of owning a home, buying nice clothes, and giving gifts to his friends. They kept exploiting the bug all around town, and stumbled upon an even better version of the bug. They found they can trigger the payout twice with the same hand, in fact they can trigger the payout over and over with the same hand without even drawing more cards. This would be risky to exploit though since having the attendant payout $4,000 over and over on the same hand would surely be noticed, so they would swap seats when one would hit the jackpot like that and then leave the casino. This episode is sponsored by Ripley. Let's face it, any AI can give you business insights, but Ripley gives you AI that takes action across your global workforce. So what makes them different? Ripley AI is built on your live global workforce data. It's one platform giving you one unified source of truth, with HR, IT, and finance connected from day one. This means they can operate with the full context of your live business, surfacing insights and taking action using your org chart and comp history and device inventory even tenure and so much more. This means you can ask Ripley AI something like, who am I top performers this year? And instantly receiver reports supported by your data. It can take this report and suggest a retention strategy turning insight into action. Don't settle for AI that's all talk. Head to Ripley.ai slash darknet and get the only AI built to give you full visibility across your business and take complex actions across your entire organization. That's Ripley spelled R-I-P-P-L-I-N-G. Ripley.ai slash darknet. Sign up for exclusive access today. Andre and John had mastered their system. They didn't even see it as gambling anymore. They basically were able to weigh in however much they wanted, whenever they wanted. Andre worked out he could make $500,000 a day if he really wanted. So the exploit worked like this. Step 1. Find a game king, video poker machine, and allow different betting levels. Step 2. Ask the slot attendant to enable the double up option and people light and courteous as they make the changes. Step 3. Add money to the machine and select the lowest bet level you can't. Step 4. Play with the lowest bet level until you win a big hand, say four of a kind or a royal flush. Step 5. When the royal flush is showing on the screen, don't cash out. Instead, hit the more games button and select a different game variant. Play it until you win there, anyway. This sets up the double up option. Now your next win will be doubled in normal. Step 6. Add more money to the machine. Step 7. Touch the more games button again, now select maximum bet level, and go back to the game variant you hit the royal flush on. Step 8. Hit the cash out button and bingo, jackpot. You win up to 10 times more than what your original royal flush had awarded you. John wanted a cut of the earnings since he told Andre about the exploit. The two argued over this and eventually made Andre go out and play on his own. Over the course of his few days in Vegas, Andre pulled in $152,000 from places like the win and the Rio. Andre flew back to Pennsylvania. John went on a winning streak of his own, visiting eight different casinos and pulling in over $500,000, hitting jackpot after jackpot night after night. John played with a straight-faced business type of attitude. Back home in Pennsylvania, Andre found a nearby casino that had the Game King video poker game. And Andre would bring an entourage with him to the casino. First would be a bodyguard, a retired cop to watch over Andre. Second would be a friend of his. It was a server at Red Lobster to sit and collect the winnings so it would go on his taxes and not Andre's. Andre continued to win another $50,000 in the casino. John had continued his exploits across Vegas. He went over to the Silverton casino. The one that has the mermaids swimming in the aquarium, he went into the high-limit room and found a Game King video poker machine. He got the attendant to enable the double-up feature and began hitting jackpot after jackpot. First, $4,300, then $28,000, and $4,100. Then a few more, each win required an attendant to come and pay the jackpot and cash and sell it in IRS form to declare the winnings. Then he hit a seventh jackpot of $10,400 and then eighth jackpot of $8,200. But this time, the attendant didn't come right away. John waited impatiently. An attendant came but told John to wait. John complained. John's winning streak had caught the attention of the casino surveillance. It thought this guy was either incredibly lucky or was cheating until they had security come whisk him away into the back room. He was handcuffed and they froze his machine. John was taken to the Clark County detention center on suspension of theft and spent the night in jail. The next day, he was released and immediately called Andre to warn him not to go back to the casino as they know about the bug now. But Andre didn't listen. Thinking John was just trying to keep the bug to himself so he continued to visit his local casino, was entourage and kept winning. A few days later, the Nevada gaming control board visited the Silverton casino. They examined the game and found no evidence of tampering. They pulled the game's memory and took the surveillance tapes. They went back to the lab with the surveillance tapes and they were able to duplicate the bug. This would be the first bug like this found on Game King. The gaming control board immediately notified IGT, the makers of Game King. IGT had a long reputation of having a reliable and bug-free games. Both the gaming control board and the IGT have strict audits to make sure nothing like this ever gets into the wild. And after further review, IGT had discovered this bug was present for seven years and nobody knew it was there on thousands of games around the world. So IGT immediately issued a notification to all its customers indicating to disable the double up feature immediately and that the patch would be available soon. Andre had no idea how much the gaming board knew and thought John was just telling a lie in order to keep the exploit to himself. So Andre continued visiting his local casino and was able to win more than $480,000. Eventually the casino refused to pay a jackpot and Andre left and when he got to the parking garage, he ran out of there. At 1pm on August 6th 2009, Andre was sleeping on the couch in his condo and all of a sudden there was shout to the door. State police opened up. The battering ramp started hitting the front door. The door splintered open and the police raided his condo. Andre started for the stairs which is when he saw a trooper in full riot gear pointing an AR-15 rifle at Andre shouting, get on the floor! Andre laid on the floor, the cops grabbed him, lifted him up, handcuffed him to a chair. Andre watched for two hours as the troopers turned everything over in his house. He flipped the mattresses, opened drawers, tore down parts of the ceiling and went through his PC. Andre's friend who was part of his entourage came over to see Andre but was immediately arrested too for being an accomplice. The cops seized every penny they found in the condo and turned it over to the district attorney. Andre was charged with 698 felony counts, ranging from theft to criminal conspiracy. Andre spent 10 days in jail and he was determined to fight this case, thinking a jury was surely side with him. And that's when the FBI stepped in. They took him out of the Pennsylvania courtroom. He was in and extradited him to Las Vegas. Him and John were now being charged with federal offenses. As the FBI agents walked him to the car, a local news crew had a chance to interview Andre. Here's a clip from that interview. I'm being arrested federally now. They're winning on a slow machine. Let everybody see the surveillance tapes. I pressed buttons on the machine on the casino. That's all I did. So now winning is apparently illegal. It's unbelievable. I have 700 felonies. A message is being sent to everybody that if you play and you win at the casino and then they later determined that their machines weren't completely set up to take your money and you win, then you're going to be arrested. It's not right. And I think the people really need to hear everything that I said today. I talked to gaming attorneys in Nevada. They say I didn't do anything wrong. The philosophy is if a casino puts a machine on the floor that pays out more than what is normally expected and a person figures it out and takes advantage of it. As long as they don't use devices or counterfeit money of any kind, then there's nothing illegal if it's a matter between the casino and the maker of that machine. John and Andre were charged with conspiracy and violation of the computer fraud and abuse act of 1986. The CFA was enacted to punish hackers who illegally broke into government and banks. The FBI was stating the knowingly exploited a bug that went beyond their allowable level to access the video poker machine and that it was contrary to the rules of poker. However, their defense attorney argued that anything the game allowed them to do should be considered allowable access. Most slot machine hacking is done using extra devices like magnets or electrical pulses, but Andre and John only use the in-game features to manipulate the game to play how they wanted. The defense attorney stated, all these guys did is push the sequence of buttons that they were legally entitled to push. The case dragged on for 18 months. During that time, a few other cases of violations of the CFA came before the courts. One was Aaron Schwartz, who was arrested for downloading academic articles without permission. The other was about leaking a database to another employee. The prosecution didn't weigh in either of these cases. The CFA was not looking like a strong law, so with John and Andre's case, the CFA law was being scrutinized heavily. The courts were unsure if this law would even cover their behavior. On December 3rd, 2013, the feds gave them both the same deal. If one was to testify against the other, they'd get no jail time and only probation. The deal was only for the first to testify. This is known as the prisoner's dilemma. John and Andre weren't able to speak to each other, so they had to take the only option you can in this situation, and they decided not to testify. The prosecution didn't have much to use against the two, so they ultimately dropped the charges and let them both go free. Andre's money was seized and returned back to the casino in Pennsylvania, where he wanted. However, the IRS has stating he owes $239,000 in back taxes from his winnings, which he doesn't have. Andre feels bad that the money got between John and him and cost arguments. John and Andre haven't spoken much since they were arrested in 2009, and they were both banned from the casinos they've won in, but there was no court evidence that suggests John winnings were confiscated or returned. It's unknown what happened to his money. John went back to playing piano when recording songs. The vulnerable slot machines are still being patched to this day. It's not as easy as simply clicking update because the systems aren't connected to the internet, applying patches to them is more complicated, and there are thousands of these games spread all across the world. Not all of them are managed by a casino, which applies to latest patches. There's a good chance that most of the machines are patched, though, so it's best to keep your quarters in your pocket. In the end, the casinos were hardly bothered by the winning streak John and Andre hit, because it was just dozens of casinos and only hit by two guys. If this exploit had leaked into the wild, where hundreds of people all heard about it at once, it would have been a terrible nightmare for casinos around the world. So it's lucky for the casino that these two kept this exploit secret. You've been listening to Dark Knight Diaries, big thanks to Kevin Polson over at Wired Magazine for covering the story in depth and getting all the juicy details. You can find links to his articles at darknetdiaries.com. This episode is made by me, Jack Recyder. The music is created by the mysterious and talented brake master cylinder."
+}

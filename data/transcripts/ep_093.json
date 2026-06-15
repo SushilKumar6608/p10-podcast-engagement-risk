@@ -1,0 +1,1008 @@
+{
+  "language": "en",
+  "language_probability": 0.999,
+  "duration_sec": 1273.94,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.0,
+      "text": "This is the 10% happier podcast. I'm Dan Harris."
+    },
+    {
+      "start": 10.0,
+      "end": 25.36,
+      "text": "Happy Friday, everybody. Today, we're talking about something we all want, but often struggle"
+    },
+    {
+      "start": 25.36,
+      "end": 30.48,
+      "text": "to actually achieve equanimity. You're going to hear from one of my favorite meditation"
+    },
+    {
+      "start": 30.48,
+      "end": 35.04,
+      "text": "teachers, Kamala Masters, who's an awesome person. You're going to hear from her about how"
+    },
+    {
+      "start": 35.04,
+      "end": 40.16,
+      "text": "she cultivated some measure of balance and calm in the middle of an extremely chaotic period"
+    },
+    {
+      "start": 40.16,
+      "end": 44.24,
+      "text": "of her life when she was raising young children by herself. To be clear, though, this is not just"
+    },
+    {
+      "start": 44.24,
+      "end": 47.52,
+      "text": "about achieving equanimity with children. It's about keeping your shit together no matter what's"
+    },
+    {
+      "start": 47.52,
+      "end": 52.48,
+      "text": "going on. As you may have noticed, there's a lot going on in the world, so this is a discussion"
+    },
+    {
+      "start": 52.56,
+      "end": 57.52,
+      "text": "of Evergreen importance. As you also may have noticed, we've been doing Friday episodes of late"
+    },
+    {
+      "start": 57.52,
+      "end": 63.68,
+      "text": "where we share golden nuggets from our vast archive as selected by members of the team here at 10%"
+    },
+    {
+      "start": 63.68,
+      "end": 69.92,
+      "text": "happier. Today's clip, which again is from Kamala Masters, the clip was chosen by DJ Kashmir,"
+    },
+    {
+      "start": 69.92,
+      "end": 75.04,
+      "text": "who's our executive producer, who himself has young children. In a moment after this quick break,"
+    },
+    {
+      "start": 75.04,
+      "end": 80.96,
+      "text": "you're going to hear DJ describe why he picked the clip and then we will hear the clip from Kamala."
+    },
+    {
+      "start": 81.6,
+      "end": 85.44,
+      "text": "But first and very quickly, I want to remind you to come check out what we're doing over at Dan"
+    },
+    {
+      "start": 85.44,
+      "end": 91.44,
+      "text": "Harris.com. Paid subscribers now get guided meditations that come with all of our Monday Wednesday"
+    },
+    {
+      "start": 91.44,
+      "end": 96.08,
+      "text": "episodes. Custom guided meditations really designed to help you take the learnings from the"
+    },
+    {
+      "start": 96.08,
+      "end": 101.44,
+      "text": "conversations here on the show on Mondays and Wednesdays and kind of put them in your brain in your"
+    },
+    {
+      "start": 101.44,
+      "end": 107.44,
+      "text": "mind in a deeper way. Paid subscribers also get live meditation and Q&A sessions on video every"
+    },
+    {
+      "start": 107.44,
+      "end": 112.0,
+      "text": "Tuesday at four Eastern. I'm going to do the next one solo, but sometimes I do it with our teacher"
+    },
+    {
+      "start": 112.0,
+      "end": 117.68,
+      "text": "of the month. And September, our teacher of the month has been Vinny Ferraro in October. It will be"
+    },
+    {
+      "start": 117.68,
+      "end": 122.88,
+      "text": "the great seven Aselassi. Speaking of Seb, if you want to meditate with me and Seb, in person,"
+    },
+    {
+      "start": 122.88,
+      "end": 130.08,
+      "text": "we will be back at the Omega Institute for another installment of meditation party from October 24th"
+    },
+    {
+      "start": 130.08,
+      "end": 136.4,
+      "text": "through 26th. There's a link in the show notes. Okay, quick break. Then we'll come back and we'll hear"
+    },
+    {
+      "start": 136.4,
+      "end": 141.84,
+      "text": "from DJ and then Kamala Masters. Hey, it's Dan. I just want to tell you about something I'm really"
+    },
+    {
+      "start": 141.84,
+      "end": 148.64,
+      "text": "proud of the new community we are building over on my new app, which is called 10% with Dan Harris."
+    },
+    {
+      "start": 148.64,
+      "end": 155.44,
+      "text": "Here's something I believe with no reservation. Taking care of your own mind is not selfish. It's"
+    },
+    {
+      "start": 155.44,
+      "end": 160.0,
+      "text": "actually essential if you want to show up for the world. If you want to deal with the various"
+    },
+    {
+      "start": 160.0,
+      "end": 165.28,
+      "text": "emergencies on the planet right now, there is in fact a geopolitical case for you to get your"
+    },
+    {
+      "start": 165.28,
+      "end": 169.84,
+      "text": "shit together. In other words, taking care of your own mind is good citizenship. I think about it"
+    },
+    {
+      "start": 169.84,
+      "end": 175.28,
+      "text": "like an upward spiral. You train your mind that makes you happier and less reactive because"
+    },
+    {
+      "start": 175.28,
+      "end": 180.8,
+      "text": "your steadier that improves your relationships with everybody around you. And because relationships are"
+    },
+    {
+      "start": 180.8,
+      "end": 185.28,
+      "text": "crucial to human happiness, you get even happier than your relationships get even better and up"
+    },
+    {
+      "start": 185.28,
+      "end": 190.56,
+      "text": "you go. Our mission over at this new app is to guide you through this process with a growing library"
+    },
+    {
+      "start": 190.56,
+      "end": 195.6,
+      "text": "of meditations from world-class teachers like Seven A Slassy and Joseph Goldstein and on and"
+    },
+    {
+      "start": 195.6,
+      "end": 202.4,
+      "text": "on. Also, add free access to our full podcast archive exclusive live stream events where we guide"
+    },
+    {
+      "start": 202.4,
+      "end": 207.84,
+      "text": "meditations and take your questions. We do those every week and much more. Head on over to DanHarris.com."
+    },
+    {
+      "start": 207.84,
+      "end": 212.56,
+      "text": "You can try it for two weeks free. And if you cannot afford a subscription, we'll give you one"
+    },
+    {
+      "start": 213.28,
+      "end": 219.68,
+      "text": "no questions asked. Hey, this is DJ Cashmare. I am the executive producer here on the show."
+    },
+    {
+      "start": 220.4,
+      "end": 227.36,
+      "text": "And I think all the time about this moment from Dan's conversation with Kamala Masters"
+    },
+    {
+      "start": 227.36,
+      "end": 233.52,
+      "text": "a few years back. This was an episode about equanimity and she just did an incredible job laying out"
+    },
+    {
+      "start": 233.52,
+      "end": 239.36,
+      "text": "the definition of equanimity, what it is, and what it isn't, how to practice it. But actually,"
+    },
+    {
+      "start": 239.36,
+      "end": 243.6,
+      "text": "the moment that stuck with me the most comes right at the end of the interview where she's talking"
+    },
+    {
+      "start": 243.6,
+      "end": 249.84,
+      "text": "about what it was like to try to develop a practice as a young mom raising three kids on her own,"
+    },
+    {
+      "start": 249.84,
+      "end": 255.36,
+      "text": "which she calls a hell realm. And essentially, what she talks about is learning from her meditation"
+    },
+    {
+      "start": 255.36,
+      "end": 263.92,
+      "text": "teacher how to turn everyday moments, recurring repetitive sort of cyclical caretask moments,"
+    },
+    {
+      "start": 263.92,
+      "end": 270.32,
+      "text": "like washing the dishes, how to turn those into the heart of her meditation practice basically."
+    },
+    {
+      "start": 270.56,
+      "end": 275.28,
+      "text": "And how she learned to feel the water on her hands when she was washing the dishes and to notice"
+    },
+    {
+      "start": 275.28,
+      "end": 280.16,
+      "text": "the thoughts arising in her mind when she was washing the dishes. And I just found this story"
+    },
+    {
+      "start": 280.16,
+      "end": 286.08,
+      "text": "in the way she tells it so evocative and compelling. I'm someone with two little kids at home and a lot"
+    },
+    {
+      "start": 286.08,
+      "end": 293.52,
+      "text": "of domestic responsibilities. And it can be very easy for me to slip into a story about how the"
+    },
+    {
+      "start": 293.52,
+      "end": 299.12,
+      "text": "conditions in my life are such that it's too hard for me to practice the way that I might want."
+    },
+    {
+      "start": 299.12,
+      "end": 306.56,
+      "text": "And this story of hers just sort of cuts to the heart of that delusion. And is this sort of beacon"
+    },
+    {
+      "start": 306.56,
+      "end": 313.12,
+      "text": "for me saying, no, you can practice. Like, if you're alive, you can practice. You can find the"
+    },
+    {
+      "start": 313.12,
+      "end": 319.2,
+      "text": "moments in your life to turn into a place of practice. And I just find it really compelling. I"
+    },
+    {
+      "start": 319.2,
+      "end": 325.12,
+      "text": "find it really inspiring and to see how she started and how far she's come in her practice."
+    },
+    {
+      "start": 325.12,
+      "end": 332.16,
+      "text": "It gives me a model and a north star. And I definitely can't say that I always wash the dishes"
+    },
+    {
+      "start": 332.16,
+      "end": 339.84,
+      "text": "mindfully. But what I can say is this reminder has been helpful to me again and again and again"
+    },
+    {
+      "start": 339.84,
+      "end": 344.72,
+      "text": "that we can find these little moments in our day and turn those into meditative moments."
+    },
+    {
+      "start": 345.44,
+      "end": 351.12,
+      "text": "Yeah, I hope you enjoy it as well. Thank you, DJ. Okay. So now let's hear the portion of the"
+    },
+    {
+      "start": 351.12,
+      "end": 357.52,
+      "text": "interview with Kamala Masters that resonated so hard with DJ just a few little notes here for context."
+    },
+    {
+      "start": 357.52,
+      "end": 364.0,
+      "text": "You're going to hear Kamala mention the term meta, which is often called loving kindness,"
+    },
+    {
+      "start": 364.0,
+      "end": 370.08,
+      "text": "which is a practice where you send a series of phrases toward a series of people. So you envision"
+    },
+    {
+      "start": 370.08,
+      "end": 375.52,
+      "text": "people and then you send them phrases like happy, healthy, safely with these Kamala teachers meta."
+    },
+    {
+      "start": 376.48,
+      "end": 382.08,
+      "text": "Like many, if not all, Buddhist teachers. But really the focus is on equanimity practice,"
+    },
+    {
+      "start": 382.08,
+      "end": 386.08,
+      "text": "which as you will hear is a little bit different. Also, you're going to hear her mention her teacher,"
+    },
+    {
+      "start": 386.08,
+      "end": 392.96,
+      "text": "Munindraji, Anagarika Munindra, but she refers to him as a Munindraji. He was also a major teacher"
+    },
+    {
+      "start": 392.96,
+      "end": 398.24,
+      "text": "for Joseph Goldstein and Sharon Salisbury. He died back in 2003. So that's just a little bit of context."
+    },
+    {
+      "start": 398.88,
+      "end": 404.24,
+      "text": "Okay, let's hear from Kamala Masters now. Would you be willing to describe in a little"
+    },
+    {
+      "start": 404.24,
+      "end": 410.16,
+      "text": "bit more detail if we wanted to do equanimity practice formally? How would we do that? What does"
+    },
+    {
+      "start": 410.16,
+      "end": 415.52,
+      "text": "that look like? What are the instructions? Well, usually it would start out in our traditional,"
+    },
+    {
+      "start": 415.52,
+      "end": 421.04,
+      "text": "it would start out with doing meta first, but you could go directly to equanimity. So one step to"
+    },
+    {
+      "start": 421.04,
+      "end": 428.56,
+      "text": "take is to I'm going to put a little spot for Sharon. Sharon teaches equanimity beautifully."
+    },
+    {
+      "start": 428.56,
+      "end": 435.52,
+      "text": "Sharon Salisbury, and I have equanimity online at Dharma seed also. The way I teach it is I would"
+    },
+    {
+      "start": 435.52,
+      "end": 443.12,
+      "text": "teach meta first to develop a heart of meta for yourself and then go to the individual beings as"
+    },
+    {
+      "start": 443.12,
+      "end": 448.64,
+      "text": "as we go through oneself, then a factor dear friend, neutral person, and then difficult person."
+    },
+    {
+      "start": 448.64,
+      "end": 456.24,
+      "text": "And then all beings. All beings is really helpful for a lot of people so that then when we go from"
+    },
+    {
+      "start": 456.24,
+      "end": 464.32,
+      "text": "meta, usually when I teach equanimity, I do the first days of meta and then we go on to equanimity"
+    },
+    {
+      "start": 464.32,
+      "end": 470.96,
+      "text": "where we are developing equanimity with meta already in our hearts. So we're not going to do the meta"
+    },
+    {
+      "start": 470.96,
+      "end": 476.4,
+      "text": "practice. Now we're going to do the equanimity practice and actually equanimity, you know, it has these"
+    },
+    {
+      "start": 476.4,
+      "end": 482.16,
+      "text": "individuals that we go through equanimity starts with a neutral person because with that neutral"
+    },
+    {
+      "start": 482.16,
+      "end": 489.2,
+      "text": "person, we can more easily develop equanimity towards that person. So the phrases are different."
+    },
+    {
+      "start": 489.2,
+      "end": 494.96,
+      "text": "The equanimity phrases are there are more like statements. They're not offerings. They're more like"
+    },
+    {
+      "start": 494.96,
+      "end": 501.36,
+      "text": "statements of understanding. So in equanimity practice, we're understanding how to be"
+    },
+    {
+      "start": 501.36,
+      "end": 508.72,
+      "text": "equanimous within us so that we can understand with equanimity that person we are relating to."
+    },
+    {
+      "start": 508.8,
+      "end": 516.48,
+      "text": "So one understanding would be pleasure and pain arise and pass away. This is how it is and there"
+    },
+    {
+      "start": 516.48,
+      "end": 524.24,
+      "text": "are other things like gain and sorrow arise and pass away. This is how it is in life. So in that way,"
+    },
+    {
+      "start": 524.24,
+      "end": 530.72,
+      "text": "these are phrases that have to do with wisdom where we're coming to understand their deep meaning."
+    },
+    {
+      "start": 530.72,
+      "end": 538.0,
+      "text": "So we start off using particular phrases and maybe we use a phrase like, may you have"
+    },
+    {
+      "start": 538.96,
+      "end": 546.4,
+      "text": "balance in your life and then maybe we go on to a benefactor and we use a phrase like"
+    },
+    {
+      "start": 547.12,
+      "end": 556.08,
+      "text": "birth and death are part of life. These are phrases that are very wisdom oriented. They're not like"
+    },
+    {
+      "start": 556.72,
+      "end": 563.04,
+      "text": "sending equanimity to that person. They're very oriented towards understanding"
+    },
+    {
+      "start": 563.6,
+      "end": 571.2,
+      "text": "that this is the way it is right now. So say now next you go to a person that's close to you"
+    },
+    {
+      "start": 571.2,
+      "end": 576.0,
+      "text": "and then you remember something about that person that they're going through that could be very"
+    },
+    {
+      "start": 576.0,
+      "end": 585.76,
+      "text": "difficult. And then you remember that situation, that person, and then you will say a phrase like"
+    },
+    {
+      "start": 586.56,
+      "end": 594.0,
+      "text": "this is how it is in your life right now. This is how your life is unfolding. May I open to how it"
+    },
+    {
+      "start": 594.0,
+      "end": 602.16,
+      "text": "is in your life right now? And so you're always in your phrases developing that kind of wisdom that's"
+    },
+    {
+      "start": 602.16,
+      "end": 611.28,
+      "text": "going to align with how it really is in life. And this is what brings equanimity that we're not"
+    },
+    {
+      "start": 611.28,
+      "end": 618.0,
+      "text": "reacting to it that we're aligning in ever-deepening ways to the unfolding of life."
+    },
+    {
+      "start": 619.68,
+      "end": 623.76,
+      "text": "Yeah, I think that's what you mean when you say these are wisdom phrases because they direct us to"
+    },
+    {
+      "start": 623.76,
+      "end": 629.44,
+      "text": "the truth however uncomfortable, hopefully in a way that allows us to relax into it. In terms of"
+    },
+    {
+      "start": 629.44,
+      "end": 632.8,
+      "text": "the instructions, I just want to repeat them back to you just to make sure I've got it. From what"
+    },
+    {
+      "start": 632.8,
+      "end": 638.48,
+      "text": "I heard, you would advise, you know, we've got the time to start with some meta or loving kindness"
+    },
+    {
+      "start": 638.48,
+      "end": 644.64,
+      "text": "practice. So we might sit in a reasonably quiet place close our eyes, bring to mind an easy person"
+    },
+    {
+      "start": 644.64,
+      "end": 650.32,
+      "text": "envision this person or your dog or cat, send them the classical phrases which are often, you know,"
+    },
+    {
+      "start": 650.32,
+      "end": 657.12,
+      "text": "maybe happy, maybe safe, healthy, live with ease, move on to yourself, a mentor, a benefactor,"
+    },
+    {
+      "start": 657.12,
+      "end": 661.6,
+      "text": "a neutral person, a difficult person or a person with whom you're having difficulty and then"
+    },
+    {
+      "start": 661.6,
+      "end": 667.6,
+      "text": "all beings. So once the mind is tenderized with a little bit of love and warmth, then you could move"
+    },
+    {
+      "start": 667.6,
+      "end": 674.32,
+      "text": "to this equanimity practice that you described which would be again to call specific people to mind,"
+    },
+    {
+      "start": 674.32,
+      "end": 681.12,
+      "text": "maybe an easy person yourself and then go from there. And to say phrases that direct your mind and"
+    },
+    {
+      "start": 681.2,
+      "end": 687.92,
+      "text": "perhaps maybe as somewhat of an offering the mind of the person who's your meta target or your"
+    },
+    {
+      "start": 687.92,
+      "end": 694.0,
+      "text": "equanimity target in the moment of gain and loss are inevitable. Birth and death are inevitable to"
+    },
+    {
+      "start": 694.0,
+      "end": 700.88,
+      "text": "put us into in this mind state of this is the way things are. Right. You were really good at"
+    },
+    {
+      "start": 700.88,
+      "end": 708.24,
+      "text": "mentioning all of that. So you reviewed it. Well, and you might even use the last phrase which is"
+    },
+    {
+      "start": 708.24,
+      "end": 714.8,
+      "text": "sometimes hard for people to get. The last phrase has to do with karma, the actual traditional phrase,"
+    },
+    {
+      "start": 714.8,
+      "end": 722.56,
+      "text": "which is, all beings are owners of their karma. Their happiness or unhappiness depends upon their"
+    },
+    {
+      "start": 722.56,
+      "end": 732.16,
+      "text": "actions and not upon my wishes. All beings are owners of their karma. Their happiness or unhappiness"
+    },
+    {
+      "start": 732.16,
+      "end": 740.0,
+      "text": "depends upon their actions and not upon my wishes. So I have shortened that phrase when I'm working"
+    },
+    {
+      "start": 740.0,
+      "end": 747.68,
+      "text": "in the equanimity practice with my own children, for example, to say all beings have their own"
+    },
+    {
+      "start": 747.68,
+      "end": 756.72,
+      "text": "journey. That's it. Because inwardly, I do understand that now my children are grown and seen"
+    },
+    {
+      "start": 756.72,
+      "end": 762.72,
+      "text": "them go through a lot. And I could never really control their journey as much as I tried, you know."
+    },
+    {
+      "start": 763.44,
+      "end": 770.64,
+      "text": "And to say, you have your own journey and also include in that is a meta. I could say that"
+    },
+    {
+      "start": 770.64,
+      "end": 776.96,
+      "text": "you have your own journey and all beings have their own journey. Included in that is a deep"
+    },
+    {
+      "start": 776.96,
+      "end": 784.4,
+      "text": "understanding in my heart that I'll help you as much as I can. And I know that the unfolding of your"
+    },
+    {
+      "start": 784.4,
+      "end": 791.2,
+      "text": "life is really beyond my control. So that's karma to understanding of karma. So got woven together."
+    },
+    {
+      "start": 792.16,
+      "end": 796.88,
+      "text": "How does that work? Are you able to achieve some sort of equanimity when it comes to your own"
+    },
+    {
+      "start": 796.88,
+      "end": 806.48,
+      "text": "children? More. I have not been always equanimous with my children. That's true. I just have blown my"
+    },
+    {
+      "start": 806.48,
+      "end": 814.08,
+      "text": "top sometimes, but I never really harm them physically, of course. And I know that's hard, you know,"
+    },
+    {
+      "start": 814.08,
+      "end": 821.36,
+      "text": "that it's really hard. It's really frustrating. I raised three children on my own when I was in my"
+    },
+    {
+      "start": 821.36,
+      "end": 829.84,
+      "text": "20s. It was a hell realm. It's what sent me to the Dharma. So I really understand that it's not easy"
+    },
+    {
+      "start": 829.84,
+      "end": 835.36,
+      "text": "and we're going to blow our top and we're going to say things that we regret and hopefully, you know,"
+    },
+    {
+      "start": 835.36,
+      "end": 841.92,
+      "text": "we can overcome it and ask for forgiveness. But we're just human. That could be an equanimity phrase."
+    },
+    {
+      "start": 843.44,
+      "end": 849.92,
+      "text": "Remember that we're all just human. It sounds to me also like a self-compassion phrase."
+    },
+    {
+      "start": 850.64,
+      "end": 856.8,
+      "text": "Absolutely. Yeah. Another thing about equanimity is I've been taught is that it allows you to come"
+    },
+    {
+      "start": 856.8,
+      "end": 860.96,
+      "text": "close to other people suffering to keep your cool so that you can be useful when people need you."
+    },
+    {
+      "start": 860.96,
+      "end": 864.56,
+      "text": "Because if your mind is balanced, you're not freaking out in the face of somebody else freaking"
+    },
+    {
+      "start": 864.56,
+      "end": 868.0,
+      "text": "out, then that could serve you and other people really well."
+    },
+    {
+      "start": 868.8,
+      "end": 875.92,
+      "text": "That's right. We can always bring it along. We can make it be part of meta too. Say, for example,"
+    },
+    {
+      "start": 875.92,
+      "end": 881.6,
+      "text": "somebody's difficult in our own hearts and we're doing our best descending meta to that person."
+    },
+    {
+      "start": 881.6,
+      "end": 887.76,
+      "text": "I offer you my goodwill and things are just as they are. Just adding that equanimity phrase to it"
+    },
+    {
+      "start": 887.76,
+      "end": 893.52,
+      "text": "just says doing the best I can and things are just as they are right now. It's important to add"
+    },
+    {
+      "start": 893.52,
+      "end": 897.12,
+      "text": "that right now to that phrase because it changes all the time."
+    },
+    {
+      "start": 898.08,
+      "end": 905.92,
+      "text": "So I've noticed? Yes. I do want to pick up on a phrase you used earlier. You said something"
+    },
+    {
+      "start": 905.92,
+      "end": 911.2,
+      "text": "about in the face of difficult circumstances or people. The job is to handle your own mind."
+    },
+    {
+      "start": 911.92,
+      "end": 920.24,
+      "text": "And I just think that's worth amplifying because that's a massively empowering and I think"
+    },
+    {
+      "start": 920.88,
+      "end": 925.36,
+      "text": "even liberating thing to teach people, which is that you can't take responsibility"
+    },
+    {
+      "start": 925.36,
+      "end": 931.52,
+      "text": "for everything that happens with somebody else. But you can take responsibility for your own mind."
+    },
+    {
+      "start": 932.32,
+      "end": 940.0,
+      "text": "Absolutely. Yeah. And when you really put our thoughts around it, it's like the impact that we"
+    },
+    {
+      "start": 940.0,
+      "end": 946.8,
+      "text": "can make with our energy. First of all, needs to be with ourselves to look what's going on in our"
+    },
+    {
+      "start": 946.8,
+      "end": 954.08,
+      "text": "own minds because that's what really can change. We really have the possibility of making change"
+    },
+    {
+      "start": 954.08,
+      "end": 962.64,
+      "text": "in the world. Of course, but mostly the potential for change happens in here in our own hearts."
+    },
+    {
+      "start": 962.64,
+      "end": 969.2,
+      "text": "As doing those simple things, I've repeated several times to know what's beneficial and to nurture"
+    },
+    {
+      "start": 969.2,
+      "end": 976.4,
+      "text": "that. To know what's not beneficial and to refrain from that. And so when we can even know that much,"
+    },
+    {
+      "start": 977.12,
+      "end": 982.56,
+      "text": "we can act with a lot of power in the world. When going back to Manindra, he would say,"
+    },
+    {
+      "start": 983.2,
+      "end": 990.08,
+      "text": "I heard him say several times in different instances about how when there is a purity of the mind,"
+    },
+    {
+      "start": 990.08,
+      "end": 996.48,
+      "text": "even in the moment, when there is no hatred, no greed, no delusion, or a lessening of that,"
+    },
+    {
+      "start": 996.48,
+      "end": 1003.84,
+      "text": "the mind is very powerful. What it says, what it does, can have a great impact around us."
+    },
+    {
+      "start": 1003.92,
+      "end": 1009.6,
+      "text": "Just the transmission of having the person like that in our presence, even that having a person"
+    },
+    {
+      "start": 1009.6,
+      "end": 1016.48,
+      "text": "like that is very powerful. So we can have a greater impact if we pay attention to what's going on"
+    },
+    {
+      "start": 1016.48,
+      "end": 1023.28,
+      "text": "inside. Before I let you go, I want to, when you talked about raising three children on your own,"
+    },
+    {
+      "start": 1023.28,
+      "end": 1028.4,
+      "text": "and that bring you to the Dharma, I suspect there are some people listening who are like,"
+    },
+    {
+      "start": 1029.04,
+      "end": 1038.24,
+      "text": "well, tell me more about that. How did you become such a deeply respected and experienced"
+    },
+    {
+      "start": 1038.24,
+      "end": 1044.8,
+      "text": "teacher in this very demanding discipline while raising three children? How did you get your practice"
+    },
+    {
+      "start": 1044.8,
+      "end": 1052.24,
+      "text": "time in at home? I practiced at home a lot because I couldn't go to retreats, but sometimes I could,"
+    },
+    {
+      "start": 1052.24,
+      "end": 1057.84,
+      "text": "and I told you my first teacher was Menendriji, and a lot of you in the audience may have heard"
+    },
+    {
+      "start": 1057.84,
+      "end": 1063.2,
+      "text": "this story if you've listened to talks before. It's about how I learned how to practice at home,"
+    },
+    {
+      "start": 1063.2,
+      "end": 1070.08,
+      "text": "which was so important because practicing at home in my daily life, walking through the hallways,"
+    },
+    {
+      "start": 1070.08,
+      "end": 1074.88,
+      "text": "opening doors, washing dishes, helped me when I went to my first retreat,"
+    },
+    {
+      "start": 1074.88,
+      "end": 1080.24,
+      "text": "be able to have continuity in my practice. So it was a continuity that really helped me."
+    },
+    {
+      "start": 1080.24,
+      "end": 1087.68,
+      "text": "When I first came to the Dharma, I brought Menendri to Maui to teach a retreat, and so he did,"
+    },
+    {
+      "start": 1087.68,
+      "end": 1094.88,
+      "text": "and he came home with us and the three children, or did I have four at the time? No, I had three."
+    },
+    {
+      "start": 1094.88,
+      "end": 1100.64,
+      "text": "So anyway, he said, do you sit every day? I said, no, I can't sit every day. And he said, well,"
+    },
+    {
+      "start": 1100.64,
+      "end": 1106.32,
+      "text": "what do you do? And I just, right away, I said, mostly what I do is wash dishes. So he said,"
+    },
+    {
+      "start": 1106.32,
+      "end": 1112.16,
+      "text": "okay, let's go to the sink. So he stood right beside me as if we were under the body tree, and he"
+    },
+    {
+      "start": 1112.16,
+      "end": 1118.24,
+      "text": "taught me how to wash the dishes. Like just when feeling the warm water, just no feeling, feeling,"
+    },
+    {
+      "start": 1118.24,
+      "end": 1124.0,
+      "text": "or warmth, warmth, or what are you thinking now? He would ask me, I'm worrying, worrying, worrying,"
+    },
+    {
+      "start": 1124.0,
+      "end": 1131.2,
+      "text": "okay, note, worrying. We did all that, and then he said, do you do walking meditation? And I said,"
+    },
+    {
+      "start": 1131.2,
+      "end": 1138.0,
+      "text": "no, he said, well, where do you walk? And I said, usually from the dining room to the bedroom and"
+    },
+    {
+      "start": 1138.0,
+      "end": 1143.84,
+      "text": "back forth, he said, let's go there. And we went there and he taught me how to do walking meditation"
+    },
+    {
+      "start": 1143.84,
+      "end": 1150.08,
+      "text": "every time I stepped in that hallway. So that's how I learned. And that's what I did for a long,"
+    },
+    {
+      "start": 1150.08,
+      "end": 1156.32,
+      "text": "long time. I took his advice, and I did it. And then when I would go to sit, as soon as they gave"
+    },
+    {
+      "start": 1156.32,
+      "end": 1161.68,
+      "text": "the instructions, the mind would just take it in, and I would just say, oh, okay, I'll do that."
+    },
+    {
+      "start": 1161.68,
+      "end": 1166.88,
+      "text": "So I would just go to the breath, just be there. When it goes to something else, notice that, okay,"
+    },
+    {
+      "start": 1166.88,
+      "end": 1173.68,
+      "text": "come back to the breath. Okay, I was so desperate. I wouldn't do anything. When I went to my first"
+    },
+    {
+      "start": 1173.68,
+      "end": 1179.52,
+      "text": "long retreat, it was a very, I could see, yeah, I can practice, you know, I can really practice"
+    },
+    {
+      "start": 1179.6,
+      "end": 1187.36,
+      "text": "sitting down and being quiet. And yeah, it was really helpful to do that practice at home every day"
+    },
+    {
+      "start": 1187.36,
+      "end": 1193.52,
+      "text": "practice. I think that story's going to be potentially extremely helpful and empowering for"
+    },
+    {
+      "start": 1193.52,
+      "end": 1199.12,
+      "text": "anybody with little kids at home or anybody who feels that their life is too busy to do any"
+    },
+    {
+      "start": 1199.12,
+      "end": 1204.88,
+      "text": "sustained level of practice. We could just do it walking wherever we have to walk already. And while"
+    },
+    {
+      "start": 1204.96,
+      "end": 1209.2,
+      "text": "doing whatever chores, we have to do already. So it's really helpful. I'm glad."
+    },
+    {
+      "start": 1214.48,
+      "end": 1219.6,
+      "text": "Thank you to the great Kamala Masters, also to the great DJ Cashmere for suggesting that excerpt."
+    },
+    {
+      "start": 1219.6,
+      "end": 1223.2,
+      "text": "We will put a link to the full episode if you want to go back and listen to that. We'll put a"
+    },
+    {
+      "start": 1223.2,
+      "end": 1229.44,
+      "text": "link in the show notes. Also, speaking of URLs, go check out DanHarris.com. If you sign up, you'll get"
+    },
+    {
+      "start": 1229.44,
+      "end": 1235.28,
+      "text": "custom companion meditations for all of our Monday, Wednesday episodes and weekly live guided"
+    },
+    {
+      "start": 1235.28,
+      "end": 1239.84,
+      "text": "meditation sessions every Tuesday at four Eastern. And if you want to meditate with me in person,"
+    },
+    {
+      "start": 1239.84,
+      "end": 1244.64,
+      "text": "don't forget to check out the link in the show notes to the upcoming meditation party at the"
+    },
+    {
+      "start": 1244.64,
+      "end": 1250.08,
+      "text": "Omega Institute, the weekend of October 24th. Finally, thank you very much to everybody who"
+    },
+    {
+      "start": 1250.08,
+      "end": 1254.4,
+      "text": "worked so hard on the show. Our producers are Tara Anderson, Caroline Keenan and Eleanor"
+    },
+    {
+      "start": 1255.12,
+      "end": 1259.52,
+      "text": "are recording and engineering is handled by the great folks over at Pod People. Lauren Smith is"
+    },
+    {
+      "start": 1259.52,
+      "end": 1265.04,
+      "text": "our managing producer, Marissa Schneiderman is our senior producer. DJ Cashmere is our executive"
+    },
+    {
+      "start": 1265.04,
+      "end": 1272.64,
+      "text": "producer and Nick Thorburn of the band Islands wrote our theme."
+    }
+  ],
+  "full_text": "This is the 10% happier podcast. I'm Dan Harris. Happy Friday, everybody. Today, we're talking about something we all want, but often struggle to actually achieve equanimity. You're going to hear from one of my favorite meditation teachers, Kamala Masters, who's an awesome person. You're going to hear from her about how she cultivated some measure of balance and calm in the middle of an extremely chaotic period of her life when she was raising young children by herself. To be clear, though, this is not just about achieving equanimity with children. It's about keeping your shit together no matter what's going on. As you may have noticed, there's a lot going on in the world, so this is a discussion of Evergreen importance. As you also may have noticed, we've been doing Friday episodes of late where we share golden nuggets from our vast archive as selected by members of the team here at 10% happier. Today's clip, which again is from Kamala Masters, the clip was chosen by DJ Kashmir, who's our executive producer, who himself has young children. In a moment after this quick break, you're going to hear DJ describe why he picked the clip and then we will hear the clip from Kamala. But first and very quickly, I want to remind you to come check out what we're doing over at Dan Harris.com. Paid subscribers now get guided meditations that come with all of our Monday Wednesday episodes. Custom guided meditations really designed to help you take the learnings from the conversations here on the show on Mondays and Wednesdays and kind of put them in your brain in your mind in a deeper way. Paid subscribers also get live meditation and Q&A sessions on video every Tuesday at four Eastern. I'm going to do the next one solo, but sometimes I do it with our teacher of the month. And September, our teacher of the month has been Vinny Ferraro in October. It will be the great seven Aselassi. Speaking of Seb, if you want to meditate with me and Seb, in person, we will be back at the Omega Institute for another installment of meditation party from October 24th through 26th. There's a link in the show notes. Okay, quick break. Then we'll come back and we'll hear from DJ and then Kamala Masters. Hey, it's Dan. I just want to tell you about something I'm really proud of the new community we are building over on my new app, which is called 10% with Dan Harris. Here's something I believe with no reservation. Taking care of your own mind is not selfish. It's actually essential if you want to show up for the world. If you want to deal with the various emergencies on the planet right now, there is in fact a geopolitical case for you to get your shit together. In other words, taking care of your own mind is good citizenship. I think about it like an upward spiral. You train your mind that makes you happier and less reactive because your steadier that improves your relationships with everybody around you. And because relationships are crucial to human happiness, you get even happier than your relationships get even better and up you go. Our mission over at this new app is to guide you through this process with a growing library of meditations from world-class teachers like Seven A Slassy and Joseph Goldstein and on and on. Also, add free access to our full podcast archive exclusive live stream events where we guide meditations and take your questions. We do those every week and much more. Head on over to DanHarris.com. You can try it for two weeks free. And if you cannot afford a subscription, we'll give you one no questions asked. Hey, this is DJ Cashmare. I am the executive producer here on the show. And I think all the time about this moment from Dan's conversation with Kamala Masters a few years back. This was an episode about equanimity and she just did an incredible job laying out the definition of equanimity, what it is, and what it isn't, how to practice it. But actually, the moment that stuck with me the most comes right at the end of the interview where she's talking about what it was like to try to develop a practice as a young mom raising three kids on her own, which she calls a hell realm. And essentially, what she talks about is learning from her meditation teacher how to turn everyday moments, recurring repetitive sort of cyclical caretask moments, like washing the dishes, how to turn those into the heart of her meditation practice basically. And how she learned to feel the water on her hands when she was washing the dishes and to notice the thoughts arising in her mind when she was washing the dishes. And I just found this story in the way she tells it so evocative and compelling. I'm someone with two little kids at home and a lot of domestic responsibilities. And it can be very easy for me to slip into a story about how the conditions in my life are such that it's too hard for me to practice the way that I might want. And this story of hers just sort of cuts to the heart of that delusion. And is this sort of beacon for me saying, no, you can practice. Like, if you're alive, you can practice. You can find the moments in your life to turn into a place of practice. And I just find it really compelling. I find it really inspiring and to see how she started and how far she's come in her practice. It gives me a model and a north star. And I definitely can't say that I always wash the dishes mindfully. But what I can say is this reminder has been helpful to me again and again and again that we can find these little moments in our day and turn those into meditative moments. Yeah, I hope you enjoy it as well. Thank you, DJ. Okay. So now let's hear the portion of the interview with Kamala Masters that resonated so hard with DJ just a few little notes here for context. You're going to hear Kamala mention the term meta, which is often called loving kindness, which is a practice where you send a series of phrases toward a series of people. So you envision people and then you send them phrases like happy, healthy, safely with these Kamala teachers meta. Like many, if not all, Buddhist teachers. But really the focus is on equanimity practice, which as you will hear is a little bit different. Also, you're going to hear her mention her teacher, Munindraji, Anagarika Munindra, but she refers to him as a Munindraji. He was also a major teacher for Joseph Goldstein and Sharon Salisbury. He died back in 2003. So that's just a little bit of context. Okay, let's hear from Kamala Masters now. Would you be willing to describe in a little bit more detail if we wanted to do equanimity practice formally? How would we do that? What does that look like? What are the instructions? Well, usually it would start out in our traditional, it would start out with doing meta first, but you could go directly to equanimity. So one step to take is to I'm going to put a little spot for Sharon. Sharon teaches equanimity beautifully. Sharon Salisbury, and I have equanimity online at Dharma seed also. The way I teach it is I would teach meta first to develop a heart of meta for yourself and then go to the individual beings as as we go through oneself, then a factor dear friend, neutral person, and then difficult person. And then all beings. All beings is really helpful for a lot of people so that then when we go from meta, usually when I teach equanimity, I do the first days of meta and then we go on to equanimity where we are developing equanimity with meta already in our hearts. So we're not going to do the meta practice. Now we're going to do the equanimity practice and actually equanimity, you know, it has these individuals that we go through equanimity starts with a neutral person because with that neutral person, we can more easily develop equanimity towards that person. So the phrases are different. The equanimity phrases are there are more like statements. They're not offerings. They're more like statements of understanding. So in equanimity practice, we're understanding how to be equanimous within us so that we can understand with equanimity that person we are relating to. So one understanding would be pleasure and pain arise and pass away. This is how it is and there are other things like gain and sorrow arise and pass away. This is how it is in life. So in that way, these are phrases that have to do with wisdom where we're coming to understand their deep meaning. So we start off using particular phrases and maybe we use a phrase like, may you have balance in your life and then maybe we go on to a benefactor and we use a phrase like birth and death are part of life. These are phrases that are very wisdom oriented. They're not like sending equanimity to that person. They're very oriented towards understanding that this is the way it is right now. So say now next you go to a person that's close to you and then you remember something about that person that they're going through that could be very difficult. And then you remember that situation, that person, and then you will say a phrase like this is how it is in your life right now. This is how your life is unfolding. May I open to how it is in your life right now? And so you're always in your phrases developing that kind of wisdom that's going to align with how it really is in life. And this is what brings equanimity that we're not reacting to it that we're aligning in ever-deepening ways to the unfolding of life. Yeah, I think that's what you mean when you say these are wisdom phrases because they direct us to the truth however uncomfortable, hopefully in a way that allows us to relax into it. In terms of the instructions, I just want to repeat them back to you just to make sure I've got it. From what I heard, you would advise, you know, we've got the time to start with some meta or loving kindness practice. So we might sit in a reasonably quiet place close our eyes, bring to mind an easy person envision this person or your dog or cat, send them the classical phrases which are often, you know, maybe happy, maybe safe, healthy, live with ease, move on to yourself, a mentor, a benefactor, a neutral person, a difficult person or a person with whom you're having difficulty and then all beings. So once the mind is tenderized with a little bit of love and warmth, then you could move to this equanimity practice that you described which would be again to call specific people to mind, maybe an easy person yourself and then go from there. And to say phrases that direct your mind and perhaps maybe as somewhat of an offering the mind of the person who's your meta target or your equanimity target in the moment of gain and loss are inevitable. Birth and death are inevitable to put us into in this mind state of this is the way things are. Right. You were really good at mentioning all of that. So you reviewed it. Well, and you might even use the last phrase which is sometimes hard for people to get. The last phrase has to do with karma, the actual traditional phrase, which is, all beings are owners of their karma. Their happiness or unhappiness depends upon their actions and not upon my wishes. All beings are owners of their karma. Their happiness or unhappiness depends upon their actions and not upon my wishes. So I have shortened that phrase when I'm working in the equanimity practice with my own children, for example, to say all beings have their own journey. That's it. Because inwardly, I do understand that now my children are grown and seen them go through a lot. And I could never really control their journey as much as I tried, you know. And to say, you have your own journey and also include in that is a meta. I could say that you have your own journey and all beings have their own journey. Included in that is a deep understanding in my heart that I'll help you as much as I can. And I know that the unfolding of your life is really beyond my control. So that's karma to understanding of karma. So got woven together. How does that work? Are you able to achieve some sort of equanimity when it comes to your own children? More. I have not been always equanimous with my children. That's true. I just have blown my top sometimes, but I never really harm them physically, of course. And I know that's hard, you know, that it's really hard. It's really frustrating. I raised three children on my own when I was in my 20s. It was a hell realm. It's what sent me to the Dharma. So I really understand that it's not easy and we're going to blow our top and we're going to say things that we regret and hopefully, you know, we can overcome it and ask for forgiveness. But we're just human. That could be an equanimity phrase. Remember that we're all just human. It sounds to me also like a self-compassion phrase. Absolutely. Yeah. Another thing about equanimity is I've been taught is that it allows you to come close to other people suffering to keep your cool so that you can be useful when people need you. Because if your mind is balanced, you're not freaking out in the face of somebody else freaking out, then that could serve you and other people really well. That's right. We can always bring it along. We can make it be part of meta too. Say, for example, somebody's difficult in our own hearts and we're doing our best descending meta to that person. I offer you my goodwill and things are just as they are. Just adding that equanimity phrase to it just says doing the best I can and things are just as they are right now. It's important to add that right now to that phrase because it changes all the time. So I've noticed? Yes. I do want to pick up on a phrase you used earlier. You said something about in the face of difficult circumstances or people. The job is to handle your own mind. And I just think that's worth amplifying because that's a massively empowering and I think even liberating thing to teach people, which is that you can't take responsibility for everything that happens with somebody else. But you can take responsibility for your own mind. Absolutely. Yeah. And when you really put our thoughts around it, it's like the impact that we can make with our energy. First of all, needs to be with ourselves to look what's going on in our own minds because that's what really can change. We really have the possibility of making change in the world. Of course, but mostly the potential for change happens in here in our own hearts. As doing those simple things, I've repeated several times to know what's beneficial and to nurture that. To know what's not beneficial and to refrain from that. And so when we can even know that much, we can act with a lot of power in the world. When going back to Manindra, he would say, I heard him say several times in different instances about how when there is a purity of the mind, even in the moment, when there is no hatred, no greed, no delusion, or a lessening of that, the mind is very powerful. What it says, what it does, can have a great impact around us. Just the transmission of having the person like that in our presence, even that having a person like that is very powerful. So we can have a greater impact if we pay attention to what's going on inside. Before I let you go, I want to, when you talked about raising three children on your own, and that bring you to the Dharma, I suspect there are some people listening who are like, well, tell me more about that. How did you become such a deeply respected and experienced teacher in this very demanding discipline while raising three children? How did you get your practice time in at home? I practiced at home a lot because I couldn't go to retreats, but sometimes I could, and I told you my first teacher was Menendriji, and a lot of you in the audience may have heard this story if you've listened to talks before. It's about how I learned how to practice at home, which was so important because practicing at home in my daily life, walking through the hallways, opening doors, washing dishes, helped me when I went to my first retreat, be able to have continuity in my practice. So it was a continuity that really helped me. When I first came to the Dharma, I brought Menendri to Maui to teach a retreat, and so he did, and he came home with us and the three children, or did I have four at the time? No, I had three. So anyway, he said, do you sit every day? I said, no, I can't sit every day. And he said, well, what do you do? And I just, right away, I said, mostly what I do is wash dishes. So he said, okay, let's go to the sink. So he stood right beside me as if we were under the body tree, and he taught me how to wash the dishes. Like just when feeling the warm water, just no feeling, feeling, or warmth, warmth, or what are you thinking now? He would ask me, I'm worrying, worrying, worrying, okay, note, worrying. We did all that, and then he said, do you do walking meditation? And I said, no, he said, well, where do you walk? And I said, usually from the dining room to the bedroom and back forth, he said, let's go there. And we went there and he taught me how to do walking meditation every time I stepped in that hallway. So that's how I learned. And that's what I did for a long, long time. I took his advice, and I did it. And then when I would go to sit, as soon as they gave the instructions, the mind would just take it in, and I would just say, oh, okay, I'll do that. So I would just go to the breath, just be there. When it goes to something else, notice that, okay, come back to the breath. Okay, I was so desperate. I wouldn't do anything. When I went to my first long retreat, it was a very, I could see, yeah, I can practice, you know, I can really practice sitting down and being quiet. And yeah, it was really helpful to do that practice at home every day practice. I think that story's going to be potentially extremely helpful and empowering for anybody with little kids at home or anybody who feels that their life is too busy to do any sustained level of practice. We could just do it walking wherever we have to walk already. And while doing whatever chores, we have to do already. So it's really helpful. I'm glad. Thank you to the great Kamala Masters, also to the great DJ Cashmere for suggesting that excerpt. We will put a link to the full episode if you want to go back and listen to that. We'll put a link in the show notes. Also, speaking of URLs, go check out DanHarris.com. If you sign up, you'll get custom companion meditations for all of our Monday, Wednesday episodes and weekly live guided meditation sessions every Tuesday at four Eastern. And if you want to meditate with me in person, don't forget to check out the link in the show notes to the upcoming meditation party at the Omega Institute, the weekend of October 24th. Finally, thank you very much to everybody who worked so hard on the show. Our producers are Tara Anderson, Caroline Keenan and Eleanor are recording and engineering is handled by the great folks over at Pod People. Lauren Smith is our managing producer, Marissa Schneiderman is our senior producer. DJ Cashmere is our executive producer and Nick Thorburn of the band Islands wrote our theme."
+}

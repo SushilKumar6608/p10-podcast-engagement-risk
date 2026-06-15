@@ -1,0 +1,89 @@
+{
+  "gating_window_min": 8.0,
+  "n_steps": 8,
+  "per_step": [
+    {
+      "step_index": 0,
+      "start_min": 0.0,
+      "end_min": 1.0,
+      "words_per_minute": 156.0,
+      "sentiment": 0.9767,
+      "lexical_entropy": 6.6019,
+      "is_empty_window": false,
+      "n_words": 156
+    },
+    {
+      "step_index": 1,
+      "start_min": 1.0,
+      "end_min": 2.0,
+      "words_per_minute": 160.0,
+      "sentiment": 0.9725,
+      "lexical_entropy": 6.4427,
+      "is_empty_window": false,
+      "n_words": 160
+    },
+    {
+      "step_index": 2,
+      "start_min": 2.0,
+      "end_min": 3.0,
+      "words_per_minute": 164.0,
+      "sentiment": 0.9773,
+      "lexical_entropy": 6.6332,
+      "is_empty_window": false,
+      "n_words": 164
+    },
+    {
+      "step_index": 3,
+      "start_min": 3.0,
+      "end_min": 4.0,
+      "words_per_minute": 191.0,
+      "sentiment": 0.8603,
+      "lexical_entropy": 6.4638,
+      "is_empty_window": false,
+      "n_words": 191
+    },
+    {
+      "step_index": 4,
+      "start_min": 4.0,
+      "end_min": 5.0,
+      "words_per_minute": 175.0,
+      "sentiment": 0.9676,
+      "lexical_entropy": 6.6984,
+      "is_empty_window": false,
+      "n_words": 175
+    },
+    {
+      "step_index": 5,
+      "start_min": 5.0,
+      "end_min": 6.0,
+      "words_per_minute": 146.0,
+      "sentiment": 0.6522,
+      "lexical_entropy": 6.4707,
+      "is_empty_window": false,
+      "n_words": 146
+    },
+    {
+      "step_index": 6,
+      "start_min": 6.0,
+      "end_min": 7.0,
+      "words_per_minute": 159.0,
+      "sentiment": 0.8906,
+      "lexical_entropy": 6.6571,
+      "is_empty_window": false,
+      "n_words": 159
+    },
+    {
+      "step_index": 7,
+      "start_min": 7.0,
+      "end_min": 8.0,
+      "words_per_minute": 174.0,
+      "sentiment": -0.8851,
+      "lexical_entropy": 6.3974,
+      "is_empty_window": false,
+      "n_words": 174
+    }
+  ],
+  "sentiment_variance": 0.35897,
+  "topic_coherence": 0.0908,
+  "episode_id": "ep_029"
+}

@@ -1,0 +1,778 @@
+{
+  "language": "en",
+  "language_probability": 0.993,
+  "duration_sec": 917.19,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.88,
+      "text": "This is our glass. On this American life, one thing we like is a good mystery. Sometimes"
+    },
+    {
+      "start": 5.88,
+      "end": 11.04,
+      "text": "about really big things, but most times, the little mysteries are the best. Our lost and"
+    },
+    {
+      "start": 11.04,
+      "end": 16.88,
+      "text": "found is currently filled with pants. I don't know, I've never seen this happen. This is true."
+    },
+    {
+      "start": 16.88,
+      "end": 22.76,
+      "text": "This is true. Mysteries have every size, each week, this American life, wherever you"
+    },
+    {
+      "start": 22.76,
+      "end": 32.4,
+      "text": "get your podcasts. Hi, this is Adam Pratt in Lensberg, Kansas in the 1898 Smoky Valley Roller"
+    },
+    {
+      "start": 32.4,
+      "end": 39.6,
+      "text": "Mills. The only historic mills of its kind in the Midwest that still operates once every"
+    },
+    {
+      "start": 39.6,
+      "end": 48.12,
+      "text": "year. That's the mill you're hearing in the background. This podcast was recorded at"
+    },
+    {
+      "start": 48.12,
+      "end": 54.84,
+      "text": "119 p.m. on Wednesday, June 4th, 2025. Things may have changed by the time you hear it, but"
+    },
+    {
+      "start": 54.84,
+      "end": 61.2,
+      "text": "I'll still be enjoying this glorious noise. Okay, here's the show."
+    },
+    {
+      "start": 61.2,
+      "end": 69.28,
+      "text": "Love a good trivia time stamp. I did not know that about the mill in Kansas, so thank"
+    },
+    {
+      "start": 69.28,
+      "end": 74.32,
+      "text": "you. Hey there, it's the FBI Politics Podcast. I'm Miles Parks, I cover voting."
+    },
+    {
+      "start": 74.32,
+      "end": 78.32,
+      "text": "I'm Hansi LaWong, I cover federal agencies, and I'm Stephen Fowler, I cover government"
+    },
+    {
+      "start": 78.32,
+      "end": 84.04,
+      "text": "restructuring. And today on the show, data, Elon Musk and the team that calls itself the"
+    },
+    {
+      "start": 84.04,
+      "end": 88.76,
+      "text": "Department of Government Efficiency have gathered a ton of it, but without providing many"
+    },
+    {
+      "start": 88.76,
+      "end": 94.44,
+      "text": "answers on how or what their ultimate plans are with it. And now, it seems like those efforts"
+    },
+    {
+      "start": 94.44,
+      "end": 98.08,
+      "text": "are actually making it harder for other parts of the government to produce accurate and"
+    },
+    {
+      "start": 98.08,
+      "end": 103.6,
+      "text": "reliable statistics about the country. Hansi, this is your lane. You are our government."
+    },
+    {
+      "start": 103.6,
+      "end": 107.48,
+      "text": "My personal government data guru, so I'm hoping you could just get us up to speed on"
+    },
+    {
+      "start": 107.48,
+      "end": 112.88,
+      "text": "what you're hearing here. Oh my, that's quite a title. Thank you, Miles. I think I've"
+    },
+    {
+      "start": 112.88,
+      "end": 118.0,
+      "text": "earned it because I covered the Census Bureau, and so they're known to produce the census"
+    },
+    {
+      "start": 118.0,
+      "end": 123.56,
+      "text": "results as other key statistics as well. And they've had a major problem for decades."
+    },
+    {
+      "start": 123.56,
+      "end": 128.48,
+      "text": "Fewer people willing to answer survey questions, share their personal information for these"
+    },
+    {
+      "start": 128.48,
+      "end": 133.24,
+      "text": "government surveys, and low levels of trust in the government. And I talk to current"
+    },
+    {
+      "start": 133.24,
+      "end": 136.92,
+      "text": "and former workers for the Census Bureau recently. You know, they conduct these interviews"
+    },
+    {
+      "start": 136.92,
+      "end": 142.2,
+      "text": "for these ongoing surveys, like the one that produces the monthly jobs report, for example."
+    },
+    {
+      "start": 142.2,
+      "end": 148.16,
+      "text": "And some people they're trying to interview have specifically brought up doge or Elon"
+    },
+    {
+      "start": 148.16,
+      "end": 152.24,
+      "text": "Musk when they declined to participate. And these workers ask, and if you're not"
+    },
+    {
+      "start": 152.24,
+      "end": 155.96,
+      "text": "to name them, because if you're retaliation or they weren't given permission to speak"
+    },
+    {
+      "start": 155.96,
+      "end": 160.56,
+      "text": "publicly, but they're getting more questions about how they know information collected"
+    },
+    {
+      "start": 160.56,
+      "end": 165.68,
+      "text": "for the survey won't be sold or given away, for example, and the current worker told"
+    },
+    {
+      "start": 165.68,
+      "end": 171.64,
+      "text": "me they themselves fear the data they're collecting could be misused in the privacy guarantees."
+    },
+    {
+      "start": 171.64,
+      "end": 175.16,
+      "text": "Things like, you know, people's responses will only be used to produce statistics and not"
+    },
+    {
+      "start": 175.16,
+      "end": 179.36,
+      "text": "share with other federal agencies, including for law enforcement. Those kinds of guarantees"
+    },
+    {
+      "start": 179.36,
+      "end": 185.36,
+      "text": "enshrined federal law won't be respected. Wow. But as you mentioned, this is not a new"
+    },
+    {
+      "start": 185.52,
+      "end": 189.76,
+      "text": "problem exactly, right? This is something that the Census Bureau has been dealing with in"
+    },
+    {
+      "start": 189.76,
+      "end": 193.84,
+      "text": "some level in the last few years. Can you explain that? Yeah, you know, participation,"
+    },
+    {
+      "start": 193.84,
+      "end": 198.72,
+      "text": "I guess in these federal surveys and trust in government has been on the decline for decades."
+    },
+    {
+      "start": 198.72,
+      "end": 205.04,
+      "text": "So not a new problem, but a lot of data experts I talk to are concerned about this push"
+    },
+    {
+      "start": 205.04,
+      "end": 210.4,
+      "text": "by the doge team of the Trump administration to gather government records to amass them"
+    },
+    {
+      "start": 210.4,
+      "end": 215.44,
+      "text": "for a really unclear to the full extent what they're trying to do. You know, that could have"
+    },
+    {
+      "start": 215.44,
+      "end": 220.72,
+      "text": "some long-term consequences on people's trust in the government, their perception of what the"
+    },
+    {
+      "start": 220.72,
+      "end": 225.12,
+      "text": "government is doing with their personal remission, a potential weakening of the government's credibility"
+    },
+    {
+      "start": 225.12,
+      "end": 229.68,
+      "text": "as a steward of people's information. And you can't have reliable, accurate statistics without"
+    },
+    {
+      "start": 229.68,
+      "end": 234.48,
+      "text": "public trust. And when that takes a hit, that public trust, it can take a very long time to rebuild."
+    },
+    {
+      "start": 234.48,
+      "end": 239.36,
+      "text": "And the meantime, the country still needs monthly jobs numbers, census results to, for a"
+    },
+    {
+      "start": 239.36,
+      "end": 244.16,
+      "text": "redistricting, for example. Yeah, I mean, Steven, you've done a lot of reporting over the last few"
+    },
+    {
+      "start": 244.16,
+      "end": 250.72,
+      "text": "months on doge's efforts around data. How real are the fears, I guess, that these people seem"
+    },
+    {
+      "start": 250.72,
+      "end": 257.2,
+      "text": "to be voicing? Well, Miles, there's a lot of procedures in place to assuage those fears and to"
+    },
+    {
+      "start": 257.2,
+      "end": 264.96,
+      "text": "make sure that the people that have access to this sensitive data only access what they need to know"
+    },
+    {
+      "start": 264.96,
+      "end": 270.0,
+      "text": "and why they need to know it as a big part of this. There's things called these systems of"
+    },
+    {
+      "start": 270.0,
+      "end": 276.48,
+      "text": "records notice, which is this public information for an agency to say, hey, here's all the data we have,"
+    },
+    {
+      "start": 276.48,
+      "end": 281.04,
+      "text": "here's how we're collecting it, here's how we're storing it, here's how we're keeping it safe,"
+    },
+    {
+      "start": 281.04,
+      "end": 288.88,
+      "text": "and here's why we need to use this data. There's been a lot of data access by doge, and not a lot"
+    },
+    {
+      "start": 288.88,
+      "end": 295.92,
+      "text": "of information. For example, there are fewer than 50 people at the Social Security Administration that have"
+    },
+    {
+      "start": 295.92,
+      "end": 302.8,
+      "text": "access to the most sensitive financial information that it contains, and there's a doge staffer,"
+    },
+    {
+      "start": 302.8,
+      "end": 309.2,
+      "text": "the according to court filings, was given access to that, but also has access to government HR files"
+    },
+    {
+      "start": 309.2,
+      "end": 313.84,
+      "text": "at the Office of Personnel Management, and also has access to student loan data at the Department of"
+    },
+    {
+      "start": 313.84,
+      "end": 320.64,
+      "text": "Education, and that's not normal. The other thing about doge is there hasn't been a whole lot of"
+    },
+    {
+      "start": 320.64,
+      "end": 327.04,
+      "text": "information about what they're using this data for. A lot of what doge has done with this data has"
+    },
+    {
+      "start": 327.04,
+      "end": 333.76,
+      "text": "been done in secret, and we don't really know other than what's come out in court filings or what has"
+    },
+    {
+      "start": 333.76,
+      "end": 341.68,
+      "text": "come out with doge themselves talking about what they've done. Case in point, we have seen examples of"
+    },
+    {
+      "start": 341.68,
+      "end": 348.4,
+      "text": "doge and doge affiliates, sort of bragging about using data they've combined from different agencies"
+    },
+    {
+      "start": 348.4,
+      "end": 355.84,
+      "text": "for President Trump's immigration enforcement policies, or to try to catch claims of people"
+    },
+    {
+      "start": 355.84,
+      "end": 363.04,
+      "text": "unlawfully voting. Well, I want to come back to this idea that this broader distrust of the government"
+    },
+    {
+      "start": 363.04,
+      "end": 370.48,
+      "text": "that seems to be building Hansi is impacting how easily census staffers are able to get information."
+    },
+    {
+      "start": 371.2,
+      "end": 377.04,
+      "text": "Can you lay out the stakes a little bit? I guess what would the impact be if down the road statistics"
+    },
+    {
+      "start": 377.04,
+      "end": 383.52,
+      "text": "are less accurate because people are more hesitant to answer? Well, we're talking about statistics"
+    },
+    {
+      "start": 383.52,
+      "end": 390.88,
+      "text": "like the monthly jobs numbers that help us understand the state of the U.S. economy,"
+    },
+    {
+      "start": 390.88,
+      "end": 398.4,
+      "text": "helps move markets. A lot of policy making happens based on those numbers. If those numbers are skewed"
+    },
+    {
+      "start": 398.48,
+      "end": 403.6,
+      "text": "in accurate, you know, that could have major ramifications, economic ramifications. And then"
+    },
+    {
+      "start": 403.6,
+      "end": 407.28,
+      "text": "there are political ramifications that we're talking about the statistics that are produced"
+    },
+    {
+      "start": 407.28,
+      "end": 412.8,
+      "text": "through the census. The 2030 census is coming up. You know, those are the numbers used to"
+    },
+    {
+      "start": 412.8,
+      "end": 418.4,
+      "text": "determine each state share of congressional seats like toilet college votes. That's data that's used"
+    },
+    {
+      "start": 418.4,
+      "end": 423.84,
+      "text": "to redraw voting maps at every level of government across the country, not to mention used to"
+    },
+    {
+      "start": 423.84,
+      "end": 431.36,
+      "text": "allocate federal funding for public services. And so again, major implications, if this data that,"
+    },
+    {
+      "start": 431.36,
+      "end": 437.12,
+      "text": "you know, a lot of us may take for granted, is skewed in some way. So, Hansi, how has the government"
+    },
+    {
+      "start": 437.12,
+      "end": 442.16,
+      "text": "responded to this idea that people might be more hesitant to answer questions from the government?"
+    },
+    {
+      "start": 443.2,
+      "end": 449.52,
+      "text": "I've reached out to the White House and spokesperson Kushner-Sai said in an email that, you know,"
+    },
+    {
+      "start": 449.52,
+      "end": 454.08,
+      "text": "quote, a small group of people refusing to engage with census field representatives is not a new"
+    },
+    {
+      "start": 454.08,
+      "end": 460.48,
+      "text": "development. And that extrapolating, quote, some widespread distrust of the census because of"
+    },
+    {
+      "start": 460.48,
+      "end": 468.0,
+      "text": "doge is a hard stretch. Unquote. And I also reached out to the census bureau and it's acting"
+    },
+    {
+      "start": 468.0,
+      "end": 473.6,
+      "text": "director Ron Jarman said that, you know, the Bureau is committed to providing accurate and timely"
+    },
+    {
+      "start": 473.6,
+      "end": 479.44,
+      "text": "data and that there's new technology and data science helping to modernize data collection"
+    },
+    {
+      "start": 480.4,
+      "end": 487.04,
+      "text": "and produce high-quality statistics efficiently. I think the context to keep in mind is that,"
+    },
+    {
+      "start": 487.04,
+      "end": 494.72,
+      "text": "you know, a lot of data experts outside the Bureau are still concerned that, yes, there has been this"
+    },
+    {
+      "start": 494.72,
+      "end": 501.12,
+      "text": "long-standing issue of low public trust into declining self-response rates. They're concerned"
+    },
+    {
+      "start": 501.12,
+      "end": 505.36,
+      "text": "that all of the controversy surrounding how the Trump administration has handled data,"
+    },
+    {
+      "start": 505.36,
+      "end": 511.68,
+      "text": "specifically how the doge team has handled data, that that will have lasting impacts on the public's"
+    },
+    {
+      "start": 511.68,
+      "end": 515.36,
+      "text": "perception. All right, we'll take a quick break but more on all of this in just a moment."
+    },
+    {
+      "start": 517.36,
+      "end": 523.44,
+      "text": "Each story you hear on Planet Money starts with a question. What happens if we refund tariffs?"
+    },
+    {
+      "start": 524.08,
+      "end": 530.8,
+      "text": "Why are groceries so expensive? At NPR, we stand for your right to be curious because the"
+    },
+    {
+      "start": 530.8,
+      "end": 536.56,
+      "text": "forces shaping our world can be hard to see. Follow NPR's Planet Money wherever you get your"
+    },
+    {
+      "start": 536.56,
+      "end": 544.24,
+      "text": "podcasts and start seeing how the economy really works. And we're back. So Steven, I want to focus"
+    },
+    {
+      "start": 544.24,
+      "end": 551.2,
+      "text": "in on this idea that you brought up a minute ago about data being used potentially for immigration"
+    },
+    {
+      "start": 551.2,
+      "end": 556.72,
+      "text": "enforcement. You have some new reporting about doge's request to some state-level agencies. Can you"
+    },
+    {
+      "start": 556.72,
+      "end": 564.88,
+      "text": "talk about that? Yeah, so in recent weeks there has been a push by doge to use the data that it's"
+    },
+    {
+      "start": 564.88,
+      "end": 572.0,
+      "text": "gathered for immigration purposes. One example is doge in the U.S. Department of Agriculture Center"
+    },
+    {
+      "start": 572.0,
+      "end": 579.28,
+      "text": "requests last month to states asking for data about people that apply for federal food assistance"
+    },
+    {
+      "start": 579.28,
+      "end": 585.44,
+      "text": "through the supplemental nutrition assistance program or SNAP. And what we know through reporting"
+    },
+    {
+      "start": 585.44,
+      "end": 592.64,
+      "text": "that I did with NPR stewed Joppy Block is that some of those requests were asking more about data"
+    },
+    {
+      "start": 592.64,
+      "end": 599.84,
+      "text": "dealing with immigration status and less about other fields like employment history and income levels"
+    },
+    {
+      "start": 599.84,
+      "end": 607.28,
+      "text": "and things that you would expect to be used to find examples of waste, fraud and abuse. And so this"
+    },
+    {
+      "start": 607.28,
+      "end": 615.12,
+      "text": "request is raising alarms from some people that may be doge and USDA is trying to use that data"
+    },
+    {
+      "start": 615.12,
+      "end": 621.04,
+      "text": "for immigration purposes and trying to identify people that they would like to have removed for"
+    },
+    {
+      "start": 621.04,
+      "end": 627.04,
+      "text": "the country. One thing that I think we should keep in mind here is that the federal government's"
+    },
+    {
+      "start": 627.04,
+      "end": 634.96,
+      "text": "statistics have long had problems fully reflecting certain populations in the country. Specifically,"
+    },
+    {
+      "start": 634.96,
+      "end": 641.2,
+      "text": "for example, in the census, people of color have been undercounted while white people who do not"
+    },
+    {
+      "start": 641.2,
+      "end": 648.08,
+      "text": "identify as Hispanic have been overcounted for decades. And you know, we see similar disparities"
+    },
+    {
+      "start": 648.08,
+      "end": 654.96,
+      "text": "in other government statistics. And there's a real fear here that what the Trump administration is"
+    },
+    {
+      "start": 654.96,
+      "end": 661.84,
+      "text": "doing how it's handling data could potentially have more of a chilling effect among some communities"
+    },
+    {
+      "start": 661.84,
+      "end": 667.6,
+      "text": "more so than others and specifically immigrant communities, communities of color that already have"
+    },
+    {
+      "start": 667.6,
+      "end": 673.92,
+      "text": "lower levels of trust in the federal government and how they might use people's personal information,"
+    },
+    {
+      "start": 673.92,
+      "end": 680.56,
+      "text": "misuse it, not follow federal laws that protect people's privacy, levels that are lower than for"
+    },
+    {
+      "start": 680.56,
+      "end": 684.88,
+      "text": "people who are white and don't identify as Hispanic. You know, this is according to research that"
+    },
+    {
+      "start": 684.88,
+      "end": 690.8,
+      "text": "the Census Bureau has done ahead of the 2020 Census, for example. It's interesting. I have"
+    },
+    {
+      "start": 690.8,
+      "end": 695.68,
+      "text": "reported on some aspects of this as a voting reporter. And there are, when I talked to voting"
+    },
+    {
+      "start": 695.68,
+      "end": 701.84,
+      "text": "officials, a lot of wishes and dreams that the government wasn't so siloed, that data in all of"
+    },
+    {
+      "start": 701.84,
+      "end": 705.44,
+      "text": "these different states and all of these different places work together a little bit better."
+    },
+    {
+      "start": 706.24,
+      "end": 713.44,
+      "text": "Hansi, I guess as you talk to experts about these fears about what Doge is doing and people's kind"
+    },
+    {
+      "start": 713.44,
+      "end": 719.6,
+      "text": "of being a little bit more hesitant to give over their information, our experts kind of worried about"
+    },
+    {
+      "start": 719.6,
+      "end": 724.24,
+      "text": "that data sharing more broadly or is it about specifically how it's happening?"
+    },
+    {
+      "start": 724.96,
+      "end": 732.08,
+      "text": "It's really about how it's happening and what's not happening. You know, data sharing and kind"
+    },
+    {
+      "start": 732.08,
+      "end": 738.96,
+      "text": "of a pooling of government data, that concept unto itself is not new and actually has a lot of support"
+    },
+    {
+      "start": 738.96,
+      "end": 744.8,
+      "text": "within the statistical community. You know, federal agencies have been discussing this. There have"
+    },
+    {
+      "start": 744.8,
+      "end": 750.4,
+      "text": "been bipartisan commissions and advisory committees that have recommended creating some type of"
+    },
+    {
+      "start": 750.4,
+      "end": 755.44,
+      "text": "national data service that helps bring together government records across the federal government"
+    },
+    {
+      "start": 755.44,
+      "end": 762.4,
+      "text": "in order to produce statistics and with safeguards for protecting people's privacy. And those last"
+    },
+    {
+      "start": 762.4,
+      "end": 768.0,
+      "text": "bits, you know, that's what's missing critics of what the trouble administration is doing, say,"
+    },
+    {
+      "start": 768.0,
+      "end": 773.92,
+      "text": "and that's what is raising a lot of concerns in red flags. And it's causing some unease right now"
+    },
+    {
+      "start": 773.92,
+      "end": 779.44,
+      "text": "among statisticians who, you know, are not necessarily against the concept of creating more"
+    },
+    {
+      "start": 779.44,
+      "end": 785.28,
+      "text": "efficiency, perhaps, through combining data sets, but, you know, they're interested in it for"
+    },
+    {
+      "start": 785.28,
+      "end": 790.56,
+      "text": "producing more accurate, more reliable statistics. The trouble administration has not put that"
+    },
+    {
+      "start": 790.56,
+      "end": 795.6,
+      "text": "before front of what's driving their efforts and it's really not clear what exactly all of their"
+    },
+    {
+      "start": 795.6,
+      "end": 800.64,
+      "text": "motivations are. I mean, Stephen, where does this go from here? I mean, are you expecting to get more"
+    },
+    {
+      "start": 800.64,
+      "end": 805.84,
+      "text": "transparency from the Trump administration on what all this data is going to be used for?"
+    },
+    {
+      "start": 805.84,
+      "end": 810.48,
+      "text": "Or I mean, what are you watching over the next couple of weeks and months from a data perspective?"
+    },
+    {
+      "start": 811.12,
+      "end": 816.64,
+      "text": "Well, there are more than a dozen lawsuits that have been filed over Doge's data access"
+    },
+    {
+      "start": 816.64,
+      "end": 823.84,
+      "text": "at these agencies. They're in various stages of the legal process. In the US Department of Agriculture,"
+    },
+    {
+      "start": 824.64,
+      "end": 831.6,
+      "text": "there was a lawsuit filed and a motion for a temporary restraining order was withdrawn from the"
+    },
+    {
+      "start": 831.6,
+      "end": 838.0,
+      "text": "people suing because the USDA said in a statement that we haven't actually collected any data yet"
+    },
+    {
+      "start": 838.0,
+      "end": 845.12,
+      "text": "because we are following all of the privacy laws and procedures. And so that one is on hold for now"
+    },
+    {
+      "start": 845.12,
+      "end": 850.8,
+      "text": "though there are still legal questions about if the USDA can even ask for that data. And I think"
+    },
+    {
+      "start": 850.8,
+      "end": 857.36,
+      "text": "we're going to see the full effects of this data consolidation, this breaking down silos,"
+    },
+    {
+      "start": 857.36,
+      "end": 862.64,
+      "text": "executive order that the president put forth over the coming weeks and months because it's not as"
+    },
+    {
+      "start": 862.64,
+      "end": 867.12,
+      "text": "easy as just copy and pasting something into an Excel spreadsheet when you're talking about"
+    },
+    {
+      "start": 867.12,
+      "end": 870.72,
+      "text": "hundreds of millions of people and all sorts of information about them."
+    },
+    {
+      "start": 871.76,
+      "end": 876.96,
+      "text": "Wow, so a lot to watch there, but we can leave it there for today. I'm Miles Parks, I cover voting."
+    },
+    {
+      "start": 876.96,
+      "end": 882.32,
+      "text": "I'm Anzi LaWong, I cover federal agencies. And I'm Stephen Fowler, I cover government restructuring."
+    },
+    {
+      "start": 882.32,
+      "end": 885.12,
+      "text": "And thank you for listening to the MPR Politics Podcast."
+    },
+    {
+      "start": 894.4,
+      "end": 899.76,
+      "text": "Every episode of It's Been a Minute, MPR's What's Happening in Culture Podcast starts by asking"
+    },
+    {
+      "start": 899.76,
+      "end": 906.0,
+      "text": "three questions. Who? How? Why now? If the culture's asking it, we're talking about it. At MPR,"
+    },
+    {
+      "start": 906.0,
+      "end": 910.8,
+      "text": "we stand for your right to be curious and indulge your cultural curiosity. Follow it's"
+    },
+    {
+      "start": 910.8,
+      "end": 914.64,
+      "text": "been a minute wherever you get your podcasts and we'll break down the zeitgeisty topics that are"
+    },
+    {
+      "start": 914.64,
+      "end": 916.24,
+      "text": "filling your feed."
+    }
+  ],
+  "full_text": "This is our glass. On this American life, one thing we like is a good mystery. Sometimes about really big things, but most times, the little mysteries are the best. Our lost and found is currently filled with pants. I don't know, I've never seen this happen. This is true. This is true. Mysteries have every size, each week, this American life, wherever you get your podcasts. Hi, this is Adam Pratt in Lensberg, Kansas in the 1898 Smoky Valley Roller Mills. The only historic mills of its kind in the Midwest that still operates once every year. That's the mill you're hearing in the background. This podcast was recorded at 119 p.m. on Wednesday, June 4th, 2025. Things may have changed by the time you hear it, but I'll still be enjoying this glorious noise. Okay, here's the show. Love a good trivia time stamp. I did not know that about the mill in Kansas, so thank you. Hey there, it's the FBI Politics Podcast. I'm Miles Parks, I cover voting. I'm Hansi LaWong, I cover federal agencies, and I'm Stephen Fowler, I cover government restructuring. And today on the show, data, Elon Musk and the team that calls itself the Department of Government Efficiency have gathered a ton of it, but without providing many answers on how or what their ultimate plans are with it. And now, it seems like those efforts are actually making it harder for other parts of the government to produce accurate and reliable statistics about the country. Hansi, this is your lane. You are our government. My personal government data guru, so I'm hoping you could just get us up to speed on what you're hearing here. Oh my, that's quite a title. Thank you, Miles. I think I've earned it because I covered the Census Bureau, and so they're known to produce the census results as other key statistics as well. And they've had a major problem for decades. Fewer people willing to answer survey questions, share their personal information for these government surveys, and low levels of trust in the government. And I talk to current and former workers for the Census Bureau recently. You know, they conduct these interviews for these ongoing surveys, like the one that produces the monthly jobs report, for example. And some people they're trying to interview have specifically brought up doge or Elon Musk when they declined to participate. And these workers ask, and if you're not to name them, because if you're retaliation or they weren't given permission to speak publicly, but they're getting more questions about how they know information collected for the survey won't be sold or given away, for example, and the current worker told me they themselves fear the data they're collecting could be misused in the privacy guarantees. Things like, you know, people's responses will only be used to produce statistics and not share with other federal agencies, including for law enforcement. Those kinds of guarantees enshrined federal law won't be respected. Wow. But as you mentioned, this is not a new problem exactly, right? This is something that the Census Bureau has been dealing with in some level in the last few years. Can you explain that? Yeah, you know, participation, I guess in these federal surveys and trust in government has been on the decline for decades. So not a new problem, but a lot of data experts I talk to are concerned about this push by the doge team of the Trump administration to gather government records to amass them for a really unclear to the full extent what they're trying to do. You know, that could have some long-term consequences on people's trust in the government, their perception of what the government is doing with their personal remission, a potential weakening of the government's credibility as a steward of people's information. And you can't have reliable, accurate statistics without public trust. And when that takes a hit, that public trust, it can take a very long time to rebuild. And the meantime, the country still needs monthly jobs numbers, census results to, for a redistricting, for example. Yeah, I mean, Steven, you've done a lot of reporting over the last few months on doge's efforts around data. How real are the fears, I guess, that these people seem to be voicing? Well, Miles, there's a lot of procedures in place to assuage those fears and to make sure that the people that have access to this sensitive data only access what they need to know and why they need to know it as a big part of this. There's things called these systems of records notice, which is this public information for an agency to say, hey, here's all the data we have, here's how we're collecting it, here's how we're storing it, here's how we're keeping it safe, and here's why we need to use this data. There's been a lot of data access by doge, and not a lot of information. For example, there are fewer than 50 people at the Social Security Administration that have access to the most sensitive financial information that it contains, and there's a doge staffer, the according to court filings, was given access to that, but also has access to government HR files at the Office of Personnel Management, and also has access to student loan data at the Department of Education, and that's not normal. The other thing about doge is there hasn't been a whole lot of information about what they're using this data for. A lot of what doge has done with this data has been done in secret, and we don't really know other than what's come out in court filings or what has come out with doge themselves talking about what they've done. Case in point, we have seen examples of doge and doge affiliates, sort of bragging about using data they've combined from different agencies for President Trump's immigration enforcement policies, or to try to catch claims of people unlawfully voting. Well, I want to come back to this idea that this broader distrust of the government that seems to be building Hansi is impacting how easily census staffers are able to get information. Can you lay out the stakes a little bit? I guess what would the impact be if down the road statistics are less accurate because people are more hesitant to answer? Well, we're talking about statistics like the monthly jobs numbers that help us understand the state of the U.S. economy, helps move markets. A lot of policy making happens based on those numbers. If those numbers are skewed in accurate, you know, that could have major ramifications, economic ramifications. And then there are political ramifications that we're talking about the statistics that are produced through the census. The 2030 census is coming up. You know, those are the numbers used to determine each state share of congressional seats like toilet college votes. That's data that's used to redraw voting maps at every level of government across the country, not to mention used to allocate federal funding for public services. And so again, major implications, if this data that, you know, a lot of us may take for granted, is skewed in some way. So, Hansi, how has the government responded to this idea that people might be more hesitant to answer questions from the government? I've reached out to the White House and spokesperson Kushner-Sai said in an email that, you know, quote, a small group of people refusing to engage with census field representatives is not a new development. And that extrapolating, quote, some widespread distrust of the census because of doge is a hard stretch. Unquote. And I also reached out to the census bureau and it's acting director Ron Jarman said that, you know, the Bureau is committed to providing accurate and timely data and that there's new technology and data science helping to modernize data collection and produce high-quality statistics efficiently. I think the context to keep in mind is that, you know, a lot of data experts outside the Bureau are still concerned that, yes, there has been this long-standing issue of low public trust into declining self-response rates. They're concerned that all of the controversy surrounding how the Trump administration has handled data, specifically how the doge team has handled data, that that will have lasting impacts on the public's perception. All right, we'll take a quick break but more on all of this in just a moment. Each story you hear on Planet Money starts with a question. What happens if we refund tariffs? Why are groceries so expensive? At NPR, we stand for your right to be curious because the forces shaping our world can be hard to see. Follow NPR's Planet Money wherever you get your podcasts and start seeing how the economy really works. And we're back. So Steven, I want to focus in on this idea that you brought up a minute ago about data being used potentially for immigration enforcement. You have some new reporting about doge's request to some state-level agencies. Can you talk about that? Yeah, so in recent weeks there has been a push by doge to use the data that it's gathered for immigration purposes. One example is doge in the U.S. Department of Agriculture Center requests last month to states asking for data about people that apply for federal food assistance through the supplemental nutrition assistance program or SNAP. And what we know through reporting that I did with NPR stewed Joppy Block is that some of those requests were asking more about data dealing with immigration status and less about other fields like employment history and income levels and things that you would expect to be used to find examples of waste, fraud and abuse. And so this request is raising alarms from some people that may be doge and USDA is trying to use that data for immigration purposes and trying to identify people that they would like to have removed for the country. One thing that I think we should keep in mind here is that the federal government's statistics have long had problems fully reflecting certain populations in the country. Specifically, for example, in the census, people of color have been undercounted while white people who do not identify as Hispanic have been overcounted for decades. And you know, we see similar disparities in other government statistics. And there's a real fear here that what the Trump administration is doing how it's handling data could potentially have more of a chilling effect among some communities more so than others and specifically immigrant communities, communities of color that already have lower levels of trust in the federal government and how they might use people's personal information, misuse it, not follow federal laws that protect people's privacy, levels that are lower than for people who are white and don't identify as Hispanic. You know, this is according to research that the Census Bureau has done ahead of the 2020 Census, for example. It's interesting. I have reported on some aspects of this as a voting reporter. And there are, when I talked to voting officials, a lot of wishes and dreams that the government wasn't so siloed, that data in all of these different states and all of these different places work together a little bit better. Hansi, I guess as you talk to experts about these fears about what Doge is doing and people's kind of being a little bit more hesitant to give over their information, our experts kind of worried about that data sharing more broadly or is it about specifically how it's happening? It's really about how it's happening and what's not happening. You know, data sharing and kind of a pooling of government data, that concept unto itself is not new and actually has a lot of support within the statistical community. You know, federal agencies have been discussing this. There have been bipartisan commissions and advisory committees that have recommended creating some type of national data service that helps bring together government records across the federal government in order to produce statistics and with safeguards for protecting people's privacy. And those last bits, you know, that's what's missing critics of what the trouble administration is doing, say, and that's what is raising a lot of concerns in red flags. And it's causing some unease right now among statisticians who, you know, are not necessarily against the concept of creating more efficiency, perhaps, through combining data sets, but, you know, they're interested in it for producing more accurate, more reliable statistics. The trouble administration has not put that before front of what's driving their efforts and it's really not clear what exactly all of their motivations are. I mean, Stephen, where does this go from here? I mean, are you expecting to get more transparency from the Trump administration on what all this data is going to be used for? Or I mean, what are you watching over the next couple of weeks and months from a data perspective? Well, there are more than a dozen lawsuits that have been filed over Doge's data access at these agencies. They're in various stages of the legal process. In the US Department of Agriculture, there was a lawsuit filed and a motion for a temporary restraining order was withdrawn from the people suing because the USDA said in a statement that we haven't actually collected any data yet because we are following all of the privacy laws and procedures. And so that one is on hold for now though there are still legal questions about if the USDA can even ask for that data. And I think we're going to see the full effects of this data consolidation, this breaking down silos, executive order that the president put forth over the coming weeks and months because it's not as easy as just copy and pasting something into an Excel spreadsheet when you're talking about hundreds of millions of people and all sorts of information about them. Wow, so a lot to watch there, but we can leave it there for today. I'm Miles Parks, I cover voting. I'm Anzi LaWong, I cover federal agencies. And I'm Stephen Fowler, I cover government restructuring. And thank you for listening to the MPR Politics Podcast. Every episode of It's Been a Minute, MPR's What's Happening in Culture Podcast starts by asking three questions. Who? How? Why now? If the culture's asking it, we're talking about it. At MPR, we stand for your right to be curious and indulge your cultural curiosity. Follow it's been a minute wherever you get your podcasts and we'll break down the zeitgeisty topics that are filling your feed."
+}

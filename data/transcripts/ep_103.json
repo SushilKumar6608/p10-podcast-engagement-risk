@@ -1,0 +1,1228 @@
+{
+  "language": "en",
+  "language_probability": 0.995,
+  "duration_sec": 1461.6,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.0,
+      "text": "This is the 10% Happier Podcast."
+    },
+    {
+      "start": 7.0,
+      "end": 10.0,
+      "text": "I'm Dan Harris."
+    },
+    {
+      "start": 19.0,
+      "end": 21.0,
+      "text": "Hello everybody, how are we doing?"
+    },
+    {
+      "start": 21.0,
+      "end": 29.0,
+      "text": "We are so often exorded, encouraged to be here now, to be present, to be in the moment."
+    },
+    {
+      "start": 29.0,
+      "end": 33.0,
+      "text": "But then, of course, the question, how do you actually do that?"
+    },
+    {
+      "start": 33.0,
+      "end": 36.0,
+      "text": "And then, how do you remember to do that?"
+    },
+    {
+      "start": 36.0,
+      "end": 41.0,
+      "text": "That is one of the things we're going to be talking about today with an ACE meditation teacher named Susa Talon."
+    },
+    {
+      "start": 41.0,
+      "end": 50.0,
+      "text": "What you're about to hear is a recording of a live session that Susa did with subscribers to my meditation app, 10% with Dan Harris."
+    },
+    {
+      "start": 50.0,
+      "end": 58.0,
+      "text": "We do these weekly sessions that are only available to subscribers where you can meditate with me and or with one of our teachers"
+    },
+    {
+      "start": 58.0,
+      "end": 60.0,
+      "text": "and get your questions answered."
+    },
+    {
+      "start": 60.0,
+      "end": 63.0,
+      "text": "So what you're about to hear is the Q&A portion of one of these sessions."
+    },
+    {
+      "start": 63.0,
+      "end": 65.0,
+      "text": "Just a little bit more about Susa before we dive in here."
+    },
+    {
+      "start": 65.0,
+      "end": 72.0,
+      "text": "She's a meditation teacher, an artist and a writer who has been studying for nearly 20 years with her primary teacher,"
+    },
+    {
+      "start": 72.0,
+      "end": 75.0,
+      "text": "a Burmese master named Saida Utasia Nia."
+    },
+    {
+      "start": 75.0,
+      "end": 79.0,
+      "text": "I have known and worked with Susa personally for more than a decade."
+    },
+    {
+      "start": 79.0,
+      "end": 83.0,
+      "text": "She is great and I think you're really going to enjoy this session."
+    },
+    {
+      "start": 84.0,
+      "end": 88.0,
+      "text": "Real quick, before we dive in, just a rapid plug for my weekly newsletter."
+    },
+    {
+      "start": 88.0,
+      "end": 94.0,
+      "text": "I think a lot of you know that I have this weekly newsletter, but if you're not signed up, I'd love you to sign up."
+    },
+    {
+      "start": 94.0,
+      "end": 96.0,
+      "text": "You can do so at DanHarris.com."
+    },
+    {
+      "start": 96.0,
+      "end": 100.0,
+      "text": "Every Monday morning, you'll get a little nugget of wisdom for me and your inbox."
+    },
+    {
+      "start": 100.0,
+      "end": 107.0,
+      "text": "It's a great way to start the week, especially when your inbox is likely filled with lots of annoying work and distressing news,"
+    },
+    {
+      "start": 107.0,
+      "end": 109.0,
+      "text": "but what I do is something very different."
+    },
+    {
+      "start": 109.0,
+      "end": 114.0,
+      "text": "I give you just a little bit of wisdom that you can operationalize in your life immediately."
+    },
+    {
+      "start": 114.0,
+      "end": 121.0,
+      "text": "Also, the newsletter is a great place to stay abreast of all the doings in the wider 10% happier cinematic universe."
+    },
+    {
+      "start": 121.0,
+      "end": 129.0,
+      "text": "It's where I talk about all the new content we're adding to our meditation app and also give you updates on live events that I'm doing in person."
+    },
+    {
+      "start": 129.0,
+      "end": 132.0,
+      "text": "So DanHarris.com, sign up."
+    },
+    {
+      "start": 132.0,
+      "end": 134.0,
+      "text": "I'd love to have you on our list."
+    },
+    {
+      "start": 134.0,
+      "end": 141.0,
+      "text": "Alright, we'll get started with the great Susa talent right after this."
+    },
+    {
+      "start": 141.0,
+      "end": 144.0,
+      "text": "First of all, just thank you for all of your questions."
+    },
+    {
+      "start": 144.0,
+      "end": 149.0,
+      "text": "There's such rich curiosity and care and interest in all of them."
+    },
+    {
+      "start": 149.0,
+      "end": 155.0,
+      "text": "Of course, I won't be able to answer them all, but I'd like to try and offer as many as I can."
+    },
+    {
+      "start": 155.0,
+      "end": 160.0,
+      "text": "So the question is, I really like the simplicity of Susa's awareness practices."
+    },
+    {
+      "start": 160.0,
+      "end": 164.0,
+      "text": "I think I know the answer to this question, but unsure."
+    },
+    {
+      "start": 164.0,
+      "end": 168.0,
+      "text": "Why is being aware a preferable way of moving through the world?"
+    },
+    {
+      "start": 168.0,
+      "end": 173.0,
+      "text": "In essence, I'm asking, why is this worth cultivating?"
+    },
+    {
+      "start": 173.0,
+      "end": 176.0,
+      "text": "Thank you for this question."
+    },
+    {
+      "start": 176.0,
+      "end": 181.0,
+      "text": "I love this question because it really gets right to the heart of exactly, you know, why are we doing this?"
+    },
+    {
+      "start": 181.0,
+      "end": 183.0,
+      "text": "And what is the point of being aware?"
+    },
+    {
+      "start": 183.0,
+      "end": 188.0,
+      "text": "I can't remember if one of the meditations that has dropped so far in the app spoke to this,"
+    },
+    {
+      "start": 188.0,
+      "end": 193.0,
+      "text": "but I think I use it in one of the meditations, which is, I love this example of driving."
+    },
+    {
+      "start": 193.0,
+      "end": 197.0,
+      "text": "So most of us have gotten in a car at some point."
+    },
+    {
+      "start": 197.0,
+      "end": 202.0,
+      "text": "And 20 minutes later, we've arrived in our destination, right?"
+    },
+    {
+      "start": 202.0,
+      "end": 207.0,
+      "text": "And we can think back on the drive whether we were driving ourselves or we were in the car."
+    },
+    {
+      "start": 207.0,
+      "end": 214.0,
+      "text": "We were at stoplights and green lights and there were pedestrians and so many things happened."
+    },
+    {
+      "start": 214.0,
+      "end": 216.0,
+      "text": "But where were we?"
+    },
+    {
+      "start": 216.0,
+      "end": 223.0,
+      "text": "Right? You get to the end of where you were arriving to and you realize, wow, I was driving the car, but my mind was somewhere else."
+    },
+    {
+      "start": 223.0,
+      "end": 228.0,
+      "text": "Is anybody had that experience of, yeah, checking out in parts of life?"
+    },
+    {
+      "start": 228.0,
+      "end": 233.0,
+      "text": "Our bodies can do incredible things without awareness. It's amazing."
+    },
+    {
+      "start": 233.0,
+      "end": 240.0,
+      "text": "We're conscious, so we're engaging with the world, but we're not necessarily aware of what we're doing."
+    },
+    {
+      "start": 240.0,
+      "end": 251.0,
+      "text": "So I love this example because the invitation of awareness of this practice is that we want to know what we're doing for the whole drive."
+    },
+    {
+      "start": 251.0,
+      "end": 254.0,
+      "text": "We want to know that our hands are on the steering wheel."
+    },
+    {
+      "start": 254.0,
+      "end": 256.0,
+      "text": "We want to feel them there."
+    },
+    {
+      "start": 256.0,
+      "end": 259.0,
+      "text": "We want to know that we're looking out the windshield."
+    },
+    {
+      "start": 259.0,
+      "end": 264.0,
+      "text": "We want to know that we're seeing the sky or seeing the road."
+    },
+    {
+      "start": 264.0,
+      "end": 273.0,
+      "text": "We might even be able to feel our own breath just coming in and going out steady as we're driving."
+    },
+    {
+      "start": 273.0,
+      "end": 280.0,
+      "text": "And in those moments, when we're more aware for the ride, we have a chance to actually feel what's going on for us."
+    },
+    {
+      "start": 280.0,
+      "end": 282.0,
+      "text": "We're not just thinking about life."
+    },
+    {
+      "start": 282.0,
+      "end": 288.0,
+      "text": "We're not somewhere in the future or in the past, we're actually there for the whole ride."
+    },
+    {
+      "start": 288.0,
+      "end": 293.0,
+      "text": "And the way my mind often thinks about it is a moment that you come to a stoplight."
+    },
+    {
+      "start": 293.0,
+      "end": 297.0,
+      "text": "If you're being aware, you're really present for what's unfolding."
+    },
+    {
+      "start": 297.0,
+      "end": 303.0,
+      "text": "You might see a pedestrian on the street and you might catch eyes and you might share a smile."
+    },
+    {
+      "start": 303.0,
+      "end": 311.0,
+      "text": "Or you might notice that they're struggling and you might feel your heart kind of move towards them in some way."
+    },
+    {
+      "start": 311.0,
+      "end": 317.0,
+      "text": "And there's a moment of shared humanity that happens where your mind isn't in the future."
+    },
+    {
+      "start": 317.0,
+      "end": 320.0,
+      "text": "For the past, but it's right where you are."
+    },
+    {
+      "start": 320.0,
+      "end": 323.0,
+      "text": "This is a more full way of living."
+    },
+    {
+      "start": 323.0,
+      "end": 329.0,
+      "text": "There's a fullness to our experience when we actually are in the present moment as it's unfolding."
+    },
+    {
+      "start": 329.0,
+      "end": 338.0,
+      "text": "It gives us an opportunity to live in more intimacy with ourselves, with others, people we love, and the natural world."
+    },
+    {
+      "start": 338.0,
+      "end": 342.0,
+      "text": "We're there, more present for the things we really care about."
+    },
+    {
+      "start": 343.0,
+      "end": 352.0,
+      "text": "So in a way, being more aware means we're here for the whole car ride, which if that's our life, you want to be here for it."
+    },
+    {
+      "start": 352.0,
+      "end": 353.0,
+      "text": "Right."
+    },
+    {
+      "start": 353.0,
+      "end": 356.0,
+      "text": "There's all kinds of things that you can do when you're more aware."
+    },
+    {
+      "start": 356.0,
+      "end": 357.0,
+      "text": "You can make choices."
+    },
+    {
+      "start": 357.0,
+      "end": 359.0,
+      "text": "You can do kegels at the stoplight."
+    },
+    {
+      "start": 359.0,
+      "end": 362.0,
+      "text": "You can take care of someone in your backseat."
+    },
+    {
+      "start": 362.0,
+      "end": 366.0,
+      "text": "You can listen to something that really impacts you."
+    },
+    {
+      "start": 366.0,
+      "end": 371.0,
+      "text": "And have more agency to make the choices that we want to make in the present moment."
+    },
+    {
+      "start": 371.0,
+      "end": 375.0,
+      "text": "And that's listening to a rainstorm and really knowing that you're there."
+    },
+    {
+      "start": 375.0,
+      "end": 376.0,
+      "text": "That's it."
+    },
+    {
+      "start": 376.0,
+      "end": 378.0,
+      "text": "Awareness isn't some magic bullet."
+    },
+    {
+      "start": 378.0,
+      "end": 383.0,
+      "text": "It's just being in the present moment exactly as you are."
+    },
+    {
+      "start": 383.0,
+      "end": 384.0,
+      "text": "Yeah."
+    },
+    {
+      "start": 384.0,
+      "end": 391.0,
+      "text": "So I see this question about do you have more tips for meditating with palpitations from anxiety or stress?"
+    },
+    {
+      "start": 391.0,
+      "end": 397.0,
+      "text": "I mean, one of the reasons that we want to work with palpitations and anxiety is because we want it to go away."
+    },
+    {
+      "start": 397.0,
+      "end": 402.0,
+      "text": "If we're really honest with ourselves, we want to work with it in order for it to stop or to go away."
+    },
+    {
+      "start": 402.0,
+      "end": 403.0,
+      "text": "Right."
+    },
+    {
+      "start": 403.0,
+      "end": 413.0,
+      "text": "And so often the strategies that we use to try and work with it are actually subtle or more than subtle experiences of resistance to the palpitations."
+    },
+    {
+      "start": 413.0,
+      "end": 414.0,
+      "text": "Right."
+    },
+    {
+      "start": 414.0,
+      "end": 415.0,
+      "text": "We don't like them."
+    },
+    {
+      "start": 415.0,
+      "end": 416.0,
+      "text": "They're uncomfortable."
+    },
+    {
+      "start": 416.0,
+      "end": 417.0,
+      "text": "They're unpleasant."
+    },
+    {
+      "start": 417.0,
+      "end": 418.0,
+      "text": "And we want them to go away."
+    },
+    {
+      "start": 418.0,
+      "end": 428.0,
+      "text": "But instead of pushing against them or sort of getting lost in them, I'm going to ask my mind, what else is happening?"
+    },
+    {
+      "start": 428.0,
+      "end": 437.0,
+      "text": "And I'm going to bring my attention into my hands, which maybe are going to feel more neutral or settled."
+    },
+    {
+      "start": 437.0,
+      "end": 438.0,
+      "text": "Right."
+    },
+    {
+      "start": 438.0,
+      "end": 443.0,
+      "text": "I might be able to feel the way my body feels sitting in a chair."
+    },
+    {
+      "start": 443.0,
+      "end": 448.0,
+      "text": "I might tune into the sounds that are happening around me."
+    },
+    {
+      "start": 448.0,
+      "end": 455.0,
+      "text": "And suddenly, we're teaching the mind that anxiety isn't the only thing that's happening."
+    },
+    {
+      "start": 455.0,
+      "end": 459.0,
+      "text": "I know there are lots of guests on dance show who could speak with a lot more expertise about this."
+    },
+    {
+      "start": 459.0,
+      "end": 468.0,
+      "text": "But the very basic way I think about this is anxiety often brings forward sort of more fight or flight, like amygdala responses."
+    },
+    {
+      "start": 468.0,
+      "end": 469.0,
+      "text": "We zero in."
+    },
+    {
+      "start": 469.0,
+      "end": 476.0,
+      "text": "We can narrow in on feeling like we're in a more binary relationship to the world, the mind narrows."
+    },
+    {
+      "start": 476.0,
+      "end": 480.0,
+      "text": "And it can attend just to this one experience."
+    },
+    {
+      "start": 480.0,
+      "end": 486.0,
+      "text": "But actually there's a lot of things that are happening at the same time all the time."
+    },
+    {
+      "start": 486.0,
+      "end": 496.0,
+      "text": "So when we ask the mind, we use the prefrontal cortex a little more come into the part of the mind that has more ability to navigate complexity."
+    },
+    {
+      "start": 496.0,
+      "end": 502.0,
+      "text": "We're inviting the mind to navigate that there are multiple things arising."
+    },
+    {
+      "start": 502.0,
+      "end": 505.0,
+      "text": "Things that are difficult like sensations of anxiety."
+    },
+    {
+      "start": 505.0,
+      "end": 515.0,
+      "text": "And then we're also noticing connection with a loved one or listening to the sound of someone's voice who we care about."
+    },
+    {
+      "start": 515.0,
+      "end": 522.0,
+      "text": "We might be putting our hands on a cat or a dog or the hair of someone we love."
+    },
+    {
+      "start": 522.0,
+      "end": 525.0,
+      "text": "And we can recognize we can have those experiences."
+    },
+    {
+      "start": 525.0,
+      "end": 531.0,
+      "text": "That's also what's arising while we're also experiencing some of these other sensations."
+    },
+    {
+      "start": 531.0,
+      "end": 534.0,
+      "text": "And sometimes it can help to lessen them."
+    },
+    {
+      "start": 534.0,
+      "end": 535.0,
+      "text": "That is an outcome."
+    },
+    {
+      "start": 535.0,
+      "end": 537.0,
+      "text": "But that's not what we're going for."
+    },
+    {
+      "start": 537.0,
+      "end": 543.0,
+      "text": "We're working to develop a mind and a heart that has a capacity to be with whatever is here."
+    },
+    {
+      "start": 543.0,
+      "end": 548.0,
+      "text": "It's not dependent on conditions changing outside of us or inside of us."
+    },
+    {
+      "start": 548.0,
+      "end": 556.0,
+      "text": "But a mind that has a resilience and a capacity to really be with experiences even when they're difficult."
+    },
+    {
+      "start": 556.0,
+      "end": 559.0,
+      "text": "So I hope that's helpful."
+    },
+    {
+      "start": 559.0,
+      "end": 561.0,
+      "text": "All right. Here's one from Julie."
+    },
+    {
+      "start": 561.0,
+      "end": 567.0,
+      "text": "If I myself crying or wanting to cry often when I meditate, can you help me understand why?"
+    },
+    {
+      "start": 567.0,
+      "end": 577.0,
+      "text": "One of the reasons I like this question, why it's landing with me, is because in many ways our job isn't actually to know why something is arising when it comes."
+    },
+    {
+      "start": 577.0,
+      "end": 581.0,
+      "text": "But to just let it be here when it does come."
+    },
+    {
+      "start": 581.0,
+      "end": 591.0,
+      "text": "And in a way, what it's doing is it's moving from a mind that wants to figure things out in order to fix, possibly in order for it to go away."
+    },
+    {
+      "start": 591.0,
+      "end": 599.0,
+      "text": "This is another one of those sneaky moves of the mind to want to understand, but often in order for it to change."
+    },
+    {
+      "start": 599.0,
+      "end": 607.0,
+      "text": "So when crying comes, you can just recognize what are the sensations of crying?"
+    },
+    {
+      "start": 607.0,
+      "end": 611.0,
+      "text": "Right. Maybe a little bit of pressure in the chest or the throat."
+    },
+    {
+      "start": 611.0,
+      "end": 615.0,
+      "text": "Maybe there's some experience of tears."
+    },
+    {
+      "start": 615.0,
+      "end": 622.0,
+      "text": "We can actually just be with the experience of crying and not have to even know why it's happening."
+    },
+    {
+      "start": 622.0,
+      "end": 634.0,
+      "text": "And maybe something will come forward in the relaxation of that, in the ease of just letting it be there that allows your mind to understand something more about it."
+    },
+    {
+      "start": 634.0,
+      "end": 638.0,
+      "text": "But maybe notice first, is it pleasant?"
+    },
+    {
+      "start": 638.0,
+      "end": 642.0,
+      "text": "Maybe there's something useful happening with the crying?"
+    },
+    {
+      "start": 642.0,
+      "end": 648.0,
+      "text": "Or maybe there's something that brings some sadness or tension. We can just notice that too."
+    },
+    {
+      "start": 648.0,
+      "end": 660.0,
+      "text": "It's really a culture shift, this meditation practice. It's inviting us not to use our minds to try and fix or figure things out, but to just learn how to trust and be with things as they are."
+    },
+    {
+      "start": 660.0,
+      "end": 674.0,
+      "text": "And there's something, even though it can feel a little uncomfortable to start doing that, there's something sort of relieving that can start to happen when we're not trying to change an experience or even trying to understand it."
+    },
+    {
+      "start": 674.0,
+      "end": 686.0,
+      "text": "But we're just letting ourselves sort of trust that, like all things in nature, in experience comes, and then it goes."
+    },
+    {
+      "start": 686.0,
+      "end": 690.0,
+      "text": "Right. So the crying might come, and then it goes. It changes."
+    },
+    {
+      "start": 690.0,
+      "end": 697.0,
+      "text": "And I can understand, Julie, like it makes sense that you might want to know, how come every time I sit down and go to meditate, I cry, or that happens?"
+    },
+    {
+      "start": 697.0,
+      "end": 700.0,
+      "text": "It's an understandable curiosity."
+    },
+    {
+      "start": 700.0,
+      "end": 706.0,
+      "text": "But we could just leave it as an open and cry, see if maybe over time you start to understand something more about it."
+    },
+    {
+      "start": 706.0,
+      "end": 712.0,
+      "text": "Or as you start to settle, some days maybe it does happen in some days it doesn't."
+    },
+    {
+      "start": 712.0,
+      "end": 721.0,
+      "text": "So just staying curious and maybe offering yourself a lot of care if it brings up some uncertainty in you and that arises."
+    },
+    {
+      "start": 721.0,
+      "end": 729.0,
+      "text": "So Rose Z asked a question, does it make a difference whether you do a guided meditation or just meditate on your own?"
+    },
+    {
+      "start": 729.0,
+      "end": 733.0,
+      "text": "I have a lot of trouble sitting and trying to focus."
+    },
+    {
+      "start": 733.0,
+      "end": 740.0,
+      "text": "I know there's no wrong way to do it, but I have a hard time finding the time every day for a five minute meditation."
+    },
+    {
+      "start": 740.0,
+      "end": 744.0,
+      "text": "I know that sounds crazy, but it's very hard for me."
+    },
+    {
+      "start": 744.0,
+      "end": 752.0,
+      "text": "It's a little bit easier with a guided meditation, but I still find myself multitasking while the meditation teacher is walking you through the meditation."
+    },
+    {
+      "start": 752.0,
+      "end": 757.0,
+      "text": "Could be my ADHD, I don't know what I'm trying."
+    },
+    {
+      "start": 757.0,
+      "end": 759.0,
+      "text": "Okay, thanks Rose."
+    },
+    {
+      "start": 759.0,
+      "end": 771.0,
+      "text": "So what I like about this question is in some ways it reveals that sense that if we're sitting in meditation that there's sort of something that we should be doing and paying attention to."
+    },
+    {
+      "start": 771.0,
+      "end": 776.0,
+      "text": "And so I have a lot of trouble sitting and trying to focus."
+    },
+    {
+      "start": 776.0,
+      "end": 782.0,
+      "text": "First of all, it doesn't make a difference whether you're listening to a silent meditation or a guided one."
+    },
+    {
+      "start": 782.0,
+      "end": 793.0,
+      "text": "It's really more about what supports your mind to be aware, to come into the present moment, and to stay in the present moment."
+    },
+    {
+      "start": 793.0,
+      "end": 799.0,
+      "text": "One of my favorite definitions of meditation comes from my teacher, Saita, Utagenia."
+    },
+    {
+      "start": 799.0,
+      "end": 805.0,
+      "text": "His definition is meditation is cultivating wholesome states of mind."
+    },
+    {
+      "start": 805.0,
+      "end": 818.0,
+      "text": "And that wholesome might work for some of you or not others, but we could just say, you know, states of mind that are skillful, kind, wise, onward leading in a direction that we want to go."
+    },
+    {
+      "start": 818.0,
+      "end": 828.0,
+      "text": "Most of us are here and most of us are cultivating this meditation practice because we want to feel more patience, more kindness, more care."
+    },
+    {
+      "start": 828.0,
+      "end": 831.0,
+      "text": "We want to feel more connected to ourselves and others, right?"
+    },
+    {
+      "start": 831.0,
+      "end": 841.0,
+      "text": "We're here to feel more of those feelings that we experience in our lives and to be able to navigate the difficult feelings with more ease and more skillfulness."
+    },
+    {
+      "start": 841.0,
+      "end": 847.0,
+      "text": "What I love about that definition is that it says nothing about form."
+    },
+    {
+      "start": 847.0,
+      "end": 855.0,
+      "text": "We can cultivate our mind and heart whether we're sitting on the cushion or we're moving about our day."
+    },
+    {
+      "start": 855.0,
+      "end": 859.0,
+      "text": "So it can be helpful to have a practice and sit on the cushion."
+    },
+    {
+      "start": 859.0,
+      "end": 862.0,
+      "text": "Yeah, I often think of it as a renunciation practice."
+    },
+    {
+      "start": 862.0,
+      "end": 865.0,
+      "text": "We're putting down a lot of our life when we sit on the cushion, right?"
+    },
+    {
+      "start": 865.0,
+      "end": 873.0,
+      "text": "We're letting go of a lot of the things that we're holding throughout the day to just attend to the body or just attend to the mind."
+    },
+    {
+      "start": 873.0,
+      "end": 879.0,
+      "text": "But that doesn't mean that we can't also be cultivating awareness all day long."
+    },
+    {
+      "start": 879.0,
+      "end": 884.0,
+      "text": "And as we know, awareness allows us to come into more intimacy with our experience, right?"
+    },
+    {
+      "start": 884.0,
+      "end": 898.0,
+      "text": "So for Rose's question, it's not about meditation practice just being an experience where we sit on the cushion and we focus on one thing and we just listen to the sound of someone's voice or we just notice the breath."
+    },
+    {
+      "start": 898.0,
+      "end": 903.0,
+      "text": "We can actually cultivate awareness while walking and multitasking."
+    },
+    {
+      "start": 903.0,
+      "end": 909.0,
+      "text": "We're not cultivating necessarily focused mind or a calm mind."
+    },
+    {
+      "start": 909.0,
+      "end": 914.0,
+      "text": "But focus and calm bring certain states and support."
+    },
+    {
+      "start": 914.0,
+      "end": 926.0,
+      "text": "But what we're really doing here in this practice, at least in insight practice as I've come to understand it, is that we're cultivating awareness not as an end goal, but to understand more."
+    },
+    {
+      "start": 926.0,
+      "end": 934.0,
+      "text": "Awareness is a tool. It's not the goal. If we could use that word goal, we would say, understanding is the goal."
+    },
+    {
+      "start": 934.0,
+      "end": 943.0,
+      "text": "We want to understand more about why we struggle. You want to feel more of what is actually happening for you when you're multitasking."
+    },
+    {
+      "start": 943.0,
+      "end": 950.0,
+      "text": "Right? If that's something that we do a lot of the day, we want to be able to be aware while we're multitasking."
+    },
+    {
+      "start": 950.0,
+      "end": 958.0,
+      "text": "Maybe just paying attention to where the hands are, everything that you're picking up, everything that you're putting down."
+    },
+    {
+      "start": 958.0,
+      "end": 965.0,
+      "text": "Or while you're moving about the kitchen or about the house, you're paying attention to what you can hear."
+    },
+    {
+      "start": 965.0,
+      "end": 971.0,
+      "text": "This isn't sitting silently on the cushion, but this is cultivating awareness and we can do that all day long."
+    },
+    {
+      "start": 971.0,
+      "end": 986.0,
+      "text": "My teacher invites us from the moment we wake up until the moment we go to sleep, which gives us a much bigger on ramp for cultivating our heart and mind if it's all day long, not just on the cushion."
+    },
+    {
+      "start": 986.0,
+      "end": 1000.0,
+      "text": "So, you know, for Rose, if it feels more comfortable to be walking around the house while listening to guided meditation, I would say just see what you can be aware of while you're walking."
+    },
+    {
+      "start": 1001.0,
+      "end": 1012.0,
+      "text": "So, notice the feeling of your feet on the ground or for any of us that have sight who are on this call that are able to see, to use the eye door for seeing."
+    },
+    {
+      "start": 1012.0,
+      "end": 1017.0,
+      "text": "And some of us might not, maybe there's just the ear door for hearing."
+    },
+    {
+      "start": 1017.0,
+      "end": 1023.0,
+      "text": "Right? But these are our sense doors, as we call them, that are happening all day long."
+    },
+    {
+      "start": 1023.0,
+      "end": 1030.0,
+      "text": "We're hearing and potentially seeing from the moment we wake up until the moment we go to sleep."
+    },
+    {
+      "start": 1030.0,
+      "end": 1035.0,
+      "text": "How much effort does it take right now to just recognize that you're hearing?"
+    },
+    {
+      "start": 1035.0,
+      "end": 1043.0,
+      "text": "Was that hard to do? Right? Yeah, not hard to do. Right, that was easy to do."
+    },
+    {
+      "start": 1043.0,
+      "end": 1052.0,
+      "text": "Or how about just noticing that you're seeing for those of you for whom you have sight, noticing that you're seeing right now, just noticing seeing."
+    },
+    {
+      "start": 1053.0,
+      "end": 1058.0,
+      "text": "Yeah. Right? That doesn't take a lot of effort."
+    },
+    {
+      "start": 1058.0,
+      "end": 1066.0,
+      "text": "Very light awareness to simply remember that you're seeing, to remember that you're hearing."
+    },
+    {
+      "start": 1066.0,
+      "end": 1074.0,
+      "text": "We like to say, awareness isn't hard. What's hard is to remember to be aware or to remember that you're seeing or hearing."
+    },
+    {
+      "start": 1074.0,
+      "end": 1083.0,
+      "text": "As we start to come into more of a relationship with awareness as something that we can do all day long in an effortless way,"
+    },
+    {
+      "start": 1083.0,
+      "end": 1091.0,
+      "text": "we get to have the experience all day long of cultivating awareness, being available for that whole car ride as we talked about before."
+    },
+    {
+      "start": 1091.0,
+      "end": 1098.0,
+      "text": "And then also, by the time we end up getting on the cushion at the end of the day, or maybe we start the day,"
+    },
+    {
+      "start": 1098.0,
+      "end": 1105.0,
+      "text": "there's some momentum of awareness throughout the day that really supports us in that time on the cushion."
+    },
+    {
+      "start": 1105.0,
+      "end": 1108.0,
+      "text": "They're really simpatico. They support each other."
+    },
+    {
+      "start": 1108.0,
+      "end": 1113.0,
+      "text": "Okay. So, we've just got a few minutes left."
+    },
+    {
+      "start": 1113.0,
+      "end": 1118.0,
+      "text": "So, remembering to be aware, Stephanie is almost impossible for me."
+    },
+    {
+      "start": 1118.0,
+      "end": 1122.0,
+      "text": "Thank you for saying that. How many people feel that way here?"
+    },
+    {
+      "start": 1123.0,
+      "end": 1132.0,
+      "text": "Yeah, I see some head nods a lot, right? It can sometimes feel really hard to be aware, to remember to be aware."
+    },
+    {
+      "start": 1132.0,
+      "end": 1140.0,
+      "text": "So, here's what I would recommend is you start with something that you do on a very regular basis."
+    },
+    {
+      "start": 1140.0,
+      "end": 1147.0,
+      "text": "So, often it's like, you know, you might start with brushing your teeth in the morning or ideally we do it twice a day."
+    },
+    {
+      "start": 1147.0,
+      "end": 1154.0,
+      "text": "So, start with brushing your teeth and set that as an intention to be aware while brushing your teeth."
+    },
+    {
+      "start": 1154.0,
+      "end": 1160.0,
+      "text": "You know, you can do things like be aware of what it feels like to be brushing your teeth."
+    },
+    {
+      "start": 1160.0,
+      "end": 1168.0,
+      "text": "So, you can be aware of the sensation of the toothbrush in your hand, of the sensations in your mouth."
+    },
+    {
+      "start": 1168.0,
+      "end": 1172.0,
+      "text": "You can ask yourself questions like, what is my other hand doing?"
+    },
+    {
+      "start": 1172.0,
+      "end": 1178.0,
+      "text": "You can feel your body standing wherever you are."
+    },
+    {
+      "start": 1178.0,
+      "end": 1182.0,
+      "text": "You can notice seeing if the eyes are open."
+    },
+    {
+      "start": 1182.0,
+      "end": 1188.0,
+      "text": "You can notice hearing, sound of brushing your teeth."
+    },
+    {
+      "start": 1188.0,
+      "end": 1196.0,
+      "text": "Right? And if you start with that intention, I'd like to just be aware as much as I can when I'm brushing my teeth."
+    },
+    {
+      "start": 1196.0,
+      "end": 1203.0,
+      "text": "Right? That's twice a day for a few minutes each day that you could be cultivating awareness."
+    },
+    {
+      "start": 1203.0,
+      "end": 1209.0,
+      "text": "Great, Stephanie. Yeah. So, where you live, it's really common to have eye contact with somebody when you see them or say hi to them."
+    },
+    {
+      "start": 1209.0,
+      "end": 1213.0,
+      "text": "I think that's what I just saw you write. Yeah, when you're out walking."
+    },
+    {
+      "start": 1213.0,
+      "end": 1219.0,
+      "text": "So, you could just start with seeing and noticing that you're seeing when you see somebody. Right?"
+    },
+    {
+      "start": 1219.0,
+      "end": 1225.0,
+      "text": "If you know that you're out walking a little bit every day, right? Some of you might be taking a dog for a walk."
+    },
+    {
+      "start": 1225.0,
+      "end": 1230.0,
+      "text": "You're going to be holding onto a leash, maybe, or you're going to hear them or you're going to see them."
+    },
+    {
+      "start": 1230.0,
+      "end": 1238.0,
+      "text": "Right? Something that you do on a regular basis, start folding in awareness into the things that you know you do every day."
+    },
+    {
+      "start": 1238.0,
+      "end": 1243.0,
+      "text": "Maybe you open the same door every single day. I imagine many of you do."
+    },
+    {
+      "start": 1243.0,
+      "end": 1252.0,
+      "text": "Right? So, as you move towards the handle and you feel it in your hand, that can be a moment of awareness."
+    },
+    {
+      "start": 1252.0,
+      "end": 1262.0,
+      "text": "We want to make it sustainable and accessible and available so that you can have a relationship to awareness all day long."
+    },
+    {
+      "start": 1262.0,
+      "end": 1273.0,
+      "text": "That's right, Barb. Yes, tuning into the cooling of the morning does is awareness practice whenever the mind is there. Yeah, that's right."
+    },
+    {
+      "start": 1273.0,
+      "end": 1285.0,
+      "text": "And what's beautiful is as you start to notice those moments of awareness that you're having already in your day all day long, you'll start noticing more of them."
+    },
+    {
+      "start": 1285.0,
+      "end": 1295.0,
+      "text": "And you'll develop a momentum of that awareness that grows on itself. We say it's onward leading. Right? It leads into more."
+    },
+    {
+      "start": 1295.0,
+      "end": 1307.0,
+      "text": "So, it is pretty profound. It's radical. If we start to recognize that we can be aware all throughout the day, suddenly our whole practice is not just limited to time on the cushion."
+    },
+    {
+      "start": 1308.0,
+      "end": 1316.0,
+      "text": "And yes, we can be aware while talking. I do this all day long. I work with people one-on-one around their meditation practice."
+    },
+    {
+      "start": 1316.0,
+      "end": 1322.0,
+      "text": "And so, I'm cultivating throughout the day when I'm in conversation and ability to be aware."
+    },
+    {
+      "start": 1322.0,
+      "end": 1328.0,
+      "text": "So, I wouldn't say it's happened the whole time I've been talking to all of you, but a lot of it."
+    },
+    {
+      "start": 1328.0,
+      "end": 1337.0,
+      "text": "There's an awareness of hearing the sound of my voice. I can feel my hand moving as I'm talking. I can feel my mouth moving into a smile."
+    },
+    {
+      "start": 1337.0,
+      "end": 1344.0,
+      "text": "And I can feel my body in the chair at the same time that my mind is thinking quickly and words are coming out."
+    },
+    {
+      "start": 1344.0,
+      "end": 1353.0,
+      "text": "Yeah, it is really possible. And it really changes our ability to be more intimate with ourselves and with all of life."
+    },
+    {
+      "start": 1354.0,
+      "end": 1365.0,
+      "text": "You know, it creates potentially a more dimensional experience of our life day-to-day and moment-to-moment doing the things that we really care about and being more present for them."
+    },
+    {
+      "start": 1365.0,
+      "end": 1369.0,
+      "text": "I imagine that's why most of you are here."
+    },
+    {
+      "start": 1369.0,
+      "end": 1374.0,
+      "text": "Thank you everybody. It's really, really nice to be with you."
+    },
+    {
+      "start": 1374.0,
+      "end": 1377.0,
+      "text": "Keep awareness close by."
+    },
+    {
+      "start": 1384.0,
+      "end": 1391.0,
+      "text": "Thank you so much to Susan Talon. Don't forget to sign up for my meditation app 10% with Dan Harris."
+    },
+    {
+      "start": 1391.0,
+      "end": 1397.0,
+      "text": "You'll be invited to our weekly sessions like the one you just heard in these sessions, which are live and on video."
+    },
+    {
+      "start": 1397.0,
+      "end": 1402.0,
+      "text": "You can meditate with me or one of our great teachers and then get your questions answered."
+    },
+    {
+      "start": 1402.0,
+      "end": 1407.0,
+      "text": "You hear me say this all the time, but it is so powerful to do this practice in the carpool lane."
+    },
+    {
+      "start": 1408.0,
+      "end": 1412.0,
+      "text": "It's a great way to keep the momentum in your practice and to go deeper."
+    },
+    {
+      "start": 1412.0,
+      "end": 1417.0,
+      "text": "The app has a growing library of meditations from world-class teachers."
+    },
+    {
+      "start": 1417.0,
+      "end": 1421.0,
+      "text": "It's also the place to get this podcast without any ads."
+    },
+    {
+      "start": 1421.0,
+      "end": 1426.0,
+      "text": "And further, it's a place to connect with other people who take this meditation practice seriously."
+    },
+    {
+      "start": 1426.0,
+      "end": 1429.0,
+      "text": "There's a free 14-day trial if you want to try before you buy."
+    },
+    {
+      "start": 1429.0,
+      "end": 1431.0,
+      "text": "Dan Harris.com joined the party."
+    },
+    {
+      "start": 1432.0,
+      "end": 1437.0,
+      "text": "Finally, thank you so much to the people who work so hard to make this show."
+    },
+    {
+      "start": 1437.0,
+      "end": 1444.0,
+      "text": "Our producers are Tara Anderson and Eleanor of the Silly are recording and engineering is handled by the great folks over at Pod People."
+    },
+    {
+      "start": 1444.0,
+      "end": 1454.0,
+      "text": "Lauren Smith is our managing producer, Marissa Schneiderman is our senior producer, DJ Kashmir is our executive producer and Nick Thorburn of the Vant Islands wrote our theme."
+    }
+  ],
+  "full_text": "This is the 10% Happier Podcast. I'm Dan Harris. Hello everybody, how are we doing? We are so often exorded, encouraged to be here now, to be present, to be in the moment. But then, of course, the question, how do you actually do that? And then, how do you remember to do that? That is one of the things we're going to be talking about today with an ACE meditation teacher named Susa Talon. What you're about to hear is a recording of a live session that Susa did with subscribers to my meditation app, 10% with Dan Harris. We do these weekly sessions that are only available to subscribers where you can meditate with me and or with one of our teachers and get your questions answered. So what you're about to hear is the Q&A portion of one of these sessions. Just a little bit more about Susa before we dive in here. She's a meditation teacher, an artist and a writer who has been studying for nearly 20 years with her primary teacher, a Burmese master named Saida Utasia Nia. I have known and worked with Susa personally for more than a decade. She is great and I think you're really going to enjoy this session. Real quick, before we dive in, just a rapid plug for my weekly newsletter. I think a lot of you know that I have this weekly newsletter, but if you're not signed up, I'd love you to sign up. You can do so at DanHarris.com. Every Monday morning, you'll get a little nugget of wisdom for me and your inbox. It's a great way to start the week, especially when your inbox is likely filled with lots of annoying work and distressing news, but what I do is something very different. I give you just a little bit of wisdom that you can operationalize in your life immediately. Also, the newsletter is a great place to stay abreast of all the doings in the wider 10% happier cinematic universe. It's where I talk about all the new content we're adding to our meditation app and also give you updates on live events that I'm doing in person. So DanHarris.com, sign up. I'd love to have you on our list. Alright, we'll get started with the great Susa talent right after this. First of all, just thank you for all of your questions. There's such rich curiosity and care and interest in all of them. Of course, I won't be able to answer them all, but I'd like to try and offer as many as I can. So the question is, I really like the simplicity of Susa's awareness practices. I think I know the answer to this question, but unsure. Why is being aware a preferable way of moving through the world? In essence, I'm asking, why is this worth cultivating? Thank you for this question. I love this question because it really gets right to the heart of exactly, you know, why are we doing this? And what is the point of being aware? I can't remember if one of the meditations that has dropped so far in the app spoke to this, but I think I use it in one of the meditations, which is, I love this example of driving. So most of us have gotten in a car at some point. And 20 minutes later, we've arrived in our destination, right? And we can think back on the drive whether we were driving ourselves or we were in the car. We were at stoplights and green lights and there were pedestrians and so many things happened. But where were we? Right? You get to the end of where you were arriving to and you realize, wow, I was driving the car, but my mind was somewhere else. Is anybody had that experience of, yeah, checking out in parts of life? Our bodies can do incredible things without awareness. It's amazing. We're conscious, so we're engaging with the world, but we're not necessarily aware of what we're doing. So I love this example because the invitation of awareness of this practice is that we want to know what we're doing for the whole drive. We want to know that our hands are on the steering wheel. We want to feel them there. We want to know that we're looking out the windshield. We want to know that we're seeing the sky or seeing the road. We might even be able to feel our own breath just coming in and going out steady as we're driving. And in those moments, when we're more aware for the ride, we have a chance to actually feel what's going on for us. We're not just thinking about life. We're not somewhere in the future or in the past, we're actually there for the whole ride. And the way my mind often thinks about it is a moment that you come to a stoplight. If you're being aware, you're really present for what's unfolding. You might see a pedestrian on the street and you might catch eyes and you might share a smile. Or you might notice that they're struggling and you might feel your heart kind of move towards them in some way. And there's a moment of shared humanity that happens where your mind isn't in the future. For the past, but it's right where you are. This is a more full way of living. There's a fullness to our experience when we actually are in the present moment as it's unfolding. It gives us an opportunity to live in more intimacy with ourselves, with others, people we love, and the natural world. We're there, more present for the things we really care about. So in a way, being more aware means we're here for the whole car ride, which if that's our life, you want to be here for it. Right. There's all kinds of things that you can do when you're more aware. You can make choices. You can do kegels at the stoplight. You can take care of someone in your backseat. You can listen to something that really impacts you. And have more agency to make the choices that we want to make in the present moment. And that's listening to a rainstorm and really knowing that you're there. That's it. Awareness isn't some magic bullet. It's just being in the present moment exactly as you are. Yeah. So I see this question about do you have more tips for meditating with palpitations from anxiety or stress? I mean, one of the reasons that we want to work with palpitations and anxiety is because we want it to go away. If we're really honest with ourselves, we want to work with it in order for it to stop or to go away. Right. And so often the strategies that we use to try and work with it are actually subtle or more than subtle experiences of resistance to the palpitations. Right. We don't like them. They're uncomfortable. They're unpleasant. And we want them to go away. But instead of pushing against them or sort of getting lost in them, I'm going to ask my mind, what else is happening? And I'm going to bring my attention into my hands, which maybe are going to feel more neutral or settled. Right. I might be able to feel the way my body feels sitting in a chair. I might tune into the sounds that are happening around me. And suddenly, we're teaching the mind that anxiety isn't the only thing that's happening. I know there are lots of guests on dance show who could speak with a lot more expertise about this. But the very basic way I think about this is anxiety often brings forward sort of more fight or flight, like amygdala responses. We zero in. We can narrow in on feeling like we're in a more binary relationship to the world, the mind narrows. And it can attend just to this one experience. But actually there's a lot of things that are happening at the same time all the time. So when we ask the mind, we use the prefrontal cortex a little more come into the part of the mind that has more ability to navigate complexity. We're inviting the mind to navigate that there are multiple things arising. Things that are difficult like sensations of anxiety. And then we're also noticing connection with a loved one or listening to the sound of someone's voice who we care about. We might be putting our hands on a cat or a dog or the hair of someone we love. And we can recognize we can have those experiences. That's also what's arising while we're also experiencing some of these other sensations. And sometimes it can help to lessen them. That is an outcome. But that's not what we're going for. We're working to develop a mind and a heart that has a capacity to be with whatever is here. It's not dependent on conditions changing outside of us or inside of us. But a mind that has a resilience and a capacity to really be with experiences even when they're difficult. So I hope that's helpful. All right. Here's one from Julie. If I myself crying or wanting to cry often when I meditate, can you help me understand why? One of the reasons I like this question, why it's landing with me, is because in many ways our job isn't actually to know why something is arising when it comes. But to just let it be here when it does come. And in a way, what it's doing is it's moving from a mind that wants to figure things out in order to fix, possibly in order for it to go away. This is another one of those sneaky moves of the mind to want to understand, but often in order for it to change. So when crying comes, you can just recognize what are the sensations of crying? Right. Maybe a little bit of pressure in the chest or the throat. Maybe there's some experience of tears. We can actually just be with the experience of crying and not have to even know why it's happening. And maybe something will come forward in the relaxation of that, in the ease of just letting it be there that allows your mind to understand something more about it. But maybe notice first, is it pleasant? Maybe there's something useful happening with the crying? Or maybe there's something that brings some sadness or tension. We can just notice that too. It's really a culture shift, this meditation practice. It's inviting us not to use our minds to try and fix or figure things out, but to just learn how to trust and be with things as they are. And there's something, even though it can feel a little uncomfortable to start doing that, there's something sort of relieving that can start to happen when we're not trying to change an experience or even trying to understand it. But we're just letting ourselves sort of trust that, like all things in nature, in experience comes, and then it goes. Right. So the crying might come, and then it goes. It changes. And I can understand, Julie, like it makes sense that you might want to know, how come every time I sit down and go to meditate, I cry, or that happens? It's an understandable curiosity. But we could just leave it as an open and cry, see if maybe over time you start to understand something more about it. Or as you start to settle, some days maybe it does happen in some days it doesn't. So just staying curious and maybe offering yourself a lot of care if it brings up some uncertainty in you and that arises. So Rose Z asked a question, does it make a difference whether you do a guided meditation or just meditate on your own? I have a lot of trouble sitting and trying to focus. I know there's no wrong way to do it, but I have a hard time finding the time every day for a five minute meditation. I know that sounds crazy, but it's very hard for me. It's a little bit easier with a guided meditation, but I still find myself multitasking while the meditation teacher is walking you through the meditation. Could be my ADHD, I don't know what I'm trying. Okay, thanks Rose. So what I like about this question is in some ways it reveals that sense that if we're sitting in meditation that there's sort of something that we should be doing and paying attention to. And so I have a lot of trouble sitting and trying to focus. First of all, it doesn't make a difference whether you're listening to a silent meditation or a guided one. It's really more about what supports your mind to be aware, to come into the present moment, and to stay in the present moment. One of my favorite definitions of meditation comes from my teacher, Saita, Utagenia. His definition is meditation is cultivating wholesome states of mind. And that wholesome might work for some of you or not others, but we could just say, you know, states of mind that are skillful, kind, wise, onward leading in a direction that we want to go. Most of us are here and most of us are cultivating this meditation practice because we want to feel more patience, more kindness, more care. We want to feel more connected to ourselves and others, right? We're here to feel more of those feelings that we experience in our lives and to be able to navigate the difficult feelings with more ease and more skillfulness. What I love about that definition is that it says nothing about form. We can cultivate our mind and heart whether we're sitting on the cushion or we're moving about our day. So it can be helpful to have a practice and sit on the cushion. Yeah, I often think of it as a renunciation practice. We're putting down a lot of our life when we sit on the cushion, right? We're letting go of a lot of the things that we're holding throughout the day to just attend to the body or just attend to the mind. But that doesn't mean that we can't also be cultivating awareness all day long. And as we know, awareness allows us to come into more intimacy with our experience, right? So for Rose's question, it's not about meditation practice just being an experience where we sit on the cushion and we focus on one thing and we just listen to the sound of someone's voice or we just notice the breath. We can actually cultivate awareness while walking and multitasking. We're not cultivating necessarily focused mind or a calm mind. But focus and calm bring certain states and support. But what we're really doing here in this practice, at least in insight practice as I've come to understand it, is that we're cultivating awareness not as an end goal, but to understand more. Awareness is a tool. It's not the goal. If we could use that word goal, we would say, understanding is the goal. We want to understand more about why we struggle. You want to feel more of what is actually happening for you when you're multitasking. Right? If that's something that we do a lot of the day, we want to be able to be aware while we're multitasking. Maybe just paying attention to where the hands are, everything that you're picking up, everything that you're putting down. Or while you're moving about the kitchen or about the house, you're paying attention to what you can hear. This isn't sitting silently on the cushion, but this is cultivating awareness and we can do that all day long. My teacher invites us from the moment we wake up until the moment we go to sleep, which gives us a much bigger on ramp for cultivating our heart and mind if it's all day long, not just on the cushion. So, you know, for Rose, if it feels more comfortable to be walking around the house while listening to guided meditation, I would say just see what you can be aware of while you're walking. So, notice the feeling of your feet on the ground or for any of us that have sight who are on this call that are able to see, to use the eye door for seeing. And some of us might not, maybe there's just the ear door for hearing. Right? But these are our sense doors, as we call them, that are happening all day long. We're hearing and potentially seeing from the moment we wake up until the moment we go to sleep. How much effort does it take right now to just recognize that you're hearing? Was that hard to do? Right? Yeah, not hard to do. Right, that was easy to do. Or how about just noticing that you're seeing for those of you for whom you have sight, noticing that you're seeing right now, just noticing seeing. Yeah. Right? That doesn't take a lot of effort. Very light awareness to simply remember that you're seeing, to remember that you're hearing. We like to say, awareness isn't hard. What's hard is to remember to be aware or to remember that you're seeing or hearing. As we start to come into more of a relationship with awareness as something that we can do all day long in an effortless way, we get to have the experience all day long of cultivating awareness, being available for that whole car ride as we talked about before. And then also, by the time we end up getting on the cushion at the end of the day, or maybe we start the day, there's some momentum of awareness throughout the day that really supports us in that time on the cushion. They're really simpatico. They support each other. Okay. So, we've just got a few minutes left. So, remembering to be aware, Stephanie is almost impossible for me. Thank you for saying that. How many people feel that way here? Yeah, I see some head nods a lot, right? It can sometimes feel really hard to be aware, to remember to be aware. So, here's what I would recommend is you start with something that you do on a very regular basis. So, often it's like, you know, you might start with brushing your teeth in the morning or ideally we do it twice a day. So, start with brushing your teeth and set that as an intention to be aware while brushing your teeth. You know, you can do things like be aware of what it feels like to be brushing your teeth. So, you can be aware of the sensation of the toothbrush in your hand, of the sensations in your mouth. You can ask yourself questions like, what is my other hand doing? You can feel your body standing wherever you are. You can notice seeing if the eyes are open. You can notice hearing, sound of brushing your teeth. Right? And if you start with that intention, I'd like to just be aware as much as I can when I'm brushing my teeth. Right? That's twice a day for a few minutes each day that you could be cultivating awareness. Great, Stephanie. Yeah. So, where you live, it's really common to have eye contact with somebody when you see them or say hi to them. I think that's what I just saw you write. Yeah, when you're out walking. So, you could just start with seeing and noticing that you're seeing when you see somebody. Right? If you know that you're out walking a little bit every day, right? Some of you might be taking a dog for a walk. You're going to be holding onto a leash, maybe, or you're going to hear them or you're going to see them. Right? Something that you do on a regular basis, start folding in awareness into the things that you know you do every day. Maybe you open the same door every single day. I imagine many of you do. Right? So, as you move towards the handle and you feel it in your hand, that can be a moment of awareness. We want to make it sustainable and accessible and available so that you can have a relationship to awareness all day long. That's right, Barb. Yes, tuning into the cooling of the morning does is awareness practice whenever the mind is there. Yeah, that's right. And what's beautiful is as you start to notice those moments of awareness that you're having already in your day all day long, you'll start noticing more of them. And you'll develop a momentum of that awareness that grows on itself. We say it's onward leading. Right? It leads into more. So, it is pretty profound. It's radical. If we start to recognize that we can be aware all throughout the day, suddenly our whole practice is not just limited to time on the cushion. And yes, we can be aware while talking. I do this all day long. I work with people one-on-one around their meditation practice. And so, I'm cultivating throughout the day when I'm in conversation and ability to be aware. So, I wouldn't say it's happened the whole time I've been talking to all of you, but a lot of it. There's an awareness of hearing the sound of my voice. I can feel my hand moving as I'm talking. I can feel my mouth moving into a smile. And I can feel my body in the chair at the same time that my mind is thinking quickly and words are coming out. Yeah, it is really possible. And it really changes our ability to be more intimate with ourselves and with all of life. You know, it creates potentially a more dimensional experience of our life day-to-day and moment-to-moment doing the things that we really care about and being more present for them. I imagine that's why most of you are here. Thank you everybody. It's really, really nice to be with you. Keep awareness close by. Thank you so much to Susan Talon. Don't forget to sign up for my meditation app 10% with Dan Harris. You'll be invited to our weekly sessions like the one you just heard in these sessions, which are live and on video. You can meditate with me or one of our great teachers and then get your questions answered. You hear me say this all the time, but it is so powerful to do this practice in the carpool lane. It's a great way to keep the momentum in your practice and to go deeper. The app has a growing library of meditations from world-class teachers. It's also the place to get this podcast without any ads. And further, it's a place to connect with other people who take this meditation practice seriously. There's a free 14-day trial if you want to try before you buy. Dan Harris.com joined the party. Finally, thank you so much to the people who work so hard to make this show. Our producers are Tara Anderson and Eleanor of the Silly are recording and engineering is handled by the great folks over at Pod People. Lauren Smith is our managing producer, Marissa Schneiderman is our senior producer, DJ Kashmir is our executive producer and Nick Thorburn of the Vant Islands wrote our theme."
+}

@@ -1,0 +1,1413 @@
+{
+  "language": "en",
+  "language_probability": 0.999,
+  "duration_sec": 1229.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.24,
+      "text": "Hey, it's Jack, host of the show."
+    },
+    {
+      "start": 2.24,
+      "end": 3.84,
+      "text": "I'm a little under the weather this week,"
+    },
+    {
+      "start": 3.84,
+      "end": 6.32,
+      "text": "so this will be a short episode."
+    },
+    {
+      "start": 6.32,
+      "end": 7.68,
+      "text": "I don't want to leave you hanging,"
+    },
+    {
+      "start": 7.68,
+      "end": 9.84,
+      "text": "but I also don't have any means to deliver"
+    },
+    {
+      "start": 9.84,
+      "end": 12.0,
+      "text": "an hour's worth of stories for you."
+    },
+    {
+      "start": 12.0,
+      "end": 15.12,
+      "text": "So, I'm sorry, but I hope you like the episode anyway."
+    },
+    {
+      "start": 15.76,
+      "end": 19.84,
+      "text": "Warren Buffett has been one of the top 10 richest people in the world for quite a while now."
+    },
+    {
+      "start": 19.84,
+      "end": 21.92,
+      "text": "He got rich mostly from investing,"
+    },
+    {
+      "start": 21.92,
+      "end": 26.4,
+      "text": "and his main strategy is to invest in wonderful companies at a fair price."
+    },
+    {
+      "start": 26.4,
+      "end": 29.04,
+      "text": "And one day Jeff Bezos asked him,"
+    },
+    {
+      "start": 29.04,
+      "end": 31.28,
+      "text": "well, your investment thesis is so simple,"
+    },
+    {
+      "start": 31.28,
+      "end": 32.96,
+      "text": "why doesn't everyone just copy you?"
+    },
+    {
+      "start": 32.96,
+      "end": 34.32,
+      "text": "And Warren Buffett said,"
+    },
+    {
+      "start": 34.32,
+      "end": 36.4,
+      "text": "because nobody wants to get rich slow."
+    },
+    {
+      "start": 37.28,
+      "end": 38.48,
+      "text": "If you look around the internet,"
+    },
+    {
+      "start": 38.48,
+      "end": 41.12,
+      "text": "you will see loads of get rich quick schemes,"
+    },
+    {
+      "start": 41.12,
+      "end": 43.84,
+      "text": "people claiming to make over $500,000 a year,"
+    },
+    {
+      "start": 43.84,
+      "end": 45.36,
+      "text": "and if you buy their training course,"
+    },
+    {
+      "start": 45.36,
+      "end": 47.36,
+      "text": "you too can learn the secrets of their success."
+    },
+    {
+      "start": 47.92,
+      "end": 49.36,
+      "text": "And there's so many others."
+    },
+    {
+      "start": 49.36,
+      "end": 52.48,
+      "text": "But this story is about a guy who had a brilliant"
+    },
+    {
+      "start": 52.48,
+      "end": 55.04,
+      "text": "get rich quick scheme that actually worked."
+    },
+    {
+      "start": 59.52,
+      "end": 62.56,
+      "text": "These are true stories from the dark side of the internet."
+    },
+    {
+      "start": 66.4,
+      "end": 67.84,
+      "text": "I'm Jack Ricider."
+    },
+    {
+      "start": 69.04,
+      "end": 77.28,
+      "text": "This is Dark Net Diaries."
+    },
+    {
+      "start": 78.0,
+      "end": 89.52,
+      "text": "This episode is sponsored by Draughta."
+    },
+    {
+      "start": 89.52,
+      "end": 92.48,
+      "text": "Let's face it, if you're leading GRC at your organization,"
+    },
+    {
+      "start": 92.48,
+      "end": 96.24,
+      "text": "chances are you're drowning in a sea of spreadsheets every day."
+    },
+    {
+      "start": 96.24,
+      "end": 100.32,
+      "text": "Balancing security, risk, and compliance in an ever-changing landscape of threats"
+    },
+    {
+      "start": 100.32,
+      "end": 104.4,
+      "text": "and regulatory frameworks can feel like running a never-ending marathon."
+    },
+    {
+      "start": 104.4,
+      "end": 107.44,
+      "text": "Enter Draughta's agentic trust management platform,"
+    },
+    {
+      "start": 107.44,
+      "end": 109.36,
+      "text": "designed for leaders like you."
+    },
+    {
+      "start": 109.36,
+      "end": 111.44,
+      "text": "Draughta automates the tedious tasks,"
+    },
+    {
+      "start": 111.44,
+      "end": 113.28,
+      "text": "security questionnaires, responses,"
+    },
+    {
+      "start": 113.28,
+      "end": 115.76,
+      "text": "continuous evidence collection, and much more,"
+    },
+    {
+      "start": 115.76,
+      "end": 118.08,
+      "text": "saving you hundreds of hours each year."
+    },
+    {
+      "start": 118.08,
+      "end": 120.72,
+      "text": "With Draughta, you can spend less time chasing documents"
+    },
+    {
+      "start": 120.72,
+      "end": 123.12,
+      "text": "and more time solving real security problems."
+    },
+    {
+      "start": 123.12,
+      "end": 126.16,
+      "text": "With Draughta, you also get access to a powerful trust center,"
+    },
+    {
+      "start": 126.16,
+      "end": 128.64,
+      "text": "a live customizable product that supports you"
+    },
+    {
+      "start": 128.64,
+      "end": 131.44,
+      "text": "in expediting your never-ending security review requests"
+    },
+    {
+      "start": 131.44,
+      "end": 132.8,
+      "text": "in the deal process."
+    },
+    {
+      "start": 132.8,
+      "end": 136.08,
+      "text": "It's perfect for sharing your security posture with stakeholders"
+    },
+    {
+      "start": 136.08,
+      "end": 139.04,
+      "text": "or potential customers cutting down on the back and forth questions"
+    },
+    {
+      "start": 139.04,
+      "end": 141.36,
+      "text": "and building trust at every interaction."
+    },
+    {
+      "start": 141.36,
+      "end": 144.64,
+      "text": "Ready to modernize your GRC program and take back your time?"
+    },
+    {
+      "start": 145.36,
+      "end": 148.72,
+      "text": "Visit Draughta.com slash Dark Net Diaries to learn more."
+    },
+    {
+      "start": 148.72,
+      "end": 152.4,
+      "text": "That's Draughta spelled D-R-A-T-A."
+    },
+    {
+      "start": 152.4,
+      "end": 155.04,
+      "text": "Draughta.com slash Dark Net Diaries."
+    },
+    {
+      "start": 160.08,
+      "end": 162.32,
+      "text": "This episode is sponsored by Vanta."
+    },
+    {
+      "start": 162.4,
+      "end": 166.24,
+      "text": "What's the one thing in business that's spreading as fast as AI?"
+    },
+    {
+      "start": 166.24,
+      "end": 170.08,
+      "text": "AI risk. Every new tool your team signs up for,"
+    },
+    {
+      "start": 170.08,
+      "end": 173.76,
+      "text": "every vendor that turns on AI features, every new integration,"
+    },
+    {
+      "start": 173.76,
+      "end": 176.8,
+      "text": "each one is an opportunity for something to go wrong."
+    },
+    {
+      "start": 176.8,
+      "end": 180.56,
+      "text": "And most security programs weren't built for AI's pace of growth."
+    },
+    {
+      "start": 180.56,
+      "end": 183.12,
+      "text": "Enter Vanta. Vanta is the number one"
+    },
+    {
+      "start": 183.12,
+      "end": 187.6,
+      "text": "agentic trust platform used by over 16,000 fast moving companies"
+    },
+    {
+      "start": 187.6,
+      "end": 191.76,
+      "text": "like Ramp, Cursor, and Harvey to ensure they're always audit ready."
+    },
+    {
+      "start": 191.76,
+      "end": 194.32,
+      "text": "And now Vanta is helping companies like yours"
+    },
+    {
+      "start": 194.32,
+      "end": 197.12,
+      "text": "watch for the risks that show up between audits."
+    },
+    {
+      "start": 197.12,
+      "end": 200.56,
+      "text": "Across your vendors, your AI tools, your whole environment."
+    },
+    {
+      "start": 200.56,
+      "end": 204.88,
+      "text": "How? The Vanta agent works like a 24-7 GRC engineer"
+    },
+    {
+      "start": 204.88,
+      "end": 207.92,
+      "text": "in the background, finding issues, drafting fixes for you"
+    },
+    {
+      "start": 207.92,
+      "end": 211.44,
+      "text": "and cutting vendor assessment time by up to 50%."
+    },
+    {
+      "start": 211.44,
+      "end": 214.32,
+      "text": "Whether you're a fast growing startup or a global enterprise,"
+    },
+    {
+      "start": 214.32,
+      "end": 216.56,
+      "text": "Vanta is here to help you automate your security"
+    },
+    {
+      "start": 216.56,
+      "end": 218.88,
+      "text": "and compliance and earn and prove trust."
+    },
+    {
+      "start": 218.88,
+      "end": 221.76,
+      "text": "Get started today at vanta.com-slash-darknet."
+    },
+    {
+      "start": 221.76,
+      "end": 224.88,
+      "text": "That's spelled V-A-N-T-A."
+    },
+    {
+      "start": 224.88,
+      "end": 227.28,
+      "text": "Vanta.com-slash-darknet."
+    },
+    {
+      "start": 230.48,
+      "end": 233.2,
+      "text": "Facebook is a company that knows how to make money."
+    },
+    {
+      "start": 233.2,
+      "end": 237.84,
+      "text": "In 2012, the revenue for the year was $5 billion."
+    },
+    {
+      "start": 237.84,
+      "end": 241.44,
+      "text": "That's a lot of money. They are incredibly profitable."
+    },
+    {
+      "start": 241.44,
+      "end": 243.04,
+      "text": "And it's the kind of money that makes you wish."
+    },
+    {
+      "start": 243.6,
+      "end": 246.4,
+      "text": "Maybe I should start a business to get that rich too."
+    },
+    {
+      "start": 247.2,
+      "end": 250.72,
+      "text": "But no. No, no, no, no, no, no."
+    },
+    {
+      "start": 250.72,
+      "end": 254.4,
+      "text": "That's way too hard, building a unique website,"
+    },
+    {
+      "start": 254.4,
+      "end": 258.72,
+      "text": "marketing it, getting users and waiting for it to grow crazy big."
+    },
+    {
+      "start": 259.28,
+      "end": 262.64,
+      "text": "All that takes a long time and a lot of energy."
+    },
+    {
+      "start": 262.64,
+      "end": 264.64,
+      "text": "And you have to be really lucky too."
+    },
+    {
+      "start": 265.2,
+      "end": 270.0,
+      "text": "Facebook was started in 2004 and it took them over five years"
+    },
+    {
+      "start": 270.0,
+      "end": 272.56,
+      "text": "before they began to make any kind of profit."
+    },
+    {
+      "start": 273.12,
+      "end": 276.88,
+      "text": "Who has five years to sit around waiting to get rich?"
+    },
+    {
+      "start": 276.88,
+      "end": 279.92,
+      "text": "Facebook does not have a get rich quick scheme."
+    },
+    {
+      "start": 279.92,
+      "end": 282.4,
+      "text": "But they did get rich over time."
+    },
+    {
+      "start": 282.4,
+      "end": 283.2,
+      "text": "Really rich."
+    },
+    {
+      "start": 283.84,
+      "end": 289.04,
+      "text": "$5 billion in revenue in 2012 is a lot of money to flow through the"
+    },
+    {
+      "start": 289.04,
+      "end": 292.88,
+      "text": "coppers over at one hacker way in Silicon Valley."
+    },
+    {
+      "start": 293.44,
+      "end": 295.36,
+      "text": "Who's counting all that money?"
+    },
+    {
+      "start": 295.36,
+      "end": 297.04,
+      "text": "Who's got control of that?"
+    },
+    {
+      "start": 297.84,
+      "end": 300.96,
+      "text": "Well, a lot of people, a company like that probably has"
+    },
+    {
+      "start": 300.96,
+      "end": 303.92,
+      "text": "scores of people who have purchasing power."
+    },
+    {
+      "start": 303.92,
+      "end": 308.72,
+      "text": "Perhaps a lot of employees have company credit cards to pay for travel or training."
+    },
+    {
+      "start": 308.72,
+      "end": 314.16,
+      "text": "Or managers might have a checkbook to buy major things like renting a new office space,"
+    },
+    {
+      "start": 314.16,
+      "end": 318.16,
+      "text": "or leasing company vehicles, or purchasing another company."
+    },
+    {
+      "start": 318.72,
+      "end": 322.24,
+      "text": "In 2012, we heard this on the ABC Nightly News."
+    },
+    {
+      "start": 322.24,
+      "end": 328.0,
+      "text": "Instagram, a company with only 13 employees bought today by Facebook for $1 billion."
+    },
+    {
+      "start": 328.32,
+      "end": 333.44,
+      "text": "Well, how does that make you feel?"
+    },
+    {
+      "start": 333.44,
+      "end": 338.56,
+      "text": "When you hear that Facebook bought another company for $1 billion?"
+    },
+    {
+      "start": 339.28,
+      "end": 340.4,
+      "text": "What goes through your mind?"
+    },
+    {
+      "start": 341.44,
+      "end": 345.36,
+      "text": "I mean, news like that makes me stop and think for a moment."
+    },
+    {
+      "start": 346.0,
+      "end": 349.68,
+      "text": "My hand goes up to my chin and I start gazing out the window."
+    },
+    {
+      "start": 350.48,
+      "end": 352.0,
+      "text": "That's a lot of money."
+    },
+    {
+      "start": 352.96,
+      "end": 359.04,
+      "text": "A guy named Evoldus Rimasowskius heard that news and it put him in deep thought too."
+    },
+    {
+      "start": 359.68,
+      "end": 365.6,
+      "text": "He was 43 years old in 2012 and was living in Vilnius, the capital of Lithuania."
+    },
+    {
+      "start": 365.6,
+      "end": 369.2,
+      "text": "The thing that ran through his head was who wrote that check?"
+    },
+    {
+      "start": 369.84,
+      "end": 375.6,
+      "text": "Who's the person in Facebook that has the ability to write a $1 billion check?"
+    },
+    {
+      "start": 376.4,
+      "end": 378.32,
+      "text": "Was it Mark Zuckerberg himself?"
+    },
+    {
+      "start": 378.96,
+      "end": 381.2,
+      "text": "Surely no, he must have people to do that."
+    },
+    {
+      "start": 381.2,
+      "end": 383.92,
+      "text": "And those people must listen to Mark when Mark says,"
+    },
+    {
+      "start": 383.92,
+      "end": 385.84,
+      "text": "hey, can you write a check for a billion dollars?"
+    },
+    {
+      "start": 385.84,
+      "end": 387.36,
+      "text": "We just bought another company."
+    },
+    {
+      "start": 387.36,
+      "end": 390.16,
+      "text": "Yes, Mr. Zuckerberg, right away, Mr. Zuckerberg?"
+    },
+    {
+      "start": 390.16,
+      "end": 395.52,
+      "text": "Whoever has that power to write those checks must be really trusted over at Facebook."
+    },
+    {
+      "start": 397.28,
+      "end": 400.8,
+      "text": "See, Evoldus had been learning a lot about how checks work during that time."
+    },
+    {
+      "start": 400.8,
+      "end": 402.88,
+      "text": "He was fascinated with the whole system."
+    },
+    {
+      "start": 402.88,
+      "end": 406.4,
+      "text": "A little piece of paper with the right numbers and signatures on it is"
+    },
+    {
+      "start": 406.4,
+      "end": 409.76,
+      "text": "all you need to take money from someone else."
+    },
+    {
+      "start": 410.4,
+      "end": 415.36,
+      "text": "Evoldus was interested in different scams and thefts that you could do with checks and bank"
+    },
+    {
+      "start": 415.36,
+      "end": 421.12,
+      "text": "accounts and money processing centers. He heard about how some people make bogus checks"
+    },
+    {
+      "start": 421.12,
+      "end": 425.44,
+      "text": "and how payroll fraud works and other ways to steal money from companies."
+    },
+    {
+      "start": 426.0,
+      "end": 429.6,
+      "text": "And I imagine Evoldus had some small wins during all this."
+    },
+    {
+      "start": 429.6,
+      "end": 430.48,
+      "text": "I don't know what though."
+    },
+    {
+      "start": 431.12,
+      "end": 434.64,
+      "text": "But my guess is that he probably started where a lot of other people like him start"
+    },
+    {
+      "start": 434.64,
+      "end": 439.76,
+      "text": "with buying stolen credit cards online and then caching them out and taking the money from them."
+    },
+    {
+      "start": 440.32,
+      "end": 444.48,
+      "text": "But these kind of schemes only make you like a few hundred dollars at a time."
+    },
+    {
+      "start": 444.48,
+      "end": 447.76,
+      "text": "You really have to work your tail off to make a big bucks from this."
+    },
+    {
+      "start": 447.76,
+      "end": 450.96,
+      "text": "And maybe that's what he was doing when he heard this news."
+    },
+    {
+      "start": 450.96,
+      "end": 459.12,
+      "text": "Bought today by Facebook for $1 billion, $1 billion, $1 billion."
+    },
+    {
+      "start": 459.92,
+      "end": 464.48,
+      "text": "Evoldus didn't want to bother with petty $200 thefts."
+    },
+    {
+      "start": 464.48,
+      "end": 468.96,
+      "text": "He wanted a piece of these big time deals that Facebook was making."
+    },
+    {
+      "start": 469.6,
+      "end": 470.8,
+      "text": "But how?"
+    },
+    {
+      "start": 470.8,
+      "end": 476.4,
+      "text": "It's not like he has a wildly popular photo-sharing app that he can sell to Facebook for a billion dollars."
+    },
+    {
+      "start": 477.36,
+      "end": 480.0,
+      "text": "Hmm, I began to think about it."
+    },
+    {
+      "start": 480.56,
+      "end": 483.36,
+      "text": "With all this money flowing in and out of Facebook,"
+    },
+    {
+      "start": 484.0,
+      "end": 489.44,
+      "text": "there has to be a way to somehow steal some of that or scam a piece of it for himself."
+    },
+    {
+      "start": 490.24,
+      "end": 491.84,
+      "text": "He needed more information."
+    },
+    {
+      "start": 492.24,
+      "end": 495.92,
+      "text": "He rounded up a few people to help him."
+    },
+    {
+      "start": 495.92,
+      "end": 499.92,
+      "text": "And he told them, hey, call up Facebook and try to figure out who's writing these huge checks"
+    },
+    {
+      "start": 499.92,
+      "end": 501.68,
+      "text": "and what companies they're writing checks to."
+    },
+    {
+      "start": 502.16,
+      "end": 504.48,
+      "text": "His buddies were like, huh?"
+    },
+    {
+      "start": 504.48,
+      "end": 506.0,
+      "text": "Call up Facebook and what?"
+    },
+    {
+      "start": 506.64,
+      "end": 508.56,
+      "text": "The end goal seemed impossible."
+    },
+    {
+      "start": 508.56,
+      "end": 511.84,
+      "text": "How can you just call up Facebook and ask who's writing the checks over there?"
+    },
+    {
+      "start": 511.84,
+      "end": 512.88,
+      "text": "And where are you writing them to?"
+    },
+    {
+      "start": 513.36,
+      "end": 514.16,
+      "text": "You can't."
+    },
+    {
+      "start": 514.16,
+      "end": 516.0,
+      "text": "You're going to get nowhere fast if you do that."
+    },
+    {
+      "start": 516.48,
+      "end": 518.8,
+      "text": "So they had to do it piece by piece."
+    },
+    {
+      "start": 518.88,
+      "end": 523.68,
+      "text": "And slowly social engineer their way into the company to get this information."
+    },
+    {
+      "start": 523.68,
+      "end": 526.24,
+      "text": "At first, they called up Facebook's customer support."
+    },
+    {
+      "start": 526.24,
+      "end": 528.24,
+      "text": "And maybe they asked basic questions like,"
+    },
+    {
+      "start": 528.24,
+      "end": 530.32,
+      "text": "what's the number to the accounting department?"
+    },
+    {
+      "start": 530.32,
+      "end": 534.56,
+      "text": "Or if I have an unpaid bill and Facebook owes me money, uh, who should I talk to you?"
+    },
+    {
+      "start": 535.28,
+      "end": 539.68,
+      "text": "Or maybe his team just looked on LinkedIn to see who's working in the finance"
+    },
+    {
+      "start": 539.68,
+      "end": 541.92,
+      "text": "and accounting departments over at Facebook?"
+    },
+    {
+      "start": 541.92,
+      "end": 544.8,
+      "text": "And surely it would be a huge help to know who's who over there."
+    },
+    {
+      "start": 544.8,
+      "end": 548.24,
+      "text": "And maybe from there you can guess someone's email address."
+    },
+    {
+      "start": 548.24,
+      "end": 552.56,
+      "text": "Like maybe it's just first name dot last name at facebook.com."
+    },
+    {
+      "start": 552.56,
+      "end": 553.44,
+      "text": "I don't know."
+    },
+    {
+      "start": 553.44,
+      "end": 555.6,
+      "text": "But if the email is guessable,"
+    },
+    {
+      "start": 555.6,
+      "end": 560.0,
+      "text": "you could use that to try to gather more information from someone there."
+    },
+    {
+      "start": 560.0,
+      "end": 564.48,
+      "text": "Maybe by emailing them and asking them just for a basic piece of information."
+    },
+    {
+      "start": 564.48,
+      "end": 569.76,
+      "text": "But when they reply, boom, their phone number might show up right in the footer of the email."
+    },
+    {
+      "start": 569.76,
+      "end": 574.32,
+      "text": "And now you can call them and try social engineering them to give you more information."
+    },
+    {
+      "start": 574.96,
+      "end": 580.0,
+      "text": "This is how of all this was chipping away at all the layers of security within Facebook."
+    },
+    {
+      "start": 580.0,
+      "end": 584.32,
+      "text": "And all these little pieces of information can add up to give you quite a detailed"
+    },
+    {
+      "start": 584.32,
+      "end": 587.2,
+      "text": "understanding of the internal operations of their business."
+    },
+    {
+      "start": 589.04,
+      "end": 592.16,
+      "text": "And if you know who Facebook is doing business with,"
+    },
+    {
+      "start": 592.16,
+      "end": 594.72,
+      "text": "like maybe partners or contractors,"
+    },
+    {
+      "start": 594.72,
+      "end": 597.6,
+      "text": "then maybe you can attack this from the other side too."
+    },
+    {
+      "start": 597.6,
+      "end": 602.56,
+      "text": "Like if you hear on social media that Facebook has contracted with company XYZ,"
+    },
+    {
+      "start": 602.56,
+      "end": 607.28,
+      "text": "then you can call up company XYZ and try to social engineer them."
+    },
+    {
+      "start": 607.28,
+      "end": 612.16,
+      "text": "Like maybe you ask them who over at Facebook is paying invoices or something like that."
+    },
+    {
+      "start": 612.96,
+      "end": 618.08,
+      "text": "All these bits of information add up to be really helpful when trying to scam a company."
+    },
+    {
+      "start": 618.08,
+      "end": 621.44,
+      "text": "And the more of all this and his teams scrape this information together,"
+    },
+    {
+      "start": 621.44,
+      "end": 624.32,
+      "text": "the more he understood about what options there were."
+    },
+    {
+      "start": 625.04,
+      "end": 630.0,
+      "text": "After a while, they had a pretty good understanding of the social and accounting infrastructure"
+    },
+    {
+      "start": 630.0,
+      "end": 631.12,
+      "text": "within Facebook."
+    },
+    {
+      "start": 632.24,
+      "end": 637.04,
+      "text": "And during all this, of all this learning that Facebook does a lot of business with a company called"
+    },
+    {
+      "start": 637.04,
+      "end": 641.04,
+      "text": "Quanta Computer. Welcome to the Quanta Resource MFG team."
+    },
+    {
+      "start": 641.76,
+      "end": 648.0,
+      "text": "Quanta manufacturing Nashville repairs and refurbishes tablets and point of sale devices"
+    },
+    {
+      "start": 648.0,
+      "end": 652.08,
+      "text": "as well as build servers and provides cloud computing services."
+    },
+    {
+      "start": 652.88,
+      "end": 657.36,
+      "text": "Our customers include the world's largest online retailer"
+    },
+    {
+      "start": 657.36,
+      "end": 661.04,
+      "text": "and the world's largest social media company."
+    },
+    {
+      "start": 661.04,
+      "end": 667.84,
+      "text": "This was it. Knowing this gave of all this all the information he needed to make his move."
+    },
+    {
+      "start": 668.48,
+      "end": 676.24,
+      "text": "His big idea was that he was going to pose as Quanta Computing an issue and invoice to Facebook"
+    },
+    {
+      "start": 676.24,
+      "end": 681.52,
+      "text": "to pay a bill. And he hoped Facebook would pay him instead of Quanta."
+    },
+    {
+      "start": 682.32,
+      "end": 686.64,
+      "text": "But in order for this to work, he had to make everything look really good."
+    },
+    {
+      "start": 687.12,
+      "end": 690.88,
+      "text": "All the information he collected earlier was going to come into play here."
+    },
+    {
+      "start": 692.32,
+      "end": 697.36,
+      "text": "First, he set up a company called Quanta Computer, the exact same name. See, the real"
+    },
+    {
+      "start": 697.36,
+      "end": 703.68,
+      "text": "Quanta Computer is in Taiwan. He set his Quanta Computer Company up in Latvia and Cypress"
+    },
+    {
+      "start": 703.68,
+      "end": 708.56,
+      "text": "and then opened bank accounts under that name. Then he somehow got a hold of a real Quanta"
+    },
+    {
+      "start": 708.56,
+      "end": 713.68,
+      "text": "Computer invoice and knew exactly who was paying these invoices over at Facebook."
+    },
+    {
+      "start": 713.68,
+      "end": 717.84,
+      "text": "He altered the invoice to simply change where the payment should be sent,"
+    },
+    {
+      "start": 717.84,
+      "end": 723.12,
+      "text": "which was to his bank instead of theirs. Now, you would think this might be enough"
+    },
+    {
+      "start": 723.12,
+      "end": 727.6,
+      "text": "a fake invoice that looks exactly like the real one, but with one minor thing changed,"
+    },
+    {
+      "start": 727.6,
+      "end": 730.48,
+      "text": "and you know exactly who pays these invoices over at Facebook."
+    },
+    {
+      "start": 731.04,
+      "end": 736.48,
+      "text": "But Evaldis took this a step further, conducting what's called a BEC scam."
+    },
+    {
+      "start": 737.2,
+      "end": 742.72,
+      "text": "BEC stands for Business Email Compromise, but I can't stand that term because there's nothing"
+    },
+    {
+      "start": 742.72,
+      "end": 748.4,
+      "text": "actually compromised here. BEC is basically a phishing attack, but you're posing as someone"
+    },
+    {
+      "start": 748.4,
+      "end": 754.16,
+      "text": "that the victim knows already. So the problem here is, if Evaldis just sent an email to Facebook"
+    },
+    {
+      "start": 754.16,
+      "end": 760.8,
+      "text": "saying, pay this bill, what email address should he use? He's not going to use his personal email"
+    },
+    {
+      "start": 760.8,
+      "end": 765.36,
+      "text": "address because that would be a huge red flag. You'd hope someone at Facebook would notice"
+    },
+    {
+      "start": 765.36,
+      "end": 770.48,
+      "text": "who sent him the invoice and realize it wasn't someone from Quanta. And he can't use something"
+    },
+    {
+      "start": 770.56,
+      "end": 775.6,
+      "text": "like Quanta computer at gmail.com because that's not what Quanta's emails look like either."
+    },
+    {
+      "start": 776.16,
+      "end": 781.76,
+      "text": "So Evaldis had to figure out who at Quanta typically sends these invoices out,"
+    },
+    {
+      "start": 781.76,
+      "end": 787.2,
+      "text": "so he could look as close as he could to them. And I'm not sure exactly what he did here,"
+    },
+    {
+      "start": 787.2,
+      "end": 792.72,
+      "text": "but my guess is he probably registered a domain that was very similar to Quanta's actual domain"
+    },
+    {
+      "start": 792.72,
+      "end": 799.44,
+      "text": "and made his email look super close to it, with maybe one letter off. And once he had all this"
+    },
+    {
+      "start": 799.44,
+      "end": 806.96,
+      "text": "set up, he was ready. He had his fake invoice, his fake domain, and fake business all set up."
+    },
+    {
+      "start": 806.96,
+      "end": 812.56,
+      "text": "And he put it together and sent the email to the right person at Facebook telling them to update"
+    },
+    {
+      "start": 812.56,
+      "end": 818.88,
+      "text": "where payments should be sent when paying bills for Quanta and the person at Facebook saw this email"
+    },
+    {
+      "start": 818.88,
+      "end": 824.16,
+      "text": "and fell for it, making the change so that the payments are now sent to Evaldis's bank"
+    },
+    {
+      "start": 824.16,
+      "end": 829.12,
+      "text": "instead of the real Quanta's bank account. And not too long after that, he got a notice from his"
+    },
+    {
+      "start": 829.12,
+      "end": 836.0,
+      "text": "bank that said, a large deposit has been made into your account from Facebook. It worked."
+    },
+    {
+      "start": 836.72,
+      "end": 841.04,
+      "text": "I don't know how much this payment was for, but it was a lot. Maybe a few hundred thousand"
+    },
+    {
+      "start": 841.04,
+      "end": 847.04,
+      "text": "dollars, maybe more. This was a huge win for Evaldis and his team. They got their piece of the"
+    },
+    {
+      "start": 847.04,
+      "end": 855.04,
+      "text": "Facebook riches. What a rush that must have been. But hey, if it worked once, could it work a"
+    },
+    {
+      "start": 855.12,
+      "end": 862.08,
+      "text": "second time? And yeah, sure enough money kept rolling in from Facebook. Every time they'd go to pay"
+    },
+    {
+      "start": 862.08,
+      "end": 868.8,
+      "text": "a Quanta bill, they'd end up paying Evaldis instead. Incredible. And then he noticed something."
+    },
+    {
+      "start": 869.36,
+      "end": 875.84,
+      "text": "Quanta also does business with Google. And Google is also a massive company with billions of"
+    },
+    {
+      "start": 875.84,
+      "end": 882.4,
+      "text": "dollars going in and out. So he decided to social engineer his way into Google and learn how their"
+    },
+    {
+      "start": 882.4,
+      "end": 888.72,
+      "text": "financial infrastructure was set up. And then he was able to trick someone at Google to send him"
+    },
+    {
+      "start": 888.72,
+      "end": 893.92,
+      "text": "money instead of Quanta. And because his system was so meticulously detailed and planned out,"
+    },
+    {
+      "start": 893.92,
+      "end": 900.16,
+      "text": "Google also fell for it and started paying him to talk about a passive income scheme. Quanta"
+    },
+    {
+      "start": 900.16,
+      "end": 905.12,
+      "text": "would do all the work and he would get all the pay from it. Now, Quanta also does a lot of business"
+    },
+    {
+      "start": 905.12,
+      "end": 910.8,
+      "text": "with Apple and Amazon too. And I'm not sure if Evaldis knew that or maybe he tried to get into"
+    },
+    {
+      "start": 910.8,
+      "end": 915.6,
+      "text": "those companies too. But at this point, Evaldis and his team had made millions of dollars off of"
+    },
+    {
+      "start": 915.6,
+      "end": 923.36,
+      "text": "Facebook and Google, which is just unreal. This git rich scheme was working amazingly well. And"
+    },
+    {
+      "start": 923.36,
+      "end": 928.4,
+      "text": "it's kind of hilarious to just take a step back for a moment and look at this from a distance."
+    },
+    {
+      "start": 928.4,
+      "end": 933.84,
+      "text": "He sent fake invoices to Facebook and Google and they just paid them and he was making millions"
+    },
+    {
+      "start": 933.84,
+      "end": 939.52,
+      "text": "of dollars from these fake bills. It's a crazy story. Oh, and he had a whole system to clean"
+    },
+    {
+      "start": 939.6,
+      "end": 944.88,
+      "text": "the money too. Remember those bank accounts Evaldis set up in Latvia and Cyprus. Well, after Google"
+    },
+    {
+      "start": 944.88,
+      "end": 949.12,
+      "text": "and Facebook had wired money to these accounts, Evaldis would then spring into action,"
+    },
+    {
+      "start": 949.12,
+      "end": 954.24,
+      "text": "sending the money to even more accounts in banks around the world, Slovakia, Lithuania,"
+    },
+    {
+      "start": 954.24,
+      "end": 958.8,
+      "text": "Hungary, and Hong Kong. Moving the money around would make it harder to track where it"
+    },
+    {
+      "start": 958.8,
+      "end": 964.16,
+      "text": "ultimately would end up, which was in Evaldis's pockets. And if any representative of these banks"
+    },
+    {
+      "start": 964.16,
+      "end": 970.32,
+      "text": "raised an eyebrow at these massive transfers, Evaldis would just send them fake legal documents"
+    },
+    {
+      "start": 970.32,
+      "end": 974.32,
+      "text": "that made it look like as a money laundering scheme was just normal business dealings."
+    },
+    {
+      "start": 975.04,
+      "end": 981.12,
+      "text": "So Evaldis was doing great, making tons of money from this BEC scam that he had set up."
+    },
+    {
+      "start": 981.12,
+      "end": 988.4,
+      "text": "Over the next two years, he extracted $23 million from Google and a whopping $98 million"
+    },
+    {
+      "start": 988.4,
+      "end": 994.0,
+      "text": "from Facebook. Things were better than good for him. They were going great. And his system"
+    },
+    {
+      "start": 994.0,
+      "end": 998.72,
+      "text": "for laundering money by moving in around different banks was working well too. Everything felt"
+    },
+    {
+      "start": 998.72,
+      "end": 1007.2,
+      "text": "pretty secure for him. Until one tiny detail he overlooked came into light. At some point,"
+    },
+    {
+      "start": 1007.2,
+      "end": 1011.68,
+      "text": "someone at Google or Facebook noticed this scam. I bet it was Quanta calling them up like,"
+    },
+    {
+      "start": 1011.68,
+      "end": 1016.24,
+      "text": "where's our money? And they must have been like, oh, oh, when they realized that they'd been tricked"
+    },
+    {
+      "start": 1016.24,
+      "end": 1020.0,
+      "text": "into sending it to the wrong place. So someone started investigating this and they were tracing"
+    },
+    {
+      "start": 1020.16,
+      "end": 1024.72,
+      "text": "the footsteps. And they saw that they had wired all the money to a bank in Cyprus. Then they looked"
+    },
+    {
+      "start": 1024.72,
+      "end": 1030.64,
+      "text": "to see which email it was that switched banks. And this made them realize, oh, it was the domain that"
+    },
+    {
+      "start": 1030.64,
+      "end": 1037.2,
+      "text": "wasn't exactly the same when we got this email. One that looked like Quanta's but really wasn't."
+    },
+    {
+      "start": 1037.84,
+      "end": 1043.92,
+      "text": "Okay, so the next question then is who owns this look alike domain? To figure that out,"
+    },
+    {
+      "start": 1043.92,
+      "end": 1048.96,
+      "text": "you can do a who is look up on a domain and it'll tell you who registered it and who controls it."
+    },
+    {
+      "start": 1048.96,
+      "end": 1055.12,
+      "text": "And this is where Evaldis made his mistake. He registered it under his own personal email address."
+    },
+    {
+      "start": 1055.76,
+      "end": 1061.2,
+      "text": "And it all unraveled from there. After consulting internally, the employee notified the FBI."
+    },
+    {
+      "start": 1061.2,
+      "end": 1065.92,
+      "text": "And with millions of dollars stolen, the FBI jumped right into action first freezing Evaldis's"
+    },
+    {
+      "start": 1065.92,
+      "end": 1070.56,
+      "text": "funds so they couldn't be transferred anywhere. And then the FBI started gathering all the evidence"
+    },
+    {
+      "start": 1070.56,
+      "end": 1077.12,
+      "text": "they could which was actually a vast paper trail of phony invoices and contracts that Evaldis had"
+    },
+    {
+      "start": 1077.12,
+      "end": 1084.96,
+      "text": "so carefully crafted. Evaldis didn't know it, but the paper trail led right to him in Lithuania."
+    },
+    {
+      "start": 1085.92,
+      "end": 1091.76,
+      "text": "The Lithuanian authorities arrested Evaldis. From there, he was extradited to New York to be"
+    },
+    {
+      "start": 1091.76,
+      "end": 1098.64,
+      "text": "tried. Evaldis pleaded guilty to wire fraud. And two years later, in 2019, he was sentenced to five"
+    },
+    {
+      "start": 1098.64,
+      "end": 1105.6,
+      "text": "years in prison plus a hefty bill for $26 million. With the help of the government,"
+    },
+    {
+      "start": 1105.6,
+      "end": 1110.8,
+      "text": "Google and Facebook were able to recover a bulk of their losses and hopefully learn some lessons"
+    },
+    {
+      "start": 1110.8,
+      "end": 1116.72,
+      "text": "from all this. Oh, and I don't know what happened to Evaldis's co-conspirators. Well, this scam"
+    },
+    {
+      "start": 1116.72,
+      "end": 1123.36,
+      "text": "caused two companies to take a massive hit. That was only a drop in the bucket. Between 2013 and"
+    },
+    {
+      "start": 1123.36,
+      "end": 1130.32,
+      "text": "2019, the internet crime complaint center received reports of over $10 billion in losses from similar"
+    },
+    {
+      "start": 1130.32,
+      "end": 1135.6,
+      "text": "BEC scams like this. We're talking spoofed emails, spearfishing, malware attacks, all with the"
+    },
+    {
+      "start": 1135.6,
+      "end": 1141.28,
+      "text": "intention of getting a company to send payments to the wrong person. This is not a new attack,"
+    },
+    {
+      "start": 1141.28,
+      "end": 1147.04,
+      "text": "but it's certainly becoming a popular one. And it's adding up to be quite a lot of damage to a lot"
+    },
+    {
+      "start": 1147.04,
+      "end": 1152.32,
+      "text": "of businesses. It's important for businesses of every size to take protective measures to defend"
+    },
+    {
+      "start": 1152.32,
+      "end": 1157.36,
+      "text": "against this. And I imagine the more profitable your company is, the more likely you'll be targeted"
+    },
+    {
+      "start": 1157.36,
+      "end": 1163.92,
+      "text": "by thieves trying to steal some of your profits. But what's scary here is that a small clever team"
+    },
+    {
+      "start": 1163.92,
+      "end": 1171.36,
+      "text": "outsmarted the sophisticated security team at Google who sees a massive amount of attacks every day."
+    },
+    {
+      "start": 1171.36,
+      "end": 1175.92,
+      "text": "And you might say, well, this is not a hacking incident. So how could the security team even help defend"
+    },
+    {
+      "start": 1175.92,
+      "end": 1180.24,
+      "text": "against this? Well, there are a lot of tools that are getting better at detecting this sort of thing"
+    },
+    {
+      "start": 1180.24,
+      "end": 1185.92,
+      "text": "such as identifying when a lookalike domain has emailed you or tools that just do basic domain"
+    },
+    {
+      "start": 1185.92,
+      "end": 1191.28,
+      "text": "reputation checking and then quarantine any emails that just don't look right. But this story"
+    },
+    {
+      "start": 1191.28,
+      "end": 1196.88,
+      "text": "should also remind us that security is everyone's responsibility in a company."
+    },
+    {
+      "start": 1205.68,
+      "end": 1210.88,
+      "text": "The show is made by me, the Comptroller, Jack Recyder. This episode was researched and written by the"
+    },
+    {
+      "start": 1210.88,
+      "end": 1216.64,
+      "text": "diversified Lydia Horn, mixing done by Proximity Sound, and our theme music is by the liability"
+    },
+    {
+      "start": 1216.64,
+      "end": 1225.04,
+      "text": "known as Brickmaster Cylinder. What does a baby computer call its father? Data. This is Dark"
+    }
+  ],
+  "full_text": "Hey, it's Jack, host of the show. I'm a little under the weather this week, so this will be a short episode. I don't want to leave you hanging, but I also don't have any means to deliver an hour's worth of stories for you. So, I'm sorry, but I hope you like the episode anyway. Warren Buffett has been one of the top 10 richest people in the world for quite a while now. He got rich mostly from investing, and his main strategy is to invest in wonderful companies at a fair price. And one day Jeff Bezos asked him, well, your investment thesis is so simple, why doesn't everyone just copy you? And Warren Buffett said, because nobody wants to get rich slow. If you look around the internet, you will see loads of get rich quick schemes, people claiming to make over $500,000 a year, and if you buy their training course, you too can learn the secrets of their success. And there's so many others. But this story is about a guy who had a brilliant get rich quick scheme that actually worked. These are true stories from the dark side of the internet. I'm Jack Ricider. This is Dark Net Diaries. This episode is sponsored by Draughta. Let's face it, if you're leading GRC at your organization, chances are you're drowning in a sea of spreadsheets every day. Balancing security, risk, and compliance in an ever-changing landscape of threats and regulatory frameworks can feel like running a never-ending marathon. Enter Draughta's agentic trust management platform, designed for leaders like you. Draughta automates the tedious tasks, security questionnaires, responses, continuous evidence collection, and much more, saving you hundreds of hours each year. With Draughta, you can spend less time chasing documents and more time solving real security problems. With Draughta, you also get access to a powerful trust center, a live customizable product that supports you in expediting your never-ending security review requests in the deal process. It's perfect for sharing your security posture with stakeholders or potential customers cutting down on the back and forth questions and building trust at every interaction. Ready to modernize your GRC program and take back your time? Visit Draughta.com slash Dark Net Diaries to learn more. That's Draughta spelled D-R-A-T-A. Draughta.com slash Dark Net Diaries. This episode is sponsored by Vanta. What's the one thing in business that's spreading as fast as AI? AI risk. Every new tool your team signs up for, every vendor that turns on AI features, every new integration, each one is an opportunity for something to go wrong. And most security programs weren't built for AI's pace of growth. Enter Vanta. Vanta is the number one agentic trust platform used by over 16,000 fast moving companies like Ramp, Cursor, and Harvey to ensure they're always audit ready. And now Vanta is helping companies like yours watch for the risks that show up between audits. Across your vendors, your AI tools, your whole environment. How? The Vanta agent works like a 24-7 GRC engineer in the background, finding issues, drafting fixes for you and cutting vendor assessment time by up to 50%. Whether you're a fast growing startup or a global enterprise, Vanta is here to help you automate your security and compliance and earn and prove trust. Get started today at vanta.com-slash-darknet. That's spelled V-A-N-T-A. Vanta.com-slash-darknet. Facebook is a company that knows how to make money. In 2012, the revenue for the year was $5 billion. That's a lot of money. They are incredibly profitable. And it's the kind of money that makes you wish. Maybe I should start a business to get that rich too. But no. No, no, no, no, no, no. That's way too hard, building a unique website, marketing it, getting users and waiting for it to grow crazy big. All that takes a long time and a lot of energy. And you have to be really lucky too. Facebook was started in 2004 and it took them over five years before they began to make any kind of profit. Who has five years to sit around waiting to get rich? Facebook does not have a get rich quick scheme. But they did get rich over time. Really rich. $5 billion in revenue in 2012 is a lot of money to flow through the coppers over at one hacker way in Silicon Valley. Who's counting all that money? Who's got control of that? Well, a lot of people, a company like that probably has scores of people who have purchasing power. Perhaps a lot of employees have company credit cards to pay for travel or training. Or managers might have a checkbook to buy major things like renting a new office space, or leasing company vehicles, or purchasing another company. In 2012, we heard this on the ABC Nightly News. Instagram, a company with only 13 employees bought today by Facebook for $1 billion. Well, how does that make you feel? When you hear that Facebook bought another company for $1 billion? What goes through your mind? I mean, news like that makes me stop and think for a moment. My hand goes up to my chin and I start gazing out the window. That's a lot of money. A guy named Evoldus Rimasowskius heard that news and it put him in deep thought too. He was 43 years old in 2012 and was living in Vilnius, the capital of Lithuania. The thing that ran through his head was who wrote that check? Who's the person in Facebook that has the ability to write a $1 billion check? Was it Mark Zuckerberg himself? Surely no, he must have people to do that. And those people must listen to Mark when Mark says, hey, can you write a check for a billion dollars? We just bought another company. Yes, Mr. Zuckerberg, right away, Mr. Zuckerberg? Whoever has that power to write those checks must be really trusted over at Facebook. See, Evoldus had been learning a lot about how checks work during that time. He was fascinated with the whole system. A little piece of paper with the right numbers and signatures on it is all you need to take money from someone else. Evoldus was interested in different scams and thefts that you could do with checks and bank accounts and money processing centers. He heard about how some people make bogus checks and how payroll fraud works and other ways to steal money from companies. And I imagine Evoldus had some small wins during all this. I don't know what though. But my guess is that he probably started where a lot of other people like him start with buying stolen credit cards online and then caching them out and taking the money from them. But these kind of schemes only make you like a few hundred dollars at a time. You really have to work your tail off to make a big bucks from this. And maybe that's what he was doing when he heard this news. Bought today by Facebook for $1 billion, $1 billion, $1 billion. Evoldus didn't want to bother with petty $200 thefts. He wanted a piece of these big time deals that Facebook was making. But how? It's not like he has a wildly popular photo-sharing app that he can sell to Facebook for a billion dollars. Hmm, I began to think about it. With all this money flowing in and out of Facebook, there has to be a way to somehow steal some of that or scam a piece of it for himself. He needed more information. He rounded up a few people to help him. And he told them, hey, call up Facebook and try to figure out who's writing these huge checks and what companies they're writing checks to. His buddies were like, huh? Call up Facebook and what? The end goal seemed impossible. How can you just call up Facebook and ask who's writing the checks over there? And where are you writing them to? You can't. You're going to get nowhere fast if you do that. So they had to do it piece by piece. And slowly social engineer their way into the company to get this information. At first, they called up Facebook's customer support. And maybe they asked basic questions like, what's the number to the accounting department? Or if I have an unpaid bill and Facebook owes me money, uh, who should I talk to you? Or maybe his team just looked on LinkedIn to see who's working in the finance and accounting departments over at Facebook? And surely it would be a huge help to know who's who over there. And maybe from there you can guess someone's email address. Like maybe it's just first name dot last name at facebook.com. I don't know. But if the email is guessable, you could use that to try to gather more information from someone there. Maybe by emailing them and asking them just for a basic piece of information. But when they reply, boom, their phone number might show up right in the footer of the email. And now you can call them and try social engineering them to give you more information. This is how of all this was chipping away at all the layers of security within Facebook. And all these little pieces of information can add up to give you quite a detailed understanding of the internal operations of their business. And if you know who Facebook is doing business with, like maybe partners or contractors, then maybe you can attack this from the other side too. Like if you hear on social media that Facebook has contracted with company XYZ, then you can call up company XYZ and try to social engineer them. Like maybe you ask them who over at Facebook is paying invoices or something like that. All these bits of information add up to be really helpful when trying to scam a company. And the more of all this and his teams scrape this information together, the more he understood about what options there were. After a while, they had a pretty good understanding of the social and accounting infrastructure within Facebook. And during all this, of all this learning that Facebook does a lot of business with a company called Quanta Computer. Welcome to the Quanta Resource MFG team. Quanta manufacturing Nashville repairs and refurbishes tablets and point of sale devices as well as build servers and provides cloud computing services. Our customers include the world's largest online retailer and the world's largest social media company. This was it. Knowing this gave of all this all the information he needed to make his move. His big idea was that he was going to pose as Quanta Computing an issue and invoice to Facebook to pay a bill. And he hoped Facebook would pay him instead of Quanta. But in order for this to work, he had to make everything look really good. All the information he collected earlier was going to come into play here. First, he set up a company called Quanta Computer, the exact same name. See, the real Quanta Computer is in Taiwan. He set his Quanta Computer Company up in Latvia and Cypress and then opened bank accounts under that name. Then he somehow got a hold of a real Quanta Computer invoice and knew exactly who was paying these invoices over at Facebook. He altered the invoice to simply change where the payment should be sent, which was to his bank instead of theirs. Now, you would think this might be enough a fake invoice that looks exactly like the real one, but with one minor thing changed, and you know exactly who pays these invoices over at Facebook. But Evaldis took this a step further, conducting what's called a BEC scam. BEC stands for Business Email Compromise, but I can't stand that term because there's nothing actually compromised here. BEC is basically a phishing attack, but you're posing as someone that the victim knows already. So the problem here is, if Evaldis just sent an email to Facebook saying, pay this bill, what email address should he use? He's not going to use his personal email address because that would be a huge red flag. You'd hope someone at Facebook would notice who sent him the invoice and realize it wasn't someone from Quanta. And he can't use something like Quanta computer at gmail.com because that's not what Quanta's emails look like either. So Evaldis had to figure out who at Quanta typically sends these invoices out, so he could look as close as he could to them. And I'm not sure exactly what he did here, but my guess is he probably registered a domain that was very similar to Quanta's actual domain and made his email look super close to it, with maybe one letter off. And once he had all this set up, he was ready. He had his fake invoice, his fake domain, and fake business all set up. And he put it together and sent the email to the right person at Facebook telling them to update where payments should be sent when paying bills for Quanta and the person at Facebook saw this email and fell for it, making the change so that the payments are now sent to Evaldis's bank instead of the real Quanta's bank account. And not too long after that, he got a notice from his bank that said, a large deposit has been made into your account from Facebook. It worked. I don't know how much this payment was for, but it was a lot. Maybe a few hundred thousand dollars, maybe more. This was a huge win for Evaldis and his team. They got their piece of the Facebook riches. What a rush that must have been. But hey, if it worked once, could it work a second time? And yeah, sure enough money kept rolling in from Facebook. Every time they'd go to pay a Quanta bill, they'd end up paying Evaldis instead. Incredible. And then he noticed something. Quanta also does business with Google. And Google is also a massive company with billions of dollars going in and out. So he decided to social engineer his way into Google and learn how their financial infrastructure was set up. And then he was able to trick someone at Google to send him money instead of Quanta. And because his system was so meticulously detailed and planned out, Google also fell for it and started paying him to talk about a passive income scheme. Quanta would do all the work and he would get all the pay from it. Now, Quanta also does a lot of business with Apple and Amazon too. And I'm not sure if Evaldis knew that or maybe he tried to get into those companies too. But at this point, Evaldis and his team had made millions of dollars off of Facebook and Google, which is just unreal. This git rich scheme was working amazingly well. And it's kind of hilarious to just take a step back for a moment and look at this from a distance. He sent fake invoices to Facebook and Google and they just paid them and he was making millions of dollars from these fake bills. It's a crazy story. Oh, and he had a whole system to clean the money too. Remember those bank accounts Evaldis set up in Latvia and Cyprus. Well, after Google and Facebook had wired money to these accounts, Evaldis would then spring into action, sending the money to even more accounts in banks around the world, Slovakia, Lithuania, Hungary, and Hong Kong. Moving the money around would make it harder to track where it ultimately would end up, which was in Evaldis's pockets. And if any representative of these banks raised an eyebrow at these massive transfers, Evaldis would just send them fake legal documents that made it look like as a money laundering scheme was just normal business dealings. So Evaldis was doing great, making tons of money from this BEC scam that he had set up. Over the next two years, he extracted $23 million from Google and a whopping $98 million from Facebook. Things were better than good for him. They were going great. And his system for laundering money by moving in around different banks was working well too. Everything felt pretty secure for him. Until one tiny detail he overlooked came into light. At some point, someone at Google or Facebook noticed this scam. I bet it was Quanta calling them up like, where's our money? And they must have been like, oh, oh, when they realized that they'd been tricked into sending it to the wrong place. So someone started investigating this and they were tracing the footsteps. And they saw that they had wired all the money to a bank in Cyprus. Then they looked to see which email it was that switched banks. And this made them realize, oh, it was the domain that wasn't exactly the same when we got this email. One that looked like Quanta's but really wasn't. Okay, so the next question then is who owns this look alike domain? To figure that out, you can do a who is look up on a domain and it'll tell you who registered it and who controls it. And this is where Evaldis made his mistake. He registered it under his own personal email address. And it all unraveled from there. After consulting internally, the employee notified the FBI. And with millions of dollars stolen, the FBI jumped right into action first freezing Evaldis's funds so they couldn't be transferred anywhere. And then the FBI started gathering all the evidence they could which was actually a vast paper trail of phony invoices and contracts that Evaldis had so carefully crafted. Evaldis didn't know it, but the paper trail led right to him in Lithuania. The Lithuanian authorities arrested Evaldis. From there, he was extradited to New York to be tried. Evaldis pleaded guilty to wire fraud. And two years later, in 2019, he was sentenced to five years in prison plus a hefty bill for $26 million. With the help of the government, Google and Facebook were able to recover a bulk of their losses and hopefully learn some lessons from all this. Oh, and I don't know what happened to Evaldis's co-conspirators. Well, this scam caused two companies to take a massive hit. That was only a drop in the bucket. Between 2013 and 2019, the internet crime complaint center received reports of over $10 billion in losses from similar BEC scams like this. We're talking spoofed emails, spearfishing, malware attacks, all with the intention of getting a company to send payments to the wrong person. This is not a new attack, but it's certainly becoming a popular one. And it's adding up to be quite a lot of damage to a lot of businesses. It's important for businesses of every size to take protective measures to defend against this. And I imagine the more profitable your company is, the more likely you'll be targeted by thieves trying to steal some of your profits. But what's scary here is that a small clever team outsmarted the sophisticated security team at Google who sees a massive amount of attacks every day. And you might say, well, this is not a hacking incident. So how could the security team even help defend against this? Well, there are a lot of tools that are getting better at detecting this sort of thing such as identifying when a lookalike domain has emailed you or tools that just do basic domain reputation checking and then quarantine any emails that just don't look right. But this story should also remind us that security is everyone's responsibility in a company. The show is made by me, the Comptroller, Jack Recyder. This episode was researched and written by the diversified Lydia Horn, mixing done by Proximity Sound, and our theme music is by the liability known as Brickmaster Cylinder. What does a baby computer call its father? Data. This is Dark"
+}

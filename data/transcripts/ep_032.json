@@ -1,0 +1,493 @@
+{
+  "language": "en",
+  "language_probability": 0.956,
+  "duration_sec": 568.29,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.88,
+      "text": "Hi, I'm Neera Scrum, Madison Disconcent. I would like to share my subscription for NY Times"
+    },
+    {
+      "start": 6.88,
+      "end": 13.04,
+      "text": "with my family members. I should be able to share recipes from NYT cooking and wire culture articles"
+    },
+    {
+      "start": 13.04,
+      "end": 18.24,
+      "text": "for athletic articles. We are a family of four. I would like them to have access to the subscription"
+    },
+    {
+      "start": 18.24,
+      "end": 24.64,
+      "text": "too. Thank you. Niraaj, we heard you. It's why we created the New York Times family subscription."
+    },
+    {
+      "start": 24.64,
+      "end": 29.92,
+      "text": "One subscription up to four separate logins for anyone in your life. Find out more at NY Times"
+    },
+    {
+      "start": 29.92,
+      "end": 38.08,
+      "text": "dot com slash family. There are still so many questions about what happened in Iowa. You"
+    },
+    {
+      "start": 38.08,
+      "end": 43.52,
+      "text": "can see that Pete Buttigieg is presently leading the state delegate count with 27 percent Bernie"
+    },
+    {
+      "start": 43.52,
+      "end": 49.36,
+      "text": "Sanders with 25 percent candidates are already looking toward New Hampshire. Let me take this"
+    },
+    {
+      "start": 49.36,
+      "end": 57.76,
+      "text": "opportunity. So thank the people of the Hampshire for a great victory tonight. Moderate candidates"
+    },
+    {
+      "start": 57.76,
+      "end": 61.76,
+      "text": "Pete Buttigieg and Senator Amy Klobuchar, trailed Sanders to round up."
+    },
+    {
+      "start": 64.08,
+      "end": 68.88,
+      "text": "Breaking news from the Democratic presidential race where a national poll out this morning shows"
+    },
+    {
+      "start": 68.88,
+      "end": 74.32,
+      "text": "the former New York mayor is now in second place with 19 percent support behind Bernie Sanders."
+    },
+    {
+      "start": 74.32,
+      "end": 80.32,
+      "text": "Michael Bloomberg, whose rise in the polls is fueled by more than $300 million in ad spending."
+    },
+    {
+      "start": 80.32,
+      "end": 84.56,
+      "text": "Mayor Bloomberg has not appeared on a single debate stage or a single ballot, but that will change"
+    },
+    {
+      "start": 84.56,
+      "end": 93.52,
+      "text": "tonight. It's Alex Burns in Las Vegas where when the day nights, Democratic debate was held"
+    },
+    {
+      "start": 93.52,
+      "end": 102.64,
+      "text": "ahead of the Nevada caucus this weekend. From NBC News, the Democratic presidential debate,"
+    },
+    {
+      "start": 103.68,
+      "end": 109.36,
+      "text": "live from Las Vegas, Nevada, this was a debate we were all really waiting for because the first time"
+    },
+    {
+      "start": 109.36,
+      "end": 113.76,
+      "text": "mayor Bloomberg has appeared on the stage. And really it's the first time he has engaged with"
+    },
+    {
+      "start": 113.76,
+      "end": 118.88,
+      "text": "other Democratic candidates at all since entering the race. Polls released over the last few days"
+    },
+    {
+      "start": 118.88,
+      "end": 124.24,
+      "text": "have shown Bloomberg overtaking Joe Biden nationally as the moderate runner up to Bernie Sanders,"
+    },
+    {
+      "start": 124.24,
+      "end": 129.2,
+      "text": "the front runner, thanks to hundreds of millions of dollars that Bloomberg has poured into advertising."
+    },
+    {
+      "start": 130.24,
+      "end": 133.76,
+      "text": "But for most Americans, this was the first time that they have really been introduced to the man"
+    },
+    {
+      "start": 133.76,
+      "end": 138.72,
+      "text": "himself. So going in, we knew that all the other candidates were going to try to make that a rough"
+    },
+    {
+      "start": 138.72,
+      "end": 145.2,
+      "text": "introduction to scuff up the glossy image of himself that Bloomberg puts in TV ads and right away"
+    },
+    {
+      "start": 145.2,
+      "end": 149.76,
+      "text": "they did. I think we need something different than Donald Trump. I don't think you look at Donald"
+    },
+    {
+      "start": 149.76,
+      "end": 155.6,
+      "text": "Trump and say we need someone richer in the White House. Thank you. Democrats are not going"
+    },
+    {
+      "start": 155.6,
+      "end": 163.92,
+      "text": "to win if we have a nominee who has a history of hiding his tax returns of harassing women"
+    },
+    {
+      "start": 164.0,
+      "end": 171.12,
+      "text": "and of supporting racist policies like redlining and stop and frisk. Stop and frisk. Stop and frisk,"
+    },
+    {
+      "start": 171.92,
+      "end": 178.0,
+      "text": "which went after African American and Latino people in an outrageous way throwing up close to"
+    },
+    {
+      "start": 178.0,
+      "end": 183.84,
+      "text": "five million young black men up against the wall. That is not a way you're going to grow voter turn up."
+    },
+    {
+      "start": 183.84,
+      "end": 188.0,
+      "text": "They of course went after stopping frisk his invasive policing policy as mayor of New York."
+    },
+    {
+      "start": 188.0,
+      "end": 192.56,
+      "text": "Mayor Bloomberg at the beginning of this debate, you took some incoming fire on this next topic."
+    },
+    {
+      "start": 192.56,
+      "end": 198.32,
+      "text": "So let's get into it. In 2015, this is how you describe your policing policy as mayor. Quote,"
+    },
+    {
+      "start": 198.32,
+      "end": 204.0,
+      "text": "we put all the cops in the minority neighborhoods and you explain that is quote because that's where"
+    },
+    {
+      "start": 204.0,
+      "end": 209.2,
+      "text": "all the crime is. And early on NBC moderator Lester Hold asked Bloomberg to address it. You went on"
+    },
+    {
+      "start": 209.2,
+      "end": 213.2,
+      "text": "to say and the way you should get the guns out of the kids hands is to throw them against the wall"
+    },
+    {
+      "start": 213.2,
+      "end": 218.56,
+      "text": "and frisk them. You've apologized for that policy. But what does that kind of language say about"
+    },
+    {
+      "start": 218.56,
+      "end": 222.24,
+      "text": "how you view people of color or people in minority neighborhoods?"
+    },
+    {
+      "start": 222.88,
+      "end": 227.68,
+      "text": "Well, if I go back and look at my time in office, the one thing that I'm"
+    },
+    {
+      "start": 229.68,
+      "end": 236.96,
+      "text": "really worried about and embarrassed about was how it turned out with stop and frisk."
+    },
+    {
+      "start": 237.52,
+      "end": 246.0,
+      "text": "And we adopted a policy which had been in place the policy that all big police departments use"
+    },
+    {
+      "start": 246.0,
+      "end": 249.76,
+      "text": "of stop and frisk. What happened, however, was it got out of control."
+    },
+    {
+      "start": 250.4,
+      "end": 255.2,
+      "text": "From the beginning, he struggled with his responses. And we have to keep the lid on crime,"
+    },
+    {
+      "start": 255.2,
+      "end": 258.0,
+      "text": "but we cannot go out and stop people. Right mayor."
+    },
+    {
+      "start": 259.68,
+      "end": 263.2,
+      "text": "You know, this was the number one question that Bloomberg would have known was coming more than"
+    },
+    {
+      "start": 263.2,
+      "end": 267.6,
+      "text": "any other policy issue. This is the one his campaign has worried about from the start of the race."
+    },
+    {
+      "start": 267.6,
+      "end": 273.12,
+      "text": "But I've sat, I've apologized, I've asked for forgiveness. But the Bloomberg is not a man known for"
+    },
+    {
+      "start": 273.12,
+      "end": 278.4,
+      "text": "his political agility or his comfort expressing contrition or for his thick skin and it showed."
+    },
+    {
+      "start": 278.4,
+      "end": 283.76,
+      "text": "And if we took off everybody that was wrong on this office panel, everybody that was wrong on"
+    },
+    {
+      "start": 283.76,
+      "end": 288.4,
+      "text": "criminal justice at some time in the careers, there'd be nobody else up here. And the attacks were"
+    },
+    {
+      "start": 288.4,
+      "end": 294.08,
+      "text": "just sort of unrelenting up until this point Elizabeth Warren has mostly avoided direct confrontation"
+    },
+    {
+      "start": 294.08,
+      "end": 299.2,
+      "text": "in debates with other candidates. She has been calling herself the unity candidate, but she took"
+    },
+    {
+      "start": 299.36,
+      "end": 304.88,
+      "text": "a totally different approach, a far more aggressive approach. And Mike Bloomberg was her favorite target."
+    },
+    {
+      "start": 304.88,
+      "end": 310.0,
+      "text": "I like to talk about who we're running against. She landed some of the most stinging blows in the"
+    },
+    {
+      "start": 310.0,
+      "end": 315.84,
+      "text": "debate, drawing a connection between Bloomberg and public enemy number one for the Democrats."
+    },
+    {
+      "start": 315.84,
+      "end": 323.52,
+      "text": "A billionaire who calls women fat broads and horse-faced lesbians. And no, I'm not talking about Donald"
+    },
+    {
+      "start": 323.52,
+      "end": 329.28,
+      "text": "Trump. I'm talking about Mayor Bloomberg. Democrats are not perhaps the most contentious exchange"
+    },
+    {
+      "start": 329.28,
+      "end": 334.4,
+      "text": "of the night. And the toughest one for Bloomberg was a lengthy back and forth between him and"
+    },
+    {
+      "start": 334.4,
+      "end": 339.84,
+      "text": "both Warren and Joe Biden about a number of women who have signed non-disclosure agreements"
+    },
+    {
+      "start": 339.84,
+      "end": 345.68,
+      "text": "with Bloomberg and his company. He has gotten some number of women, dozens who knows,"
+    },
+    {
+      "start": 345.68,
+      "end": 352.08,
+      "text": "to sign non-disclosure agreements, both for sexual harassment and for gender discrimination"
+    },
+    {
+      "start": 352.16,
+      "end": 358.64,
+      "text": "in the workplace. So Mr. Mayor, are you willing to release all of those women from those non-disclosure"
+    },
+    {
+      "start": 358.64,
+      "end": 369.28,
+      "text": "agreements so we can hear their side of the story? We have a very few non-disclosure agreements."
+    },
+    {
+      "start": 369.28,
+      "end": 376.08,
+      "text": "How many finish? How many is that? None of them accuse me of doing anything other than maybe they"
+    },
+    {
+      "start": 376.08,
+      "end": 381.68,
+      "text": "didn't like the joke I told. And let me just put, and let me put, there's agreements between"
+    },
+    {
+      "start": 381.68,
+      "end": 387.12,
+      "text": "two parties that wanted to keep it quiet and that's up to them. They signed those agreements and"
+    },
+    {
+      "start": 387.12,
+      "end": 391.84,
+      "text": "we'll live with it. Warren challenged him over and over to release those women from the NDAs and"
+    },
+    {
+      "start": 391.84,
+      "end": 398.48,
+      "text": "let them speak openly about their experiences. And when you say they signed them and they wanted them"
+    },
+    {
+      "start": 398.48,
+      "end": 404.64,
+      "text": "if they wish now to speak out and tell their side of the story about what it is they allege,"
+    },
+    {
+      "start": 404.64,
+      "end": 409.28,
+      "text": "that's now okay with you, you're releasing them on television tonight? Senator? No."
+    },
+    {
+      "start": 410.0,
+      "end": 414.56,
+      "text": "Bloomberg said he would not do it tonight. Senator the company and somebody else in this"
+    },
+    {
+      "start": 414.56,
+      "end": 419.28,
+      "text": "case, a man or a woman, or could be more than that, they decided when they made an agreement"
+    },
+    {
+      "start": 419.28,
+      "end": 423.84,
+      "text": "that they wanted to keep it quiet for everybody in centrist, they signed the agreements and that's"
+    },
+    {
+      "start": 423.84,
+      "end": 428.88,
+      "text": "what we're going to live with. I'm sorry, you know, the question is, are the women? But the latest"
+    },
+    {
+      "start": 428.88,
+      "end": 433.12,
+      "text": "is what these attacks reflect about the state of the democratic race and the urgency that the"
+    },
+    {
+      "start": 433.12,
+      "end": 437.76,
+      "text": "candidates are feeling in this moment. Bernie Sanders lead is looking increasingly strong"
+    },
+    {
+      "start": 437.76,
+      "end": 442.48,
+      "text": "heading into the Nevada caucuses. And as we've talked about many times, part of that has to do with"
+    },
+    {
+      "start": 442.48,
+      "end": 448.0,
+      "text": "the fact that the more moderate candidates are dividing the votes amongst themselves, making it"
+    },
+    {
+      "start": 448.0,
+      "end": 454.24,
+      "text": "harder for any one of them to emerge as a clear alternative to Sanders. Now incomes Michael Bloomberg"
+    },
+    {
+      "start": 454.24,
+      "end": 459.36,
+      "text": "with all of his money and his power and name recognition, but so far he has done more to slow down"
+    },
+    {
+      "start": 459.44,
+      "end": 464.24,
+      "text": "fellow moderates than to thwart Bernie Sanders. Senator, when you say that you disown these"
+    },
+    {
+      "start": 464.24,
+      "end": 468.88,
+      "text": "attacks and you didn't personally direct them, I believe you. Well, thank you. But at a certain"
+    },
+    {
+      "start": 468.88,
+      "end": 474.72,
+      "text": "point, you got to ask yourself, why did this pattern arise? Why is it especially the case among your"
+    },
+    {
+      "start": 474.72,
+      "end": 479.6,
+      "text": "support? I don't think it is especially the case. That's just not true. Well, people know."
+    },
+    {
+      "start": 479.6,
+      "end": 483.92,
+      "text": "And so that meant it wasn't just Bloomberg on the defensive. The other Democrats also had to take"
+    },
+    {
+      "start": 484.0,
+      "end": 488.56,
+      "text": "on Sanders themselves. So what a wonderful country we have. The best known socialist in the country"
+    },
+    {
+      "start": 488.56,
+      "end": 494.24,
+      "text": "happens to be a millionaire with three houses. What I miss here. Well, you'll miss that. I work in"
+    },
+    {
+      "start": 494.24,
+      "end": 499.28,
+      "text": "Washington, house wash, the first problem, live in Burlington, house two. And they had to take on each"
+    },
+    {
+      "start": 499.28,
+      "end": 504.24,
+      "text": "others of the country to ourselves. Are you trying to say that I'm done? Or are you mocking me here,"
+    },
+    {
+      "start": 506.48,
+      "end": 512.0,
+      "text": "there was more open hostility, more personal bitterness in this two-hour debate than in perhaps all"
+    },
+    {
+      "start": 512.0,
+      "end": 516.48,
+      "text": "the other debates combined. And that's because the stakes for the candidates are higher now. And for"
+    },
+    {
+      "start": 516.48,
+      "end": 530.72,
+      "text": "many of them, really for almost all of them, time may be close to running out. So that's the latest."
+    },
+    {
+      "start": 530.72,
+      "end": 546.32,
+      "text": "I'm Gilbert Cruz. This week on the Book Review podcast, I talked to the author Ryan Holiday"
+    },
+    {
+      "start": 546.32,
+      "end": 552.08,
+      "text": "about why he nominated Quermek McCarthy as one of his top books of the 21st century."
+    },
+    {
+      "start": 552.08,
+      "end": 557.28,
+      "text": "I think what the great novels do is they grow with you. Can I quote something else from the book?"
+    },
+    {
+      "start": 557.28,
+      "end": 563.12,
+      "text": "It's just the road captures both the beauty and the horror of being a parent."
+    },
+    {
+      "start": 563.12,
+      "end": 568.0,
+      "text": "Do not get me started on that scene. Let's listen to the Book Review wherever you get your podcasts."
+    }
+  ],
+  "full_text": "Hi, I'm Neera Scrum, Madison Disconcent. I would like to share my subscription for NY Times with my family members. I should be able to share recipes from NYT cooking and wire culture articles for athletic articles. We are a family of four. I would like them to have access to the subscription too. Thank you. Niraaj, we heard you. It's why we created the New York Times family subscription. One subscription up to four separate logins for anyone in your life. Find out more at NY Times dot com slash family. There are still so many questions about what happened in Iowa. You can see that Pete Buttigieg is presently leading the state delegate count with 27 percent Bernie Sanders with 25 percent candidates are already looking toward New Hampshire. Let me take this opportunity. So thank the people of the Hampshire for a great victory tonight. Moderate candidates Pete Buttigieg and Senator Amy Klobuchar, trailed Sanders to round up. Breaking news from the Democratic presidential race where a national poll out this morning shows the former New York mayor is now in second place with 19 percent support behind Bernie Sanders. Michael Bloomberg, whose rise in the polls is fueled by more than $300 million in ad spending. Mayor Bloomberg has not appeared on a single debate stage or a single ballot, but that will change tonight. It's Alex Burns in Las Vegas where when the day nights, Democratic debate was held ahead of the Nevada caucus this weekend. From NBC News, the Democratic presidential debate, live from Las Vegas, Nevada, this was a debate we were all really waiting for because the first time mayor Bloomberg has appeared on the stage. And really it's the first time he has engaged with other Democratic candidates at all since entering the race. Polls released over the last few days have shown Bloomberg overtaking Joe Biden nationally as the moderate runner up to Bernie Sanders, the front runner, thanks to hundreds of millions of dollars that Bloomberg has poured into advertising. But for most Americans, this was the first time that they have really been introduced to the man himself. So going in, we knew that all the other candidates were going to try to make that a rough introduction to scuff up the glossy image of himself that Bloomberg puts in TV ads and right away they did. I think we need something different than Donald Trump. I don't think you look at Donald Trump and say we need someone richer in the White House. Thank you. Democrats are not going to win if we have a nominee who has a history of hiding his tax returns of harassing women and of supporting racist policies like redlining and stop and frisk. Stop and frisk. Stop and frisk, which went after African American and Latino people in an outrageous way throwing up close to five million young black men up against the wall. That is not a way you're going to grow voter turn up. They of course went after stopping frisk his invasive policing policy as mayor of New York. Mayor Bloomberg at the beginning of this debate, you took some incoming fire on this next topic. So let's get into it. In 2015, this is how you describe your policing policy as mayor. Quote, we put all the cops in the minority neighborhoods and you explain that is quote because that's where all the crime is. And early on NBC moderator Lester Hold asked Bloomberg to address it. You went on to say and the way you should get the guns out of the kids hands is to throw them against the wall and frisk them. You've apologized for that policy. But what does that kind of language say about how you view people of color or people in minority neighborhoods? Well, if I go back and look at my time in office, the one thing that I'm really worried about and embarrassed about was how it turned out with stop and frisk. And we adopted a policy which had been in place the policy that all big police departments use of stop and frisk. What happened, however, was it got out of control. From the beginning, he struggled with his responses. And we have to keep the lid on crime, but we cannot go out and stop people. Right mayor. You know, this was the number one question that Bloomberg would have known was coming more than any other policy issue. This is the one his campaign has worried about from the start of the race. But I've sat, I've apologized, I've asked for forgiveness. But the Bloomberg is not a man known for his political agility or his comfort expressing contrition or for his thick skin and it showed. And if we took off everybody that was wrong on this office panel, everybody that was wrong on criminal justice at some time in the careers, there'd be nobody else up here. And the attacks were just sort of unrelenting up until this point Elizabeth Warren has mostly avoided direct confrontation in debates with other candidates. She has been calling herself the unity candidate, but she took a totally different approach, a far more aggressive approach. And Mike Bloomberg was her favorite target. I like to talk about who we're running against. She landed some of the most stinging blows in the debate, drawing a connection between Bloomberg and public enemy number one for the Democrats. A billionaire who calls women fat broads and horse-faced lesbians. And no, I'm not talking about Donald Trump. I'm talking about Mayor Bloomberg. Democrats are not perhaps the most contentious exchange of the night. And the toughest one for Bloomberg was a lengthy back and forth between him and both Warren and Joe Biden about a number of women who have signed non-disclosure agreements with Bloomberg and his company. He has gotten some number of women, dozens who knows, to sign non-disclosure agreements, both for sexual harassment and for gender discrimination in the workplace. So Mr. Mayor, are you willing to release all of those women from those non-disclosure agreements so we can hear their side of the story? We have a very few non-disclosure agreements. How many finish? How many is that? None of them accuse me of doing anything other than maybe they didn't like the joke I told. And let me just put, and let me put, there's agreements between two parties that wanted to keep it quiet and that's up to them. They signed those agreements and we'll live with it. Warren challenged him over and over to release those women from the NDAs and let them speak openly about their experiences. And when you say they signed them and they wanted them if they wish now to speak out and tell their side of the story about what it is they allege, that's now okay with you, you're releasing them on television tonight? Senator? No. Bloomberg said he would not do it tonight. Senator the company and somebody else in this case, a man or a woman, or could be more than that, they decided when they made an agreement that they wanted to keep it quiet for everybody in centrist, they signed the agreements and that's what we're going to live with. I'm sorry, you know, the question is, are the women? But the latest is what these attacks reflect about the state of the democratic race and the urgency that the candidates are feeling in this moment. Bernie Sanders lead is looking increasingly strong heading into the Nevada caucuses. And as we've talked about many times, part of that has to do with the fact that the more moderate candidates are dividing the votes amongst themselves, making it harder for any one of them to emerge as a clear alternative to Sanders. Now incomes Michael Bloomberg with all of his money and his power and name recognition, but so far he has done more to slow down fellow moderates than to thwart Bernie Sanders. Senator, when you say that you disown these attacks and you didn't personally direct them, I believe you. Well, thank you. But at a certain point, you got to ask yourself, why did this pattern arise? Why is it especially the case among your support? I don't think it is especially the case. That's just not true. Well, people know. And so that meant it wasn't just Bloomberg on the defensive. The other Democrats also had to take on Sanders themselves. So what a wonderful country we have. The best known socialist in the country happens to be a millionaire with three houses. What I miss here. Well, you'll miss that. I work in Washington, house wash, the first problem, live in Burlington, house two. And they had to take on each others of the country to ourselves. Are you trying to say that I'm done? Or are you mocking me here, there was more open hostility, more personal bitterness in this two-hour debate than in perhaps all the other debates combined. And that's because the stakes for the candidates are higher now. And for many of them, really for almost all of them, time may be close to running out. So that's the latest. I'm Gilbert Cruz. This week on the Book Review podcast, I talked to the author Ryan Holiday about why he nominated Quermek McCarthy as one of his top books of the 21st century. I think what the great novels do is they grow with you. Can I quote something else from the book? It's just the road captures both the beauty and the horror of being a parent. Do not get me started on that scene. Let's listen to the Book Review wherever you get your podcasts."
+}

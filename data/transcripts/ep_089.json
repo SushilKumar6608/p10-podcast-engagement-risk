@@ -1,0 +1,948 @@
+{
+  "language": "en",
+  "language_probability": 1.0,
+  "duration_sec": 910.34,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.4,
+      "text": "Hi, Joseph Fink here, co-writer of this show you listen to."
+    },
+    {
+      "start": 4.4,
+      "end": 10.28,
+      "text": "I wanted to let you know I have a new novel out, called Alice Isn't Dead."
+    },
+    {
+      "start": 10.28,
+      "end": 15.76,
+      "text": "It's a horror thriller road trip about a truck driver searching for her long lost wife"
+    },
+    {
+      "start": 15.76,
+      "end": 18.16,
+      "text": "across a very strange America."
+    },
+    {
+      "start": 18.16,
+      "end": 24.0,
+      "text": "If you're a fan of American gods or Stephen King or Night Vale, I think you'll like it."
+    },
+    {
+      "start": 24.0,
+      "end": 27.0,
+      "text": "I wanted to share with you two short things."
+    },
+    {
+      "start": 27.0,
+      "end": 32.16,
+      "text": "One is the first chapter of the novel, performed by Night Vale's own Jessica Nicole."
+    },
+    {
+      "start": 32.16,
+      "end": 35.24,
+      "text": "And the other is a short letter to the reader, I wrote a while back."
+    },
+    {
+      "start": 35.24,
+      "end": 38.84,
+      "text": "It's not in the final version of the book, so call this a little bonus thing."
+    },
+    {
+      "start": 38.84,
+      "end": 42.32,
+      "text": "But I think it talks there a little bit of the mentality behind the writing."
+    },
+    {
+      "start": 42.32,
+      "end": 46.08,
+      "text": "The novel is the most personal thing I've ever written, and I'm very proud of it."
+    },
+    {
+      "start": 46.08,
+      "end": 49.28,
+      "text": "I'll be doing an 18th city book tour all over the country."
+    },
+    {
+      "start": 49.28,
+      "end": 51.8,
+      "text": "In fact, by the time you hear this, I'm already doing it."
+    },
+    {
+      "start": 51.8,
+      "end": 56.6,
+      "text": "These events are conversations with some of my favorite writers, followed by a reading, followed"
+    },
+    {
+      "start": 56.6,
+      "end": 59.32,
+      "text": "by an audience Q&A, and then finally assigning."
+    },
+    {
+      "start": 59.32,
+      "end": 63.76,
+      "text": "Most of these events are free, or free with purchase of the book, so check out the schedule"
+    },
+    {
+      "start": 63.76,
+      "end": 66.24,
+      "text": "at Alice Isn't Dead.com."
+    },
+    {
+      "start": 66.24,
+      "end": 70.68,
+      "text": "Okay, here's the chapter, and then the letter to the reader."
+    },
+    {
+      "start": 70.68,
+      "end": 73.92,
+      "text": "Why did the chicken cross the road?"
+    },
+    {
+      "start": 73.92,
+      "end": 82.2,
+      "text": "Because the dead return, because light reverses, because the sky is a gap, because it's"
+    },
+    {
+      "start": 82.2,
+      "end": 92.16,
+      "text": "a shout, because light reverses, because the dead return, because footsteps in the basement,"
+    },
+    {
+      "start": 92.16,
+      "end": 100.0,
+      "text": "because footsteps on the roof, because the sky is a shout, because it's a gap, because"
+    },
+    {
+      "start": 100.0,
+      "end": 108.6,
+      "text": "the grass doesn't grow, or grows too much, or grows wrong, because the dead return, because"
+    },
+    {
+      "start": 108.6,
+      "end": 120.2,
+      "text": "the dead return."
+    },
+    {
+      "start": 120.2,
+      "end": 127.2,
+      "text": "One Keisha Taylor settled back into the booth and tried to enjoy her turkey club."
+    },
+    {
+      "start": 127.2,
+      "end": 130.76,
+      "text": "The turkey club did not make this easy."
+    },
+    {
+      "start": 130.76,
+      "end": 136.68,
+      "text": "A diner attached to a gas station, a couple hours outside of Bismarck, a grassy place"
+    },
+    {
+      "start": 136.68,
+      "end": 139.16,
+      "text": "between towns."
+    },
+    {
+      "start": 139.16,
+      "end": 144.96,
+      "text": "Keisha's main criteria for choosing the diner had been ample parking for her truck."
+    },
+    {
+      "start": 144.96,
+      "end": 150.08,
+      "text": "Once upon a time, people chose food based on the season, or the migration patterns of"
+    },
+    {
+      "start": 150.08,
+      "end": 151.92,
+      "text": "animals."
+    },
+    {
+      "start": 151.92,
+      "end": 156.88,
+      "text": "She selected her meals based on the parking situation."
+    },
+    {
+      "start": 156.88,
+      "end": 162.4,
+      "text": "Her difficult relationship with what the menu called, the Chef's Special Club, was made"
+    },
+    {
+      "start": 162.4,
+      "end": 167.04,
+      "text": "more complicated by a patron in the booth adjacent to hers."
+    },
+    {
+      "start": 167.04,
+      "end": 173.8,
+      "text": "The man was eating an omelet, scooping big chunks of egg with long, greased stained fingers,"
+    },
+    {
+      "start": 173.8,
+      "end": 179.84,
+      "text": "and shoving them into his mouth, each bite followed by a low grunt."
+    },
+    {
+      "start": 179.84,
+      "end": 186.52,
+      "text": "He was a large man, with a face that's sagged on one side, a lump on the top of his shoulder,"
+    },
+    {
+      "start": 186.52,
+      "end": 191.84,
+      "text": "and a long fold of extra skin hanging from one arm."
+    },
+    {
+      "start": 191.84,
+      "end": 197.48,
+      "text": "His clothes were filthy, and she could smell him from where she sat."
+    },
+    {
+      "start": 197.48,
+      "end": 200.08,
+      "text": "He smelled like rot."
+    },
+    {
+      "start": 200.08,
+      "end": 207.48,
+      "text": "Not bad, exactly, but earthy, like fruit disintegrating into soil."
+    },
+    {
+      "start": 207.48,
+      "end": 212.84,
+      "text": "His dirty yellow polo shirt had the word thistle on it."
+    },
+    {
+      "start": 212.84,
+      "end": 217.6,
+      "text": "He was staring at Keisha with eyes that went yellow at the edges."
+    },
+    {
+      "start": 217.6,
+      "end": 224.68,
+      "text": "He chewed with his mouth open, and his teeth and food were both a dull yellow."
+    },
+    {
+      "start": 224.68,
+      "end": 228.08,
+      "text": "Keisha did her best to look anywhere else."
+    },
+    {
+      "start": 228.08,
+      "end": 233.44,
+      "text": "At the crowd of bystanders behind the on-location reporter on the muted televisions, a crowd"
+    },
+    {
+      "start": 233.44,
+      "end": 239.44,
+      "text": "she reflexively scanned for a familiar face, or the bathroom door as the cook took his third"
+    },
+    {
+      "start": 239.44,
+      "end": 242.8,
+      "text": "visits and she had arrived."
+    },
+    {
+      "start": 242.8,
+      "end": 247.54,
+      "text": "At a van driving by on the highway with a cartoon logo of chickens and the name Prax"
+    },
+    {
+      "start": 247.54,
+      "end": 250.86,
+      "text": "is in bubble font."
+    },
+    {
+      "start": 250.86,
+      "end": 257.3,
+      "text": "But the man's grunts were insistent, and soon she couldn't look anywhere else."
+    },
+    {
+      "start": 257.3,
+      "end": 264.74,
+      "text": "And then, to her horror, he got up, omelet hanging from his lips, and limped toward her like"
+    },
+    {
+      "start": 264.74,
+      "end": 267.38,
+      "text": "his legs had no muscle."
+    },
+    {
+      "start": 267.38,
+      "end": 271.82,
+      "text": "Mir sacks of meat attached loosely to his torso."
+    },
+    {
+      "start": 272.54,
+      "end": 279.34,
+      "text": "Doesn't look much like rain, he said, plopping himself across the table from her and licking"
+    },
+    {
+      "start": 279.34,
+      "end": 284.94,
+      "text": "the egg off his lips with a long wet passes of his pale tongue."
+    },
+    {
+      "start": 284.94,
+      "end": 288.66,
+      "text": "The smell of damp earth got stronger."
+    },
+    {
+      "start": 288.66,
+      "end": 295.22,
+      "text": "Her heart was pounding as it often did when she felt trapped, which she often did."
+    },
+    {
+      "start": 295.22,
+      "end": 301.38,
+      "text": "Her life, at the best of times, was a minefield of possible triggers for her anxiety, and"
+    },
+    {
+      "start": 301.46,
+      "end": 304.82,
+      "text": "this was not the best of times."
+    },
+    {
+      "start": 304.82,
+      "end": 313.82,
+      "text": "Hope you don't mind if I join you, he said, not a question or a request, but a joke."
+    },
+    {
+      "start": 313.82,
+      "end": 319.18,
+      "text": "He laughed and his jaw sank crookedly into his neck."
+    },
+    {
+      "start": 319.18,
+      "end": 324.78,
+      "text": "I was hoping to eat alone, she said down at her sandwich."
+    },
+    {
+      "start": 324.78,
+      "end": 329.06,
+      "text": "Good people deserve good things."
+    },
+    {
+      "start": 329.06,
+      "end": 331.94,
+      "text": "She didn't know what to say to that."
+    },
+    {
+      "start": 331.94,
+      "end": 336.74,
+      "text": "He scratched his cheek, and some of the skin peeled away."
+    },
+    {
+      "start": 336.74,
+      "end": 340.22,
+      "text": "It's dangerous out here."
+    },
+    {
+      "start": 340.22,
+      "end": 345.7,
+      "text": "She didn't want to engage with him at all, felt even responding negatively might encourage"
+    },
+    {
+      "start": 345.7,
+      "end": 346.86,
+      "text": "him."
+    },
+    {
+      "start": 346.86,
+      "end": 351.9,
+      "text": "So she started to slide off the duct tape patchwork that at once been a booth, grabbing"
+    },
+    {
+      "start": 351.9,
+      "end": 357.18,
+      "text": "her backpack and making a determined look toward the door against the pulsing of her panicked"
+    },
+    {
+      "start": 357.26,
+      "end": 359.1,
+      "text": "heart."
+    },
+    {
+      "start": 359.1,
+      "end": 366.94,
+      "text": "He held a hand up, and she froze, wanting to leave but not able to find a way to do so."
+    },
+    {
+      "start": 366.94,
+      "end": 369.1,
+      "text": "Want to see something funny?"
+    },
+    {
+      "start": 369.1,
+      "end": 373.74,
+      "text": "He said, in a voice with no humor in it."
+    },
+    {
+      "start": 373.74,
+      "end": 379.7,
+      "text": "It is often said that bad experiences are like nightmares, but what Kisha noticed most"
+    },
+    {
+      "start": 379.7,
+      "end": 385.94,
+      "text": "in this moment was how real it was, how she couldn't escape its reality, how she would"
+    },
+    {
+      "start": 385.94,
+      "end": 392.74,
+      "text": "never be able to convince herself she had remembered any part of that evening incorrectly."
+    },
+    {
+      "start": 392.74,
+      "end": 399.42,
+      "text": "He got up, wiping the egg from his hands onto the word thistle on his chest."
+    },
+    {
+      "start": 399.42,
+      "end": 403.98,
+      "text": "His face was slack and not arranged right."
+    },
+    {
+      "start": 403.98,
+      "end": 409.66,
+      "text": "He walked over to a table where a man sat, a truck driver probably."
+    },
+    {
+      "start": 409.66,
+      "end": 413.54,
+      "text": "The man looked like a truck driver, she thought."
+    },
+    {
+      "start": 413.54,
+      "end": 415.82,
+      "text": "What does a truck driver look like?"
+    },
+    {
+      "start": 415.82,
+      "end": 420.54,
+      "text": "Hey, Earl, that thistle man said."
+    },
+    {
+      "start": 420.54,
+      "end": 421.54,
+      "text": "Huh?"
+    },
+    {
+      "start": 421.54,
+      "end": 424.3,
+      "text": "Said Earl, frowning."
+    },
+    {
+      "start": 424.3,
+      "end": 430.66,
+      "text": "That thistle man grabbed him by the back of his neck, and Earl's face went blank."
+    },
+    {
+      "start": 430.66,
+      "end": 435.5,
+      "text": "That thistle man guided Earl gently out of his seat, like a parent shepherding a sleepy"
+    },
+    {
+      "start": 435.5,
+      "end": 437.7,
+      "text": "child."
+    },
+    {
+      "start": 437.7,
+      "end": 441.22,
+      "text": "Earl's eyes were empty pools of water."
+    },
+    {
+      "start": 441.22,
+      "end": 444.78,
+      "text": "There Earl nor that thistle man paid their checks."
+    },
+    {
+      "start": 444.78,
+      "end": 447.18,
+      "text": "No one made a move to help."
+    },
+    {
+      "start": 447.18,
+      "end": 449.58,
+      "text": "No one looked."
+    },
+    {
+      "start": 449.58,
+      "end": 451.66,
+      "text": "Kisha didn't know what to do."
+    },
+    {
+      "start": 451.66,
+      "end": 456.74,
+      "text": "She walked toward the door, wanting to help, having no idea how."
+    },
+    {
+      "start": 456.74,
+      "end": 458.62,
+      "text": "You planning on paying for that?"
+    },
+    {
+      "start": 458.62,
+      "end": 460.14,
+      "text": "Said her waitress."
+    },
+    {
+      "start": 460.14,
+      "end": 461.14,
+      "text": "What?"
+    },
+    {
+      "start": 461.14,
+      "end": 463.7,
+      "text": "Yeah, I was just..."
+    },
+    {
+      "start": 463.7,
+      "end": 465.7,
+      "text": "Yeah."
+    },
+    {
+      "start": 465.7,
+      "end": 471.02,
+      "text": "Kisha handed over what she thought was the right amount, left some sort of tip, and then"
+    },
+    {
+      "start": 471.02,
+      "end": 477.02,
+      "text": "was outside in a night unusually hot for early Midwestern spring."
+    },
+    {
+      "start": 477.02,
+      "end": 482.9,
+      "text": "The lights on one side of the gas station were out, and in the shadows, the man in that"
+    },
+    {
+      "start": 482.9,
+      "end": 486.74,
+      "text": "thistle shirt was cradling Earl."
+    },
+    {
+      "start": 486.74,
+      "end": 492.34,
+      "text": "Earl was fully awake again, but the man's arms clung like ropes around Earl, and he couldn't"
+    },
+    {
+      "start": 492.34,
+      "end": 494.06,
+      "text": "move."
+    },
+    {
+      "start": 494.06,
+      "end": 500.34,
+      "text": "She could see the pulsing of his muscles as he tried, the strain in his face."
+    },
+    {
+      "start": 500.34,
+      "end": 506.78,
+      "text": "Behind them, in a different world, people sat eating waffles and sausages."
+    },
+    {
+      "start": 506.78,
+      "end": 508.58,
+      "text": "Shhh."
+    },
+    {
+      "start": 508.58,
+      "end": 513.82,
+      "text": "The man in that thistle shirt said to Earl, who tried to scream in response, but the"
+    },
+    {
+      "start": 513.82,
+      "end": 517.94,
+      "text": "scream was lost in the baggy flesh of his captor."
+    },
+    {
+      "start": 517.94,
+      "end": 520.86,
+      "text": "The loose-skinned man didn't seem human."
+    },
+    {
+      "start": 520.86,
+      "end": 525.46,
+      "text": "He was like a boogie man from a vaguely recalled nightmare."
+    },
+    {
+      "start": 525.46,
+      "end": 527.78,
+      "text": "The thistle man."
+    },
+    {
+      "start": 527.78,
+      "end": 534.06,
+      "text": "He bent down and took a bite out of Earl at the artery in his armpit."
+    },
+    {
+      "start": 534.06,
+      "end": 540.06,
+      "text": "Earl made a noise like a balloon letting out air and blood poured down his torso."
+    },
+    {
+      "start": 540.06,
+      "end": 543.7,
+      "text": "He was crying, but still couldn't move."
+    },
+    {
+      "start": 543.7,
+      "end": 549.64,
+      "text": "That thistle man reached his long fingers into the wound and tore off fragments of flesh,"
+    },
+    {
+      "start": 549.64,
+      "end": 551.9,
+      "text": "lifting them to his mouth."
+    },
+    {
+      "start": 551.9,
+      "end": 557.5,
+      "text": "The movement was the same mechanical movement he had made with the omelette."
+    },
+    {
+      "start": 557.5,
+      "end": 563.02,
+      "text": "He shah had only a moment to decide how to respond and didn't even need that."
+    },
+    {
+      "start": 563.02,
+      "end": 565.18,
+      "text": "She ran, of course."
+    },
+    {
+      "start": 565.18,
+      "end": 570.1,
+      "text": "Ran for her truck with her breath and heartbeat, deafening in her ears."
+    },
+    {
+      "start": 570.1,
+      "end": 577.46,
+      "text": "The thistle man chuckled as she went, slurping another fragment of Earl's body into his mouth."
+    },
+    {
+      "start": 577.46,
+      "end": 582.82,
+      "text": "As Kisha started the engine, she looked at Earl, who looked back at her."
+    },
+    {
+      "start": 582.82,
+      "end": 587.46,
+      "text": "A man who had expected to go to sleep tonight, who had ideas about what the next"
+    },
+    {
+      "start": 587.46,
+      "end": 593.14,
+      "text": "few days would be like for him, had some sort of plan for the future."
+    },
+    {
+      "start": 593.14,
+      "end": 599.58,
+      "text": "Who was, instead, watching the one person who could help him, driving herself to safety,"
+    },
+    {
+      "start": 599.58,
+      "end": 605.14,
+      "text": "leaving him with only a monster to accompany him in his dissipation."
+    },
+    {
+      "start": 605.14,
+      "end": 611.02,
+      "text": "Although Earl and his murderer didn't know it, there was another witness, a small figure"
+    },
+    {
+      "start": 611.02,
+      "end": 618.38,
+      "text": "in a hoodie, standing behind one of the fuel pumps, the hood drawn over the face."
+    },
+    {
+      "start": 618.38,
+      "end": 624.94,
+      "text": "The figure in the hoodie wasn't running away, but was no more able to help than Kisha."
+    },
+    {
+      "start": 624.94,
+      "end": 629.18,
+      "text": "Some moments can't be changed."
+    },
+    {
+      "start": 629.18,
+      "end": 636.66,
+      "text": "Dear reader, in the summer that my wife and I began dating, I experienced my first bout"
+    },
+    {
+      "start": 636.66,
+      "end": 638.7,
+      "text": "of crippling anxiety."
+    },
+    {
+      "start": 638.7,
+      "end": 641.14,
+      "text": "I could hardly get out of bed."
+    },
+    {
+      "start": 641.14,
+      "end": 643.38,
+      "text": "Air stopped working for me."
+    },
+    {
+      "start": 643.38,
+      "end": 648.5,
+      "text": "While people walked down the streets of Manhattan, lively sucking in oxygen like it would"
+    },
+    {
+      "start": 648.5,
+      "end": 653.82,
+      "text": "never go away, there I was, somehow drowning."
+    },
+    {
+      "start": 653.82,
+      "end": 658.82,
+      "text": "Most women would have justifiably run, but my wife drove out from New Jersey when I was"
+    },
+    {
+      "start": 658.82,
+      "end": 665.3,
+      "text": "having a particularly bad panic attack, bringing me a pile of comedy DVDs, and a box of"
+    },
+    {
+      "start": 665.3,
+      "end": 668.06,
+      "text": "chocolate covered strawberries."
+    },
+    {
+      "start": 668.06,
+      "end": 672.9,
+      "text": "We took the bakery string from that box and tied pieces of it around each other's"
+    },
+    {
+      "start": 672.9,
+      "end": 678.9,
+      "text": "wrists, as a reminder of that moment of love before we had even used the word."
+    },
+    {
+      "start": 678.9,
+      "end": 684.66,
+      "text": "Almost a decade later, we still have matching bakery string around our wrists."
+    },
+    {
+      "start": 684.66,
+      "end": 692.38,
+      "text": "Don't worry, we do fresh ones occasionally, it's not the same ragged string from 2009."
+    },
+    {
+      "start": 692.38,
+      "end": 698.22,
+      "text": "These bouts of anxiety would come and go, sometimes completely overwhelming me, right"
+    },
+    {
+      "start": 698.22,
+      "end": 703.34,
+      "text": "up until I finally allowed myself to write about the fear."
+    },
+    {
+      "start": 703.34,
+      "end": 710.82,
+      "text": "First, I wrote the podcast Welcome to Night Vale, a show in which I piled all of my doubts"
+    },
+    {
+      "start": 710.82,
+      "end": 714.7,
+      "text": "and anxieties and thoughts about mortality."
+    },
+    {
+      "start": 714.7,
+      "end": 721.46,
+      "text": "Then I wrote Alice isn't dead, where the main character suffers from anxiety, and not"
+    },
+    {
+      "start": 721.46,
+      "end": 727.34,
+      "text": "just anxiety, but the exact kind of anxiety I do."
+    },
+    {
+      "start": 727.34,
+      "end": 733.66,
+      "text": "Her experience of the disorder might not be yours, but I promise you that it's very much"
+    },
+    {
+      "start": 733.66,
+      "end": 735.42,
+      "text": "mine."
+    },
+    {
+      "start": 735.42,
+      "end": 741.58,
+      "text": "Since allowing myself to incorporate anxiety in my writing, it has lessened in my life."
+    },
+    {
+      "start": 741.58,
+      "end": 750.94,
+      "text": "Not gone away, of course, I am anxious literally every second of every day, but it is manageable."
+    },
+    {
+      "start": 750.94,
+      "end": 755.74,
+      "text": "There hasn't stopped working for me in years."
+    },
+    {
+      "start": 755.74,
+      "end": 760.74,
+      "text": "Writing horror is therapeutic in the same way that reading horror is therapeutic."
+    },
+    {
+      "start": 760.74,
+      "end": 767.02,
+      "text": "It provides a harmless way to consider your darkest and bleakest thoughts, dragging those"
+    },
+    {
+      "start": 767.02,
+      "end": 775.78,
+      "text": "anxieties into the light, and in doing so, at least partially disarming them."
+    },
+    {
+      "start": 775.78,
+      "end": 781.94,
+      "text": "Horses of horror are often asked if we are ever scared by one of our own stories, but these"
+    },
+    {
+      "start": 781.94,
+      "end": 786.66,
+      "text": "images and fears were already inside our brains."
+    },
+    {
+      "start": 786.66,
+      "end": 790.18,
+      "text": "That's how we were able to come up with them."
+    },
+    {
+      "start": 790.18,
+      "end": 796.62,
+      "text": "Horror writing is just us taking the fears we've always lived with and sharing them with"
+    },
+    {
+      "start": 796.62,
+      "end": 799.34,
+      "text": "anyone who wants to partake."
+    },
+    {
+      "start": 799.34,
+      "end": 804.42,
+      "text": "Kisha, the main character of this book, has anxiety."
+    },
+    {
+      "start": 804.42,
+      "end": 808.54,
+      "text": "This is a fact of her life and her identity."
+    },
+    {
+      "start": 808.54,
+      "end": 813.86,
+      "text": "There is a comfort in naming something about yourself, even if it's something you wish"
+    },
+    {
+      "start": 813.86,
+      "end": 815.66,
+      "text": "wasn't there."
+    },
+    {
+      "start": 815.66,
+      "end": 822.78,
+      "text": "It gives you power over it, and allows you to incorporate it into your sense of self."
+    },
+    {
+      "start": 822.78,
+      "end": 828.94,
+      "text": "Through the course of this book, Kisha faces genuine danger and terrifying creatures, while"
+    },
+    {
+      "start": 828.94,
+      "end": 833.14,
+      "text": "also struggling with baseline anxiety."
+    },
+    {
+      "start": 833.14,
+      "end": 840.86,
+      "text": "It's because fear is often irrational, doesn't mean that the world isn't a scary place."
+    },
+    {
+      "start": 840.86,
+      "end": 845.26,
+      "text": "Anxiety can't be fixed, but it can be lived with."
+    },
+    {
+      "start": 845.26,
+      "end": 851.62,
+      "text": "It was important to me that Kisha not be corrected, that her character arc not be the story"
+    },
+    {
+      "start": 851.62,
+      "end": 857.98,
+      "text": "of her overcoming anxiety and coming out the other end, serene and well-adjusted."
+    },
+    {
+      "start": 857.98,
+      "end": 860.86,
+      "text": "That's not how brains work."
+    },
+    {
+      "start": 860.86,
+      "end": 866.38,
+      "text": "She finishes this story as anxious as when she started, but with the knowledge that she"
+    },
+    {
+      "start": 866.38,
+      "end": 869.34,
+      "text": "can live with that anxiety."
+    },
+    {
+      "start": 869.34,
+      "end": 875.5,
+      "text": "That it is as natural to her as heart and lungs, even if it sometimes makes the former"
+    },
+    {
+      "start": 875.5,
+      "end": 879.34,
+      "text": "pound and the latter gasp."
+    },
+    {
+      "start": 879.34,
+      "end": 887.86,
+      "text": "Anxiety is her and my oldest enemy, and it is her and my oldest friend, and it is her"
+    },
+    {
+      "start": 887.86,
+      "end": 889.78,
+      "text": "and it is me."
+    },
+    {
+      "start": 889.78,
+      "end": 893.76,
+      "text": "There is no separating our anxiety from who we are."
+    },
+    {
+      "start": 893.76,
+      "end": 900.06,
+      "text": "As Kisha says in the face of one of her many dangerous adversaries, I'm not afraid of"
+    },
+    {
+      "start": 900.06,
+      "end": 902.74,
+      "text": "feeling afraid."
+    },
+    {
+      "start": 902.74,
+      "end": 909.7,
+      "text": "Again, get information on buying the book and the 18th City Book Tour at Aliceisanddead.com."
+    },
+    {
+      "start": 909.7,
+      "end": 910.3,
+      "text": "Thanks."
+    }
+  ],
+  "full_text": "Hi, Joseph Fink here, co-writer of this show you listen to. I wanted to let you know I have a new novel out, called Alice Isn't Dead. It's a horror thriller road trip about a truck driver searching for her long lost wife across a very strange America. If you're a fan of American gods or Stephen King or Night Vale, I think you'll like it. I wanted to share with you two short things. One is the first chapter of the novel, performed by Night Vale's own Jessica Nicole. And the other is a short letter to the reader, I wrote a while back. It's not in the final version of the book, so call this a little bonus thing. But I think it talks there a little bit of the mentality behind the writing. The novel is the most personal thing I've ever written, and I'm very proud of it. I'll be doing an 18th city book tour all over the country. In fact, by the time you hear this, I'm already doing it. These events are conversations with some of my favorite writers, followed by a reading, followed by an audience Q&A, and then finally assigning. Most of these events are free, or free with purchase of the book, so check out the schedule at Alice Isn't Dead.com. Okay, here's the chapter, and then the letter to the reader. Why did the chicken cross the road? Because the dead return, because light reverses, because the sky is a gap, because it's a shout, because light reverses, because the dead return, because footsteps in the basement, because footsteps on the roof, because the sky is a shout, because it's a gap, because the grass doesn't grow, or grows too much, or grows wrong, because the dead return, because the dead return. One Keisha Taylor settled back into the booth and tried to enjoy her turkey club. The turkey club did not make this easy. A diner attached to a gas station, a couple hours outside of Bismarck, a grassy place between towns. Keisha's main criteria for choosing the diner had been ample parking for her truck. Once upon a time, people chose food based on the season, or the migration patterns of animals. She selected her meals based on the parking situation. Her difficult relationship with what the menu called, the Chef's Special Club, was made more complicated by a patron in the booth adjacent to hers. The man was eating an omelet, scooping big chunks of egg with long, greased stained fingers, and shoving them into his mouth, each bite followed by a low grunt. He was a large man, with a face that's sagged on one side, a lump on the top of his shoulder, and a long fold of extra skin hanging from one arm. His clothes were filthy, and she could smell him from where she sat. He smelled like rot. Not bad, exactly, but earthy, like fruit disintegrating into soil. His dirty yellow polo shirt had the word thistle on it. He was staring at Keisha with eyes that went yellow at the edges. He chewed with his mouth open, and his teeth and food were both a dull yellow. Keisha did her best to look anywhere else. At the crowd of bystanders behind the on-location reporter on the muted televisions, a crowd she reflexively scanned for a familiar face, or the bathroom door as the cook took his third visits and she had arrived. At a van driving by on the highway with a cartoon logo of chickens and the name Prax is in bubble font. But the man's grunts were insistent, and soon she couldn't look anywhere else. And then, to her horror, he got up, omelet hanging from his lips, and limped toward her like his legs had no muscle. Mir sacks of meat attached loosely to his torso. Doesn't look much like rain, he said, plopping himself across the table from her and licking the egg off his lips with a long wet passes of his pale tongue. The smell of damp earth got stronger. Her heart was pounding as it often did when she felt trapped, which she often did. Her life, at the best of times, was a minefield of possible triggers for her anxiety, and this was not the best of times. Hope you don't mind if I join you, he said, not a question or a request, but a joke. He laughed and his jaw sank crookedly into his neck. I was hoping to eat alone, she said down at her sandwich. Good people deserve good things. She didn't know what to say to that. He scratched his cheek, and some of the skin peeled away. It's dangerous out here. She didn't want to engage with him at all, felt even responding negatively might encourage him. So she started to slide off the duct tape patchwork that at once been a booth, grabbing her backpack and making a determined look toward the door against the pulsing of her panicked heart. He held a hand up, and she froze, wanting to leave but not able to find a way to do so. Want to see something funny? He said, in a voice with no humor in it. It is often said that bad experiences are like nightmares, but what Kisha noticed most in this moment was how real it was, how she couldn't escape its reality, how she would never be able to convince herself she had remembered any part of that evening incorrectly. He got up, wiping the egg from his hands onto the word thistle on his chest. His face was slack and not arranged right. He walked over to a table where a man sat, a truck driver probably. The man looked like a truck driver, she thought. What does a truck driver look like? Hey, Earl, that thistle man said. Huh? Said Earl, frowning. That thistle man grabbed him by the back of his neck, and Earl's face went blank. That thistle man guided Earl gently out of his seat, like a parent shepherding a sleepy child. Earl's eyes were empty pools of water. There Earl nor that thistle man paid their checks. No one made a move to help. No one looked. Kisha didn't know what to do. She walked toward the door, wanting to help, having no idea how. You planning on paying for that? Said her waitress. What? Yeah, I was just... Yeah. Kisha handed over what she thought was the right amount, left some sort of tip, and then was outside in a night unusually hot for early Midwestern spring. The lights on one side of the gas station were out, and in the shadows, the man in that thistle shirt was cradling Earl. Earl was fully awake again, but the man's arms clung like ropes around Earl, and he couldn't move. She could see the pulsing of his muscles as he tried, the strain in his face. Behind them, in a different world, people sat eating waffles and sausages. Shhh. The man in that thistle shirt said to Earl, who tried to scream in response, but the scream was lost in the baggy flesh of his captor. The loose-skinned man didn't seem human. He was like a boogie man from a vaguely recalled nightmare. The thistle man. He bent down and took a bite out of Earl at the artery in his armpit. Earl made a noise like a balloon letting out air and blood poured down his torso. He was crying, but still couldn't move. That thistle man reached his long fingers into the wound and tore off fragments of flesh, lifting them to his mouth. The movement was the same mechanical movement he had made with the omelette. He shah had only a moment to decide how to respond and didn't even need that. She ran, of course. Ran for her truck with her breath and heartbeat, deafening in her ears. The thistle man chuckled as she went, slurping another fragment of Earl's body into his mouth. As Kisha started the engine, she looked at Earl, who looked back at her. A man who had expected to go to sleep tonight, who had ideas about what the next few days would be like for him, had some sort of plan for the future. Who was, instead, watching the one person who could help him, driving herself to safety, leaving him with only a monster to accompany him in his dissipation. Although Earl and his murderer didn't know it, there was another witness, a small figure in a hoodie, standing behind one of the fuel pumps, the hood drawn over the face. The figure in the hoodie wasn't running away, but was no more able to help than Kisha. Some moments can't be changed. Dear reader, in the summer that my wife and I began dating, I experienced my first bout of crippling anxiety. I could hardly get out of bed. Air stopped working for me. While people walked down the streets of Manhattan, lively sucking in oxygen like it would never go away, there I was, somehow drowning. Most women would have justifiably run, but my wife drove out from New Jersey when I was having a particularly bad panic attack, bringing me a pile of comedy DVDs, and a box of chocolate covered strawberries. We took the bakery string from that box and tied pieces of it around each other's wrists, as a reminder of that moment of love before we had even used the word. Almost a decade later, we still have matching bakery string around our wrists. Don't worry, we do fresh ones occasionally, it's not the same ragged string from 2009. These bouts of anxiety would come and go, sometimes completely overwhelming me, right up until I finally allowed myself to write about the fear. First, I wrote the podcast Welcome to Night Vale, a show in which I piled all of my doubts and anxieties and thoughts about mortality. Then I wrote Alice isn't dead, where the main character suffers from anxiety, and not just anxiety, but the exact kind of anxiety I do. Her experience of the disorder might not be yours, but I promise you that it's very much mine. Since allowing myself to incorporate anxiety in my writing, it has lessened in my life. Not gone away, of course, I am anxious literally every second of every day, but it is manageable. There hasn't stopped working for me in years. Writing horror is therapeutic in the same way that reading horror is therapeutic. It provides a harmless way to consider your darkest and bleakest thoughts, dragging those anxieties into the light, and in doing so, at least partially disarming them. Horses of horror are often asked if we are ever scared by one of our own stories, but these images and fears were already inside our brains. That's how we were able to come up with them. Horror writing is just us taking the fears we've always lived with and sharing them with anyone who wants to partake. Kisha, the main character of this book, has anxiety. This is a fact of her life and her identity. There is a comfort in naming something about yourself, even if it's something you wish wasn't there. It gives you power over it, and allows you to incorporate it into your sense of self. Through the course of this book, Kisha faces genuine danger and terrifying creatures, while also struggling with baseline anxiety. It's because fear is often irrational, doesn't mean that the world isn't a scary place. Anxiety can't be fixed, but it can be lived with. It was important to me that Kisha not be corrected, that her character arc not be the story of her overcoming anxiety and coming out the other end, serene and well-adjusted. That's not how brains work. She finishes this story as anxious as when she started, but with the knowledge that she can live with that anxiety. That it is as natural to her as heart and lungs, even if it sometimes makes the former pound and the latter gasp. Anxiety is her and my oldest enemy, and it is her and my oldest friend, and it is her and it is me. There is no separating our anxiety from who we are. As Kisha says in the face of one of her many dangerous adversaries, I'm not afraid of feeling afraid. Again, get information on buying the book and the 18th City Book Tour at Aliceisanddead.com. Thanks."
+}

@@ -1,0 +1,878 @@
+{
+  "language": "en",
+  "language_probability": 0.995,
+  "duration_sec": 921.68,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.48,
+      "text": "The World Cup is back in the US, and the NPR network is covering the fans,"
+    },
+    {
+      "start": 5.76,
+      "end": 11.28,
+      "text": "the tensions, when two teams take the field, their nation's histories take the field alongside them."
+    },
+    {
+      "start": 11.28,
+      "end": 17.36,
+      "text": "The local transformations, just world class soccer right here, and of course the games"
+    },
+    {
+      "start": 17.92,
+      "end": 20.88,
+      "text": "follow along on and off the pitch with the NPR app."
+    },
+    {
+      "start": 24.8,
+      "end": 29.04,
+      "text": "Hi NPR, I'm Emma Jamison and I'm from Punxutani in Pennsylvania."
+    },
+    {
+      "start": 29.68,
+      "end": 33.92,
+      "text": "I'm currently packing up to believe for my freshman year of college at the University of Missouri,"
+    },
+    {
+      "start": 33.92,
+      "end": 38.08,
+      "text": "where I'm majoring in journalism, partially because I've been so inspired by the work you guys"
+    },
+    {
+      "start": 38.08,
+      "end": 45.52,
+      "text": "do here at the politics pod. This podcast was recorded at 12.45 pm on Thursday, August 6th."
+    },
+    {
+      "start": 45.52,
+      "end": 49.68,
+      "text": "Things may have changed by the time you hear this, but I'll still be dreaming of the day that I"
+    },
+    {
+      "start": 49.68,
+      "end": 54.56,
+      "text": "can start reporting on national politics just like you guys do. All right, here's the show."
+    },
+    {
+      "start": 55.04,
+      "end": 63.12,
+      "text": "Wow, oh, that's so sweet. That's a great journalism school too. Well, good luck to you."
+    },
+    {
+      "start": 63.12,
+      "end": 68.24,
+      "text": "Very cool. Hey there, it's the NPR politics podcast. I'm Asma Khaled, I cover the presidential"
+    },
+    {
+      "start": 68.24,
+      "end": 73.6,
+      "text": "campaign. I'm Susan Davis, I cover Congress. And I'm Mara Lias and National Political Correspondent."
+    },
+    {
+      "start": 74.48,
+      "end": 80.4,
+      "text": "So, Sue, you have a really interesting new story up today about Republicans in the Senate,"
+    },
+    {
+      "start": 80.4,
+      "end": 84.88,
+      "text": "and the uphill battle that they have in trying to maintain their majority this November."
+    },
+    {
+      "start": 85.52,
+      "end": 92.56,
+      "text": "It starts out with this anecdote that I think is kind of quirky about how Republicans were happy"
+    },
+    {
+      "start": 92.56,
+      "end": 98.64,
+      "text": "about the fact that this high profile Republican lost his primary in Kansas. So explain that to us."
+    },
+    {
+      "start": 99.12,
+      "end": 104.8,
+      "text": "Right. So in Kansas this week, former Secretary of State Chris Kobach, Kobach is a pretty well-known"
+    },
+    {
+      "start": 104.8,
+      "end": 110.56,
+      "text": "name in politics because he was a pretty controversial figure, both as Secretary of State and as an"
+    },
+    {
+      "start": 110.56,
+      "end": 115.44,
+      "text": "ally of Donald Trump, he was known for his work against voter fraud, although ultimately a lot of"
+    },
+    {
+      "start": 115.44,
+      "end": 119.92,
+      "text": "the work he did was undone in court. And he himself was sanctioned by the courts for some of his actions"
+    },
+    {
+      "start": 119.92,
+      "end": 124.88,
+      "text": "taking place in that. He was a bit of a firebrand candidate and Senate Majority Leader Mitch McConnell,"
+    },
+    {
+      "start": 124.88,
+      "end": 130.32,
+      "text": "who was working very hard to keep his majority, believed that if Kobach won the nomination,"
+    },
+    {
+      "start": 130.32,
+      "end": 136.0,
+      "text": "it would almost certainly cost them that seat in November that Kobach simply could not win a general"
+    },
+    {
+      "start": 136.0,
+      "end": 141.28,
+      "text": "election. So he ended up losing the primary in no small part because of McConnell's allied"
+    },
+    {
+      "start": 141.28,
+      "end": 146.32,
+      "text": "outside PAC, the Senate leadership fund, which put $2 million into that race to make sure that"
+    },
+    {
+      "start": 146.32,
+      "end": 151.68,
+      "text": "they got the candidate they wanted, which is Congressman Roger Marshall, who will now face off"
+    },
+    {
+      "start": 151.68,
+      "end": 157.6,
+      "text": "in what could still be a competitive race against Democrat Barbara Bullyay, just one that is likely to"
+    },
+    {
+      "start": 158.32,
+      "end": 162.8,
+      "text": "be easier for Republicans to keep in their column, as long as Chris Kobach was not the nominee."
+    },
+    {
+      "start": 162.8,
+      "end": 169.84,
+      "text": "So to be clear though, just because the favored candidate for Republicans won the primary,"
+    },
+    {
+      "start": 170.48,
+      "end": 173.52,
+      "text": "it seems like you're saying that still doesn't mean that Republicans actually have a"
+    },
+    {
+      "start": 173.52,
+      "end": 177.76,
+      "text": "lock on winning the general election in Kansas, even though I think many of us consider Kansas to"
+    },
+    {
+      "start": 177.76,
+      "end": 183.36,
+      "text": "be a fairly red state. It's a Ruby Red State. It hasn't elected a Democrat to the Senate since 1932,"
+    },
+    {
+      "start": 183.36,
+      "end": 187.44,
+      "text": "but I think it's a reflection of a couple things. One, the Republican Party and Kansas itself"
+    },
+    {
+      "start": 187.44,
+      "end": 192.48,
+      "text": "is pretty fractured and has been for some time. So there is a path forward for a centrist"
+    },
+    {
+      "start": 192.48,
+      "end": 198.64,
+      "text": "Democrat to win if they can appeal across party lines. But this is a state that Republicans absolutely"
+    },
+    {
+      "start": 198.64,
+      "end": 203.44,
+      "text": "cannot afford to lose. They're already on defense in almost every other competitive Senate race,"
+    },
+    {
+      "start": 203.44,
+      "end": 209.12,
+      "text": "except for one. And losing Kansas would almost certainly mean the majority is lost, which is an"
+    },
+    {
+      "start": 209.12,
+      "end": 215.2,
+      "text": "amazing statement that Republicans have to worry about Kansas at all. And it speaks to I think the"
+    },
+    {
+      "start": 215.2,
+      "end": 220.08,
+      "text": "broader national climate right now. It's no surprise, right? The president is trailing Joe Biden"
+    },
+    {
+      "start": 220.08,
+      "end": 224.8,
+      "text": "in so many ways. The national climate affects the down ballot, especially with fewer and fewer"
+    },
+    {
+      "start": 224.8,
+      "end": 229.52,
+      "text": "voters ever being split ticket voters. So if the president's dragging, it's dragging on his party."
+    },
+    {
+      "start": 229.52,
+      "end": 234.16,
+      "text": "And we're seeing that happen across the Senate battlegrounds. Republican incumbents are trailing"
+    },
+    {
+      "start": 234.16,
+      "end": 239.92,
+      "text": "in virtually every battleground race, or at least statistically tied. There's no race in which they"
+    },
+    {
+      "start": 239.92,
+      "end": 245.2,
+      "text": "have a clear advantage, shy of Alabama, which is where Democratic Senator Doug Jones is up for"
+    },
+    {
+      "start": 245.2,
+      "end": 250.4,
+      "text": "reelection and pretty certain to lose this fall because he's unlikely to be able to overcome the"
+    },
+    {
+      "start": 250.4,
+      "end": 254.96,
+      "text": "strength of Donald Trump at the top of the ticket there. So that's one bright spot for Republicans."
+    },
+    {
+      "start": 254.96,
+      "end": 260.64,
+      "text": "But in nine of the 10 other competitive races, they're on their heels and they're trying very hard"
+    },
+    {
+      "start": 260.64,
+      "end": 265.44,
+      "text": "to hold on to the majority. It's certainly mathematically possible for them to still do that. But"
+    },
+    {
+      "start": 265.44,
+      "end": 269.68,
+      "text": "you know, this was a year that started out with no one thinking Democrats had a chance to take"
+    },
+    {
+      "start": 269.68,
+      "end": 275.44,
+      "text": "over the Senate and about, you know, 80, 85 days out from the election. It's a very real possibility."
+    },
+    {
+      "start": 275.44,
+      "end": 279.92,
+      "text": "I mean, so that is crazy to me. I mean, so many Democrats that I've talked to in recent months,"
+    },
+    {
+      "start": 279.92,
+      "end": 284.48,
+      "text": "they never thought that was a possibility. It was just sort of a pre-assumed assumption that"
+    },
+    {
+      "start": 284.48,
+      "end": 288.8,
+      "text": "Republicans were going to maintain control of the Senate for months. And the reason was that even"
+    },
+    {
+      "start": 288.8,
+      "end": 293.52,
+      "text": "though Democrats had some pickup opportunities, the pool wasn't big enough for them to fish in for"
+    },
+    {
+      "start": 293.6,
+      "end": 301.44,
+      "text": "those net four pickups. That's what's really hard. So if the race tightens overall, I think we're"
+    },
+    {
+      "start": 301.44,
+      "end": 306.16,
+      "text": "going to go back to that early assumption that Republicans hang on. They lose some seats, but not"
+    },
+    {
+      "start": 306.16,
+      "end": 312.96,
+      "text": "the majority. But if Biden's lead continues to be as big as it is, it's possible that Democrats could"
+    },
+    {
+      "start": 312.96,
+      "end": 319.04,
+      "text": "find those four seats. You know, Colorado, Maine, two places where Republican incumbents are running"
+    },
+    {
+      "start": 319.04,
+      "end": 324.64,
+      "text": "for reelection in states that Hillary Clinton won, both of them are trailing. And then you've got"
+    },
+    {
+      "start": 324.64,
+      "end": 330.64,
+      "text": "a whole bunch of other states that Democrats have been pretty bullish on. So earlier, you had mentioned"
+    },
+    {
+      "start": 330.64,
+      "end": 336.0,
+      "text": "that there are 10 battleground states, 10 is big. So can you kind of run down for us the list of what"
+    },
+    {
+      "start": 336.0,
+      "end": 340.88,
+      "text": "states you're referring to? Sure. So, you know, we talked about Kansas and Alabama. The other states"
+    },
+    {
+      "start": 340.88,
+      "end": 345.52,
+      "text": "that I think are the most closely watched right now in terms of competitiveness are Arizona,"
+    },
+    {
+      "start": 345.6,
+      "end": 350.72,
+      "text": "Colorado, Maine and North Carolina. All four states where Republican incumbents are running for"
+    },
+    {
+      "start": 350.72,
+      "end": 355.2,
+      "text": "reelection. All four states were at least in current polling. The Republican incumbents are"
+    },
+    {
+      "start": 355.2,
+      "end": 360.72,
+      "text": "down and by some measure in some states greater than others. Colorado, Senator Cory Gardner has been"
+    },
+    {
+      "start": 360.72,
+      "end": 365.12,
+      "text": "trailing in the polls basically all year long. That's going to be a really hard seat for Republicans"
+    },
+    {
+      "start": 365.12,
+      "end": 370.8,
+      "text": "to hold. And as the map has expanded, we're seeing really interesting things happening in"
+    },
+    {
+      "start": 370.8,
+      "end": 376.08,
+      "text": "traditionally red states like Montana and Iowa, two states that Donald Trump won, but Democrats have"
+    },
+    {
+      "start": 376.08,
+      "end": 380.4,
+      "text": "been able to field candidates that are putting those races at least right now within the margin of"
+    },
+    {
+      "start": 380.4,
+      "end": 384.64,
+      "text": "air. They're competitive. And then you also have this this year, there's kind of a weird oddity in"
+    },
+    {
+      "start": 384.64,
+      "end": 389.28,
+      "text": "the state of Georgia. Both of the Senate seats are open because former Senator Johnny Isaacson"
+    },
+    {
+      "start": 389.28,
+      "end": 394.16,
+      "text": "retired and they appointed Kelly Leffler to the seat. So both of those senators are going to be on"
+    },
+    {
+      "start": 394.16,
+      "end": 399.84,
+      "text": "the ballot in November. Georgia may be a reach for Democrats, but it's certainly as osmos, you"
+    },
+    {
+      "start": 399.84,
+      "end": 406.48,
+      "text": "well know, like the demographics of Georgia are just changing that if this ends up being a massive"
+    },
+    {
+      "start": 406.48,
+      "end": 412.32,
+      "text": "wave democratic year, it is possible that Democrats could pick up seats in Georgia. But if Democrats"
+    },
+    {
+      "start": 412.32,
+      "end": 417.44,
+      "text": "are winning in Georgia, there is zero doubt in anyone's mind that that would translate to a Biden"
+    },
+    {
+      "start": 417.44,
+      "end": 423.04,
+      "text": "victory and a Democratic takeover of the Senate. Right. And since we're past the the era where people"
+    },
+    {
+      "start": 423.04,
+      "end": 428.4,
+      "text": "split their tickets, it's really important to watch how Donald Trump is doing in these states."
+    },
+    {
+      "start": 428.4,
+      "end": 433.84,
+      "text": "Right. And it didn't happen in any state in 2016. So, you know, that is why you just see"
+    },
+    {
+      "start": 433.84,
+      "end": 438.16,
+      "text": "their fortunes are so tied to the top of the ticket. If Trump wins re-election, Republicans will"
+    },
+    {
+      "start": 438.16,
+      "end": 442.88,
+      "text": "probably hold the Senate and the reverse is true if Biden wins, Democrats are much more likely"
+    },
+    {
+      "start": 442.88,
+      "end": 447.92,
+      "text": "to take the Senate because voters just don't shift back and forth anymore. And I think we're seeing"
+    },
+    {
+      "start": 447.92,
+      "end": 452.96,
+      "text": "that particularly right now where the country is so polarized between the party. It's just really"
+    },
+    {
+      "start": 453.04,
+      "end": 460.56,
+      "text": "hard to picture that sort of Donald Trump, John Hickenlooper voter. You know, the cross-party voter."
+    },
+    {
+      "start": 460.56,
+      "end": 464.88,
+      "text": "Yeah, it does really really exist anymore. All right. Well, let's take a quick break and we'll"
+    },
+    {
+      "start": 464.88,
+      "end": 470.8,
+      "text": "have more to talk about when we get back. This is our glass. On this American life, one that we like"
+    },
+    {
+      "start": 470.8,
+      "end": 477.28,
+      "text": "is a good mystery. Sometimes about really big things, but most times, the little mysteries of the best."
+    },
+    {
+      "start": 477.28,
+      "end": 482.48,
+      "text": "Our lost and found is currently filled with pants. I don't know. I've never seen this happen."
+    },
+    {
+      "start": 482.96,
+      "end": 489.2,
+      "text": "This is true. This is true. Mysteries of every size, each week, this American life,"
+    },
+    {
+      "start": 489.2,
+      "end": 495.52,
+      "text": "wherever you get your podcasts. The Americans with Disabilities Act was signed 30 years ago."
+    },
+    {
+      "start": 495.52,
+      "end": 500.48,
+      "text": "So why to this day is the disability community still fighting for their rights?"
+    },
+    {
+      "start": 500.48,
+      "end": 505.84,
+      "text": "Listen now to learn what they're fighting for. On through line from NPR every Thursday."
+    },
+    {
+      "start": 506.72,
+      "end": 511.92,
+      "text": "And we're back. And see, another congressional election storyline that I think has been"
+    },
+    {
+      "start": 511.92,
+      "end": 518.24,
+      "text": "fascinating to watch is just the sheer number of incumbents who have lost primaries in the House."
+    },
+    {
+      "start": 518.24,
+      "end": 525.28,
+      "text": "Both Democrats and Republicans. And I'm curious if you see any common trends among some of these"
+    },
+    {
+      "start": 525.28,
+      "end": 529.84,
+      "text": "victories that we've seen. The first thing you have to know is that seven incumbents have lost"
+    },
+    {
+      "start": 529.84,
+      "end": 533.68,
+      "text": "this year that we're running for reelection. And I think most people would hear the number seven"
+    },
+    {
+      "start": 533.68,
+      "end": 538.08,
+      "text": "and think that doesn't sound like a whole lot of incumbents when you know that there's 435"
+    },
+    {
+      "start": 538.08,
+      "end": 543.04,
+      "text": "members of the House. But credit to Bloomberg analyst Greg Drew who calculated the numbers and"
+    },
+    {
+      "start": 543.04,
+      "end": 548.72,
+      "text": "said it was the most incumbents who have lost in a non redistricting year since 1974. So it is"
+    },
+    {
+      "start": 548.72,
+      "end": 552.56,
+      "text": "one of those things that just kind of tells you that something's going on in 2020. There's some"
+    },
+    {
+      "start": 552.56,
+      "end": 556.08,
+      "text": "fundamentals in the country where voters are thinking about things very differently."
+    },
+    {
+      "start": 556.72,
+      "end": 563.04,
+      "text": "I think on the democratic side, what you're seeing is that the energy, the activism in the party"
+    },
+    {
+      "start": 563.04,
+      "end": 567.2,
+      "text": "is coming from the progressive left. I think they're benefiting from a political climate that is"
+    },
+    {
+      "start": 567.2,
+      "end": 573.28,
+      "text": "unique to 2020. One, the pandemic progressive allies will tell you is dramatically changing the"
+    },
+    {
+      "start": 573.28,
+      "end": 578.56,
+      "text": "way people think about their relationship with government. And two, the racial justice protests"
+    },
+    {
+      "start": 578.56,
+      "end": 584.08,
+      "text": "following the death of George Floyd have created an environment particularly for black candidates"
+    },
+    {
+      "start": 584.08,
+      "end": 589.68,
+      "text": "that is very good right now. And so in the case of a big profile primary win this week was"
+    },
+    {
+      "start": 589.68,
+      "end": 594.24,
+      "text": "Cory Bush who defeated William Lacy Clay for a district in Missouri that his family, his father"
+    },
+    {
+      "start": 594.24,
+      "end": 599.76,
+      "text": "represented it before him had held on to for more than five decades. Incredibly difficult to do."
+    },
+    {
+      "start": 599.76,
+      "end": 605.12,
+      "text": "She is a younger, also African-American, a racial justice activist. She was known in the local"
+    },
+    {
+      "start": 605.12,
+      "end": 610.64,
+      "text": "community following the Ferguson protests in 2014. But the way that I think it illuminates how"
+    },
+    {
+      "start": 610.64,
+      "end": 615.28,
+      "text": "it's different this year is she ran against him in 2018. Another year great for Democrats. Another"
+    },
+    {
+      "start": 615.28,
+      "end": 620.56,
+      "text": "year great for women. She lost by 20 points. She ran again this year. She beat him by three."
+    },
+    {
+      "start": 620.56,
+      "end": 625.68,
+      "text": "Yeah, and some of these races are not big ideological splits. Sometimes they're almost like a new"
+    },
+    {
+      "start": 625.68,
+      "end": 631.52,
+      "text": "generation, more diverse generation of Democratic candidates. But it's really interesting the center"
+    },
+    {
+      "start": 631.52,
+      "end": 636.88,
+      "text": "of gravity and the Democratic caucus in the house is definitely moving to the left. What we haven't"
+    },
+    {
+      "start": 636.88,
+      "end": 643.84,
+      "text": "seen yet are large numbers of progressive candidates flipping districts from red to blue. That remains"
+    },
+    {
+      "start": 643.84,
+      "end": 648.16,
+      "text": "to be seen. No, and that's where like the real tension in the Democratic Party is, right? Like all of"
+    },
+    {
+      "start": 648.16,
+      "end": 652.72,
+      "text": "these progressives that are winning are winning. These are safe seats. Yes. This is not where the"
+    },
+    {
+      "start": 652.72,
+      "end": 657.44,
+      "text": "majority is won and lost. You're going to continue to have this tension between the majority makers,"
+    },
+    {
+      "start": 657.44,
+      "end": 662.24,
+      "text": "the centrist, the moderates, winning in swing states in places that you have to compete in order to"
+    },
+    {
+      "start": 662.24,
+      "end": 667.68,
+      "text": "have the majority, and basically where the intellectual and activism force inside the party is,"
+    },
+    {
+      "start": 667.68,
+      "end": 672.72,
+      "text": "which is the left, that tension that exists in the Democratic Party is only going to accelerate"
+    },
+    {
+      "start": 672.72,
+      "end": 677.04,
+      "text": "in the next Congress and the Democratic Party. And so on the Republicans side, are you also seeing"
+    },
+    {
+      "start": 677.04,
+      "end": 681.52,
+      "text": "that tension play out between some of the incumbents who've lost their seats and some of the"
+    },
+    {
+      "start": 681.52,
+      "end": 685.76,
+      "text": "challengers of one? There's echoes of it in both sides. One thing I would say is that so many"
+    },
+    {
+      "start": 685.76,
+      "end": 690.96,
+      "text": "Republicans have lost that you're just not seeing as many primary challenges. But four Republican"
+    },
+    {
+      "start": 690.96,
+      "end": 695.84,
+      "text": "incumbents have lost this year. Two, I would put asterix next to because they were sort of uniquely"
+    },
+    {
+      "start": 695.84,
+      "end": 700.88,
+      "text": "flawed candidates who had their own unique issues. One being Steve King in Iowa, another being"
+    },
+    {
+      "start": 700.88,
+      "end": 705.92,
+      "text": "Steve Watkins who had criminal problems in Kansas. But the other two, yeah, I think you can put"
+    },
+    {
+      "start": 705.92,
+      "end": 710.56,
+      "text": "it towards this ideological frame too. They're losing from the right, that they're losing because"
+    },
+    {
+      "start": 710.56,
+      "end": 714.4,
+      "text": "candidates are saying they're not sufficiently conservative or they're not sufficiently loyal"
+    },
+    {
+      "start": 714.4,
+      "end": 720.08,
+      "text": "to the president. And I think the net effect of this that you see in Congress is that oftentimes"
+    },
+    {
+      "start": 720.08,
+      "end": 725.04,
+      "text": "incumbents are being replaced by people more ideologically polarized than they are,"
+    },
+    {
+      "start": 725.04,
+      "end": 729.12,
+      "text": "and that contributes to what we know is true about Congress, that it gets more and more divided"
+    },
+    {
+      "start": 729.12,
+      "end": 733.76,
+      "text": "and polarized with each election because there's less and less in common between the two parties."
+    },
+    {
+      "start": 734.32,
+      "end": 738.24,
+      "text": "Right, so the Republicans move right and the Democrats move left. But Sue, what do you think is"
+    },
+    {
+      "start": 738.24,
+      "end": 744.56,
+      "text": "the overall outlook for November? Is the House going to get more Democratic or less?"
+    },
+    {
+      "start": 744.56,
+      "end": 748.88,
+      "text": "I think it would be an amazing night for Democrats to gain numbers. Initially, there had been"
+    },
+    {
+      "start": 749.52,
+      "end": 753.92,
+      "text": "from forecasters and from strategists, I talked to you hope that Republicans could pick up some"
+    },
+    {
+      "start": 753.92,
+      "end": 758.88,
+      "text": "of those seats. The climate right now is not good for Republicans. I think it's, things are"
+    },
+    {
+      "start": 758.88,
+      "end": 763.2,
+      "text": "happening so fast that no one's willing to say anything declarative, but I spent the week talking"
+    },
+    {
+      "start": 763.2,
+      "end": 767.68,
+      "text": "mainly to Senate strategists. And Senate strategists do not feel confident right now. They are not"
+    },
+    {
+      "start": 767.68,
+      "end": 772.64,
+      "text": "confident the president's going to win reelection. And none of them believe that Republicans will maintain"
+    },
+    {
+      "start": 772.64,
+      "end": 777.84,
+      "text": "their 53 seats. I talked to one who said their absolute best case scenario on election night would"
+    },
+    {
+      "start": 777.84,
+      "end": 784.08,
+      "text": "be a 51 seat majority. So that alone just tells you how Republicans are feeling about this election."
+    },
+    {
+      "start": 784.08,
+      "end": 788.0,
+      "text": "They know it's going to be hard. I don't think that they've given up hope. I think that they see"
+    },
+    {
+      "start": 788.0,
+      "end": 793.12,
+      "text": "a path. The one point that one made that I thought was very a good point is that right now we're at"
+    },
+    {
+      "start": 793.12,
+      "end": 798.24,
+      "text": "a point where if the president were to win, if Senate Republicans are to hold the Senate,"
+    },
+    {
+      "start": 798.24,
+      "end": 802.48,
+      "text": "they're probably due to factors outside of their control, which is not necessarily the place"
+    },
+    {
+      "start": 802.48,
+      "end": 807.2,
+      "text": "you ever want to be as an incumbent, specifically things like if the economy gets better, if there's"
+    },
+    {
+      "start": 807.2,
+      "end": 811.92,
+      "text": "news of a vaccine, if there's something that gives people more confidence in the way in their"
+    },
+    {
+      "start": 811.92,
+      "end": 816.8,
+      "text": "government as it is right now, the status quo. But those aren't things that Donald Trump can control."
+    },
+    {
+      "start": 816.8,
+      "end": 821.76,
+      "text": "Those aren't things that Mitch McConnell can control. And that's never a great place to be in."
+    },
+    {
+      "start": 821.76,
+      "end": 826.88,
+      "text": "We do know pretty clearly that the president is fairly unpopular in certain battleground states"
+    },
+    {
+      "start": 826.88,
+      "end": 831.68,
+      "text": "at this point. And you were saying we're not seeing any of these incumbent senators really try to"
+    },
+    {
+      "start": 831.68,
+      "end": 837.04,
+      "text": "create daylight between themselves and the president. And I'm curious to better understand why"
+    },
+    {
+      "start": 837.04,
+      "end": 841.84,
+      "text": "that's the case, you know, given how we see the president doing that. I think that because our"
+    },
+    {
+      "start": 841.84,
+      "end": 848.56,
+      "text": "politics are so polarized and because the Republican Party really stands for what Donald Trump wants"
+    },
+    {
+      "start": 848.56,
+      "end": 854.88,
+      "text": "and because the base is so loyal to him, it's very hard to separate yourself. I think the only"
+    },
+    {
+      "start": 854.88,
+      "end": 859.68,
+      "text": "Senate incumbent I can see doing that or having a chance to do that is Susan Collins of Maine,"
+    },
+    {
+      "start": 859.68,
+      "end": 867.52,
+      "text": "who has her own brand and identity as somebody who's independent and somewhat nonpartisan. But"
+    },
+    {
+      "start": 867.6,
+      "end": 872.72,
+      "text": "otherwise it's just incredibly hard to do to separate from Donald Trump. He's such a dominant"
+    },
+    {
+      "start": 872.72,
+      "end": 876.48,
+      "text": "figure. He sucks all the oxygen out of the room certainly in the Republican Party."
+    },
+    {
+      "start": 878.0,
+      "end": 883.76,
+      "text": "And my dog agrees. All right, well, let's leave it there for today. I'm Asma Khalid,"
+    },
+    {
+      "start": 883.76,
+      "end": 888.16,
+      "text": "I cover the presidential election. Susan Davis, I cover Congress. I'm Mara Elias and"
+    },
+    {
+      "start": 888.16,
+      "end": 892.56,
+      "text": "National Political Correspondent and thank you for listening to the NPR politics podcast."
+    },
+    {
+      "start": 898.56,
+      "end": 904.64,
+      "text": "Each story you hear on Planet Money starts with a question. What happens if we refund tariffs?"
+    },
+    {
+      "start": 905.28,
+      "end": 912.0,
+      "text": "Why are groceries so expensive? At NPR we stand for your right to be curious because the"
+    },
+    {
+      "start": 912.0,
+      "end": 917.76,
+      "text": "forces shaping our world can be hard to see. Follow NPR's Planet Money wherever you get your"
+    },
+    {
+      "start": 917.76,
+      "end": 926.88,
+      "text": "podcast and start seeing how the economy really works."
+    }
+  ],
+  "full_text": "The World Cup is back in the US, and the NPR network is covering the fans, the tensions, when two teams take the field, their nation's histories take the field alongside them. The local transformations, just world class soccer right here, and of course the games follow along on and off the pitch with the NPR app. Hi NPR, I'm Emma Jamison and I'm from Punxutani in Pennsylvania. I'm currently packing up to believe for my freshman year of college at the University of Missouri, where I'm majoring in journalism, partially because I've been so inspired by the work you guys do here at the politics pod. This podcast was recorded at 12.45 pm on Thursday, August 6th. Things may have changed by the time you hear this, but I'll still be dreaming of the day that I can start reporting on national politics just like you guys do. All right, here's the show. Wow, oh, that's so sweet. That's a great journalism school too. Well, good luck to you. Very cool. Hey there, it's the NPR politics podcast. I'm Asma Khaled, I cover the presidential campaign. I'm Susan Davis, I cover Congress. And I'm Mara Lias and National Political Correspondent. So, Sue, you have a really interesting new story up today about Republicans in the Senate, and the uphill battle that they have in trying to maintain their majority this November. It starts out with this anecdote that I think is kind of quirky about how Republicans were happy about the fact that this high profile Republican lost his primary in Kansas. So explain that to us. Right. So in Kansas this week, former Secretary of State Chris Kobach, Kobach is a pretty well-known name in politics because he was a pretty controversial figure, both as Secretary of State and as an ally of Donald Trump, he was known for his work against voter fraud, although ultimately a lot of the work he did was undone in court. And he himself was sanctioned by the courts for some of his actions taking place in that. He was a bit of a firebrand candidate and Senate Majority Leader Mitch McConnell, who was working very hard to keep his majority, believed that if Kobach won the nomination, it would almost certainly cost them that seat in November that Kobach simply could not win a general election. So he ended up losing the primary in no small part because of McConnell's allied outside PAC, the Senate leadership fund, which put $2 million into that race to make sure that they got the candidate they wanted, which is Congressman Roger Marshall, who will now face off in what could still be a competitive race against Democrat Barbara Bullyay, just one that is likely to be easier for Republicans to keep in their column, as long as Chris Kobach was not the nominee. So to be clear though, just because the favored candidate for Republicans won the primary, it seems like you're saying that still doesn't mean that Republicans actually have a lock on winning the general election in Kansas, even though I think many of us consider Kansas to be a fairly red state. It's a Ruby Red State. It hasn't elected a Democrat to the Senate since 1932, but I think it's a reflection of a couple things. One, the Republican Party and Kansas itself is pretty fractured and has been for some time. So there is a path forward for a centrist Democrat to win if they can appeal across party lines. But this is a state that Republicans absolutely cannot afford to lose. They're already on defense in almost every other competitive Senate race, except for one. And losing Kansas would almost certainly mean the majority is lost, which is an amazing statement that Republicans have to worry about Kansas at all. And it speaks to I think the broader national climate right now. It's no surprise, right? The president is trailing Joe Biden in so many ways. The national climate affects the down ballot, especially with fewer and fewer voters ever being split ticket voters. So if the president's dragging, it's dragging on his party. And we're seeing that happen across the Senate battlegrounds. Republican incumbents are trailing in virtually every battleground race, or at least statistically tied. There's no race in which they have a clear advantage, shy of Alabama, which is where Democratic Senator Doug Jones is up for reelection and pretty certain to lose this fall because he's unlikely to be able to overcome the strength of Donald Trump at the top of the ticket there. So that's one bright spot for Republicans. But in nine of the 10 other competitive races, they're on their heels and they're trying very hard to hold on to the majority. It's certainly mathematically possible for them to still do that. But you know, this was a year that started out with no one thinking Democrats had a chance to take over the Senate and about, you know, 80, 85 days out from the election. It's a very real possibility. I mean, so that is crazy to me. I mean, so many Democrats that I've talked to in recent months, they never thought that was a possibility. It was just sort of a pre-assumed assumption that Republicans were going to maintain control of the Senate for months. And the reason was that even though Democrats had some pickup opportunities, the pool wasn't big enough for them to fish in for those net four pickups. That's what's really hard. So if the race tightens overall, I think we're going to go back to that early assumption that Republicans hang on. They lose some seats, but not the majority. But if Biden's lead continues to be as big as it is, it's possible that Democrats could find those four seats. You know, Colorado, Maine, two places where Republican incumbents are running for reelection in states that Hillary Clinton won, both of them are trailing. And then you've got a whole bunch of other states that Democrats have been pretty bullish on. So earlier, you had mentioned that there are 10 battleground states, 10 is big. So can you kind of run down for us the list of what states you're referring to? Sure. So, you know, we talked about Kansas and Alabama. The other states that I think are the most closely watched right now in terms of competitiveness are Arizona, Colorado, Maine and North Carolina. All four states where Republican incumbents are running for reelection. All four states were at least in current polling. The Republican incumbents are down and by some measure in some states greater than others. Colorado, Senator Cory Gardner has been trailing in the polls basically all year long. That's going to be a really hard seat for Republicans to hold. And as the map has expanded, we're seeing really interesting things happening in traditionally red states like Montana and Iowa, two states that Donald Trump won, but Democrats have been able to field candidates that are putting those races at least right now within the margin of air. They're competitive. And then you also have this this year, there's kind of a weird oddity in the state of Georgia. Both of the Senate seats are open because former Senator Johnny Isaacson retired and they appointed Kelly Leffler to the seat. So both of those senators are going to be on the ballot in November. Georgia may be a reach for Democrats, but it's certainly as osmos, you well know, like the demographics of Georgia are just changing that if this ends up being a massive wave democratic year, it is possible that Democrats could pick up seats in Georgia. But if Democrats are winning in Georgia, there is zero doubt in anyone's mind that that would translate to a Biden victory and a Democratic takeover of the Senate. Right. And since we're past the the era where people split their tickets, it's really important to watch how Donald Trump is doing in these states. Right. And it didn't happen in any state in 2016. So, you know, that is why you just see their fortunes are so tied to the top of the ticket. If Trump wins re-election, Republicans will probably hold the Senate and the reverse is true if Biden wins, Democrats are much more likely to take the Senate because voters just don't shift back and forth anymore. And I think we're seeing that particularly right now where the country is so polarized between the party. It's just really hard to picture that sort of Donald Trump, John Hickenlooper voter. You know, the cross-party voter. Yeah, it does really really exist anymore. All right. Well, let's take a quick break and we'll have more to talk about when we get back. This is our glass. On this American life, one that we like is a good mystery. Sometimes about really big things, but most times, the little mysteries of the best. Our lost and found is currently filled with pants. I don't know. I've never seen this happen. This is true. This is true. Mysteries of every size, each week, this American life, wherever you get your podcasts. The Americans with Disabilities Act was signed 30 years ago. So why to this day is the disability community still fighting for their rights? Listen now to learn what they're fighting for. On through line from NPR every Thursday. And we're back. And see, another congressional election storyline that I think has been fascinating to watch is just the sheer number of incumbents who have lost primaries in the House. Both Democrats and Republicans. And I'm curious if you see any common trends among some of these victories that we've seen. The first thing you have to know is that seven incumbents have lost this year that we're running for reelection. And I think most people would hear the number seven and think that doesn't sound like a whole lot of incumbents when you know that there's 435 members of the House. But credit to Bloomberg analyst Greg Drew who calculated the numbers and said it was the most incumbents who have lost in a non redistricting year since 1974. So it is one of those things that just kind of tells you that something's going on in 2020. There's some fundamentals in the country where voters are thinking about things very differently. I think on the democratic side, what you're seeing is that the energy, the activism in the party is coming from the progressive left. I think they're benefiting from a political climate that is unique to 2020. One, the pandemic progressive allies will tell you is dramatically changing the way people think about their relationship with government. And two, the racial justice protests following the death of George Floyd have created an environment particularly for black candidates that is very good right now. And so in the case of a big profile primary win this week was Cory Bush who defeated William Lacy Clay for a district in Missouri that his family, his father represented it before him had held on to for more than five decades. Incredibly difficult to do. She is a younger, also African-American, a racial justice activist. She was known in the local community following the Ferguson protests in 2014. But the way that I think it illuminates how it's different this year is she ran against him in 2018. Another year great for Democrats. Another year great for women. She lost by 20 points. She ran again this year. She beat him by three. Yeah, and some of these races are not big ideological splits. Sometimes they're almost like a new generation, more diverse generation of Democratic candidates. But it's really interesting the center of gravity and the Democratic caucus in the house is definitely moving to the left. What we haven't seen yet are large numbers of progressive candidates flipping districts from red to blue. That remains to be seen. No, and that's where like the real tension in the Democratic Party is, right? Like all of these progressives that are winning are winning. These are safe seats. Yes. This is not where the majority is won and lost. You're going to continue to have this tension between the majority makers, the centrist, the moderates, winning in swing states in places that you have to compete in order to have the majority, and basically where the intellectual and activism force inside the party is, which is the left, that tension that exists in the Democratic Party is only going to accelerate in the next Congress and the Democratic Party. And so on the Republicans side, are you also seeing that tension play out between some of the incumbents who've lost their seats and some of the challengers of one? There's echoes of it in both sides. One thing I would say is that so many Republicans have lost that you're just not seeing as many primary challenges. But four Republican incumbents have lost this year. Two, I would put asterix next to because they were sort of uniquely flawed candidates who had their own unique issues. One being Steve King in Iowa, another being Steve Watkins who had criminal problems in Kansas. But the other two, yeah, I think you can put it towards this ideological frame too. They're losing from the right, that they're losing because candidates are saying they're not sufficiently conservative or they're not sufficiently loyal to the president. And I think the net effect of this that you see in Congress is that oftentimes incumbents are being replaced by people more ideologically polarized than they are, and that contributes to what we know is true about Congress, that it gets more and more divided and polarized with each election because there's less and less in common between the two parties. Right, so the Republicans move right and the Democrats move left. But Sue, what do you think is the overall outlook for November? Is the House going to get more Democratic or less? I think it would be an amazing night for Democrats to gain numbers. Initially, there had been from forecasters and from strategists, I talked to you hope that Republicans could pick up some of those seats. The climate right now is not good for Republicans. I think it's, things are happening so fast that no one's willing to say anything declarative, but I spent the week talking mainly to Senate strategists. And Senate strategists do not feel confident right now. They are not confident the president's going to win reelection. And none of them believe that Republicans will maintain their 53 seats. I talked to one who said their absolute best case scenario on election night would be a 51 seat majority. So that alone just tells you how Republicans are feeling about this election. They know it's going to be hard. I don't think that they've given up hope. I think that they see a path. The one point that one made that I thought was very a good point is that right now we're at a point where if the president were to win, if Senate Republicans are to hold the Senate, they're probably due to factors outside of their control, which is not necessarily the place you ever want to be as an incumbent, specifically things like if the economy gets better, if there's news of a vaccine, if there's something that gives people more confidence in the way in their government as it is right now, the status quo. But those aren't things that Donald Trump can control. Those aren't things that Mitch McConnell can control. And that's never a great place to be in. We do know pretty clearly that the president is fairly unpopular in certain battleground states at this point. And you were saying we're not seeing any of these incumbent senators really try to create daylight between themselves and the president. And I'm curious to better understand why that's the case, you know, given how we see the president doing that. I think that because our politics are so polarized and because the Republican Party really stands for what Donald Trump wants and because the base is so loyal to him, it's very hard to separate yourself. I think the only Senate incumbent I can see doing that or having a chance to do that is Susan Collins of Maine, who has her own brand and identity as somebody who's independent and somewhat nonpartisan. But otherwise it's just incredibly hard to do to separate from Donald Trump. He's such a dominant figure. He sucks all the oxygen out of the room certainly in the Republican Party. And my dog agrees. All right, well, let's leave it there for today. I'm Asma Khalid, I cover the presidential election. Susan Davis, I cover Congress. I'm Mara Elias and National Political Correspondent and thank you for listening to the NPR politics podcast. Each story you hear on Planet Money starts with a question. What happens if we refund tariffs? Why are groceries so expensive? At NPR we stand for your right to be curious because the forces shaping our world can be hard to see. Follow NPR's Planet Money wherever you get your podcast and start seeing how the economy really works."
+}

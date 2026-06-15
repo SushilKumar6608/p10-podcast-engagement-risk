@@ -1,0 +1,983 @@
+{
+  "language": "en",
+  "language_probability": 0.975,
+  "duration_sec": 1095.92,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.84,
+      "text": "This is our glass. On this American life, one thing we like is a good mystery. Sometimes"
+    },
+    {
+      "start": 5.84,
+      "end": 10.56,
+      "text": "about really big things, but most times, the little mysteries are the best."
+    },
+    {
+      "start": 10.56,
+      "end": 15.88,
+      "text": "Our lost and found is currently filled with pants. I don't know, I've never seen this happen."
+    },
+    {
+      "start": 15.88,
+      "end": 18.0,
+      "text": "This is true."
+    },
+    {
+      "start": 18.0,
+      "end": 24.44,
+      "text": "Mysteries have every size, each week, this American life, wherever you get your podcasts."
+    },
+    {
+      "start": 24.44,
+      "end": 31.84,
+      "text": "Hey there, it's the NPR Politics Podcast. I'm Asma Khalid, I cover the White House."
+    },
+    {
+      "start": 31.84,
+      "end": 34.84,
+      "text": "And I'm Carrie Johnson, National Justice Correspondent."
+    },
+    {
+      "start": 34.84,
+      "end": 39.68,
+      "text": "And this is the docket, our ongoing series where we break down the big legal questions"
+    },
+    {
+      "start": 39.68,
+      "end": 48.42,
+      "text": "of the day. Kanye West once wrapped, no one man should have all that power."
+    },
+    {
+      "start": 48.42,
+      "end": 53.48,
+      "text": "And sure, Kanye's political past is strange, to say the least. But some legal scholars might"
+    },
+    {
+      "start": 53.48,
+      "end": 57.56,
+      "text": "agree with him when it comes to executive privilege."
+    },
+    {
+      "start": 57.56,
+      "end": 61.78,
+      "text": "Executive privilege is the very question of how much power the president has to resist"
+    },
+    {
+      "start": 61.78,
+      "end": 67.48,
+      "text": "oversight and keep his confidential communications private. And this is timely because Carrie"
+    },
+    {
+      "start": 67.48,
+      "end": 72.92,
+      "text": "right now former president Donald Trump is arguing that even though he's not in office,"
+    },
+    {
+      "start": 72.92,
+      "end": 77.12,
+      "text": "his communications with his advisors should remain confidential."
+    },
+    {
+      "start": 77.12,
+      "end": 82.52,
+      "text": "That's right. The January 6 congressional committee wants access to some of these communications"
+    },
+    {
+      "start": 82.52,
+      "end": 87.48,
+      "text": "Trump was having leading up to the attack on the Capitol. And Trump has done two major"
+    },
+    {
+      "start": 87.48,
+      "end": 93.48,
+      "text": "things so far. He sued the National Archives to prevent the release of his papers to Congress."
+    },
+    {
+      "start": 93.48,
+      "end": 98.78,
+      "text": "And he's directed his aides, his former aides not to provide documents or sit for depositions"
+    },
+    {
+      "start": 98.78,
+      "end": 103.44,
+      "text": "from the January 6 committee. And we're going to talk about how the legal"
+    },
+    {
+      "start": 103.44,
+      "end": 110.56,
+      "text": "battle for Trump may play out. But to understand it, we have to go back to 1974 and a Supreme"
+    },
+    {
+      "start": 110.64,
+      "end": 116.32,
+      "text": "Court case that laid the foundation for today. The Constitution does not expressly mention"
+    },
+    {
+      "start": 116.32,
+      "end": 121.44,
+      "text": "executive privilege, but presidents have long claimed it. Even the very first president,"
+    },
+    {
+      "start": 121.44,
+      "end": 126.84,
+      "text": "George Washington claimed he had privilege over congressional oversight. Then in 1974,"
+    },
+    {
+      "start": 126.84,
+      "end": 132.16,
+      "text": "though, the Supreme Court expressly mentioned executive privilege because of the Watergate's"
+    },
+    {
+      "start": 132.16,
+      "end": 133.16,
+      "text": "scandal."
+    },
+    {
+      "start": 133.16,
+      "end": 138.04,
+      "text": "Good evening, the biggest White House scandal in a century, the Watergate scandal broke"
+    },
+    {
+      "start": 138.04,
+      "end": 139.72,
+      "text": "wide open today."
+    },
+    {
+      "start": 139.72,
+      "end": 145.88,
+      "text": "Remember in 1972, Republican operatives broke into the Democratic National Committee office"
+    },
+    {
+      "start": 145.88,
+      "end": 150.96,
+      "text": "at the Watergate Hotel and they got busted because they weren't very good burglars."
+    },
+    {
+      "start": 150.96,
+      "end": 155.88,
+      "text": "Those operatives were eventually linked to the Nixon administration. And a special prosecutor"
+    },
+    {
+      "start": 155.88,
+      "end": 161.64,
+      "text": "was assigned to investigate how far up the ladder this whole conspiracy may have gone."
+    },
+    {
+      "start": 161.64,
+      "end": 168.52,
+      "text": "We had the special prosecutor's office had in two rounds of subpoenas sought the production"
+    },
+    {
+      "start": 168.52,
+      "end": 174.36,
+      "text": "by President Nixon of some oral recordings that had been done in the White House in the"
+    },
+    {
+      "start": 174.36,
+      "end": 177.84,
+      "text": "actual Oval Office and in President's private office."
+    },
+    {
+      "start": 177.84,
+      "end": 182.88,
+      "text": "That's Philip Locke of Arra. He was counseled to the special prosecutor investigating Watergate."
+    },
+    {
+      "start": 182.88,
+      "end": 187.44,
+      "text": "The special prosecutor subpoenaed the president's records, including audio tapes recorded"
+    },
+    {
+      "start": 187.44,
+      "end": 191.12,
+      "text": "by the White House, but they ran into a big roadblock."
+    },
+    {
+      "start": 191.12,
+      "end": 197.16,
+      "text": "The president refused to comply and claimed something called executive privilege."
+    },
+    {
+      "start": 197.16,
+      "end": 201.68,
+      "text": "Each day, a president of the United States is required to make difficult decisions on"
+    },
+    {
+      "start": 201.68,
+      "end": 204.0,
+      "text": "grave issues."
+    },
+    {
+      "start": 204.0,
+      "end": 211.32,
+      "text": "It is absolutely necessary if the president is to be able to do his job as the country expects"
+    },
+    {
+      "start": 211.32,
+      "end": 218.64,
+      "text": "that he be able to talk openly and candidly with his advisors about issues and individuals."
+    },
+    {
+      "start": 218.64,
+      "end": 224.12,
+      "text": "This kind of frank discussion is only possible when those who take part in it know that what"
+    },
+    {
+      "start": 224.12,
+      "end": 226.84,
+      "text": "they say is in strict disconference."
+    },
+    {
+      "start": 226.84,
+      "end": 233.76,
+      "text": "We in a special prosecutor's office argued that there was no such thing as executive privilege"
+    },
+    {
+      "start": 233.76,
+      "end": 240.48,
+      "text": "and that instead the president, like any other person, has the obligation to produce evidence"
+    },
+    {
+      "start": 240.48,
+      "end": 242.08,
+      "text": "when it's subpoenaed."
+    },
+    {
+      "start": 242.08,
+      "end": 248.28,
+      "text": "And Nixon's challenge went all the way to the Supreme Court and Nixon lost unanimously."
+    },
+    {
+      "start": 248.28,
+      "end": 256.92,
+      "text": "The tapes were handed over to the special prosecutor's office."
+    },
+    {
+      "start": 256.92,
+      "end": 258.72,
+      "text": "President Nixon resigned."
+    },
+    {
+      "start": 258.72,
+      "end": 262.6,
+      "text": "I have never been a quitter."
+    },
+    {
+      "start": 262.6,
+      "end": 267.96,
+      "text": "To leave office before my term is completed is abhorrent to every instinct in my body."
+    },
+    {
+      "start": 267.96,
+      "end": 273.4,
+      "text": "The tapes that we had subpoenaed showed that he was up to his armpits in the conspiracy,"
+    },
+    {
+      "start": 273.4,
+      "end": 278.24,
+      "text": "but as president, I must put the interests of America first."
+    },
+    {
+      "start": 278.68,
+      "end": 286.12,
+      "text": "But what the decision actually did was to sustain the existence of something called executive privilege"
+    },
+    {
+      "start": 286.12,
+      "end": 293.08,
+      "text": "and to say it's not simply an evidentiary privilege, it's constitutional and based."
+    },
+    {
+      "start": 293.08,
+      "end": 299.08,
+      "text": "The decision led to Nixon resigning within a couple of weeks, but maybe just as important all these years later."
+    },
+    {
+      "start": 299.08,
+      "end": 304.04,
+      "text": "This court ruling enshrined executive privilege as a formal power of the presidency."
+    },
+    {
+      "start": 304.08,
+      "end": 309.88,
+      "text": "Former president Nixon, not one to let things go apparently, took another case to the Supreme Court"
+    },
+    {
+      "start": 309.88,
+      "end": 314.6,
+      "text": "exerting his executive privilege, even though he was then no longer in office."
+    },
+    {
+      "start": 314.6,
+      "end": 315.88,
+      "text": "No longer in office."
+    },
+    {
+      "start": 315.88,
+      "end": 322.52,
+      "text": "And a few years after he resigned in disgrace, Nixon made a new announcement about his presidential documents."
+    },
+    {
+      "start": 322.52,
+      "end": 329.6,
+      "text": "Shortly after he left office, President Nixon announced since the recordings"
+    },
+    {
+      "start": 329.6,
+      "end": 337.28,
+      "text": "of proven so catastrophic for his presidency and even feared for his historical reputation"
+    },
+    {
+      "start": 337.28,
+      "end": 342.48,
+      "text": "that he was going to destroy all the remaining tape recordings and other documents."
+    },
+    {
+      "start": 342.48,
+      "end": 344.48,
+      "text": "Well, obviously there was a huge clamor."
+    },
+    {
+      "start": 344.48,
+      "end": 347.08,
+      "text": "What else was on those tapes that would be important for history?"
+    },
+    {
+      "start": 347.08,
+      "end": 349.88,
+      "text": "And in that case reached the Supreme Court too."
+    },
+    {
+      "start": 349.88,
+      "end": 358.8,
+      "text": "This case involves the first time in the 200-year history of our republic"
+    },
+    {
+      "start": 358.8,
+      "end": 368.84,
+      "text": "that Congress has seen fit to enact legislation seizing the papers five and a half years"
+    },
+    {
+      "start": 368.84,
+      "end": 373.76,
+      "text": "of the administration of a former president of the United States."
+    },
+    {
+      "start": 373.76,
+      "end": 377.52,
+      "text": "Nixon once again lost and the documents were turned over."
+    },
+    {
+      "start": 377.52,
+      "end": 381.68,
+      "text": "Philip Lakhavara was advising the team fighting Nixon's case this time"
+    },
+    {
+      "start": 381.68,
+      "end": 386.64,
+      "text": "and he points out that 1977 decision had an important caveat."
+    },
+    {
+      "start": 386.64,
+      "end": 392.88,
+      "text": "Executive privilege can extend at least to some extent beyond the term limits of a president."
+    },
+    {
+      "start": 392.88,
+      "end": 393.52,
+      "text": "Oh."
+    },
+    {
+      "start": 393.52,
+      "end": 403.28,
+      "text": "And what the court did in 1977 was extend that to say that assurance of some degree of confidentiality"
+    },
+    {
+      "start": 403.28,
+      "end": 410.8,
+      "text": "will not be effective if it is understood that it will simply end in a few months"
+    },
+    {
+      "start": 410.8,
+      "end": 416.32,
+      "text": "or maybe even two or three years with the end of the administration of the president."
+    },
+    {
+      "start": 416.32,
+      "end": 422.8,
+      "text": "So Kerry, I just want us to pause for a moment and make sure that I am understanding you all correctly."
+    },
+    {
+      "start": 422.8,
+      "end": 427.52,
+      "text": "Former president Richard Nixon lost both of these Supreme Court cases."
+    },
+    {
+      "start": 427.52,
+      "end": 432.16,
+      "text": "He had to hand over his confidential communications, but it sounds like what you all are saying"
+    },
+    {
+      "start": 432.16,
+      "end": 437.12,
+      "text": "is that one of the most important legacies of these two decisions was how it laid the groundwork"
+    },
+    {
+      "start": 437.12,
+      "end": 442.56,
+      "text": "for future presidents to actually argue that they do in fact have executive privilege"
+    },
+    {
+      "start": 442.56,
+      "end": 444.24,
+      "text": "and can limit congressional oversight."
+    },
+    {
+      "start": 444.24,
+      "end": 450.64,
+      "text": "That's right. And since then in the 50 years or so that's followed, we've seen an ongoing struggle"
+    },
+    {
+      "start": 450.64,
+      "end": 455.76,
+      "text": "between the executive branch and the legislative branch over whose power is greater? Who Trump's who?"
+    },
+    {
+      "start": 456.56,
+      "end": 462.08,
+      "text": "Well, that Kerry brings us to today's Supreme Court where there is a conservative supermajority."
+    },
+    {
+      "start": 462.08,
+      "end": 465.04,
+      "text": "Three justices appointed by former president Trump."
+    },
+    {
+      "start": 465.92,
+      "end": 471.84,
+      "text": "What do you know about where they stand on how much executive privilege a president ought to have?"
+    },
+    {
+      "start": 472.48,
+      "end": 476.16,
+      "text": "Well, it's pretty interesting. Many of the conservatives on the court"
+    },
+    {
+      "start": 476.16,
+      "end": 483.2,
+      "text": "subscribe to this theory that's known as the Unitary Executive, which also means a very powerful"
+    },
+    {
+      "start": 483.2,
+      "end": 489.92,
+      "text": "president. The president is not simply head of the executive branch. The president is the"
+    },
+    {
+      "start": 489.92,
+      "end": 497.68,
+      "text": "executive branch. Oh wow. It means almost lethals say why. The president is the state and these"
+    },
+    {
+      "start": 497.68,
+      "end": 503.44,
+      "text": "other branches, especially Congress, they're kind of incidental. They're just out through"
+    },
+    {
+      "start": 503.44,
+      "end": 510.88,
+      "text": "political mischief, but the president is the embodiment of constitutional power of the state."
+    },
+    {
+      "start": 510.88,
+      "end": 516.56,
+      "text": "So, so Kerry, to bring this back to Mr. Kanye West, to be mentioned at the outset, it seems like"
+    },
+    {
+      "start": 516.56,
+      "end": 522.8,
+      "text": "the majority of the Supreme Court does not agree with him. One man should have all that power then."
+    },
+    {
+      "start": 522.8,
+      "end": 528.64,
+      "text": "Well, I think we're going to find out because, you know, there's ongoing litigation both involving"
+    },
+    {
+      "start": 528.64,
+      "end": 534.96,
+      "text": "former president Trump and the national archives and some of Trump's individual aids,"
+    },
+    {
+      "start": 535.84,
+      "end": 542.48,
+      "text": "like Steve Bannon. And I think it's likely that the current Supreme Court is going to end up with"
+    },
+    {
+      "start": 542.48,
+      "end": 546.96,
+      "text": "one of those cases before too long. All right. Then, well, we are going to take a quick break and"
+    },
+    {
+      "start": 546.96,
+      "end": 551.84,
+      "text": "when we get back, we'll look at what this means for Donald Trump's legal battle and how executive"
+    },
+    {
+      "start": 551.84,
+      "end": 559.04,
+      "text": "privilege could be weaponized by both political parties. Every episode of it's been a minute,"
+    },
+    {
+      "start": 559.04,
+      "end": 565.52,
+      "text": "NPR's What's Happening in Culture Podcast starts by asking three questions. Who? How? Why now?"
+    },
+    {
+      "start": 565.52,
+      "end": 570.56,
+      "text": "If the culture's asking it, we're talking about it. At NPR, we stand for your right to be curious"
+    },
+    {
+      "start": 570.56,
+      "end": 575.36,
+      "text": "and indulge your cultural curiosity. Follow it's been a minute wherever you get your podcasts"
+    },
+    {
+      "start": 575.36,
+      "end": 578.16,
+      "text": "and we'll break down the zeitgeisty topics that are filling your feed."
+    },
+    {
+      "start": 578.4,
+      "end": 585.2,
+      "text": "Ann, we're back. And we've got a special guest on the show this now. Victoria Nurse, a law"
+    },
+    {
+      "start": 585.2,
+      "end": 589.92,
+      "text": "professor at Georgetown University. She's an expert on executive privilege. Hi, Victoria."
+    },
+    {
+      "start": 589.92,
+      "end": 596.88,
+      "text": "Hi, Osmo. And Carrie just walked us through the history of where executive privilege comes from."
+    },
+    {
+      "start": 596.88,
+      "end": 601.52,
+      "text": "How other presidents have used executive privilege in the past and how those uses have been"
+    },
+    {
+      "start": 601.52,
+      "end": 606.32,
+      "text": "challenged, which now brings us up to the point where we are today and the current"
+    },
+    {
+      "start": 606.32,
+      "end": 611.04,
+      "text": "tussle between Congress and former president Donald Trump. A congressional committee wants to"
+    },
+    {
+      "start": 611.04,
+      "end": 616.0,
+      "text": "obtain information about Trump's communications leading up to the attack on the Capitol on January"
+    },
+    {
+      "start": 616.0,
+      "end": 622.4,
+      "text": "6th. The former president does not want to grant them any access. So I want to begin by just"
+    },
+    {
+      "start": 622.4,
+      "end": 627.12,
+      "text": "asking a pretty basic question, which is what is his legal argument, the former presidents?"
+    },
+    {
+      "start": 627.12,
+      "end": 632.96,
+      "text": "Well, the former president's argument is that no president is safe if any president or former"
+    },
+    {
+      "start": 632.96,
+      "end": 640.0,
+      "text": "president must talk about the things that happened in the Oval Office. So they want to keep what"
+    },
+    {
+      "start": 640.0,
+      "end": 645.68,
+      "text": "happened in the Oval Office secret. And so the idea is that a former president should be able to"
+    },
+    {
+      "start": 645.68,
+      "end": 652.16,
+      "text": "claim it because it's protecting all presidents past and future. You know, Carrie and I were"
+    },
+    {
+      "start": 652.16,
+      "end": 658.0,
+      "text": "speaking earlier about how the current court is a supreme court that could be sympathetic to"
+    },
+    {
+      "start": 658.08,
+      "end": 663.28,
+      "text": "the idea that president Trump's executive privilege kind of trumps everything else. How do you think"
+    },
+    {
+      "start": 663.28,
+      "end": 670.8,
+      "text": "that this court could rule on this if it reaches them? Well, I commented on the last time that"
+    },
+    {
+      "start": 670.8,
+      "end": 676.56,
+      "text": "president Trump claimed and made an argument against Congress. I thought he would lose."
+    },
+    {
+      "start": 677.68,
+      "end": 682.72,
+      "text": "He did lose, but the Supreme Court made up a special rule that was more favorable to him than"
+    },
+    {
+      "start": 682.72,
+      "end": 687.92,
+      "text": "have existed in the past. So this is when Congress was trying to get his tax returns. Oh yes,"
+    },
+    {
+      "start": 688.48,
+      "end": 696.08,
+      "text": "in the case called Mazar's, the court said that, well, there's a special standard when it applies"
+    },
+    {
+      "start": 696.08,
+      "end": 703.2,
+      "text": "to a president. That case gives the president a higher standard and Congress must need a higher"
+    },
+    {
+      "start": 703.2,
+      "end": 707.52,
+      "text": "standard when it's investigating the president. And that's separate and apart from actually the"
+    },
+    {
+      "start": 707.52,
+      "end": 711.92,
+      "text": "executive privilege claim. This is a claim about any congressional investigation."
+    },
+    {
+      "start": 712.64,
+      "end": 717.12,
+      "text": "Now, I think they're going to lose on that because the purpose of this investigation is in fact"
+    },
+    {
+      "start": 717.12,
+      "end": 722.08,
+      "text": "an investigation, but they could in fact legislate all sorts of things coming out of January 6th and"
+    },
+    {
+      "start": 722.08,
+      "end": 728.64,
+      "text": "through in capital security, the proximity of presidential speeches, you know, and riot control"
+    },
+    {
+      "start": 728.64,
+      "end": 732.72,
+      "text": "and all kinds of things. The ultimate question about executive privilege though is going to be much"
+    },
+    {
+      "start": 732.72,
+      "end": 739.04,
+      "text": "harder. Professor, one of the things I heard you say is that with respect to the January 6th"
+    },
+    {
+      "start": 739.04,
+      "end": 744.72,
+      "text": "investigation in particular, this committee could make a strong showing that there are real"
+    },
+    {
+      "start": 744.72,
+      "end": 752.16,
+      "text": "needs for legislation here. You talked about crowd control and proximity of presidential"
+    },
+    {
+      "start": 752.16,
+      "end": 761.12,
+      "text": "remarks to the certification and possibly other things. It seems to me that at least the lower court"
+    },
+    {
+      "start": 761.12,
+      "end": 768.32,
+      "text": "judge in DC who's ruled on some of this already, Judge Chutkin has found that January 6th is"
+    },
+    {
+      "start": 768.32,
+      "end": 773.92,
+      "text": "different, right? The fact of January 6th and what happened there was so heinous that it made"
+    },
+    {
+      "start": 773.92,
+      "end": 778.56,
+      "text": "Trump some of the arguments from the former president as it's it is different. I mean, we've never"
+    },
+    {
+      "start": 778.56,
+      "end": 782.48,
+      "text": "had an assault like the on the Capitol like that. You know, we had the bonus army surround the"
+    },
+    {
+      "start": 782.48,
+      "end": 788.72,
+      "text": "Capitol, but we never had anyone assault the Capitol like that. I think this is why the court in the"
+    },
+    {
+      "start": 788.72,
+      "end": 794.96,
+      "text": "last case, Mazar's probably made a big mistake because they kept emphasizing the fact that"
+    },
+    {
+      "start": 794.96,
+      "end": 800.96,
+      "text": "it should be for legislation, not for investigation, but the investigative function has always been"
+    },
+    {
+      "start": 800.96,
+      "end": 807.52,
+      "text": "really key to Congress. And it's to preserve itself, it's to preserve the courts, to preserve"
+    },
+    {
+      "start": 807.52,
+      "end": 812.32,
+      "text": "the White House. There are all sorts of reasons why they have that power. And this court is not"
+    },
+    {
+      "start": 812.32,
+      "end": 819.84,
+      "text": "particularly deferential to Congress in my view. And I think that's where they inadvertently"
+    },
+    {
+      "start": 819.84,
+      "end": 824.96,
+      "text": "gave Donald Trump an argument that they'll have to go back on. I mean, I think the judge is right"
+    },
+    {
+      "start": 824.96,
+      "end": 833.44,
+      "text": "that January 6th is different. But if I were a district court judge, I would try to fall within"
+    },
+    {
+      "start": 833.44,
+      "end": 840.56,
+      "text": "the parameters of what the Supreme Court said in Mazar's as well as make the argument that in any"
+    },
+    {
+      "start": 840.56,
+      "end": 846.88,
+      "text": "event, this just shows that the legislative function is not an absolute limit that Congress has"
+    },
+    {
+      "start": 846.88,
+      "end": 851.84,
+      "text": "the power to investigate, and it certainly has the power to investigate and attack on its own"
+    },
+    {
+      "start": 851.84,
+      "end": 858.88,
+      "text": "building. You know, Victoria, I want to ask you, perhaps a broader question more about the politics"
+    },
+    {
+      "start": 858.88,
+      "end": 863.68,
+      "text": "of this situation that we're in right now, because it appears that both Democrats and Republicans"
+    },
+    {
+      "start": 863.68,
+      "end": 868.64,
+      "text": "have argued in favor of executive privilege, and then they have argued against it, you know, if they're"
+    },
+    {
+      "start": 868.64,
+      "end": 873.68,
+      "text": "out of the White House or in the White House. And I am curious, I think to some of our listeners,"
+    },
+    {
+      "start": 874.48,
+      "end": 881.52,
+      "text": "it feels like this is a political tool that is just weaponized opportunistically by both political"
+    },
+    {
+      "start": 881.52,
+      "end": 886.72,
+      "text": "parties. I think the parties, you know, often deployed in different ways, in part because it can"
+    },
+    {
+      "start": 886.72,
+      "end": 891.44,
+      "text": "be used for trivial matters, but it can also be used for really important ones, such as the attack"
+    },
+    {
+      "start": 891.44,
+      "end": 897.44,
+      "text": "on the Capitol. One of the problems here is that the court is the court's ruling. The courts have"
+    },
+    {
+      "start": 897.44,
+      "end": 904.72,
+      "text": "given very little guidance to the political departments about how to manage executive branch"
+    },
+    {
+      "start": 904.72,
+      "end": 910.48,
+      "text": "and congressional conflicts. In fact, the nicks and cases that you heard about earlier, they basically"
+    },
+    {
+      "start": 910.48,
+      "end": 915.76,
+      "text": "gave the courts the authority to decide these executive privilege claims. In a certain context,"
+    },
+    {
+      "start": 915.76,
+      "end": 920.56,
+      "text": "that was a criminal trial right at the Watergate burglars, but that case has since been"
+    },
+    {
+      "start": 921.28,
+      "end": 930.56,
+      "text": "used to sort of present this theory that the executive in the Congress should come to some"
+    },
+    {
+      "start": 930.56,
+      "end": 936.32,
+      "text": "kind of a combination or some kind of agreement. And then if they can't come to some kind of"
+    },
+    {
+      "start": 936.32,
+      "end": 941.52,
+      "text": "agreement, then the judge will decide. In the low profile cases, and I've been in the White House"
+    },
+    {
+      "start": 941.52,
+      "end": 947.04,
+      "text": "and done this, you know, you will work it out. Like someone asked for x, y and z that could in"
+    },
+    {
+      "start": 947.04,
+      "end": 951.84,
+      "text": "the rebe subject to executive privilege, and you work it out, you know, you say, oh, well, you"
+    },
+    {
+      "start": 951.84,
+      "end": 956.96,
+      "text": "can see this, but you have to go to the Justice Department and look at it in camera and, you know,"
+    },
+    {
+      "start": 956.96,
+      "end": 962.24,
+      "text": "all sorts of other things, you know, if it has some sensitivity for national security reasons,"
+    },
+    {
+      "start": 962.24,
+      "end": 968.64,
+      "text": "for example. But if it's a high profile issue, then it gets into the newspapers and everybody is,"
+    },
+    {
+      "start": 968.64,
+      "end": 975.44,
+      "text": "you know, making large claims, the difference in the Donald Trump case. And I think listeners should"
+    },
+    {
+      "start": 975.44,
+      "end": 981.36,
+      "text": "pay attention to this is his lawyers have consistently pushed the law in a direction for which"
+    },
+    {
+      "start": 982.0,
+      "end": 988.72,
+      "text": "there's not a lot of president. You know, the DC Circuit Court is going to hear on November 30"
+    },
+    {
+      "start": 988.72,
+      "end": 994.0,
+      "text": "of some arguments that former president Trump is making with respect to the national archives"
+    },
+    {
+      "start": 994.0,
+      "end": 1000.0,
+      "text": "in his records. And some people have argued even though the courts are moving pretty swiftly here"
+    },
+    {
+      "start": 1000.08,
+      "end": 1007.36,
+      "text": "for courts, that Trump may be in the mind of trying to run out the clock until Congress changes"
+    },
+    {
+      "start": 1007.36,
+      "end": 1012.56,
+      "text": "hands next year if it does. Do you think the courts may move slowly enough that that is the outcome"
+    },
+    {
+      "start": 1012.56,
+      "end": 1018.96,
+      "text": "here? I think courts are actually realizing that they've become the ponds. Courts can decide"
+    },
+    {
+      "start": 1018.96,
+      "end": 1025.2,
+      "text": "things they did during the Nixon era very expeditiously if they so choose. They are likely to do that"
+    },
+    {
+      "start": 1025.2,
+      "end": 1032.48,
+      "text": "if they think the case is pretty well settled. And, you know, the ban in case is very clear"
+    },
+    {
+      "start": 1033.12,
+      "end": 1038.48,
+      "text": "as far as the other claims, well, we'll see. We'll see if the Supreme Court is now a different"
+    },
+    {
+      "start": 1038.48,
+      "end": 1045.68,
+      "text": "court than the one that decided the Nixon cases. That is the question. That is the $64,000 question."
+    },
+    {
+      "start": 1045.68,
+      "end": 1050.08,
+      "text": "All right, Victoria, thanks again very much for taking the time. We really appreciate it."
+    },
+    {
+      "start": 1050.08,
+      "end": 1054.72,
+      "text": "Thank you, asthma. Victorian nurse is a professor at the Georgetown Law Center."
+    },
+    {
+      "start": 1055.36,
+      "end": 1060.32,
+      "text": "I must ma Khaled, I cover the White House. And I'm Perry Johnson, National Justice Correspondent."
+    },
+    {
+      "start": 1060.32,
+      "end": 1064.4,
+      "text": "And thank you all, as always, for listening to the NPR Politics podcast."
+    },
+    {
+      "start": 1072.56,
+      "end": 1079.44,
+      "text": "Every story from shortwave NPR Science podcast starts with a question. Like, why do we have nightmares?"
+    },
+    {
+      "start": 1079.44,
+      "end": 1086.4,
+      "text": "How does AI affect my energy bill? At NPR, we are here for your right to be curious about the world"
+    },
+    {
+      "start": 1086.4,
+      "end": 1091.2,
+      "text": "around you. Follow shortwave wherever you get your podcasts because the more you ask,"
+    },
+    {
+      "start": 1091.84,
+      "end": 1095.36,
+      "text": "the more interesting the world gets."
+    }
+  ],
+  "full_text": "This is our glass. On this American life, one thing we like is a good mystery. Sometimes about really big things, but most times, the little mysteries are the best. Our lost and found is currently filled with pants. I don't know, I've never seen this happen. This is true. Mysteries have every size, each week, this American life, wherever you get your podcasts. Hey there, it's the NPR Politics Podcast. I'm Asma Khalid, I cover the White House. And I'm Carrie Johnson, National Justice Correspondent. And this is the docket, our ongoing series where we break down the big legal questions of the day. Kanye West once wrapped, no one man should have all that power. And sure, Kanye's political past is strange, to say the least. But some legal scholars might agree with him when it comes to executive privilege. Executive privilege is the very question of how much power the president has to resist oversight and keep his confidential communications private. And this is timely because Carrie right now former president Donald Trump is arguing that even though he's not in office, his communications with his advisors should remain confidential. That's right. The January 6 congressional committee wants access to some of these communications Trump was having leading up to the attack on the Capitol. And Trump has done two major things so far. He sued the National Archives to prevent the release of his papers to Congress. And he's directed his aides, his former aides not to provide documents or sit for depositions from the January 6 committee. And we're going to talk about how the legal battle for Trump may play out. But to understand it, we have to go back to 1974 and a Supreme Court case that laid the foundation for today. The Constitution does not expressly mention executive privilege, but presidents have long claimed it. Even the very first president, George Washington claimed he had privilege over congressional oversight. Then in 1974, though, the Supreme Court expressly mentioned executive privilege because of the Watergate's scandal. Good evening, the biggest White House scandal in a century, the Watergate scandal broke wide open today. Remember in 1972, Republican operatives broke into the Democratic National Committee office at the Watergate Hotel and they got busted because they weren't very good burglars. Those operatives were eventually linked to the Nixon administration. And a special prosecutor was assigned to investigate how far up the ladder this whole conspiracy may have gone. We had the special prosecutor's office had in two rounds of subpoenas sought the production by President Nixon of some oral recordings that had been done in the White House in the actual Oval Office and in President's private office. That's Philip Locke of Arra. He was counseled to the special prosecutor investigating Watergate. The special prosecutor subpoenaed the president's records, including audio tapes recorded by the White House, but they ran into a big roadblock. The president refused to comply and claimed something called executive privilege. Each day, a president of the United States is required to make difficult decisions on grave issues. It is absolutely necessary if the president is to be able to do his job as the country expects that he be able to talk openly and candidly with his advisors about issues and individuals. This kind of frank discussion is only possible when those who take part in it know that what they say is in strict disconference. We in a special prosecutor's office argued that there was no such thing as executive privilege and that instead the president, like any other person, has the obligation to produce evidence when it's subpoenaed. And Nixon's challenge went all the way to the Supreme Court and Nixon lost unanimously. The tapes were handed over to the special prosecutor's office. President Nixon resigned. I have never been a quitter. To leave office before my term is completed is abhorrent to every instinct in my body. The tapes that we had subpoenaed showed that he was up to his armpits in the conspiracy, but as president, I must put the interests of America first. But what the decision actually did was to sustain the existence of something called executive privilege and to say it's not simply an evidentiary privilege, it's constitutional and based. The decision led to Nixon resigning within a couple of weeks, but maybe just as important all these years later. This court ruling enshrined executive privilege as a formal power of the presidency. Former president Nixon, not one to let things go apparently, took another case to the Supreme Court exerting his executive privilege, even though he was then no longer in office. No longer in office. And a few years after he resigned in disgrace, Nixon made a new announcement about his presidential documents. Shortly after he left office, President Nixon announced since the recordings of proven so catastrophic for his presidency and even feared for his historical reputation that he was going to destroy all the remaining tape recordings and other documents. Well, obviously there was a huge clamor. What else was on those tapes that would be important for history? And in that case reached the Supreme Court too. This case involves the first time in the 200-year history of our republic that Congress has seen fit to enact legislation seizing the papers five and a half years of the administration of a former president of the United States. Nixon once again lost and the documents were turned over. Philip Lakhavara was advising the team fighting Nixon's case this time and he points out that 1977 decision had an important caveat. Executive privilege can extend at least to some extent beyond the term limits of a president. Oh. And what the court did in 1977 was extend that to say that assurance of some degree of confidentiality will not be effective if it is understood that it will simply end in a few months or maybe even two or three years with the end of the administration of the president. So Kerry, I just want us to pause for a moment and make sure that I am understanding you all correctly. Former president Richard Nixon lost both of these Supreme Court cases. He had to hand over his confidential communications, but it sounds like what you all are saying is that one of the most important legacies of these two decisions was how it laid the groundwork for future presidents to actually argue that they do in fact have executive privilege and can limit congressional oversight. That's right. And since then in the 50 years or so that's followed, we've seen an ongoing struggle between the executive branch and the legislative branch over whose power is greater? Who Trump's who? Well, that Kerry brings us to today's Supreme Court where there is a conservative supermajority. Three justices appointed by former president Trump. What do you know about where they stand on how much executive privilege a president ought to have? Well, it's pretty interesting. Many of the conservatives on the court subscribe to this theory that's known as the Unitary Executive, which also means a very powerful president. The president is not simply head of the executive branch. The president is the executive branch. Oh wow. It means almost lethals say why. The president is the state and these other branches, especially Congress, they're kind of incidental. They're just out through political mischief, but the president is the embodiment of constitutional power of the state. So, so Kerry, to bring this back to Mr. Kanye West, to be mentioned at the outset, it seems like the majority of the Supreme Court does not agree with him. One man should have all that power then. Well, I think we're going to find out because, you know, there's ongoing litigation both involving former president Trump and the national archives and some of Trump's individual aids, like Steve Bannon. And I think it's likely that the current Supreme Court is going to end up with one of those cases before too long. All right. Then, well, we are going to take a quick break and when we get back, we'll look at what this means for Donald Trump's legal battle and how executive privilege could be weaponized by both political parties. Every episode of it's been a minute, NPR's What's Happening in Culture Podcast starts by asking three questions. Who? How? Why now? If the culture's asking it, we're talking about it. At NPR, we stand for your right to be curious and indulge your cultural curiosity. Follow it's been a minute wherever you get your podcasts and we'll break down the zeitgeisty topics that are filling your feed. Ann, we're back. And we've got a special guest on the show this now. Victoria Nurse, a law professor at Georgetown University. She's an expert on executive privilege. Hi, Victoria. Hi, Osmo. And Carrie just walked us through the history of where executive privilege comes from. How other presidents have used executive privilege in the past and how those uses have been challenged, which now brings us up to the point where we are today and the current tussle between Congress and former president Donald Trump. A congressional committee wants to obtain information about Trump's communications leading up to the attack on the Capitol on January 6th. The former president does not want to grant them any access. So I want to begin by just asking a pretty basic question, which is what is his legal argument, the former presidents? Well, the former president's argument is that no president is safe if any president or former president must talk about the things that happened in the Oval Office. So they want to keep what happened in the Oval Office secret. And so the idea is that a former president should be able to claim it because it's protecting all presidents past and future. You know, Carrie and I were speaking earlier about how the current court is a supreme court that could be sympathetic to the idea that president Trump's executive privilege kind of trumps everything else. How do you think that this court could rule on this if it reaches them? Well, I commented on the last time that president Trump claimed and made an argument against Congress. I thought he would lose. He did lose, but the Supreme Court made up a special rule that was more favorable to him than have existed in the past. So this is when Congress was trying to get his tax returns. Oh yes, in the case called Mazar's, the court said that, well, there's a special standard when it applies to a president. That case gives the president a higher standard and Congress must need a higher standard when it's investigating the president. And that's separate and apart from actually the executive privilege claim. This is a claim about any congressional investigation. Now, I think they're going to lose on that because the purpose of this investigation is in fact an investigation, but they could in fact legislate all sorts of things coming out of January 6th and through in capital security, the proximity of presidential speeches, you know, and riot control and all kinds of things. The ultimate question about executive privilege though is going to be much harder. Professor, one of the things I heard you say is that with respect to the January 6th investigation in particular, this committee could make a strong showing that there are real needs for legislation here. You talked about crowd control and proximity of presidential remarks to the certification and possibly other things. It seems to me that at least the lower court judge in DC who's ruled on some of this already, Judge Chutkin has found that January 6th is different, right? The fact of January 6th and what happened there was so heinous that it made Trump some of the arguments from the former president as it's it is different. I mean, we've never had an assault like the on the Capitol like that. You know, we had the bonus army surround the Capitol, but we never had anyone assault the Capitol like that. I think this is why the court in the last case, Mazar's probably made a big mistake because they kept emphasizing the fact that it should be for legislation, not for investigation, but the investigative function has always been really key to Congress. And it's to preserve itself, it's to preserve the courts, to preserve the White House. There are all sorts of reasons why they have that power. And this court is not particularly deferential to Congress in my view. And I think that's where they inadvertently gave Donald Trump an argument that they'll have to go back on. I mean, I think the judge is right that January 6th is different. But if I were a district court judge, I would try to fall within the parameters of what the Supreme Court said in Mazar's as well as make the argument that in any event, this just shows that the legislative function is not an absolute limit that Congress has the power to investigate, and it certainly has the power to investigate and attack on its own building. You know, Victoria, I want to ask you, perhaps a broader question more about the politics of this situation that we're in right now, because it appears that both Democrats and Republicans have argued in favor of executive privilege, and then they have argued against it, you know, if they're out of the White House or in the White House. And I am curious, I think to some of our listeners, it feels like this is a political tool that is just weaponized opportunistically by both political parties. I think the parties, you know, often deployed in different ways, in part because it can be used for trivial matters, but it can also be used for really important ones, such as the attack on the Capitol. One of the problems here is that the court is the court's ruling. The courts have given very little guidance to the political departments about how to manage executive branch and congressional conflicts. In fact, the nicks and cases that you heard about earlier, they basically gave the courts the authority to decide these executive privilege claims. In a certain context, that was a criminal trial right at the Watergate burglars, but that case has since been used to sort of present this theory that the executive in the Congress should come to some kind of a combination or some kind of agreement. And then if they can't come to some kind of agreement, then the judge will decide. In the low profile cases, and I've been in the White House and done this, you know, you will work it out. Like someone asked for x, y and z that could in the rebe subject to executive privilege, and you work it out, you know, you say, oh, well, you can see this, but you have to go to the Justice Department and look at it in camera and, you know, all sorts of other things, you know, if it has some sensitivity for national security reasons, for example. But if it's a high profile issue, then it gets into the newspapers and everybody is, you know, making large claims, the difference in the Donald Trump case. And I think listeners should pay attention to this is his lawyers have consistently pushed the law in a direction for which there's not a lot of president. You know, the DC Circuit Court is going to hear on November 30 of some arguments that former president Trump is making with respect to the national archives in his records. And some people have argued even though the courts are moving pretty swiftly here for courts, that Trump may be in the mind of trying to run out the clock until Congress changes hands next year if it does. Do you think the courts may move slowly enough that that is the outcome here? I think courts are actually realizing that they've become the ponds. Courts can decide things they did during the Nixon era very expeditiously if they so choose. They are likely to do that if they think the case is pretty well settled. And, you know, the ban in case is very clear as far as the other claims, well, we'll see. We'll see if the Supreme Court is now a different court than the one that decided the Nixon cases. That is the question. That is the $64,000 question. All right, Victoria, thanks again very much for taking the time. We really appreciate it. Thank you, asthma. Victorian nurse is a professor at the Georgetown Law Center. I must ma Khaled, I cover the White House. And I'm Perry Johnson, National Justice Correspondent. And thank you all, as always, for listening to the NPR Politics podcast. Every story from shortwave NPR Science podcast starts with a question. Like, why do we have nightmares? How does AI affect my energy bill? At NPR, we are here for your right to be curious about the world around you. Follow shortwave wherever you get your podcasts because the more you ask, the more interesting the world gets."
+}

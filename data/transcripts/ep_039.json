@@ -1,0 +1,898 @@
+{
+  "language": "en",
+  "language_probability": 0.999,
+  "duration_sec": 752.74,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 19.2,
+      "text": "It's the 10% happier podcast, I'm Dan Harris."
+    },
+    {
+      "start": 19.2,
+      "end": 21.72,
+      "text": "Hello everybody, how are we doing?"
+    },
+    {
+      "start": 21.72,
+      "end": 26.24,
+      "text": "The regular listeners of this podcast know that we've been experimenting with our Friday"
+    },
+    {
+      "start": 26.24,
+      "end": 32.48,
+      "text": "episodes lately, sometimes we drop a guided meditation from me or one of my friends,"
+    },
+    {
+      "start": 32.48,
+      "end": 37.8,
+      "text": "sometimes we give you little snippets of our community Q&A sessions that we do over"
+    },
+    {
+      "start": 37.8,
+      "end": 42.56,
+      "text": "on Substack, Dan Harris.com, sometimes we do a behind-the-scenes episode with producers"
+    },
+    {
+      "start": 42.56,
+      "end": 45.56,
+      "text": "from our team, anyway, we're experimenting."
+    },
+    {
+      "start": 45.56,
+      "end": 48.4,
+      "text": "Today we're trying something completely new and different."
+    },
+    {
+      "start": 48.4,
+      "end": 53.52,
+      "text": "I'm going to read to you a short essay that I wrote over on Substack with some ideas about"
+    },
+    {
+      "start": 53.52,
+      "end": 58.0,
+      "text": "how to work with your mind in this fraught political moment."
+    },
+    {
+      "start": 58.0,
+      "end": 62.24,
+      "text": "Full disclosure, I wrote this back in mid-March, but things are still pretty fucking crazy,"
+    },
+    {
+      "start": 62.24,
+      "end": 66.16,
+      "text": "so the advice here is both relevant and evergreen."
+    },
+    {
+      "start": 66.16,
+      "end": 71.12,
+      "text": "Regardless of who you voted for or what your particular political priors might be, it's"
+    },
+    {
+      "start": 71.12,
+      "end": 76.32,
+      "text": "pretty clear that we're in uncharted waters here and we're in a highly charged and polarized"
+    },
+    {
+      "start": 76.32,
+      "end": 81.64,
+      "text": "environment, but while the particulars of the situation may be unique, none of this is"
+    },
+    {
+      "start": 81.64,
+      "end": 82.64,
+      "text": "truly new."
+    },
+    {
+      "start": 82.64,
+      "end": 89.2,
+      "text": "The Buddha and other smart people pointed out thousands of years ago that everything changes."
+    },
+    {
+      "start": 89.2,
+      "end": 94.88,
+      "text": "And being in touch with that fundamental but often overlooked truth can be very helpful."
+    },
+    {
+      "start": 94.88,
+      "end": 99.84,
+      "text": "So we're going to talk about how to do that and several other ideas I have for staying"
+    },
+    {
+      "start": 99.84,
+      "end": 103.6,
+      "text": "sane and insane times coming up."
+    },
+    {
+      "start": 103.6,
+      "end": 106.32,
+      "text": "Before we get started, I just want to let you know about something very cool that we're"
+    },
+    {
+      "start": 106.32,
+      "end": 108.88,
+      "text": "going to be doing in the second half of May."
+    },
+    {
+      "start": 108.92,
+      "end": 114.84,
+      "text": "We are going to be doing a live meditation mini-series each weekday from Monday, May 19th"
+    },
+    {
+      "start": 114.84,
+      "end": 118.28,
+      "text": "to Friday, May 23rd at 4 p.m. Eastern."
+    },
+    {
+      "start": 118.28,
+      "end": 122.32,
+      "text": "I will be leading a short guided meditation and then I'll be taking your questions."
+    },
+    {
+      "start": 122.32,
+      "end": 126.92,
+      "text": "The whole mini-series is going to center around a set of practices that I often refer to"
+    },
+    {
+      "start": 126.92,
+      "end": 130.28,
+      "text": "as the Buddhist antidote to anxiety, and I'm not making this up."
+    },
+    {
+      "start": 130.28,
+      "end": 134.96,
+      "text": "One of the key practices that I'll be teaching is loving kindness meditation, which the"
+    },
+    {
+      "start": 134.96,
+      "end": 139.52,
+      "text": "story goes was invented by the Buddha to help his monks who were dealing with a lot"
+    },
+    {
+      "start": 139.52,
+      "end": 140.52,
+      "text": "of fear."
+    },
+    {
+      "start": 140.52,
+      "end": 146.96,
+      "text": "And loving kindness is part of a family of four related practices known as the Brahma-Viharas"
+    },
+    {
+      "start": 146.96,
+      "end": 148.8,
+      "text": "or the divine abodes."
+    },
+    {
+      "start": 148.8,
+      "end": 152.88,
+      "text": "I will admit, when I first encountered these practices which are designed around cultivating"
+    },
+    {
+      "start": 152.88,
+      "end": 156.88,
+      "text": "loving kindness, compassion, something called sympathetic joy, and also equanimity."
+    },
+    {
+      "start": 156.88,
+      "end": 162.92,
+      "text": "When I first ran into these practices, as you might imagine, a little reflexively"
+    },
+    {
+      "start": 162.92,
+      "end": 167.88,
+      "text": "judgmental and dismissive, but I have really come to embrace these practices in a huge"
+    },
+    {
+      "start": 167.88,
+      "end": 173.0,
+      "text": "way over time, and they've had a massive impact on my life, and, by the way, they've now"
+    },
+    {
+      "start": 173.0,
+      "end": 177.96,
+      "text": "been studied quite extensively in the labs and have been shown particularly loving kindness"
+    },
+    {
+      "start": 177.96,
+      "end": 182.8,
+      "text": "practice to have physiological, psychological, and even behavioral benefits."
+    },
+    {
+      "start": 182.8,
+      "end": 185.88,
+      "text": "Anyway, this is all happening over at Dan Harris.com."
+    },
+    {
+      "start": 185.88,
+      "end": 190.92,
+      "text": "Like I said, Monday through Friday, the week of May 19th, like any good drug dealer, the"
+    },
+    {
+      "start": 190.92,
+      "end": 196.44,
+      "text": "first dose will be free, so Monday's session will be open to everybody, and then, for the"
+    },
+    {
+      "start": 196.44,
+      "end": 199.56,
+      "text": "rest of the week, you have to be a paid subscriber."
+    },
+    {
+      "start": 199.56,
+      "end": 203.28,
+      "text": "So head on over to Dan Harris.com and check it out."
+    },
+    {
+      "start": 203.28,
+      "end": 204.28,
+      "text": "Hey, it's Dan."
+    },
+    {
+      "start": 204.28,
+      "end": 206.72,
+      "text": "I just want to tell you about something I'm really proud of."
+    },
+    {
+      "start": 206.72,
+      "end": 213.16,
+      "text": "The new community we are building over on my new app, which is called 10% with Dan Harris."
+    },
+    {
+      "start": 213.16,
+      "end": 216.36,
+      "text": "Here's something I believe with no reservation."
+    },
+    {
+      "start": 216.36,
+      "end": 219.68,
+      "text": "Taking care of your own mind is not selfish."
+    },
+    {
+      "start": 219.68,
+      "end": 223.8,
+      "text": "It's actually essential if you want to show up for the world, if you want to deal with"
+    },
+    {
+      "start": 223.8,
+      "end": 226.12,
+      "text": "the various emergencies on the planet right now."
+    },
+    {
+      "start": 226.12,
+      "end": 230.4,
+      "text": "There is, in fact, a geopolitical case for you to get your shit together."
+    },
+    {
+      "start": 230.4,
+      "end": 233.44,
+      "text": "In other words, taking care of your own mind is good citizenship."
+    },
+    {
+      "start": 233.44,
+      "end": 235.76,
+      "text": "I think about it like an upward spiral."
+    },
+    {
+      "start": 235.76,
+      "end": 240.28,
+      "text": "You train your mind that makes you happier and less reactive, because you're steadier."
+    },
+    {
+      "start": 240.28,
+      "end": 245.6,
+      "text": "That improves your relationships with everybody around you, and because relationships are crucial"
+    },
+    {
+      "start": 245.6,
+      "end": 249.44,
+      "text": "to human happiness, you get even happier, then your relationships get even better, and"
+    },
+    {
+      "start": 249.44,
+      "end": 250.44,
+      "text": "you get happier."
+    },
+    {
+      "start": 250.44,
+      "end": 254.24,
+      "text": "Our mission over at this new app is to guide you through this process, with a growing"
+    },
+    {
+      "start": 254.24,
+      "end": 259.36,
+      "text": "library of meditations from world-class teachers like Seven Eyed Slassey and Joseph Goldstein"
+    },
+    {
+      "start": 259.36,
+      "end": 260.68,
+      "text": "and on and on."
+    },
+    {
+      "start": 260.68,
+      "end": 266.64,
+      "text": "Also add free access to our full podcast archive, exclusive live stream events where we guide"
+    },
+    {
+      "start": 266.64,
+      "end": 268.36,
+      "text": "meditations and take your questions."
+    },
+    {
+      "start": 268.36,
+      "end": 270.64,
+      "text": "We do those every week and much more."
+    },
+    {
+      "start": 270.64,
+      "end": 272.24,
+      "text": "Head on over to Dan Harris.com."
+    },
+    {
+      "start": 272.24,
+      "end": 276.44,
+      "text": "You can try it for two weeks free, and if you cannot afford a subscription, we'll give"
+    },
+    {
+      "start": 276.44,
+      "end": 278.96,
+      "text": "you one no questions asked."
+    },
+    {
+      "start": 278.96,
+      "end": 281.28,
+      "text": "All right, we're back."
+    },
+    {
+      "start": 281.28,
+      "end": 286.44,
+      "text": "Every year, usually January, February, and March, the great Buddhist teacher and my longtime"
+    },
+    {
+      "start": 286.44,
+      "end": 292.6,
+      "text": "friend and mentor, Joseph Goldstein, does a three-month, solo, silent meditation retreat"
+    },
+    {
+      "start": 292.6,
+      "end": 294.68,
+      "text": "at his home in rural Massachusetts."
+    },
+    {
+      "start": 294.68,
+      "end": 298.96,
+      "text": "Occasionally, even though he's on retreat, he will send me an email or a text."
+    },
+    {
+      "start": 298.96,
+      "end": 301.68,
+      "text": "Technically, you're not supposed to be using technology on retreat, but when you're"
+    },
+    {
+      "start": 301.68,
+      "end": 306.32,
+      "text": "Joseph and you've been practicing for nearly 60 years, you get to bend the rules."
+    },
+    {
+      "start": 306.36,
+      "end": 311.44,
+      "text": "Anyway, in the middle of Joseph's most recent retreat, I got an email from him with a poem"
+    },
+    {
+      "start": 311.44,
+      "end": 315.8,
+      "text": "he had just written, a little context here, about five or six years ago when he was 75"
+    },
+    {
+      "start": 315.8,
+      "end": 316.8,
+      "text": "years old."
+    },
+    {
+      "start": 316.8,
+      "end": 320.96,
+      "text": "Joseph started to write poetry seemingly out of nowhere."
+    },
+    {
+      "start": 320.96,
+      "end": 325.88,
+      "text": "As he describes it, the words started coming to him out of a void like a channel had opened"
+    },
+    {
+      "start": 325.88,
+      "end": 326.88,
+      "text": "up for him."
+    },
+    {
+      "start": 326.88,
+      "end": 332.2,
+      "text": "By the way, I recently had a whole podcast conversation with Joseph about his adventures"
+    },
+    {
+      "start": 332.2,
+      "end": 333.2,
+      "text": "in poetry."
+    },
+    {
+      "start": 333.2,
+      "end": 334.88,
+      "text": "I'll drop a link to that in the show notes."
+    },
+    {
+      "start": 334.88,
+      "end": 337.32,
+      "text": "Up back to the poem he recently sent me."
+    },
+    {
+      "start": 337.32,
+      "end": 341.84,
+      "text": "In my opinion, it may be his most powerful poem yet."
+    },
+    {
+      "start": 341.84,
+      "end": 346.48,
+      "text": "And I've found it incredibly helpful for dealing with all of the political tumult we've"
+    },
+    {
+      "start": 346.48,
+      "end": 347.48,
+      "text": "been experiencing."
+    },
+    {
+      "start": 347.48,
+      "end": 350.88,
+      "text": "So I'm going to read it to you, and then on the other side, I'm going to talk about"
+    },
+    {
+      "start": 350.88,
+      "end": 355.76,
+      "text": "three practical takeaways that I've found very helpful in my own life."
+    },
+    {
+      "start": 355.76,
+      "end": 360.56,
+      "text": "So I'm going to start by reading it, and it's called Venus in the Western Sky."
+    },
+    {
+      "start": 360.56,
+      "end": 364.52,
+      "text": "Venus in the Western Sky, my companion in its brightest month."
+    },
+    {
+      "start": 364.52,
+      "end": 371.04,
+      "text": "A diamond cool radiance lingers above the horizon, reminding me in the words of the poet"
+    },
+    {
+      "start": 371.04,
+      "end": 377.36,
+      "text": "to care and not to care as all the earthbound madness engulfs our lives."
+    },
+    {
+      "start": 377.36,
+      "end": 383.6,
+      "text": "Steady, faithful, a light in the darkness as the day morphs into night."
+    },
+    {
+      "start": 383.6,
+      "end": 384.6,
+      "text": "All right."
+    },
+    {
+      "start": 384.6,
+      "end": 385.6,
+      "text": "So that's the poem."
+    },
+    {
+      "start": 385.6,
+      "end": 386.6,
+      "text": "It's a quickie."
+    },
+    {
+      "start": 386.6,
+      "end": 392.76,
+      "text": "To me, there are three practical and actionable takeaways here when it comes to surviving the"
+    },
+    {
+      "start": 392.76,
+      "end": 395.76,
+      "text": "earthbound madness that Joseph references."
+    },
+    {
+      "start": 395.76,
+      "end": 398.52,
+      "text": "The first is the power of perspective."
+    },
+    {
+      "start": 398.52,
+      "end": 406.0,
+      "text": "Personally, I find it genuinely helpful to view current events through the lens of Venus."
+    },
+    {
+      "start": 406.0,
+      "end": 410.76,
+      "text": "Joseph, who's definitely not a theist, also sometimes talks about viewing the ups and"
+    },
+    {
+      "start": 410.76,
+      "end": 413.68,
+      "text": "downs of our lives through the God perspective."
+    },
+    {
+      "start": 413.68,
+      "end": 418.52,
+      "text": "It can pull you out of your ruts and broaden your view."
+    },
+    {
+      "start": 418.52,
+      "end": 424.24,
+      "text": "In fact, Joseph's reference to Venus reminded me of another of his common rifts."
+    },
+    {
+      "start": 424.24,
+      "end": 429.96,
+      "text": "In many of Joseph's Dharma talks, he talks about a famous picture called the pale blue dot."
+    },
+    {
+      "start": 429.96,
+      "end": 434.8,
+      "text": "It's a picture of planet earth that was taken from Voyager 1 back in 1990."
+    },
+    {
+      "start": 434.8,
+      "end": 438.6,
+      "text": "Carl Sagan wrote some excellent lines about the pale blue dot."
+    },
+    {
+      "start": 438.6,
+      "end": 442.52,
+      "text": "I'm going to read those lines because I think they're relevant to this takeaway about"
+    },
+    {
+      "start": 442.52,
+      "end": 444.36,
+      "text": "the power of perspective."
+    },
+    {
+      "start": 444.36,
+      "end": 445.36,
+      "text": "Here we go."
+    },
+    {
+      "start": 445.36,
+      "end": 446.64,
+      "text": "Look at that dot."
+    },
+    {
+      "start": 446.64,
+      "end": 447.64,
+      "text": "That's here."
+    },
+    {
+      "start": 447.64,
+      "end": 448.64,
+      "text": "That's home."
+    },
+    {
+      "start": 448.64,
+      "end": 449.64,
+      "text": "That's us."
+    },
+    {
+      "start": 449.64,
+      "end": 454.0,
+      "text": "On it, everyone you love, everyone you know, everyone you've ever heard of, every human"
+    },
+    {
+      "start": 454.0,
+      "end": 457.8,
+      "text": "being whoever was, lived out their lives."
+    },
+    {
+      "start": 457.8,
+      "end": 463.8,
+      "text": "The aggregate of our joy and suffering, thousands of confident religions, ideologies and economic"
+    },
+    {
+      "start": 463.8,
+      "end": 468.96,
+      "text": "doctrines, every hunter and forger, every hero and coward, every creator, and destroyer"
+    },
+    {
+      "start": 468.96,
+      "end": 473.98,
+      "text": "of civilization, every king and peasant, every young couple in love, every mother and"
+    },
+    {
+      "start": 473.98,
+      "end": 480.42,
+      "text": "father, hopeful child, inventor and explorer, every teacher of morals, every corrupt politician,"
+    },
+    {
+      "start": 480.42,
+      "end": 485.74,
+      "text": "every superstar, every supreme leader, every saint and sinner, in the history of our"
+    },
+    {
+      "start": 485.74,
+      "end": 492.14,
+      "text": "species lived here on a moat of dust suspended in a sunbeam."
+    },
+    {
+      "start": 492.14,
+      "end": 496.34,
+      "text": "It has been said that astronomy is a humbling and character building experience."
+    },
+    {
+      "start": 496.34,
+      "end": 501.58,
+      "text": "There's perhaps no better demonstration of the folly of human conceits than this distant"
+    },
+    {
+      "start": 501.58,
+      "end": 504.22,
+      "text": "image of our tiny world."
+    },
+    {
+      "start": 504.22,
+      "end": 509.38,
+      "text": "To me it underscores our responsibility to deal more kindly with one another and to"
+    },
+    {
+      "start": 509.38,
+      "end": 515.98,
+      "text": "preserve and cherish the pale blue dot, the only home we've ever known."
+    },
+    {
+      "start": 515.98,
+      "end": 522.58,
+      "text": "I love those lines from Carl Sagan and again, it goes right back to the power of perspective"
+    },
+    {
+      "start": 522.58,
+      "end": 526.7,
+      "text": "that we get from Joseph's most recent poem."
+    },
+    {
+      "start": 526.78,
+      "end": 533.26,
+      "text": "As I mentioned, there are three takeaways that I think would be reasonably easy to operationalize"
+    },
+    {
+      "start": 533.26,
+      "end": 534.26,
+      "text": "here."
+    },
+    {
+      "start": 534.26,
+      "end": 541.22,
+      "text": "The second is this notion of caring and not caring or to care and not to care those lines,"
+    },
+    {
+      "start": 541.22,
+      "end": 545.86,
+      "text": "which really are, in my opinion, at the heart of Joseph's poem, come from another poet,"
+    },
+    {
+      "start": 545.86,
+      "end": 551.5,
+      "text": "a only slightly better known poet named T.S. Eliot, in one of his most famous poems called"
+    },
+    {
+      "start": 551.5,
+      "end": 557.3,
+      "text": "Ash Wednesday, Eliot uses the line, teach us to care and not to care."
+    },
+    {
+      "start": 557.3,
+      "end": 561.14,
+      "text": "And in my opinion, this paradox is at the heart of living a sane life."
+    },
+    {
+      "start": 561.14,
+      "end": 565.82,
+      "text": "On the one hand, it is true that we live on a moat of dust and that our lives are fleeting"
+    },
+    {
+      "start": 565.82,
+      "end": 570.82,
+      "text": "and impermanent, as it says in the diamond sutra, this existence is like a star at dawn,"
+    },
+    {
+      "start": 570.82,
+      "end": 576.62,
+      "text": "a bubble in a stream, a flash of lightning in a summer cloud, a flickering lamp, a phantom,"
+    },
+    {
+      "start": 576.62,
+      "end": 578.18,
+      "text": "and a dream."
+    },
+    {
+      "start": 578.18,
+      "end": 579.18,
+      "text": "But yeah, that's true."
+    },
+    {
+      "start": 579.18,
+      "end": 583.26,
+      "text": "But on the other hand, what we do here still matters."
+    },
+    {
+      "start": 583.26,
+      "end": 588.86,
+      "text": "As the Buddha said, our only true possessions are our actions."
+    },
+    {
+      "start": 588.86,
+      "end": 594.02,
+      "text": "While we're here, we have endless opportunities to be helpful, which in turn will help us"
+    },
+    {
+      "start": 594.02,
+      "end": 596.22,
+      "text": "to be happier in our own lives."
+    },
+    {
+      "start": 596.22,
+      "end": 601.18,
+      "text": "I know I'm doing a lot of quoting here, but one last quote, this one comes from the great"
+    },
+    {
+      "start": 601.18,
+      "end": 605.66,
+      "text": "meditation teacher and writer Ram Das, who once said, we're all just walking each other"
+    },
+    {
+      "start": 605.66,
+      "end": 606.66,
+      "text": "home."
+    },
+    {
+      "start": 606.66,
+      "end": 612.26,
+      "text": "He leads me to take away number three, action absorbs anxiety."
+    },
+    {
+      "start": 612.26,
+      "end": 617.5,
+      "text": "If the news is damaging your mental health, perhaps the best way to manage it is to find"
+    },
+    {
+      "start": 617.5,
+      "end": 619.7,
+      "text": "opportunities to help."
+    },
+    {
+      "start": 619.7,
+      "end": 625.06,
+      "text": "Can you be, in the words of Joseph's poem, a light in the darkness as day morphs"
+    },
+    {
+      "start": 625.06,
+      "end": 626.7,
+      "text": "in tonight?"
+    },
+    {
+      "start": 626.7,
+      "end": 629.74,
+      "text": "This stance is empowering and enobling."
+    },
+    {
+      "start": 629.74,
+      "end": 636.64,
+      "text": "And to be clear, you don't need to engage in acts of heroism or ruinous altruism,"
+    },
+    {
+      "start": 637.14,
+      "end": 642.76,
+      "text": "as Joseph often says, there's no hierarchy of compassionate action."
+    },
+    {
+      "start": 642.76,
+      "end": 647.08,
+      "text": "So volunteer, donate, call your mom, hold the door open for people."
+    },
+    {
+      "start": 647.08,
+      "end": 652.96,
+      "text": "Yes, for many of us, these are dark and scary and confusing times."
+    },
+    {
+      "start": 652.96,
+      "end": 658.52,
+      "text": "Neither Joseph nor the Buddha is trying to sugarcoat anything here and slash bud."
+    },
+    {
+      "start": 658.52,
+      "end": 664.68,
+      "text": "It is possible to reduce your own anxiety and thereby to increase your helpfulness quotient"
+    },
+    {
+      "start": 664.68,
+      "end": 671.76,
+      "text": "to everybody around you, to be a node of sanity in an insane world, to create unpredictable"
+    },
+    {
+      "start": 671.76,
+      "end": 674.68,
+      "text": "ripple effects of benevolence."
+    },
+    {
+      "start": 674.68,
+      "end": 681.76,
+      "text": "As I often semi-joke, there really is a geopolitical case for you to get your shit together."
+    },
+    {
+      "start": 681.76,
+      "end": 693.4,
+      "text": "So thank you to Joseph for this elegant reminder and thank you for listening, peace."
+    },
+    {
+      "start": 693.4,
+      "end": 696.88,
+      "text": "And just to say before I let you go here, I do hope you'll consider joining us over"
+    },
+    {
+      "start": 696.88,
+      "end": 703.32,
+      "text": "on Substack paid subscribers get access to ad-free versions of this show."
+    },
+    {
+      "start": 703.32,
+      "end": 708.24,
+      "text": "If you sign up, you'll also get a cheat sheet for every episode which includes key takeaways,"
+    },
+    {
+      "start": 708.24,
+      "end": 713.4,
+      "text": "time-coded highlights and a transcript, the ability to comment on my posts, to access"
+    },
+    {
+      "start": 713.4,
+      "end": 719.88,
+      "text": "my subscriber chats and access to my twice-monthly live video sessions where I guide a meditation"
+    },
+    {
+      "start": 719.88,
+      "end": 720.88,
+      "text": "and take your questions."
+    },
+    {
+      "start": 720.88,
+      "end": 724.24,
+      "text": "So join the party, Dan Harris dot com."
+    },
+    {
+      "start": 724.24,
+      "end": 726.48,
+      "text": "Thank you to everybody who worked so hard on this show."
+    },
+    {
+      "start": 726.48,
+      "end": 730.96,
+      "text": "Our producers are Tara Anderson, Caroline Keenan and Eleanor Vasilie, a recording and"
+    },
+    {
+      "start": 730.96,
+      "end": 734.12,
+      "text": "engineering is handled by the great folks over at Pod People."
+    },
+    {
+      "start": 734.12,
+      "end": 738.16,
+      "text": "Lauren Smith is our production manager, Marissa Schneiderman is our senior producer, DJ"
+    },
+    {
+      "start": 738.16,
+      "end": 743.7,
+      "text": "Kashmir is our executive producer and Nick Thorburn of the awesome Andy Rock Band Islands"
+    },
+    {
+      "start": 743.7,
+      "end": 744.48,
+      "text": "wrote our theme."
+    }
+  ],
+  "full_text": "It's the 10% happier podcast, I'm Dan Harris. Hello everybody, how are we doing? The regular listeners of this podcast know that we've been experimenting with our Friday episodes lately, sometimes we drop a guided meditation from me or one of my friends, sometimes we give you little snippets of our community Q&A sessions that we do over on Substack, Dan Harris.com, sometimes we do a behind-the-scenes episode with producers from our team, anyway, we're experimenting. Today we're trying something completely new and different. I'm going to read to you a short essay that I wrote over on Substack with some ideas about how to work with your mind in this fraught political moment. Full disclosure, I wrote this back in mid-March, but things are still pretty fucking crazy, so the advice here is both relevant and evergreen. Regardless of who you voted for or what your particular political priors might be, it's pretty clear that we're in uncharted waters here and we're in a highly charged and polarized environment, but while the particulars of the situation may be unique, none of this is truly new. The Buddha and other smart people pointed out thousands of years ago that everything changes. And being in touch with that fundamental but often overlooked truth can be very helpful. So we're going to talk about how to do that and several other ideas I have for staying sane and insane times coming up. Before we get started, I just want to let you know about something very cool that we're going to be doing in the second half of May. We are going to be doing a live meditation mini-series each weekday from Monday, May 19th to Friday, May 23rd at 4 p.m. Eastern. I will be leading a short guided meditation and then I'll be taking your questions. The whole mini-series is going to center around a set of practices that I often refer to as the Buddhist antidote to anxiety, and I'm not making this up. One of the key practices that I'll be teaching is loving kindness meditation, which the story goes was invented by the Buddha to help his monks who were dealing with a lot of fear. And loving kindness is part of a family of four related practices known as the Brahma-Viharas or the divine abodes. I will admit, when I first encountered these practices which are designed around cultivating loving kindness, compassion, something called sympathetic joy, and also equanimity. When I first ran into these practices, as you might imagine, a little reflexively judgmental and dismissive, but I have really come to embrace these practices in a huge way over time, and they've had a massive impact on my life, and, by the way, they've now been studied quite extensively in the labs and have been shown particularly loving kindness practice to have physiological, psychological, and even behavioral benefits. Anyway, this is all happening over at Dan Harris.com. Like I said, Monday through Friday, the week of May 19th, like any good drug dealer, the first dose will be free, so Monday's session will be open to everybody, and then, for the rest of the week, you have to be a paid subscriber. So head on over to Dan Harris.com and check it out. Hey, it's Dan. I just want to tell you about something I'm really proud of. The new community we are building over on my new app, which is called 10% with Dan Harris. Here's something I believe with no reservation. Taking care of your own mind is not selfish. It's actually essential if you want to show up for the world, if you want to deal with the various emergencies on the planet right now. There is, in fact, a geopolitical case for you to get your shit together. In other words, taking care of your own mind is good citizenship. I think about it like an upward spiral. You train your mind that makes you happier and less reactive, because you're steadier. That improves your relationships with everybody around you, and because relationships are crucial to human happiness, you get even happier, then your relationships get even better, and you get happier. Our mission over at this new app is to guide you through this process, with a growing library of meditations from world-class teachers like Seven Eyed Slassey and Joseph Goldstein and on and on. Also add free access to our full podcast archive, exclusive live stream events where we guide meditations and take your questions. We do those every week and much more. Head on over to Dan Harris.com. You can try it for two weeks free, and if you cannot afford a subscription, we'll give you one no questions asked. All right, we're back. Every year, usually January, February, and March, the great Buddhist teacher and my longtime friend and mentor, Joseph Goldstein, does a three-month, solo, silent meditation retreat at his home in rural Massachusetts. Occasionally, even though he's on retreat, he will send me an email or a text. Technically, you're not supposed to be using technology on retreat, but when you're Joseph and you've been practicing for nearly 60 years, you get to bend the rules. Anyway, in the middle of Joseph's most recent retreat, I got an email from him with a poem he had just written, a little context here, about five or six years ago when he was 75 years old. Joseph started to write poetry seemingly out of nowhere. As he describes it, the words started coming to him out of a void like a channel had opened up for him. By the way, I recently had a whole podcast conversation with Joseph about his adventures in poetry. I'll drop a link to that in the show notes. Up back to the poem he recently sent me. In my opinion, it may be his most powerful poem yet. And I've found it incredibly helpful for dealing with all of the political tumult we've been experiencing. So I'm going to read it to you, and then on the other side, I'm going to talk about three practical takeaways that I've found very helpful in my own life. So I'm going to start by reading it, and it's called Venus in the Western Sky. Venus in the Western Sky, my companion in its brightest month. A diamond cool radiance lingers above the horizon, reminding me in the words of the poet to care and not to care as all the earthbound madness engulfs our lives. Steady, faithful, a light in the darkness as the day morphs into night. All right. So that's the poem. It's a quickie. To me, there are three practical and actionable takeaways here when it comes to surviving the earthbound madness that Joseph references. The first is the power of perspective. Personally, I find it genuinely helpful to view current events through the lens of Venus. Joseph, who's definitely not a theist, also sometimes talks about viewing the ups and downs of our lives through the God perspective. It can pull you out of your ruts and broaden your view. In fact, Joseph's reference to Venus reminded me of another of his common rifts. In many of Joseph's Dharma talks, he talks about a famous picture called the pale blue dot. It's a picture of planet earth that was taken from Voyager 1 back in 1990. Carl Sagan wrote some excellent lines about the pale blue dot. I'm going to read those lines because I think they're relevant to this takeaway about the power of perspective. Here we go. Look at that dot. That's here. That's home. That's us. On it, everyone you love, everyone you know, everyone you've ever heard of, every human being whoever was, lived out their lives. The aggregate of our joy and suffering, thousands of confident religions, ideologies and economic doctrines, every hunter and forger, every hero and coward, every creator, and destroyer of civilization, every king and peasant, every young couple in love, every mother and father, hopeful child, inventor and explorer, every teacher of morals, every corrupt politician, every superstar, every supreme leader, every saint and sinner, in the history of our species lived here on a moat of dust suspended in a sunbeam. It has been said that astronomy is a humbling and character building experience. There's perhaps no better demonstration of the folly of human conceits than this distant image of our tiny world. To me it underscores our responsibility to deal more kindly with one another and to preserve and cherish the pale blue dot, the only home we've ever known. I love those lines from Carl Sagan and again, it goes right back to the power of perspective that we get from Joseph's most recent poem. As I mentioned, there are three takeaways that I think would be reasonably easy to operationalize here. The second is this notion of caring and not caring or to care and not to care those lines, which really are, in my opinion, at the heart of Joseph's poem, come from another poet, a only slightly better known poet named T.S. Eliot, in one of his most famous poems called Ash Wednesday, Eliot uses the line, teach us to care and not to care. And in my opinion, this paradox is at the heart of living a sane life. On the one hand, it is true that we live on a moat of dust and that our lives are fleeting and impermanent, as it says in the diamond sutra, this existence is like a star at dawn, a bubble in a stream, a flash of lightning in a summer cloud, a flickering lamp, a phantom, and a dream. But yeah, that's true. But on the other hand, what we do here still matters. As the Buddha said, our only true possessions are our actions. While we're here, we have endless opportunities to be helpful, which in turn will help us to be happier in our own lives. I know I'm doing a lot of quoting here, but one last quote, this one comes from the great meditation teacher and writer Ram Das, who once said, we're all just walking each other home. He leads me to take away number three, action absorbs anxiety. If the news is damaging your mental health, perhaps the best way to manage it is to find opportunities to help. Can you be, in the words of Joseph's poem, a light in the darkness as day morphs in tonight? This stance is empowering and enobling. And to be clear, you don't need to engage in acts of heroism or ruinous altruism, as Joseph often says, there's no hierarchy of compassionate action. So volunteer, donate, call your mom, hold the door open for people. Yes, for many of us, these are dark and scary and confusing times. Neither Joseph nor the Buddha is trying to sugarcoat anything here and slash bud. It is possible to reduce your own anxiety and thereby to increase your helpfulness quotient to everybody around you, to be a node of sanity in an insane world, to create unpredictable ripple effects of benevolence. As I often semi-joke, there really is a geopolitical case for you to get your shit together. So thank you to Joseph for this elegant reminder and thank you for listening, peace. And just to say before I let you go here, I do hope you'll consider joining us over on Substack paid subscribers get access to ad-free versions of this show. If you sign up, you'll also get a cheat sheet for every episode which includes key takeaways, time-coded highlights and a transcript, the ability to comment on my posts, to access my subscriber chats and access to my twice-monthly live video sessions where I guide a meditation and take your questions. So join the party, Dan Harris dot com. Thank you to everybody who worked so hard on this show. Our producers are Tara Anderson, Caroline Keenan and Eleanor Vasilie, a recording and engineering is handled by the great folks over at Pod People. Lauren Smith is our production manager, Marissa Schneiderman is our senior producer, DJ Kashmir is our executive producer and Nick Thorburn of the awesome Andy Rock Band Islands wrote our theme."
+}

@@ -1,0 +1,838 @@
+{
+  "language": "en",
+  "language_probability": 0.988,
+  "duration_sec": 961.91,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.88,
+      "text": "This is our glass. On this American life, one thing we like is a good mystery. Sometimes"
+    },
+    {
+      "start": 5.88,
+      "end": 10.6,
+      "text": "about really big things, but most times, the little mysteries are the best."
+    },
+    {
+      "start": 10.6,
+      "end": 15.16,
+      "text": "Our lost and found is currently filled with pants. I don't know, I've never seen this"
+    },
+    {
+      "start": 15.16,
+      "end": 18.0,
+      "text": "happen. This is true."
+    },
+    {
+      "start": 18.0,
+      "end": 23.76,
+      "text": "Mysteries have every size, each week, this American life, wherever you get your podcasts."
+    },
+    {
+      "start": 23.76,
+      "end": 28.36,
+      "text": "Hey there, it's Danielle Kurtzleben and before we start the show, we want to ask you to support"
+    },
+    {
+      "start": 28.36,
+      "end": 34.2,
+      "text": "your local NPR station. By supporting them, you're supporting all of us on this podcast."
+    },
+    {
+      "start": 34.2,
+      "end": 38.68,
+      "text": "All of our lives were upended this year and we at NPR and at all of your local stations"
+    },
+    {
+      "start": 38.68,
+      "end": 43.36,
+      "text": "have tried to cut through the noise to make sure you know the facts about the election,"
+    },
+    {
+      "start": 43.36,
+      "end": 48.44,
+      "text": "the coronavirus, and so many other stories. So if you've got some dollars to spare, head"
+    },
+    {
+      "start": 48.44,
+      "end": 55.64,
+      "text": "to donate.npr.org slash politics to get started. Again, that's donate.npr.org slash"
+    },
+    {
+      "start": 55.64,
+      "end": 58.64,
+      "text": "politics and thank you."
+    },
+    {
+      "start": 58.64,
+      "end": 65.84,
+      "text": "Hey there, it's the NPR politics podcast. I'm Aisha Roscoe. I cover the White House."
+    },
+    {
+      "start": 65.84,
+      "end": 68.44,
+      "text": "I'm Scott Detro. I cover the Biden transition."
+    },
+    {
+      "start": 68.44,
+      "end": 71.0,
+      "text": "I'm Jennifer Lutton. I edit energy and environment."
+    },
+    {
+      "start": 71.0,
+      "end": 79.68,
+      "text": "So Jennifer Lutton, you're here joining us. Thanks so much for talking with us. Hello. Hello."
+    },
+    {
+      "start": 79.68,
+      "end": 87.52,
+      "text": "So Joe Biden has over and over emphasized climate as a central part of his administration."
+    },
+    {
+      "start": 87.52,
+      "end": 92.92,
+      "text": "We're going to get into what that really means. But first, let's start with what the last"
+    },
+    {
+      "start": 92.92,
+      "end": 100.16,
+      "text": "four years have looked like for climate policy because it really hasn't existed, right, Jennifer?"
+    },
+    {
+      "start": 100.16,
+      "end": 107.24,
+      "text": "Well, it's been very active sort of like in the reverse. I mean, you know, after going"
+    },
+    {
+      "start": 107.24,
+      "end": 113.12,
+      "text": "from President Obama to Trump was like whiplash and we're kind of heading, you know, reverse"
+    },
+    {
+      "start": 113.12,
+      "end": 117.92,
+      "text": "whiplash. Again, all those actions that Obama took in eight years, we have seen dozens"
+    },
+    {
+      "start": 117.92,
+      "end": 123.48,
+      "text": "and dozens of rollbacks of them. You know, there was the Paris climate accord, of course."
+    },
+    {
+      "start": 123.48,
+      "end": 130.72,
+      "text": "And then rules to bring down carbon emissions in power plants to make cars more fuel efficient"
+    },
+    {
+      "start": 130.72,
+      "end": 135.44,
+      "text": "to, you know, restrict to development of wetlands and so forth. A lot of this has been"
+    },
+    {
+      "start": 135.52,
+      "end": 139.68,
+      "text": "challenged. You know, we've had a lot of court cases and the Trump administration has lost"
+    },
+    {
+      "start": 139.68,
+      "end": 145.88,
+      "text": "some of those. But some are ongoing. And you know, another maybe lasting climate legacy"
+    },
+    {
+      "start": 145.88,
+      "end": 150.52,
+      "text": "of President Trump will be all the conservative court appointees he had, including three"
+    },
+    {
+      "start": 150.52,
+      "end": 154.36,
+      "text": "in the Supreme Court, which is where some of these contested rules may end up."
+    },
+    {
+      "start": 154.36,
+      "end": 162.84,
+      "text": "But to be frank, climate action has never really measured up to what scientists say we"
+    },
+    {
+      "start": 162.84,
+      "end": 167.28,
+      "text": "need it, right? It's, it's we as a country have fallen short."
+    },
+    {
+      "start": 167.28,
+      "end": 172.96,
+      "text": "True. I know so much, you know, Obama had so many fights about getting, you know, his"
+    },
+    {
+      "start": 172.96,
+      "end": 179.52,
+      "text": "measures passed and they're really inadequate. But I will say so much has changed in the"
+    },
+    {
+      "start": 179.52,
+      "end": 184.04,
+      "text": "past four years. It's pretty remarkable. We have been sort of hanging out in limbo or"
+    },
+    {
+      "start": 184.04,
+      "end": 189.56,
+      "text": "reverse. But the rest of the world and a lot of US cities and states have just been"
+    },
+    {
+      "start": 189.56,
+      "end": 197.44,
+      "text": "on fast forward. You have seen countries, cities, states, businesses, industry, utility"
+    },
+    {
+      "start": 197.44,
+      "end": 203.68,
+      "text": "companies, established these incredibly ambitious goals of not only reducing carbon emissions,"
+    },
+    {
+      "start": 203.68,
+      "end": 208.88,
+      "text": "but trying to go for zero carbon in the next few decades. This has been driven by, you"
+    },
+    {
+      "start": 208.88,
+      "end": 214.48,
+      "text": "know, a major shift in public opinion, huge ramp up in extreme weather disasters. More"
+    },
+    {
+      "start": 214.48,
+      "end": 220.08,
+      "text": "Americans are feeling this viscerally in their lives, what the hurricanes, the fires,"
+    },
+    {
+      "start": 220.08,
+      "end": 225.6,
+      "text": "the heat. And so, you know, it's pretty clear that just bringing back what Obama had"
+    },
+    {
+      "start": 225.6,
+      "end": 228.4,
+      "text": "managed to pass is not going to be nearly enough."
+    },
+    {
+      "start": 228.4,
+      "end": 232.6,
+      "text": "And that's the way that Biden talked about this throughout the campaign. And it's the"
+    },
+    {
+      "start": 232.6,
+      "end": 240.36,
+      "text": "way that the various advisors and, you know, cabinet picks and cabinet level special positions"
+    },
+    {
+      "start": 240.36,
+      "end": 245.32,
+      "text": "has created our viewing this like the overwhelming view of the people who will be setting policy"
+    },
+    {
+      "start": 245.32,
+      "end": 251.56,
+      "text": "is the world is on the clock. The US has wasted four years on this effort and they need to"
+    },
+    {
+      "start": 251.56,
+      "end": 257.0,
+      "text": "radically overhaul the entire power sector over a decade and a half and then keep going"
+    },
+    {
+      "start": 257.0,
+      "end": 262.0,
+      "text": "and totally transform the country's economy by 2050. And that's basically due to almost"
+    },
+    {
+      "start": 262.0,
+      "end": 267.6,
+      "text": "the bare minimum of what is needed according to experts to stave off the worst of a warming"
+    },
+    {
+      "start": 267.6,
+      "end": 272.8,
+      "text": "planet. When you look at, you know, how you're going to deal with this issue, obviously you have"
+    },
+    {
+      "start": 272.8,
+      "end": 278.0,
+      "text": "the power sector, which is the huge amount of the carbon comes from that. You also have the"
+    },
+    {
+      "start": 278.0,
+      "end": 285.12,
+      "text": "transportation, the way we fuel our cars and trucks that comes from fossil fuels. What is Biden"
+    },
+    {
+      "start": 285.12,
+      "end": 290.64,
+      "text": "looking to do is he going to phase out all coal. We're going to go to all renewable energy. We all"
+    },
+    {
+      "start": 290.64,
+      "end": 295.2,
+      "text": "know that, you know, the sun doesn't shine all the time. Wind doesn't blow all the time. How does"
+    },
+    {
+      "start": 295.2,
+      "end": 300.08,
+      "text": "that work? And then President Trump would always say, you know, I can't watch cable because the"
+    },
+    {
+      "start": 300.08,
+      "end": 307.28,
+      "text": "wind's not blowing honey. Some of these past forward are more straightforward than others, right?"
+    },
+    {
+      "start": 307.28,
+      "end": 313.04,
+      "text": "Like just to take vehicles and and emissions, that's an area where it is pretty straightforward."
+    },
+    {
+      "start": 313.04,
+      "end": 320.16,
+      "text": "And you have, I wouldn't even call it reluctant agreement, right? From a lot, a lot of big auto"
+    },
+    {
+      "start": 320.16,
+      "end": 325.36,
+      "text": "manufacturers. Is that fair to say, Jennifer? Like, it's kind of like acceptance of like, yes,"
+    },
+    {
+      "start": 325.36,
+      "end": 330.08,
+      "text": "both in conjunction with states like California and the federal government, which clearly has the"
+    },
+    {
+      "start": 330.08,
+      "end": 335.28,
+      "text": "right to do this, getting back on pace to having like stricter emissions, higher mileage standards,"
+    },
+    {
+      "start": 335.28,
+      "end": 340.8,
+      "text": "so cars are using less gasoline. And then hopefully sooner rather than later, aren't using gasoline"
+    },
+    {
+      "start": 340.8,
+      "end": 345.04,
+      "text": "at all. Yeah, no, they're on board because you know, the world is moving in this direction. It's"
+    },
+    {
+      "start": 345.04,
+      "end": 350.08,
+      "text": "pretty clear. So, you know, they're quibbling over the details, but they see what's happening"
+    },
+    {
+      "start": 350.24,
+      "end": 355.6,
+      "text": "and then, you know, I think the interesting thing about the Biden administration is that even beyond"
+    },
+    {
+      "start": 355.6,
+      "end": 361.92,
+      "text": "all these obvious things, I mean, it's like an all hands on deck approach, you know, whole of government."
+    },
+    {
+      "start": 361.92,
+      "end": 368.24,
+      "text": "They're going to try every way they can. And you've seen Biden talk about climate with just about"
+    },
+    {
+      "start": 368.24,
+      "end": 373.04,
+      "text": "all of his nominees, you know, he's like, oh, my trade representative. Oh, she can really, you know,"
+    },
+    {
+      "start": 373.04,
+      "end": 381.2,
+      "text": "address how extreme weather is affecting global supply chains. Every aspect of this is how they're"
+    },
+    {
+      "start": 381.2,
+      "end": 386.24,
+      "text": "going to try and do it, you know, housing can reduce emissions in all the publicly subsidized"
+    },
+    {
+      "start": 386.24,
+      "end": 392.16,
+      "text": "housings, housing controls, agriculture. You can do farming practices that kind of keep the carbon"
+    },
+    {
+      "start": 392.16,
+      "end": 396.0,
+      "text": "in the soil. It's like there's something for everyone, even, you know, treasury in the way you"
+    },
+    {
+      "start": 396.0,
+      "end": 400.8,
+      "text": "finance, you know, there's an idea that maybe you could, you know, discourage fossil fuel investment."
+    },
+    {
+      "start": 400.96,
+      "end": 406.8,
+      "text": "Janet Yellen his pick for treasury secretary. She has spoken out about the need to reduce carbon"
+    },
+    {
+      "start": 406.8,
+      "end": 413.12,
+      "text": "emissions. And, you know, obviously when we talk about climate, it's never just about one country"
+    },
+    {
+      "start": 413.12,
+      "end": 418.72,
+      "text": "because emissions don't, you know, care about borders or boundaries like that. This is a global"
+    },
+    {
+      "start": 418.72,
+      "end": 427.28,
+      "text": "issue. So how is Biden going to try to deal with this on an international foreign policy level?"
+    },
+    {
+      "start": 427.28,
+      "end": 433.68,
+      "text": "It's going to be a big part of what they're focusing on. And I think it ties with Biden's"
+    },
+    {
+      "start": 433.68,
+      "end": 438.72,
+      "text": "main foreign policy goal of re-engaging the US with the world, right? He has made it clear that one"
+    },
+    {
+      "start": 438.72,
+      "end": 443.36,
+      "text": "of the very first things he's going to do is rejoin the Paris climate accords. He insists he's still"
+    },
+    {
+      "start": 443.36,
+      "end": 448.96,
+      "text": "going to have a big global climate summit in the first 100 days of his administration. I was skeptical"
+    },
+    {
+      "start": 448.96,
+      "end": 452.96,
+      "text": "that could happen because of this whole pandemic thing, but Biden keeps talking about it and seems"
+    },
+    {
+      "start": 452.96,
+      "end": 457.44,
+      "text": "to be putting it forward. But, you know, it's interesting. It ties into so many things that he'll be"
+    },
+    {
+      "start": 457.44,
+      "end": 463.28,
+      "text": "dealing with on so many fronts, like how to deal with China is going to be one of the biggest challenges"
+    },
+    {
+      "start": 463.28,
+      "end": 467.76,
+      "text": "of the Biden administration. There are so many fronts where there is going to be a lot of tension"
+    },
+    {
+      "start": 467.76,
+      "end": 472.72,
+      "text": "with China. There's going to be a lot of confrontation with China. But this is an area where if"
+    },
+    {
+      "start": 473.68,
+      "end": 479.12,
+      "text": "Biden wants to try and help the world to get to the goals that are needed, China needs to be on board"
+    },
+    {
+      "start": 479.12,
+      "end": 483.76,
+      "text": "and working with the US to stop producing new coal power plants among many other things. So that's"
+    },
+    {
+      "start": 483.76,
+      "end": 488.48,
+      "text": "going to be a top area. And that's why you have, you know, Secretary of State Tony Blinken, if he's"
+    },
+    {
+      "start": 488.48,
+      "end": 493.2,
+      "text": "confirmed, but also a former Secretary of State, John Kerry, who's going to focus only on this and"
+    },
+    {
+      "start": 493.2,
+      "end": 497.68,
+      "text": "we can expect he'll be spending a lot of time talking to Beijing. All right. So it sounds like"
+    },
+    {
+      "start": 497.68,
+      "end": 504.24,
+      "text": "another tricky thing that the Biden administration is going to have to tackle and the fate of the"
+    },
+    {
+      "start": 504.24,
+      "end": 513.04,
+      "text": "world is in play. So we'll just leave it there. Just a low keeping, you know. All right, Jennifer,"
+    },
+    {
+      "start": 513.04,
+      "end": 519.04,
+      "text": "thank you so much for taking time out and talking to us. Thank you. And so we're going to take a"
+    },
+    {
+      "start": 519.04,
+      "end": 525.76,
+      "text": "quick break and then we're going to talk about health policy under Biden. Every episode of"
+    },
+    {
+      "start": 525.76,
+      "end": 531.12,
+      "text": "it's been a minute, NPR's What's Happening in Culture Podcast starts by asking three questions."
+    },
+    {
+      "start": 531.12,
+      "end": 536.96,
+      "text": "Who? How? Why now? If the culture's asking it, we're talking about it. At NPR, we stand for"
+    },
+    {
+      "start": 536.96,
+      "end": 542.08,
+      "text": "your right to be curious and indulge your cultural curiosity. Follow it's been a minute wherever you"
+    },
+    {
+      "start": 542.08,
+      "end": 545.84,
+      "text": "get your podcasts and we'll break down the zeitgeisty topics that are feeling your feed."
+    },
+    {
+      "start": 547.68,
+      "end": 552.8,
+      "text": "At Planet Money, we are also grappling with what's going on in the world. We just don't know and"
+    },
+    {
+      "start": 552.8,
+      "end": 557.68,
+      "text": "you're still going to have to decide. So we call it economists like Emily Oster. It's like we're"
+    },
+    {
+      "start": 557.68,
+      "end": 562.48,
+      "text": "fighting the pandemic by having a bake sale or something. I mean, I'll do respect to bake sale."
+    },
+    {
+      "start": 563.6,
+      "end": 570.24,
+      "text": "Listen and subscribe to Planet Money from NPR. And we're back. We're joined by health reporter"
+    },
+    {
+      "start": 570.24,
+      "end": 577.2,
+      "text": "Selena Simmons-Duffin. How are you? I'm okay. I mean, I'm talking to two people with little kids,"
+    },
+    {
+      "start": 577.2,
+      "end": 583.36,
+      "text": "so we're all in pretty much the same boatyard. Yes. So we may hear some kids in the background"
+    },
+    {
+      "start": 583.36,
+      "end": 588.32,
+      "text": "and they may not be mine this time, but probably are. We've got some bluey going in the background"
+    },
+    {
+      "start": 588.32,
+      "end": 596.08,
+      "text": "here. It's working well. Perfect. So obviously, the reason why we're home is because there's this"
+    },
+    {
+      "start": 596.08,
+      "end": 604.0,
+      "text": "huge pandemic and managing that will define the first big part of Biden's presidency. But health"
+    },
+    {
+      "start": 604.0,
+      "end": 611.04,
+      "text": "care is much more than just the pandemic. There's so much more in the ways that it touches our"
+    },
+    {
+      "start": 611.04,
+      "end": 617.76,
+      "text": "lives. So I thought it would be worth just kind of diving into that here. Let's start with who is on"
+    },
+    {
+      "start": 617.76,
+      "end": 625.04,
+      "text": "the team for Biden for health care? Well, he's picked Javier Basera who's the attorney general for"
+    },
+    {
+      "start": 625.04,
+      "end": 631.2,
+      "text": "California as his head of HHS, the Department of Health and Human Services. And he has Dr."
+    },
+    {
+      "start": 631.2,
+      "end": 637.12,
+      "text": "Rochelle Walensky coming in to run CDC. She is an infectious disease doctor who's worked on HIV"
+    },
+    {
+      "start": 637.12,
+      "end": 642.24,
+      "text": "for most of her career. They're really well respected. Javier Basera doesn't have a health care"
+    },
+    {
+      "start": 642.24,
+      "end": 647.04,
+      "text": "background, but he's come up on my beat a lot because he sued the Trump administration many times"
+    },
+    {
+      "start": 647.04,
+      "end": 654.64,
+      "text": "over the ACA. And the ACA is the Affordable Care Act? Yes. He also has a really star-studded team"
+    },
+    {
+      "start": 655.2,
+      "end": 662.08,
+      "text": "to advise him on COVID. His picks so far on the health care front have been pretty well received."
+    },
+    {
+      "start": 662.08,
+      "end": 668.4,
+      "text": "I think that his HHS pick Javier Basera might face some resistance in the Senate, but we'll have"
+    },
+    {
+      "start": 668.4,
+      "end": 676.8,
+      "text": "to see about that. But the big thing with Basera is that, as you mentioned, that he has done lawsuits"
+    },
+    {
+      "start": 676.8,
+      "end": 685.36,
+      "text": "kind of protecting the Affordable Care Act. How is Biden thinking about that law, that signature"
+    },
+    {
+      "start": 685.36,
+      "end": 690.8,
+      "text": "law going forward? You know, it's interesting. This was like the dominant issue of that"
+    },
+    {
+      "start": 690.8,
+      "end": 695.68,
+      "text": "enormous Democratic primary. We spent all of 2019, particularly after every debate talking"
+    },
+    {
+      "start": 695.68,
+      "end": 703.52,
+      "text": "endlessly about candidates who wanted to do away with it to have a whole public option,"
+    },
+    {
+      "start": 703.52,
+      "end": 707.92,
+      "text": "government-run health care type program, Biden defending the Affordable Care Act. That because"
+    },
+    {
+      "start": 707.92,
+      "end": 711.28,
+      "text": "of so many things have happened, obviously the pandemic being first among them,"
+    },
+    {
+      "start": 712.08,
+      "end": 716.8,
+      "text": "changing the ACA has kind of dropped from that very top tier of things that Biden wants to deal"
+    },
+    {
+      "start": 716.8,
+      "end": 720.64,
+      "text": "with. It's still important, but there's other stuff in the way as well. Obviously, if the court"
+    },
+    {
+      "start": 720.64,
+      "end": 724.64,
+      "text": "did throw part of that out, that would change things. And Biden would be trying to pass some sort"
+    },
+    {
+      "start": 724.64,
+      "end": 730.32,
+      "text": "of new ACA with Congress, a evenly divided Congress, no matter what happens in Georgia. But I think"
+    },
+    {
+      "start": 730.32,
+      "end": 737.28,
+      "text": "it's fair to say that even just being an administration that values the ACA, that values the exchanges,"
+    },
+    {
+      "start": 737.28,
+      "end": 742.24,
+      "text": "that will make a big difference. Like I'm thinking, Selina, of how the Trump administration,"
+    },
+    {
+      "start": 742.24,
+      "end": 747.36,
+      "text": "just like, by and large, didn't even advertise the markets when there was open enrollment to try"
+    },
+    {
+      "start": 748.16,
+      "end": 754.16,
+      "text": "and increase enrollment in them. Yeah, they slashed funding for advertising open enrollment"
+    },
+    {
+      "start": 754.16,
+      "end": 760.32,
+      "text": "by 90% and also cut back on the support that's available for people who are signing up. There were"
+    },
+    {
+      "start": 761.04,
+      "end": 767.04,
+      "text": "free navigators who would help people who were trying to pick a plan, kind of go through that"
+    },
+    {
+      "start": 767.04,
+      "end": 773.36,
+      "text": "process. It's really complicated. It's hard to pick an insurance plan. And so having people"
+    },
+    {
+      "start": 773.36,
+      "end": 778.4,
+      "text": "available free of charge to kind of guide people through it was really key. And Biden has said"
+    },
+    {
+      "start": 778.4,
+      "end": 786.24,
+      "text": "that he would restore that funding and really support the ACA. Outside of even just the Affordable"
+    },
+    {
+      "start": 786.24,
+      "end": 793.04,
+      "text": "Care Act, you now have, you know, other issues like the cost of medication, things of that nature,"
+    },
+    {
+      "start": 793.84,
+      "end": 800.08,
+      "text": "what can be done, you know, via executive action on this issue, because this is an area where the"
+    },
+    {
+      "start": 800.08,
+      "end": 806.8,
+      "text": "Trump administration was very active, right? Well, the Trump administration tried. I mean, President"
+    },
+    {
+      "start": 806.8,
+      "end": 812.32,
+      "text": "Trump really railed against how Americans pay more for their drugs than people in other countries do."
+    },
+    {
+      "start": 812.32,
+      "end": 818.8,
+      "text": "And that's true. I mean, we pay a lot for prescription drugs. The Democrats put their flag"
+    },
+    {
+      "start": 818.8,
+      "end": 826.64,
+      "text": "in the sand on this issue by passing HR three last year. It gave the secretary of HHS the ability to"
+    },
+    {
+      "start": 826.64,
+      "end": 834.56,
+      "text": "negotiate over the cost of drugs in Medicare. And that would have a huge impact on the whole market"
+    },
+    {
+      "start": 834.56,
+      "end": 840.32,
+      "text": "beyond people in Medicare. If the government was able to say, you know, we have leverage. We have"
+    },
+    {
+      "start": 840.32,
+      "end": 845.04,
+      "text": "buying power to the pharmaceutical industry. We want to pay this for this drug and not more."
+    },
+    {
+      "start": 846.24,
+      "end": 852.56,
+      "text": "Republicans say that is government price setting. That's not negotiation. And it's a nonstarter."
+    },
+    {
+      "start": 852.64,
+      "end": 859.6,
+      "text": "Both Biden and Trump have expressed support for importing drugs from Canada. But that's another idea"
+    },
+    {
+      "start": 859.6,
+      "end": 866.8,
+      "text": "that just seems like kind of a weird workaround for actually dealing with what the costs of drugs"
+    },
+    {
+      "start": 866.8,
+      "end": 874.08,
+      "text": "are here and working with drug companies to bring the costs down. And I'm interested to see how"
+    },
+    {
+      "start": 874.08,
+      "end": 879.28,
+      "text": "this all plays out in the context of COVID because you have pharmaceutical companies. I mean,"
+    },
+    {
+      "start": 879.28,
+      "end": 884.88,
+      "text": "Moderna and Pfizer are on the tips of everyone's tongues because they are the creators of these"
+    },
+    {
+      "start": 884.88,
+      "end": 892.0,
+      "text": "vaccines that are hopefully going to end the pandemic. Pharma had a really, really bad reputation"
+    },
+    {
+      "start": 892.0,
+      "end": 899.28,
+      "text": "before the pandemic. I mean, the public perceptions of the pharmaceutical industry was just in the pits."
+    },
+    {
+      "start": 899.28,
+      "end": 906.24,
+      "text": "And so I'm really interested to see how the pandemic changes the pharmaceutical industry's leverage"
+    },
+    {
+      "start": 906.24,
+      "end": 912.56,
+      "text": "to be able to push back on some of these ideas. All right. So let's leave it there. Selina,"
+    },
+    {
+      "start": 912.56,
+      "end": 917.6,
+      "text": "thank you so much for stopping by virtually or whatever this is called now."
+    },
+    {
+      "start": 919.12,
+      "end": 924.24,
+      "text": "Thanks for having me. Yes. Thank you for sharing our insights. I'm Aisha Roscoe. I cover the"
+    },
+    {
+      "start": 924.24,
+      "end": 928.8,
+      "text": "White House. And I'm Scott Detro. I cover the Biden transition. Thank you for listening to the"
+    },
+    {
+      "start": 928.8,
+      "end": 930.48,
+      "text": "NPR Politics podcast."
+    },
+    {
+      "start": 937.92,
+      "end": 942.32,
+      "text": "You know, every day on our first NPR's Golden Globe nominated Morning News podcast,"
+    },
+    {
+      "start": 942.32,
+      "end": 948.48,
+      "text": "we bring you three essential stories at the heart of each story. Our questions. What really"
+    },
+    {
+      "start": 948.48,
+      "end": 954.72,
+      "text": "happened? What really mattered? What happens next? At NPR, we stand for your right to be curious"
+    },
+    {
+      "start": 954.8,
+      "end": 959.36,
+      "text": "and to follow the facts. Follow up first wherever you get your podcasts and start your day"
+    },
+    {
+      "start": 959.36,
+      "end": 961.36,
+      "text": "knowing what matters and why."
+    }
+  ],
+  "full_text": "This is our glass. On this American life, one thing we like is a good mystery. Sometimes about really big things, but most times, the little mysteries are the best. Our lost and found is currently filled with pants. I don't know, I've never seen this happen. This is true. Mysteries have every size, each week, this American life, wherever you get your podcasts. Hey there, it's Danielle Kurtzleben and before we start the show, we want to ask you to support your local NPR station. By supporting them, you're supporting all of us on this podcast. All of our lives were upended this year and we at NPR and at all of your local stations have tried to cut through the noise to make sure you know the facts about the election, the coronavirus, and so many other stories. So if you've got some dollars to spare, head to donate.npr.org slash politics to get started. Again, that's donate.npr.org slash politics and thank you. Hey there, it's the NPR politics podcast. I'm Aisha Roscoe. I cover the White House. I'm Scott Detro. I cover the Biden transition. I'm Jennifer Lutton. I edit energy and environment. So Jennifer Lutton, you're here joining us. Thanks so much for talking with us. Hello. Hello. So Joe Biden has over and over emphasized climate as a central part of his administration. We're going to get into what that really means. But first, let's start with what the last four years have looked like for climate policy because it really hasn't existed, right, Jennifer? Well, it's been very active sort of like in the reverse. I mean, you know, after going from President Obama to Trump was like whiplash and we're kind of heading, you know, reverse whiplash. Again, all those actions that Obama took in eight years, we have seen dozens and dozens of rollbacks of them. You know, there was the Paris climate accord, of course. And then rules to bring down carbon emissions in power plants to make cars more fuel efficient to, you know, restrict to development of wetlands and so forth. A lot of this has been challenged. You know, we've had a lot of court cases and the Trump administration has lost some of those. But some are ongoing. And you know, another maybe lasting climate legacy of President Trump will be all the conservative court appointees he had, including three in the Supreme Court, which is where some of these contested rules may end up. But to be frank, climate action has never really measured up to what scientists say we need it, right? It's, it's we as a country have fallen short. True. I know so much, you know, Obama had so many fights about getting, you know, his measures passed and they're really inadequate. But I will say so much has changed in the past four years. It's pretty remarkable. We have been sort of hanging out in limbo or reverse. But the rest of the world and a lot of US cities and states have just been on fast forward. You have seen countries, cities, states, businesses, industry, utility companies, established these incredibly ambitious goals of not only reducing carbon emissions, but trying to go for zero carbon in the next few decades. This has been driven by, you know, a major shift in public opinion, huge ramp up in extreme weather disasters. More Americans are feeling this viscerally in their lives, what the hurricanes, the fires, the heat. And so, you know, it's pretty clear that just bringing back what Obama had managed to pass is not going to be nearly enough. And that's the way that Biden talked about this throughout the campaign. And it's the way that the various advisors and, you know, cabinet picks and cabinet level special positions has created our viewing this like the overwhelming view of the people who will be setting policy is the world is on the clock. The US has wasted four years on this effort and they need to radically overhaul the entire power sector over a decade and a half and then keep going and totally transform the country's economy by 2050. And that's basically due to almost the bare minimum of what is needed according to experts to stave off the worst of a warming planet. When you look at, you know, how you're going to deal with this issue, obviously you have the power sector, which is the huge amount of the carbon comes from that. You also have the transportation, the way we fuel our cars and trucks that comes from fossil fuels. What is Biden looking to do is he going to phase out all coal. We're going to go to all renewable energy. We all know that, you know, the sun doesn't shine all the time. Wind doesn't blow all the time. How does that work? And then President Trump would always say, you know, I can't watch cable because the wind's not blowing honey. Some of these past forward are more straightforward than others, right? Like just to take vehicles and and emissions, that's an area where it is pretty straightforward. And you have, I wouldn't even call it reluctant agreement, right? From a lot, a lot of big auto manufacturers. Is that fair to say, Jennifer? Like, it's kind of like acceptance of like, yes, both in conjunction with states like California and the federal government, which clearly has the right to do this, getting back on pace to having like stricter emissions, higher mileage standards, so cars are using less gasoline. And then hopefully sooner rather than later, aren't using gasoline at all. Yeah, no, they're on board because you know, the world is moving in this direction. It's pretty clear. So, you know, they're quibbling over the details, but they see what's happening and then, you know, I think the interesting thing about the Biden administration is that even beyond all these obvious things, I mean, it's like an all hands on deck approach, you know, whole of government. They're going to try every way they can. And you've seen Biden talk about climate with just about all of his nominees, you know, he's like, oh, my trade representative. Oh, she can really, you know, address how extreme weather is affecting global supply chains. Every aspect of this is how they're going to try and do it, you know, housing can reduce emissions in all the publicly subsidized housings, housing controls, agriculture. You can do farming practices that kind of keep the carbon in the soil. It's like there's something for everyone, even, you know, treasury in the way you finance, you know, there's an idea that maybe you could, you know, discourage fossil fuel investment. Janet Yellen his pick for treasury secretary. She has spoken out about the need to reduce carbon emissions. And, you know, obviously when we talk about climate, it's never just about one country because emissions don't, you know, care about borders or boundaries like that. This is a global issue. So how is Biden going to try to deal with this on an international foreign policy level? It's going to be a big part of what they're focusing on. And I think it ties with Biden's main foreign policy goal of re-engaging the US with the world, right? He has made it clear that one of the very first things he's going to do is rejoin the Paris climate accords. He insists he's still going to have a big global climate summit in the first 100 days of his administration. I was skeptical that could happen because of this whole pandemic thing, but Biden keeps talking about it and seems to be putting it forward. But, you know, it's interesting. It ties into so many things that he'll be dealing with on so many fronts, like how to deal with China is going to be one of the biggest challenges of the Biden administration. There are so many fronts where there is going to be a lot of tension with China. There's going to be a lot of confrontation with China. But this is an area where if Biden wants to try and help the world to get to the goals that are needed, China needs to be on board and working with the US to stop producing new coal power plants among many other things. So that's going to be a top area. And that's why you have, you know, Secretary of State Tony Blinken, if he's confirmed, but also a former Secretary of State, John Kerry, who's going to focus only on this and we can expect he'll be spending a lot of time talking to Beijing. All right. So it sounds like another tricky thing that the Biden administration is going to have to tackle and the fate of the world is in play. So we'll just leave it there. Just a low keeping, you know. All right, Jennifer, thank you so much for taking time out and talking to us. Thank you. And so we're going to take a quick break and then we're going to talk about health policy under Biden. Every episode of it's been a minute, NPR's What's Happening in Culture Podcast starts by asking three questions. Who? How? Why now? If the culture's asking it, we're talking about it. At NPR, we stand for your right to be curious and indulge your cultural curiosity. Follow it's been a minute wherever you get your podcasts and we'll break down the zeitgeisty topics that are feeling your feed. At Planet Money, we are also grappling with what's going on in the world. We just don't know and you're still going to have to decide. So we call it economists like Emily Oster. It's like we're fighting the pandemic by having a bake sale or something. I mean, I'll do respect to bake sale. Listen and subscribe to Planet Money from NPR. And we're back. We're joined by health reporter Selena Simmons-Duffin. How are you? I'm okay. I mean, I'm talking to two people with little kids, so we're all in pretty much the same boatyard. Yes. So we may hear some kids in the background and they may not be mine this time, but probably are. We've got some bluey going in the background here. It's working well. Perfect. So obviously, the reason why we're home is because there's this huge pandemic and managing that will define the first big part of Biden's presidency. But health care is much more than just the pandemic. There's so much more in the ways that it touches our lives. So I thought it would be worth just kind of diving into that here. Let's start with who is on the team for Biden for health care? Well, he's picked Javier Basera who's the attorney general for California as his head of HHS, the Department of Health and Human Services. And he has Dr. Rochelle Walensky coming in to run CDC. She is an infectious disease doctor who's worked on HIV for most of her career. They're really well respected. Javier Basera doesn't have a health care background, but he's come up on my beat a lot because he sued the Trump administration many times over the ACA. And the ACA is the Affordable Care Act? Yes. He also has a really star-studded team to advise him on COVID. His picks so far on the health care front have been pretty well received. I think that his HHS pick Javier Basera might face some resistance in the Senate, but we'll have to see about that. But the big thing with Basera is that, as you mentioned, that he has done lawsuits kind of protecting the Affordable Care Act. How is Biden thinking about that law, that signature law going forward? You know, it's interesting. This was like the dominant issue of that enormous Democratic primary. We spent all of 2019, particularly after every debate talking endlessly about candidates who wanted to do away with it to have a whole public option, government-run health care type program, Biden defending the Affordable Care Act. That because of so many things have happened, obviously the pandemic being first among them, changing the ACA has kind of dropped from that very top tier of things that Biden wants to deal with. It's still important, but there's other stuff in the way as well. Obviously, if the court did throw part of that out, that would change things. And Biden would be trying to pass some sort of new ACA with Congress, a evenly divided Congress, no matter what happens in Georgia. But I think it's fair to say that even just being an administration that values the ACA, that values the exchanges, that will make a big difference. Like I'm thinking, Selina, of how the Trump administration, just like, by and large, didn't even advertise the markets when there was open enrollment to try and increase enrollment in them. Yeah, they slashed funding for advertising open enrollment by 90% and also cut back on the support that's available for people who are signing up. There were free navigators who would help people who were trying to pick a plan, kind of go through that process. It's really complicated. It's hard to pick an insurance plan. And so having people available free of charge to kind of guide people through it was really key. And Biden has said that he would restore that funding and really support the ACA. Outside of even just the Affordable Care Act, you now have, you know, other issues like the cost of medication, things of that nature, what can be done, you know, via executive action on this issue, because this is an area where the Trump administration was very active, right? Well, the Trump administration tried. I mean, President Trump really railed against how Americans pay more for their drugs than people in other countries do. And that's true. I mean, we pay a lot for prescription drugs. The Democrats put their flag in the sand on this issue by passing HR three last year. It gave the secretary of HHS the ability to negotiate over the cost of drugs in Medicare. And that would have a huge impact on the whole market beyond people in Medicare. If the government was able to say, you know, we have leverage. We have buying power to the pharmaceutical industry. We want to pay this for this drug and not more. Republicans say that is government price setting. That's not negotiation. And it's a nonstarter. Both Biden and Trump have expressed support for importing drugs from Canada. But that's another idea that just seems like kind of a weird workaround for actually dealing with what the costs of drugs are here and working with drug companies to bring the costs down. And I'm interested to see how this all plays out in the context of COVID because you have pharmaceutical companies. I mean, Moderna and Pfizer are on the tips of everyone's tongues because they are the creators of these vaccines that are hopefully going to end the pandemic. Pharma had a really, really bad reputation before the pandemic. I mean, the public perceptions of the pharmaceutical industry was just in the pits. And so I'm really interested to see how the pandemic changes the pharmaceutical industry's leverage to be able to push back on some of these ideas. All right. So let's leave it there. Selina, thank you so much for stopping by virtually or whatever this is called now. Thanks for having me. Yes. Thank you for sharing our insights. I'm Aisha Roscoe. I cover the White House. And I'm Scott Detro. I cover the Biden transition. Thank you for listening to the NPR Politics podcast. You know, every day on our first NPR's Golden Globe nominated Morning News podcast, we bring you three essential stories at the heart of each story. Our questions. What really happened? What really mattered? What happens next? At NPR, we stand for your right to be curious and to follow the facts. Follow up first wherever you get your podcasts and start your day knowing what matters and why."
+}

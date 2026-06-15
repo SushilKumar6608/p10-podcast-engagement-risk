@@ -1,0 +1,633 @@
+{
+  "language": "en",
+  "language_probability": 0.996,
+  "duration_sec": 763.61,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.0,
+      "text": "This is the 10% Happier Podcast. I'm Dan Harris."
+    },
+    {
+      "start": 20.0,
+      "end": 24.0,
+      "text": "Hey everybody, Dan here with a bonus for you and this one involves somebody"
+    },
+    {
+      "start": 24.0,
+      "end": 28.0,
+      "text": "about whom I have very strong positive feelings, Gretchen Rubin,"
+    },
+    {
+      "start": 28.0,
+      "end": 33.04,
+      "text": "who is an author and podcaster and a great friend to me and somebody who's been incredibly"
+    },
+    {
+      "start": 33.04,
+      "end": 39.04,
+      "text": "helpful to me as I've worked on my career over the years moving out of news and into whatever"
+    },
+    {
+      "start": 39.04,
+      "end": 45.52,
+      "text": "it is I do now. And Gretchen's got a huge anniversary coming up next year marks the 15th anniversary"
+    },
+    {
+      "start": 45.52,
+      "end": 51.12,
+      "text": "of her number one New York Times bestselling book, her breakout hit, The Happiness Project in"
+    },
+    {
+      "start": 51.12,
+      "end": 56.48,
+      "text": "which she spends a year basically making herself into a human guinea pig and trying out lots of"
+    },
+    {
+      "start": 56.48,
+      "end": 61.6,
+      "text": "strategies for happiness and habits and personal growth. And in this bonus episode you're about"
+    },
+    {
+      "start": 61.6,
+      "end": 68.8,
+      "text": "to hear Gretchen and her sister Elizabeth who is the co-host of the Happier Podcast, the two of them"
+    },
+    {
+      "start": 68.8,
+      "end": 73.04,
+      "text": "co-host this great podcast called Happier. So in this episode you're going to hear Gretchen and"
+    },
+    {
+      "start": 73.04,
+      "end": 78.16,
+      "text": "Elizabeth talking about all the things that Gretchen has learned over the years and her plans"
+    },
+    {
+      "start": 78.16,
+      "end": 84.72,
+      "text": "to do a new Happiness Project in the year 2024. And the cool thing is as Gretchen reboots the"
+    },
+    {
+      "start": 84.72,
+      "end": 91.52,
+      "text": "Happiness Project for 2024, you can do it alongside her, you can sign up for this one time, one year"
+    },
+    {
+      "start": 91.52,
+      "end": 96.24,
+      "text": "course called The Happiness Project revisited. Throughout the year you'll be able to listen along with"
+    },
+    {
+      "start": 96.24,
+      "end": 102.4,
+      "text": "Gretchen on audio, you'll get a 100 page personal playbook sent to you in the mail to work on your"
+    },
+    {
+      "start": 102.4,
+      "end": 108.24,
+      "text": "own personal initiatives in the Happiness Project. And you'll get real-time updates from Gretchen as"
+    },
+    {
+      "start": 108.24,
+      "end": 114.0,
+      "text": "she proceeds. And as a listener to this show you will get 30% off enrollment during the month of"
+    },
+    {
+      "start": 114.0,
+      "end": 125.2,
+      "text": "December using the code THPR30DEC. That's a lot I'll put it in the show notes but THPR30DEC."
+    },
+    {
+      "start": 125.2,
+      "end": 130.08,
+      "text": "And I should also tell you where you can sign up, you can go to HappierCast.com slash course"
+    },
+    {
+      "start": 130.08,
+      "end": 137.36,
+      "text": "that's HappierCast.com slash course and again all of this is in the show notes. Okay, enough out of"
+    },
+    {
+      "start": 137.36,
+      "end": 143.2,
+      "text": "me. Let's listen to Gretchen and her sister Elizabeth talk about all of the things Gretchen has learned"
+    },
+    {
+      "start": 143.2,
+      "end": 148.56,
+      "text": "in these many years of studying Happiness. I like to call her the Swiss Army Knife of Happiness"
+    },
+    {
+      "start": 148.56,
+      "end": 156.96,
+      "text": "and Habits and you're about to hear why. Welcome to The Happiness Project revisited. You are listening"
+    },
+    {
+      "start": 156.96,
+      "end": 163.2,
+      "text": "to the first in a series of conversations that are part of a one time, one year opportunity"
+    },
+    {
+      "start": 163.2,
+      "end": 168.8,
+      "text": "where I'm revisiting my previous Happiness Project and my book The Happiness Project that came out"
+    },
+    {
+      "start": 168.8,
+      "end": 175.52,
+      "text": "15 years ago. I'm so excited to be redoing this Happiness Project 15 years later with the same"
+    },
+    {
+      "start": 175.52,
+      "end": 182.64,
+      "text": "format and same themes to see how it relates and fits into my life today in 2024 and to remind myself"
+    },
+    {
+      "start": 182.64,
+      "end": 188.56,
+      "text": "of some of the lessons I learned from my experience. Each month I'll be talking with my sister Elizabeth"
+    },
+    {
+      "start": 188.56,
+      "end": 193.84,
+      "text": "who is also co-host of The Happier with Gretchen Moving Podcasts to explore those themes."
+    },
+    {
+      "start": 193.84,
+      "end": 199.68,
+      "text": "To kick off the month of January and the year of 2024, this first conversation will be more"
+    },
+    {
+      "start": 199.68,
+      "end": 205.6,
+      "text": "like an overview and then we'll get into some more specific exercises for January."
+    },
+    {
+      "start": 206.56,
+      "end": 210.88,
+      "text": "So Gretchen, how did you get the idea to do a Happiness Project in the first place?"
+    },
+    {
+      "start": 211.6,
+      "end": 219.2,
+      "text": "I got the idea in a very inconspicuous moment of my life. I was stuck on a city bus in the pouring rain"
+    },
+    {
+      "start": 219.2,
+      "end": 224.4,
+      "text": "so I had one of those rare opportunities for reflection that we often don't get in the"
+    },
+    {
+      "start": 224.4,
+      "end": 231.76,
+      "text": "busyness of our everyday schedules. I thought to myself, what do I want from life anyway? And I thought"
+    },
+    {
+      "start": 231.76,
+      "end": 237.92,
+      "text": "I want to be happy, but I realized I didn't spend any time thinking about whether I was happy"
+    },
+    {
+      "start": 237.92,
+      "end": 244.48,
+      "text": "or if I could be happier or if it was even possible to make yourself happy. I thought I should"
+    },
+    {
+      "start": 244.48,
+      "end": 250.16,
+      "text": "have a Happiness Project. So I ran to the library. I got a giant stack of books to figure out"
+    },
+    {
+      "start": 250.16,
+      "end": 256.08,
+      "text": "everything I could about Happiness. I mean, I was looking at contemporary science, ancient philosophy,"
+    },
+    {
+      "start": 256.08,
+      "end": 262.64,
+      "text": "books, memoirs, and immediately started researching and writing it. I got so many ideas for things"
+    },
+    {
+      "start": 262.64,
+      "end": 268.24,
+      "text": "that I wanted to try and that I wanted to learn about. Then I thought, well, maybe this should"
+    },
+    {
+      "start": 268.24,
+      "end": 274.08,
+      "text": "become my next book and that became the Happiness Project. It's hard to believe that that was"
+    },
+    {
+      "start": 274.08,
+      "end": 280.32,
+      "text": "15 years ago. So much in my life has changed. I've learned so much more about Happiness and I am so"
+    },
+    {
+      "start": 280.32,
+      "end": 286.48,
+      "text": "excited to revisit those themes, to revisit that format and to just go deeper and deeper and deeper"
+    },
+    {
+      "start": 286.48,
+      "end": 293.76,
+      "text": "into this just endlessly fascinating subject of Happiness. Yes. So doing a Happiness Project sounds"
+    },
+    {
+      "start": 293.76,
+      "end": 300.32,
+      "text": "exciting, but for a lot of people, myself included, it also sounds intimidating. How did you think"
+    },
+    {
+      "start": 300.32,
+      "end": 306.32,
+      "text": "about setting it up and then following through exactly? And that's part of what I had to figure out."
+    },
+    {
+      "start": 306.32,
+      "end": 311.36,
+      "text": "And so a Happiness Project is an approach and it's a way to change your life without changing your life."
+    },
+    {
+      "start": 311.36,
+      "end": 317.04,
+      "text": "You don't have to do something huge and dramatic. You can find the changes that you want to make"
+    },
+    {
+      "start": 317.04,
+      "end": 322.56,
+      "text": "within the boundaries of the ordinary day. I think for most people, that's more realistic. It was"
+    },
+    {
+      "start": 322.56,
+      "end": 328.48,
+      "text": "certainly realistic for me. So there are three main stages and first is the preparation and that's"
+    },
+    {
+      "start": 328.48,
+      "end": 335.2,
+      "text": "when we're asking ourselves, what brings us joy, satisfaction, engagement, fun, what do we want"
+    },
+    {
+      "start": 335.2,
+      "end": 341.92,
+      "text": "more of? And then also what do you want less of? We want less anger, boredom, remorse, guilt."
+    },
+    {
+      "start": 341.92,
+      "end": 347.68,
+      "text": "So what do you want more of? What do you want less of? Then second, you move to setting resolutions."
+    },
+    {
+      "start": 347.68,
+      "end": 355.2,
+      "text": "And this is about making concrete resolutions that will help you make the change that's going to"
+    },
+    {
+      "start": 355.2,
+      "end": 361.6,
+      "text": "boost your happiness. And this is funny, right? Because I think a lot of times we have abstract ideas"
+    },
+    {
+      "start": 361.6,
+      "end": 366.72,
+      "text": "like I want to get more joy out of life or even something like I want to eat healthier or I want"
+    },
+    {
+      "start": 366.72,
+      "end": 372.96,
+      "text": "to exercise more. But the secret to a resolution and I figured this out is that it has to be something"
+    },
+    {
+      "start": 373.76,
+      "end": 379.2,
+      "text": "very concrete where you really know at the end of the day, did I do it or did I not do it? It has"
+    },
+    {
+      "start": 379.2,
+      "end": 384.16,
+      "text": "to be that concrete. And then it's the challenge of keeping resolutions. And that's easier said"
+    },
+    {
+      "start": 384.16,
+      "end": 389.04,
+      "text": "than done. It's challenging. But then it's also exciting because it's the keeping resolutions"
+    },
+    {
+      "start": 389.04,
+      "end": 395.2,
+      "text": "that gives us the benefits. But Elizabeth, I am really excited because I am going to do a happiness"
+    },
+    {
+      "start": 395.2,
+      "end": 401.76,
+      "text": "project myself this year. And you know me, I am always experimenting with new habits and resolutions"
+    },
+    {
+      "start": 401.76,
+      "end": 408.08,
+      "text": "and exercises and adventures. But I haven't done an official happiness project since the happiness"
+    },
+    {
+      "start": 408.08,
+      "end": 413.44,
+      "text": "project and happier at home. And it's such a satisfying format. And I have so many ideas for things"
+    },
+    {
+      "start": 413.44,
+      "end": 418.56,
+      "text": "that I want to do that I'm like, I'm going to do it in 2024, too. I'm going to do my own"
+    },
+    {
+      "start": 419.2,
+      "end": 425.6,
+      "text": "resolutions, my own themes. It is so much fun to think about revisiting the happiness project"
+    },
+    {
+      "start": 425.6,
+      "end": 434.64,
+      "text": "myself. So 15 years later, are you revisiting the same topics that you chose in the original"
+    },
+    {
+      "start": 434.64,
+      "end": 439.92,
+      "text": "happiness project? I'm pretty much because the ones that I picked were were the ones that"
+    },
+    {
+      "start": 439.92,
+      "end": 444.64,
+      "text": "really mattered. So I'm moving things around a little bit, but it's essentially the same themes."
+    },
+    {
+      "start": 445.52,
+      "end": 451.04,
+      "text": "And as you were planning your happiness project originally, you figured out various exercises"
+    },
+    {
+      "start": 451.04,
+      "end": 456.08,
+      "text": "that helped you think about what areas in your life you wanted to work on like we were discussing"
+    },
+    {
+      "start": 456.08,
+      "end": 463.36,
+      "text": "and how you would approach your aims. And these exercises are very creative and fun to do as well as"
+    },
+    {
+      "start": 463.44,
+      "end": 469.68,
+      "text": "really helpful and pursuing a happiness project. Yeah, I figured out along the way kind of by"
+    },
+    {
+      "start": 469.68,
+      "end": 475.76,
+      "text": "trial and error, I figured out a lot of many exercises to help get clarity and to help myself keep"
+    },
+    {
+      "start": 475.76,
+      "end": 482.56,
+      "text": "on track. So one is a resolutions chart. And this is where you may have a chart. You have your aim,"
+    },
+    {
+      "start": 482.56,
+      "end": 487.84,
+      "text": "your resolution at the top. And then you can just check off every day for a lot of people. You know,"
+    },
+    {
+      "start": 487.84,
+      "end": 492.88,
+      "text": "we manage what we monitor. And many people benefit from don't break the chain. So"
+    },
+    {
+      "start": 492.88,
+      "end": 497.52,
+      "text": "resolution chart is a way to keep track of how consistently we're keeping resolution. And I've"
+    },
+    {
+      "start": 497.52,
+      "end": 501.12,
+      "text": "also just to keep it top of mind, because unless it's you and I know you can make a resolution and"
+    },
+    {
+      "start": 501.12,
+      "end": 508.56,
+      "text": "then forget about it. 100%. Yeah. Another is personal commandments. Now, this is a very creative,"
+    },
+    {
+      "start": 508.56,
+      "end": 513.28,
+      "text": "very thought provoking exercise. And I came up with 12, but that was just because that's how many I"
+    },
+    {
+      "start": 513.28,
+      "end": 520.72,
+      "text": "happen to have. And people have 10 people might have six. And this is the big overarching themes about"
+    },
+    {
+      "start": 520.72,
+      "end": 526.48,
+      "text": "the way you want to live your life, like the umbrella principles. So this isn't something like"
+    },
+    {
+      "start": 526.48,
+      "end": 532.72,
+      "text": "make my bed every day. This is something like be polite and be fair. Or my first one is be"
+    },
+    {
+      "start": 532.72,
+      "end": 539.28,
+      "text": "gretchen. And this takes time to really articulate this for yourself because it really means"
+    },
+    {
+      "start": 539.28,
+      "end": 543.12,
+      "text": "getting in touch with your values. Then like there'll be ones where you're like, those two things"
+    },
+    {
+      "start": 543.12,
+      "end": 547.68,
+      "text": "are really the same. So this is something that you have to ponder over the long term, but it's"
+    },
+    {
+      "start": 547.76,
+      "end": 554.24,
+      "text": "really satisfying. Another thing. And I mean, I talk about these all the time and I don't know"
+    },
+    {
+      "start": 554.24,
+      "end": 559.52,
+      "text": "that everybody enjoys this as much as I do, but I have this exercise called secrets of adulthood"
+    },
+    {
+      "start": 560.08,
+      "end": 564.88,
+      "text": "where I keep track of the secrets of adulthood, the lessons we learn the hard way. And some of them"
+    },
+    {
+      "start": 564.88,
+      "end": 571.36,
+      "text": "are as simple as soap and water removes most stains or turning something on and off, often fixes"
+    },
+    {
+      "start": 571.36,
+      "end": 578.64,
+      "text": "a glitch. And then some are very deep and took me a long time to understand like I want to accept"
+    },
+    {
+      "start": 578.64,
+      "end": 586.56,
+      "text": "myself and also expect more from myself or love is unconditional and love is demanding. Those are"
+    },
+    {
+      "start": 586.56,
+      "end": 592.48,
+      "text": "secrets of adulthood and keeping track of those helps me keep track of my own hard one wisdom,"
+    },
+    {
+      "start": 592.48,
+      "end": 597.04,
+      "text": "I guess. So that's something that's not everybody's idea of fun, but for me that kind of exercise"
+    },
+    {
+      "start": 597.12,
+      "end": 603.28,
+      "text": "is really fun. Cretch, if people want to see these that you've done, can they find them on your"
+    },
+    {
+      "start": 603.28,
+      "end": 607.52,
+      "text": "website? Yeah, yeah, I have a link to that first secrets of adulthood. I earn the hard way. Yes."
+    },
+    {
+      "start": 609.36,
+      "end": 616.32,
+      "text": "So the courses theme for January, as you mentioned is self-knowledge. Why is that the subject of the"
+    },
+    {
+      "start": 616.32,
+      "end": 624.0,
+      "text": "first month? Why do we need to start with self-knowledge? Okay, this is the thing is that we have to start"
+    },
+    {
+      "start": 624.0,
+      "end": 630.08,
+      "text": "with self-knowledge. And this is the step that I think so many people who study happiness skip."
+    },
+    {
+      "start": 630.8,
+      "end": 636.64,
+      "text": "And I absolutely, when I started my happiness project all those years ago, I really thought,"
+    },
+    {
+      "start": 636.64,
+      "end": 641.44,
+      "text": "well, I will find the best way. I'll do the research and I'll figure out the right way and then"
+    },
+    {
+      "start": 641.44,
+      "end": 645.92,
+      "text": "I'll do it and I'll tell everybody else what I found and it will work for everyone. But what I"
+    },
+    {
+      "start": 645.92,
+      "end": 651.04,
+      "text": "realized is that all of us are different. Your happiness project, Elizabeth, is very different"
+    },
+    {
+      "start": 651.04,
+      "end": 654.24,
+      "text": "from my happiness project because you're a different person. You have different strengths,"
+    },
+    {
+      "start": 654.24,
+      "end": 657.6,
+      "text": "different weaknesses, different values, different interests, different challenges."
+    },
+    {
+      "start": 658.24,
+      "end": 664.08,
+      "text": "And so for each of us, we have to really start by thinking, well, what is true for me?"
+    },
+    {
+      "start": 664.64,
+      "end": 670.64,
+      "text": "What is it that I want? What is it that I need? And if you don't do the self-knowledge,"
+    },
+    {
+      "start": 670.64,
+      "end": 676.32,
+      "text": "you're not setting yourself up for success because you might not be pursuing the aims that are"
+    },
+    {
+      "start": 676.4,
+      "end": 681.84,
+      "text": "really right for you or doing it in the way that's right for you. And so starting with self-knowledge"
+    },
+    {
+      "start": 681.84,
+      "end": 687.68,
+      "text": "really makes sure that the happiness project is really your happiness project, not just someone"
+    },
+    {
+      "start": 687.68,
+      "end": 693.84,
+      "text": "else's happiness project. Yeah. And it's going to work best if you know yourself better and you're"
+    },
+    {
+      "start": 693.84,
+      "end": 699.76,
+      "text": "honest with yourself about who you are because that's always the best practice. Yeah. And that"
+    },
+    {
+      "start": 699.76,
+      "end": 704.24,
+      "text": "honesty is tricky. Like sometimes it's hard to look in the mirror. So that's one of the things"
+    },
+    {
+      "start": 704.32,
+      "end": 707.84,
+      "text": "that we try to do is to help everybody understand themselves better."
+    },
+    {
+      "start": 707.84,
+      "end": 712.56,
+      "text": "So, Gretchen, where should people go if they want to learn more about the course and sign up?"
+    },
+    {
+      "start": 712.56,
+      "end": 722.0,
+      "text": "Yes. If you're interested, go to happiercast.com slash THP revisited. So that's for the happiness"
+    },
+    {
+      "start": 722.0,
+      "end": 729.36,
+      "text": "project. Revisited THP revisited. And if you sign up in the month of December, you can get 30% off."
+    },
+    {
+      "start": 729.36,
+      "end": 735.2,
+      "text": "You will see the promo code when you go to the website. Happiercast.com slash THP revisited."
+    },
+    {
+      "start": 737.44,
+      "end": 743.76,
+      "text": "Thanks again to Gretchen Rubin for giving us that awesome audio snippet to play to you and don't"
+    },
+    {
+      "start": 743.76,
+      "end": 749.44,
+      "text": "forget if you sign up for her happiness project revisited. You'll get 30% off enrollment for"
+    },
+    {
+      "start": 749.44,
+      "end": 756.4,
+      "text": "December using the code THPR30DEC. Just check the show notes. I highly recommend it. And we'll see you"
+    },
+    {
+      "start": 756.4,
+      "end": 758.4,
+      "text": "back here soon with a fresh episode."
+    }
+  ],
+  "full_text": "This is the 10% Happier Podcast. I'm Dan Harris. Hey everybody, Dan here with a bonus for you and this one involves somebody about whom I have very strong positive feelings, Gretchen Rubin, who is an author and podcaster and a great friend to me and somebody who's been incredibly helpful to me as I've worked on my career over the years moving out of news and into whatever it is I do now. And Gretchen's got a huge anniversary coming up next year marks the 15th anniversary of her number one New York Times bestselling book, her breakout hit, The Happiness Project in which she spends a year basically making herself into a human guinea pig and trying out lots of strategies for happiness and habits and personal growth. And in this bonus episode you're about to hear Gretchen and her sister Elizabeth who is the co-host of the Happier Podcast, the two of them co-host this great podcast called Happier. So in this episode you're going to hear Gretchen and Elizabeth talking about all the things that Gretchen has learned over the years and her plans to do a new Happiness Project in the year 2024. And the cool thing is as Gretchen reboots the Happiness Project for 2024, you can do it alongside her, you can sign up for this one time, one year course called The Happiness Project revisited. Throughout the year you'll be able to listen along with Gretchen on audio, you'll get a 100 page personal playbook sent to you in the mail to work on your own personal initiatives in the Happiness Project. And you'll get real-time updates from Gretchen as she proceeds. And as a listener to this show you will get 30% off enrollment during the month of December using the code THPR30DEC. That's a lot I'll put it in the show notes but THPR30DEC. And I should also tell you where you can sign up, you can go to HappierCast.com slash course that's HappierCast.com slash course and again all of this is in the show notes. Okay, enough out of me. Let's listen to Gretchen and her sister Elizabeth talk about all of the things Gretchen has learned in these many years of studying Happiness. I like to call her the Swiss Army Knife of Happiness and Habits and you're about to hear why. Welcome to The Happiness Project revisited. You are listening to the first in a series of conversations that are part of a one time, one year opportunity where I'm revisiting my previous Happiness Project and my book The Happiness Project that came out 15 years ago. I'm so excited to be redoing this Happiness Project 15 years later with the same format and same themes to see how it relates and fits into my life today in 2024 and to remind myself of some of the lessons I learned from my experience. Each month I'll be talking with my sister Elizabeth who is also co-host of The Happier with Gretchen Moving Podcasts to explore those themes. To kick off the month of January and the year of 2024, this first conversation will be more like an overview and then we'll get into some more specific exercises for January. So Gretchen, how did you get the idea to do a Happiness Project in the first place? I got the idea in a very inconspicuous moment of my life. I was stuck on a city bus in the pouring rain so I had one of those rare opportunities for reflection that we often don't get in the busyness of our everyday schedules. I thought to myself, what do I want from life anyway? And I thought I want to be happy, but I realized I didn't spend any time thinking about whether I was happy or if I could be happier or if it was even possible to make yourself happy. I thought I should have a Happiness Project. So I ran to the library. I got a giant stack of books to figure out everything I could about Happiness. I mean, I was looking at contemporary science, ancient philosophy, books, memoirs, and immediately started researching and writing it. I got so many ideas for things that I wanted to try and that I wanted to learn about. Then I thought, well, maybe this should become my next book and that became the Happiness Project. It's hard to believe that that was 15 years ago. So much in my life has changed. I've learned so much more about Happiness and I am so excited to revisit those themes, to revisit that format and to just go deeper and deeper and deeper into this just endlessly fascinating subject of Happiness. Yes. So doing a Happiness Project sounds exciting, but for a lot of people, myself included, it also sounds intimidating. How did you think about setting it up and then following through exactly? And that's part of what I had to figure out. And so a Happiness Project is an approach and it's a way to change your life without changing your life. You don't have to do something huge and dramatic. You can find the changes that you want to make within the boundaries of the ordinary day. I think for most people, that's more realistic. It was certainly realistic for me. So there are three main stages and first is the preparation and that's when we're asking ourselves, what brings us joy, satisfaction, engagement, fun, what do we want more of? And then also what do you want less of? We want less anger, boredom, remorse, guilt. So what do you want more of? What do you want less of? Then second, you move to setting resolutions. And this is about making concrete resolutions that will help you make the change that's going to boost your happiness. And this is funny, right? Because I think a lot of times we have abstract ideas like I want to get more joy out of life or even something like I want to eat healthier or I want to exercise more. But the secret to a resolution and I figured this out is that it has to be something very concrete where you really know at the end of the day, did I do it or did I not do it? It has to be that concrete. And then it's the challenge of keeping resolutions. And that's easier said than done. It's challenging. But then it's also exciting because it's the keeping resolutions that gives us the benefits. But Elizabeth, I am really excited because I am going to do a happiness project myself this year. And you know me, I am always experimenting with new habits and resolutions and exercises and adventures. But I haven't done an official happiness project since the happiness project and happier at home. And it's such a satisfying format. And I have so many ideas for things that I want to do that I'm like, I'm going to do it in 2024, too. I'm going to do my own resolutions, my own themes. It is so much fun to think about revisiting the happiness project myself. So 15 years later, are you revisiting the same topics that you chose in the original happiness project? I'm pretty much because the ones that I picked were were the ones that really mattered. So I'm moving things around a little bit, but it's essentially the same themes. And as you were planning your happiness project originally, you figured out various exercises that helped you think about what areas in your life you wanted to work on like we were discussing and how you would approach your aims. And these exercises are very creative and fun to do as well as really helpful and pursuing a happiness project. Yeah, I figured out along the way kind of by trial and error, I figured out a lot of many exercises to help get clarity and to help myself keep on track. So one is a resolutions chart. And this is where you may have a chart. You have your aim, your resolution at the top. And then you can just check off every day for a lot of people. You know, we manage what we monitor. And many people benefit from don't break the chain. So resolution chart is a way to keep track of how consistently we're keeping resolution. And I've also just to keep it top of mind, because unless it's you and I know you can make a resolution and then forget about it. 100%. Yeah. Another is personal commandments. Now, this is a very creative, very thought provoking exercise. And I came up with 12, but that was just because that's how many I happen to have. And people have 10 people might have six. And this is the big overarching themes about the way you want to live your life, like the umbrella principles. So this isn't something like make my bed every day. This is something like be polite and be fair. Or my first one is be gretchen. And this takes time to really articulate this for yourself because it really means getting in touch with your values. Then like there'll be ones where you're like, those two things are really the same. So this is something that you have to ponder over the long term, but it's really satisfying. Another thing. And I mean, I talk about these all the time and I don't know that everybody enjoys this as much as I do, but I have this exercise called secrets of adulthood where I keep track of the secrets of adulthood, the lessons we learn the hard way. And some of them are as simple as soap and water removes most stains or turning something on and off, often fixes a glitch. And then some are very deep and took me a long time to understand like I want to accept myself and also expect more from myself or love is unconditional and love is demanding. Those are secrets of adulthood and keeping track of those helps me keep track of my own hard one wisdom, I guess. So that's something that's not everybody's idea of fun, but for me that kind of exercise is really fun. Cretch, if people want to see these that you've done, can they find them on your website? Yeah, yeah, I have a link to that first secrets of adulthood. I earn the hard way. Yes. So the courses theme for January, as you mentioned is self-knowledge. Why is that the subject of the first month? Why do we need to start with self-knowledge? Okay, this is the thing is that we have to start with self-knowledge. And this is the step that I think so many people who study happiness skip. And I absolutely, when I started my happiness project all those years ago, I really thought, well, I will find the best way. I'll do the research and I'll figure out the right way and then I'll do it and I'll tell everybody else what I found and it will work for everyone. But what I realized is that all of us are different. Your happiness project, Elizabeth, is very different from my happiness project because you're a different person. You have different strengths, different weaknesses, different values, different interests, different challenges. And so for each of us, we have to really start by thinking, well, what is true for me? What is it that I want? What is it that I need? And if you don't do the self-knowledge, you're not setting yourself up for success because you might not be pursuing the aims that are really right for you or doing it in the way that's right for you. And so starting with self-knowledge really makes sure that the happiness project is really your happiness project, not just someone else's happiness project. Yeah. And it's going to work best if you know yourself better and you're honest with yourself about who you are because that's always the best practice. Yeah. And that honesty is tricky. Like sometimes it's hard to look in the mirror. So that's one of the things that we try to do is to help everybody understand themselves better. So, Gretchen, where should people go if they want to learn more about the course and sign up? Yes. If you're interested, go to happiercast.com slash THP revisited. So that's for the happiness project. Revisited THP revisited. And if you sign up in the month of December, you can get 30% off. You will see the promo code when you go to the website. Happiercast.com slash THP revisited. Thanks again to Gretchen Rubin for giving us that awesome audio snippet to play to you and don't forget if you sign up for her happiness project revisited. You'll get 30% off enrollment for December using the code THPR30DEC. Just check the show notes. I highly recommend it. And we'll see you back here soon with a fresh episode."
+}

@@ -1,0 +1,151 @@
+episode_id,show_id,episode_title,duration_min,duration_bucket,audio_path,transcript_path,features_path,status,actual_duration_min,duration_diff_min,audio_ok,reported_duration_min,detected_language,language_confidence,transcript_word_count,transcript_ok
+ep_000,npr_politics,Biden Bans Russian Oil Imports,12.69,short_10min,data/raw/audio\ep_000.mp3,data/transcripts\ep_000.json,,transcribed,12.69,1.29,True,11.4,en,0.979,2226,True
+ep_001,welcome_to_night_vale,Bonus - Excerpt from All Hail,14.41,short_10min,data/raw/audio\ep_001.mp3,data/transcripts\ep_001.json,,transcribed,14.41,0.01,True,14.4,en,0.991,1838,True
+ep_002,ten_percent_happier,A Meditation for Overthinking and Perfectionism | Jeff Warren,11.3,short_10min,data/raw/audio\ep_002.mp3,data/transcripts\ep_002.json,,transcribed,11.3,1.3,True,10.0,en,0.996,1054,True
+ep_003,darknet_diaries,1: The Phreaky World of PBX Hacking,14.02,short_10min,data/raw/audio\ep_003.mp3,data/transcripts\ep_003.json,,transcribed,14.02,0.02,True,14.0,en,0.997,1998,True
+ep_004,the_daily,The Latest: The South Carolina Debate,9.15,short_10min,data/raw/audio\ep_004.mp3,data/transcripts\ep_004.json,,transcribed,9.15,1.35,True,7.8,en,0.96,1432,True
+ep_005,the_moth,The Moth Podcast: Funnybone,13.52,short_10min,data/raw/audio\ep_005.mp3,data/transcripts\ep_005.json,,transcribed,13.52,-1.08,True,14.6,en,0.991,2031,True
+ep_006,npr_politics,Republicans Fear Democrats May Win Senate,15.4,medium_20min,data/raw/audio\ep_006.mp3,data/transcripts\ep_006.json,,transcribed,15.4,1.2,True,14.2,en,0.995,2907,True
+ep_007,welcome_to_night_vale,Patreon preview - Broadcasts from the Edge,5.54,short_10min,data/raw/audio\ep_007.mp3,data/transcripts\ep_007.json,,transcribed,5.54,0.04,True,5.5,en,0.997,827,True
+ep_008,ten_percent_happier,Meditate on the Breath (Without Driving Yourself Nuts) | Bonus Meditation with Joseph Goldstein,14.15,short_10min,data/raw/audio\ep_008.mp3,data/transcripts\ep_008.json,,transcribed,14.15,1.25,True,12.9,en,0.999,1423,True
+ep_009,the_daily,Special Episode: A Bit of Relief,11.3,short_10min,data/raw/audio\ep_009.mp3,data/transcripts\ep_009.json,,transcribed,11.3,1.4,True,9.9,en,0.961,1423,True
+ep_010,the_moth,The Moth Podcast: Resolutions,13.71,short_10min,data/raw/audio\ep_010.mp3,data/transcripts\ep_010.json,,transcribed,13.71,-1.09,True,14.8,en,0.987,1894,True
+ep_011,npr_politics,Republicans Flout Trump On COVID And Tech,13.77,short_10min,data/raw/audio\ep_011.mp3,data/transcripts\ep_011.json,,transcribed,13.77,0.87,True,12.9,en,0.995,2382,True
+ep_012,welcome_to_night_vale,Excerpt: The Haunting of Night Vale (Live),6.69,short_10min,data/raw/audio\ep_012.mp3,data/transcripts\ep_012.json,,transcribed,6.69,0.09,True,6.6,en,0.998,1028,True
+ep_013,ten_percent_happier,A Simple Guided Meditation from Dan | Live from the Renegade Sangha,14.39,short_10min,data/raw/audio\ep_013.mp3,data/transcripts\ep_013.json,,transcribed,14.39,1.29,True,13.1,en,0.999,1454,True
+ep_014,the_daily,The Latest: What Happened in Iowa?,7.48,short_10min,data/raw/audio\ep_014.mp3,data/transcripts\ep_014.json,,transcribed,7.48,1.38,True,6.1,en,0.955,1169,True
+ep_015,the_moth,Introducing: What We Spend,11.14,short_10min,data/raw/audio\ep_015.mp3,data/transcripts\ep_015.json,,transcribed,11.14,0.04,True,11.1,en,0.995,1738,True
+ep_016,npr_politics,Doom And Boom: We Break Down What's Happening In The Economy,15.75,medium_20min,data/raw/audio\ep_016.mp3,data/transcripts\ep_016.json,,transcribed,15.75,1.35,True,14.4,en,0.993,3122,True
+ep_017,welcome_to_night_vale,Bonus - The Tragic Story of Louie Blasko,12.26,short_10min,data/raw/audio\ep_017.mp3,data/transcripts\ep_017.json,,transcribed,12.26,0.06,True,12.2,en,0.991,1494,True
+ep_018,ten_percent_happier,How To Figure Out What You Actually Need Right Now  | Meditation with Sebene Selassie,14.82,short_10min,data/raw/audio\ep_018.mp3,data/transcripts\ep_018.json,,transcribed,14.82,1.32,True,13.5,en,0.998,1586,True
+ep_019,the_daily,Special Episode: A Suspect Is Caught in Charlie Kirk’s Assassination,9.91,short_10min,data/raw/audio\ep_019.mp3,data/transcripts\ep_019.json,,transcribed,9.91,1.11,True,8.8,en,0.949,1293,True
+ep_020,the_moth,Introducing Family Lore,7.81,short_10min,data/raw/audio\ep_020.mp3,data/transcripts\ep_020.json,,transcribed,7.81,0.01,True,7.8,en,0.993,1317,True
+ep_021,npr_politics,Labor Day Is When Election Season Kicks Into High Gear. Here's Where Voters Are.,15.28,medium_20min,data/raw/audio\ep_021.mp3,data/transcripts\ep_021.json,,transcribed,15.28,1.18,True,14.1,en,0.97,2800,True
+ep_022,welcome_to_night_vale,"Bonus Episode 3 - ""The Librarian"" Horoscopes",9.66,short_10min,data/raw/audio\ep_022.mp3,data/transcripts\ep_022.json,,transcribed,9.66,0.06,True,9.6,en,0.989,1088,True
+ep_023,ten_percent_happier,How To Get a Fluffy Hippocampus with Wendy Suzuki | Get Fit Sanely Listener Picks,15.77,medium_20min,data/raw/audio\ep_023.mp3,data/transcripts\ep_023.json,,transcribed,15.77,1.27,True,14.5,en,0.999,2683,True
+ep_024,the_daily,The Latest: The Mueller Question,6.61,short_10min,data/raw/audio\ep_024.mp3,data/transcripts\ep_024.json,,transcribed,6.61,0.81,True,5.8,en,0.992,1017,True
+ep_025,npr_politics,Congress Searches For How To Respond To Calls From Protesters,14.31,short_10min,data/raw/audio\ep_025.mp3,data/transcripts\ep_025.json,,transcribed,14.31,0.81,True,13.5,en,0.985,2571,True
+ep_026,welcome_to_night_vale,Patreon Preview: Behind the Scenes (September 2023),5.0,short_10min,data/raw/audio\ep_026.mp3,data/transcripts\ep_026.json,,transcribed,5.0,0.0,True,5.0,en,0.997,937,True
+ep_027,ten_percent_happier,"Can You Be Kind Without Becoming Boring And/Or Weak? | A Question From ""Mean Aunt Kate""",10.37,short_10min,data/raw/audio\ep_027.mp3,data/transcripts\ep_027.json,,transcribed,10.37,1.27,True,9.1,en,0.999,1809,True
+ep_028,the_daily,Special Edition: Flynn Pleads Guilty,16.11,medium_20min,data/raw/audio\ep_028.mp3,data/transcripts\ep_028.json,,transcribed,16.11,1.41,True,14.7,en,0.956,2391,True
+ep_029,npr_politics,Is The Suburban Swing To Biden A Political Realignment?,14.72,short_10min,data/raw/audio\ep_029.mp3,data/transcripts\ep_029.json,,transcribed,14.72,1.22,True,13.5,en,0.988,2429,True
+ep_030,welcome_to_night_vale,Bonus Episode 4 - Pamela Winchell,11.2,short_10min,data/raw/audio\ep_030.mp3,data/transcripts\ep_030.json,,transcribed,11.2,0.0,True,11.2,en,0.991,1703,True
+ep_031,ten_percent_happier,How to Keep Your Cool in a Room Full of Chaos Gremlins | Jeff Warren,13.41,short_10min,data/raw/audio\ep_031.mp3,data/transcripts\ep_031.json,,transcribed,13.41,1.31,True,12.1,en,0.999,1221,True
+ep_032,the_daily,The Latest: The Nevada Debate,9.81,short_10min,data/raw/audio\ep_032.mp3,data/transcripts\ep_032.json,,transcribed,9.81,1.41,True,8.4,en,0.956,1642,True
+ep_033,npr_politics,Biden Misses His Own Police Reform Deadline,15.7,medium_20min,data/raw/audio\ep_033.mp3,data/transcripts\ep_033.json,,transcribed,15.7,1.2,True,14.5,en,0.998,2687,True
+ep_034,welcome_to_night_vale,Bonus Episode 6 - The Investigators,12.03,short_10min,data/raw/audio\ep_034.mp3,data/transcripts\ep_034.json,,transcribed,12.03,-0.17,True,12.2,en,0.989,1563,True
+ep_035,ten_percent_happier,A Circuit Breaker for Stress | Bonus Meditation with Dawn Mauricio,12.42,short_10min,data/raw/audio\ep_035.mp3,data/transcripts\ep_035.json,,transcribed,12.42,1.32,True,11.1,en,0.999,1261,True
+ep_036,the_daily,"Monday, April 10, 2017",15.01,medium_20min,data/raw/audio\ep_036.mp3,data/transcripts\ep_036.json,,transcribed,15.01,2.41,False,12.6,en,0.945,2670,True
+ep_037,npr_politics,The White House Is Holding Policy Briefings For TikTok Creators,12.52,short_10min,data/raw/audio\ep_037.mp3,data/transcripts\ep_037.json,,transcribed,12.52,1.22,True,11.3,en,0.993,2253,True
+ep_038,welcome_to_night_vale,"A Spy in the Desert, Excerpt 2",9.12,short_10min,data/raw/audio\ep_038.mp3,data/transcripts\ep_038.json,,transcribed,9.12,0.02,True,9.1,en,0.988,1474,True
+ep_039,ten_percent_happier,If You're Freaking Out About Politics | Bonus Episode with Dan,12.56,short_10min,data/raw/audio\ep_039.mp3,data/transcripts\ep_039.json,,transcribed,12.56,1.26,True,11.3,en,0.999,2054,True
+ep_040,the_daily,The Headlines: May 25,13.71,short_10min,data/raw/audio\ep_040.mp3,data/transcripts\ep_040.json,,transcribed,13.71,1.11,True,12.6,en,0.949,1892,True
+ep_041,npr_politics,What's Next For New York After Cuomo's Resignation?,15.76,medium_20min,data/raw/audio\ep_041.mp3,data/transcripts\ep_041.json,,transcribed,15.76,1.26,True,14.5,en,0.986,2738,True
+ep_042,welcome_to_night_vale,Bonus - Ghost Stories,6.88,short_10min,data/raw/audio\ep_042.mp3,data/transcripts\ep_042.json,,transcribed,6.88,0.08,True,6.8,en,0.996,909,True
+ep_043,ten_percent_happier,This Quick Practice Will Make You Feel Lighter | Jay Michaelson,14.53,short_10min,data/raw/audio\ep_043.mp3,data/transcripts\ep_043.json,,transcribed,14.53,1.33,True,13.2,en,0.999,2005,True
+ep_044,the_daily,The Headlines: May 26,10.6,short_10min,data/raw/audio\ep_044.mp3,data/transcripts\ep_044.json,,transcribed,10.6,1.0,True,9.6,en,0.954,1616,True
+ep_045,npr_politics,Poll: Most Americans Think Democracy Is Under Serious Threat,14.53,short_10min,data/raw/audio\ep_045.mp3,data/transcripts\ep_045.json,,transcribed,14.53,1.23,True,13.3,en,0.887,2680,True
+ep_046,welcome_to_night_vale,"Bonus: Excerpt from ""The Faceless Old Woman Who Secretly Lives in Your Home""",14.93,short_10min,data/raw/audio\ep_046.mp3,data/transcripts\ep_046.json,,transcribed,14.93,0.13,True,14.8,en,0.998,2628,True
+ep_047,ten_percent_happier,From Happier with Gretchen Rubin | The Happiness Project: Revisited,12.8,short_10min,data/raw/audio\ep_047.mp3,data/transcripts\ep_047.json,,transcribed,12.8,0.1,True,12.7,en,0.996,2189,True
+ep_048,the_daily,The Latest: The Week Ahead in the Impeachment Hearings,8.3,short_10min,data/raw/audio\ep_048.mp3,data/transcripts\ep_048.json,,transcribed,8.3,1.4,True,6.9,en,0.957,1475,True
+ep_049,npr_politics,Data Difficulty: How DOGE Could Hurt The Census And More,15.32,medium_20min,data/raw/audio\ep_049.mp3,data/transcripts\ep_049.json,,transcribed,15.32,1.22,True,14.1,en,0.993,2476,True
+ep_050,welcome_to_night_vale,Bonus Episode 7 - The Investigators on iTunes,9.61,short_10min,data/raw/audio\ep_050.mp3,data/transcripts\ep_050.json,,transcribed,9.61,-0.19,True,9.8,en,0.989,1168,True
+ep_051,ten_percent_happier,From The Puzzler with A.J. Jacobs | Dan Harris,13.25,short_10min,data/raw/audio\ep_051.mp3,data/transcripts\ep_051.json,,transcribed,13.25,0.05,True,13.2,en,0.992,1884,True
+ep_052,the_daily,The Latest: A New Word for What Trump Did,7.64,short_10min,data/raw/audio\ep_052.mp3,data/transcripts\ep_052.json,,transcribed,7.64,1.34,True,6.3,en,0.955,1230,True
+ep_053,npr_politics,Our Interview With GOP Presidential Hopeful Will Hurd,26.51,long_30min,data/raw/audio\ep_053.mp3,data/transcripts\ep_053.json,,transcribed,26.51,1.81,True,24.7,en,0.983,4254,True
+ep_054,darknet_diaries,2: The Peculiar Case of the VTech Hacker,26.99,long_30min,data/raw/audio\ep_054.mp3,data/transcripts\ep_054.json,,transcribed,26.99,3.69,False,23.3,en,0.998,4213,True
+ep_055,the_daily,"Thursday, Dec. 7, 2017",26.92,long_30min,data/raw/audio\ep_055.mp3,data/transcripts\ep_055.json,,transcribed,26.92,2.42,False,24.5,en,0.95,3965,True
+ep_056,ten_percent_happier,How to Catch Unhelpful Thoughts Before They Take Over with Bhikkhu Bodhi | Staff Picks,22.97,medium_20min,data/raw/audio\ep_056.mp3,data/transcripts\ep_056.json,,transcribed,22.97,1.37,True,21.6,en,0.997,3367,True
+ep_057,welcome_to_night_vale,2 - Glow Cloud,22.62,medium_20min,data/raw/audio\ep_057.mp3,data/transcripts\ep_057.json,,transcribed,22.62,-0.98,True,23.6,en,0.99,2755,True
+ep_058,the_moth,The Moth Podcast: Joy and Pain,14.19,short_10min,data/raw/audio\ep_058.mp3,data/transcripts\ep_058.json,,transcribed,14.19,-2.91,False,17.1,en,0.985,2345,True
+ep_059,my_brother_my_brother_and_me,MaxFunDrive 2024: BoCo Highlights!,15.66,medium_20min,data/raw/audio\ep_059.mp3,data/transcripts\ep_059.json,,transcribed,15.66,0.46,True,15.2,en,0.998,2392,True
+ep_060,npr_politics,Breaking Down The Deal To End The Government Shutdown,16.71,medium_20min,data/raw/audio\ep_060.mp3,data/transcripts\ep_060.json,,transcribed,16.71,1.21,True,15.5,en,0.985,2997,True
+ep_061,darknet_diaries,124: Synthetic Remittance,20.48,medium_20min,data/raw/audio\ep_061.mp3,data/transcripts\ep_061.json,,transcribed,20.48,2.38,False,18.1,en,0.999,3390,True
+ep_062,the_daily,Is Ukraine Turning the Tide in the War?,23.98,medium_20min,data/raw/audio\ep_062.mp3,data/transcripts\ep_062.json,,transcribed,23.98,2.08,False,21.9,en,0.941,3879,True
+ep_063,ten_percent_happier,How Meditation Can Help You Handle Injured Feelings and Injured Muscles | Dawn Mauricio,25.98,long_30min,data/raw/audio\ep_063.mp3,data/transcripts\ep_063.json,,transcribed,25.98,1.38,True,24.6,en,0.999,4464,True
+ep_064,welcome_to_night_vale,5 - The Shape in Grove Park,23.18,medium_20min,data/raw/audio\ep_064.mp3,data/transcripts\ep_064.json,,transcribed,23.18,-1.22,True,24.4,en,0.987,2842,True
+ep_065,the_moth,Cat People: The Moth Podcast,17.55,medium_20min,data/raw/audio\ep_065.mp3,data/transcripts\ep_065.json,,transcribed,17.55,-2.95,False,20.5,en,0.995,2877,True
+ep_066,my_brother_my_brother_and_me,"PILOT: The McElroy Brothers Will Be In Trolls 2, Chapter 1",23.88,medium_20min,data/raw/audio\ep_066.mp3,data/transcripts\ep_066.json,,transcribed,23.88,1.18,True,22.7,en,0.999,4183,True
+ep_067,npr_politics,What Will Climate And Health Policy Look Like Under Joe Biden?,16.07,medium_20min,data/raw/audio\ep_067.mp3,data/transcripts\ep_067.json,,transcribed,16.07,0.87,True,15.2,en,0.988,2720,True
+ep_068,darknet_diaries,18: Jackpot,24.73,medium_20min,data/raw/audio\ep_068.mp3,data/transcripts\ep_068.json,,transcribed,24.73,3.63,False,21.1,en,0.997,4380,True
+ep_069,the_daily,The Surprise Ending to the Mar-a-Lago Documents Case,24.87,medium_20min,data/raw/audio\ep_069.mp3,data/transcripts\ep_069.json,,transcribed,24.87,2.07,False,22.8,en,0.945,3288,True
+ep_070,ten_percent_happier,How To Cut Yourself Some Slack | Meditation with Vinny Ferraro,19.75,medium_20min,data/raw/audio\ep_070.mp3,data/transcripts\ep_070.json,,transcribed,19.75,1.25,True,18.5,en,0.997,1417,True
+ep_071,welcome_to_night_vale,256 - The Book of Lost Things,23.47,medium_20min,data/raw/audio\ep_071.mp3,data/transcripts\ep_071.json,,transcribed,23.47,-1.33,True,24.8,en,0.989,3136,True
+ep_072,the_moth,The Moth Podcast: Hoses and Home Ec,15.73,medium_20min,data/raw/audio\ep_072.mp3,data/transcripts\ep_072.json,,transcribed,15.73,-2.87,False,18.6,en,0.99,2382,True
+ep_073,npr_politics,The Docket: What Is Executive Privilege And What Are Its Limits?,18.31,medium_20min,data/raw/audio\ep_073.mp3,data/transcripts\ep_073.json,,transcribed,18.31,0.21,True,18.1,en,0.975,2901,True
+ep_074,darknet_diaries,7: Manfred (Part 1),26.92,long_30min,data/raw/audio\ep_074.mp3,data/transcripts\ep_074.json,,transcribed,26.92,3.62,False,23.3,en,0.998,4546,True
+ep_075,the_daily,How Trump’s Protector Became Mueller’s Best Witness,25.96,long_30min,data/raw/audio\ep_075.mp3,data/transcripts\ep_075.json,,transcribed,25.96,2.46,False,23.5,en,0.955,3428,True
+ep_076,ten_percent_happier,How Being Wired Differently Can Be an Advantage | Jeff Warren,21.38,medium_20min,data/raw/audio\ep_076.mp3,data/transcripts\ep_076.json,,transcribed,21.38,1.28,True,20.1,en,0.999,3906,True
+ep_077,welcome_to_night_vale,65 - Voicemail,23.75,medium_20min,data/raw/audio\ep_077.mp3,data/transcripts\ep_077.json,,transcribed,23.75,-0.95,True,24.7,en,0.991,3367,True
+ep_078,the_moth,Finding Soul: The Moth Podcast,14.51,short_10min,data/raw/audio\ep_078.mp3,data/transcripts\ep_078.json,,transcribed,14.51,-2.89,False,17.4,en,0.969,2574,True
+ep_079,npr_politics,Meet The New Bosses — Younger Than The Old Bosses,18.06,medium_20min,data/raw/audio\ep_079.mp3,data/transcripts\ep_079.json,,transcribed,18.06,1.26,True,16.8,en,0.971,3260,True
+ep_080,darknet_diaries,11: Strictly Confidential,23.18,medium_20min,data/raw/audio\ep_080.mp3,data/transcripts\ep_080.json,,transcribed,23.18,3.68,False,19.5,en,0.991,3535,True
+ep_081,the_daily,A Shooting at the Tree of Life Synagogue,25.18,long_30min,data/raw/audio\ep_081.mp3,data/transcripts\ep_081.json,,transcribed,25.18,2.38,False,22.8,en,0.958,3383,True
+ep_082,ten_percent_happier,Are You Letting Politics Make You Bitter Or Better? A Psychological Survival Conversation With CNN's Van Jones,22.3,medium_20min,data/raw/audio\ep_082.mp3,data/transcripts\ep_082.json,,transcribed,22.3,1.3,True,21.0,en,0.999,3960,True
+ep_083,welcome_to_night_vale,47 - Company Picnic,22.56,medium_20min,data/raw/audio\ep_083.mp3,data/transcripts\ep_083.json,,transcribed,22.56,-1.24,True,23.8,en,0.99,3088,True
+ep_084,the_moth,The Moth Podcast: A Story Laboratory,15.82,medium_20min,data/raw/audio\ep_084.mp3,data/transcripts\ep_084.json,,transcribed,15.82,-1.18,True,17.0,en,0.988,2640,True
+ep_085,npr_politics,"Understanding The County That Went For Obama, Trump, And Biden",16.38,medium_20min,data/raw/audio\ep_085.mp3,data/transcripts\ep_085.json,,transcribed,16.38,1.28,True,15.1,en,0.984,2682,True
+ep_086,darknet_diaries,55: NoirNet,17.63,medium_20min,data/raw/audio\ep_086.mp3,data/transcripts\ep_086.json,,transcribed,17.63,0.03,True,17.6,en,0.997,2564,True
+ep_087,the_daily,The Agony of Being Theresa May,23.81,medium_20min,data/raw/audio\ep_087.mp3,data/transcripts\ep_087.json,,transcribed,23.81,2.41,False,21.4,en,0.959,3665,True
+ep_088,ten_percent_happier,How Can I Meditate (Or Do Anything Else) When I'm in Pain? | Sebene Selassie,24.51,medium_20min,data/raw/audio\ep_088.mp3,data/transcripts\ep_088.json,,transcribed,24.51,1.31,True,23.2,en,0.999,4105,True
+ep_089,welcome_to_night_vale,A message from Joseph Fink,15.26,medium_20min,data/raw/audio\ep_089.mp3,data/transcripts\ep_089.json,,transcribed,15.26,0.06,True,15.2,en,1.0,2106,True
+ep_090,the_moth,"The Moth Podcast: Goodness, Gracious",18.89,medium_20min,data/raw/audio\ep_090.mp3,data/transcripts\ep_090.json,,transcribed,18.89,-1.11,True,20.0,en,0.989,3205,True
+ep_091,npr_politics,The Biggest Political Moments Of The Decade,25.06,long_30min,data/raw/audio\ep_091.mp3,data/transcripts\ep_091.json,,transcribed,25.06,0.86,True,24.2,en,0.98,4511,True
+ep_092,the_daily,The Incomplete Picture of the War in Ukraine,24.23,medium_20min,data/raw/audio\ep_092.mp3,data/transcripts\ep_092.json,,transcribed,24.23,2.03,False,22.2,en,0.941,3279,True
+ep_093,ten_percent_happier,How To Keep Your Sh*t Together No Matter What | Kamala Masters,21.28,medium_20min,data/raw/audio\ep_093.mp3,data/transcripts\ep_093.json,,transcribed,21.28,1.38,True,19.9,en,0.999,3540,True
+ep_094,welcome_to_night_vale,175 - The October Monologues,22.57,medium_20min,data/raw/audio\ep_094.mp3,data/transcripts\ep_094.json,,transcribed,22.57,-1.23,True,23.8,en,0.987,3167,True
+ep_095,the_moth,Swiftly Flow The Days: The Moth Podcast,17.91,medium_20min,data/raw/audio\ep_095.mp3,data/transcripts\ep_095.json,,transcribed,17.91,-2.99,False,20.9,en,0.992,3273,True
+ep_096,npr_politics,"Roundup: Supreme Court Abortion Ruling, Robert F. Kennedy",26.08,long_30min,data/raw/audio\ep_096.mp3,data/transcripts\ep_096.json,,transcribed,26.08,1.68,True,24.4,en,0.965,4738,True
+ep_097,the_daily,Biden’s Border Dilemma,25.08,long_30min,data/raw/audio\ep_097.mp3,data/transcripts\ep_097.json,,transcribed,25.08,2.08,False,23.0,en,0.946,3341,True
+ep_098,ten_percent_happier,How to Work with Worry | Christiane Wolf,24.46,medium_20min,data/raw/audio\ep_098.mp3,data/transcripts\ep_098.json,,transcribed,24.46,1.36,True,23.1,en,0.998,4036,True
+ep_099,welcome_to_night_vale,120 - All Smiles' Eve,23.03,medium_20min,data/raw/audio\ep_099.mp3,data/transcripts\ep_099.json,,transcribed,23.03,-0.97,True,24.0,en,0.99,3169,True
+ep_100,the_moth,The Moth Podcast: Full Costume,15.66,medium_20min,data/raw/audio\ep_100.mp3,data/transcripts\ep_100.json,,transcribed,15.66,-2.94,False,18.6,en,0.992,2460,True
+ep_101,npr_politics,"Ground Game, Mic Failures and Some Closing Arguments",17.92,medium_20min,data/raw/audio\ep_101.mp3,data/transcripts\ep_101.json,,transcribed,17.92,1.22,True,16.7,en,0.984,2938,True
+ep_102,the_daily,A Fraudulent Election in North Carolina,26.32,long_30min,data/raw/audio\ep_102.mp3,data/transcripts\ep_102.json,,transcribed,26.32,2.42,False,23.9,en,0.952,3691,True
+ep_103,ten_percent_happier,Anxiety Narrows Your Brain. Here's How to Widen It Back Out. | Susa Talan,24.42,medium_20min,data/raw/audio\ep_103.mp3,data/transcripts\ep_103.json,,transcribed,24.42,0.12,True,24.3,en,0.995,3970,True
+ep_104,welcome_to_night_vale,156 - The Trouble with Time,22.59,medium_20min,data/raw/audio\ep_104.mp3,data/transcripts\ep_104.json,,transcribed,22.59,-1.21,True,23.8,en,0.989,2966,True
+ep_105,the_daily,Why the G.O.P. Nomination Fight Is Now (All But) Over,27.95,long_30min,data/raw/audio\ep_105.mp3,data/transcripts\ep_105.json,,transcribed,27.95,2.15,False,25.8,en,0.957,3860,True
+ep_106,my_brother_my_brother_and_me,MBMBaM 51: Real Talk Live: Face 2 Face,31.84,long_30min,data/raw/audio\ep_106.mp3,data/transcripts\ep_106.json,,transcribed,31.84,0.24,True,31.6,en,0.993,5164,True
+ep_107,darknet_diaries,10: Misadventures of a Nation State Actor,37.06,xlong_40_60min,data/raw/audio\ep_107.mp3,data/transcripts\ep_107.json,,transcribed,37.06,3.66,False,33.4,en,0.983,6550,True
+ep_108,ten_percent_happier,"Russell Simmons, Philanthropist, Entrepreneur, Author and Activist",28.05,long_30min,data/raw/audio\ep_108.mp3,data/transcripts\ep_108.json,,transcribed,28.05,1.35,True,26.7,en,0.995,5132,True
+ep_109,the_moth,The Moth Podcast: Family Matters,24.4,medium_20min,data/raw/audio\ep_109.mp3,data/transcripts\ep_109.json,,transcribed,24.4,-2.9,False,27.3,en,0.907,3624,True
+ep_110,npr_politics,Weekly Roundup: July 9th,27.46,long_30min,data/raw/audio\ep_110.mp3,data/transcripts\ep_110.json,,transcribed,27.46,1.36,True,26.1,en,0.988,4571,True
+ep_111,welcome_to_night_vale,62 - Hatchets,32.53,long_30min,data/raw/audio\ep_111.mp3,data/transcripts\ep_111.json,,transcribed,32.53,-1.17,True,33.7,en,0.987,3200,True
+ep_112,the_daily,How Germany’s Approach to Russia Backfired,31.66,long_30min,data/raw/audio\ep_112.mp3,data/transcripts\ep_112.json,,transcribed,31.66,2.06,False,29.6,en,0.955,4252,True
+ep_113,my_brother_my_brother_and_me,"My Brother, My Brother and Me: Episode 10",28.77,long_30min,data/raw/audio\ep_113.mp3,data/transcripts\ep_113.json,,transcribed,28.77,0.07,True,28.7,en,0.69,5149,False
+ep_114,darknet_diaries,44: Zain,38.43,xlong_40_60min,data/raw/audio\ep_114.mp3,data/transcripts\ep_114.json,,transcribed,38.43,3.63,False,34.8,en,0.999,6842,True
+ep_115,ten_percent_happier,Are You Overcomplicating Your Life? | Kaira Jewel Lingo,27.71,long_30min,data/raw/audio\ep_115.mp3,data/transcripts\ep_115.json,,transcribed,27.71,1.31,True,26.4,en,0.998,4306,True
+ep_116,the_moth,Veterans Day: The Moth Podcast,25.07,long_30min,data/raw/audio\ep_116.mp3,data/transcripts\ep_116.json,,transcribed,25.07,-2.93,False,28.0,en,0.965,3678,True
+ep_117,npr_politics,Trump Tried To Join Attack On Capitol; Our Interview With VP Harris On End Of Roe,28.1,long_30min,data/raw/audio\ep_117.mp3,data/transcripts\ep_117.json,,transcribed,28.1,1.4,True,26.7,en,0.985,4711,True
+ep_118,welcome_to_night_vale,131 - Brought To You By Kellogg's,29.08,long_30min,data/raw/audio\ep_118.mp3,data/transcripts\ep_118.json,,transcribed,29.08,-0.92,True,30.0,en,0.99,3327,True
+ep_119,the_daily,A Guide to Election Night 2024,28.43,long_30min,data/raw/audio\ep_119.mp3,data/transcripts\ep_119.json,,transcribed,28.43,2.13,False,26.3,en,0.953,4725,True
+ep_120,my_brother_my_brother_and_me,"My Brother, My Brother and Me 13: The Life Moustache",33.08,long_30min,data/raw/audio\ep_120.mp3,data/transcripts\ep_120.json,,transcribed,33.08,0.08,True,33.0,en,0.898,5473,True
+ep_121,darknet_diaries,13: Carna Botnet,36.95,xlong_40_60min,data/raw/audio\ep_121.mp3,data/transcripts\ep_121.json,,transcribed,36.95,3.65,False,33.3,en,0.999,6321,True
+ep_122,ten_percent_happier,How To Find Joy In an Anxious World | Sara Bareilles and Dacher Keltner,34.95,long_30min,data/raw/audio\ep_122.mp3,data/transcripts\ep_122.json,,transcribed,34.95,1.45,True,33.5,en,0.997,5778,True
+ep_123,the_moth,Restaurant Week: The Moth Podcast,27.17,long_30min,data/raw/audio\ep_123.mp3,data/transcripts\ep_123.json,,transcribed,27.17,-2.93,False,30.1,en,0.995,4640,True
+ep_124,npr_politics,Weekly Roundup: May 13th,28.32,long_30min,data/raw/audio\ep_124.mp3,data/transcripts\ep_124.json,,transcribed,28.32,2.72,False,25.6,en,0.981,4822,True
+ep_125,welcome_to_night_vale,243 - Lost and Found,24.9,medium_20min,data/raw/audio\ep_125.mp3,data/transcripts\ep_125.json,,transcribed,24.9,-1.0,True,25.9,en,0.991,3323,True
+ep_126,the_daily,Our Enduring Fascination With the Kennedys,36.23,xlong_40_60min,data/raw/audio\ep_126.mp3,data/transcripts\ep_126.json,,transcribed,36.23,2.13,False,34.1,en,0.967,5908,True
+ep_127,my_brother_my_brother_and_me,BONUS: Dorms and Ghoulsmashing Commentary,33.08,long_30min,data/raw/audio\ep_127.mp3,data/transcripts\ep_127.json,,transcribed,33.08,2.68,False,30.4,en,0.828,5735,True
+ep_128,darknet_diaries,15: Ill Tills,36.99,xlong_40_60min,data/raw/audio\ep_128.mp3,data/transcripts\ep_128.json,,transcribed,36.99,3.59,False,33.4,en,0.998,6338,True
+ep_129,ten_percent_happier,What To Do When Your Mind Won't Quit | Bart van Melik,28.17,long_30min,data/raw/audio\ep_129.mp3,data/transcripts\ep_129.json,,transcribed,28.17,1.37,True,26.8,en,0.998,3597,True
+ep_130,the_moth,The Moth Podcast: More Mothers,26.47,long_30min,data/raw/audio\ep_130.mp3,data/transcripts\ep_130.json,,transcribed,26.47,-2.93,False,29.4,en,0.989,4274,True
+ep_131,npr_politics,"Roundup: Tariffs, HHS Cuts & Bodega Cats",26.73,long_30min,data/raw/audio\ep_131.mp3,data/transcripts\ep_131.json,,transcribed,26.73,1.63,True,25.1,en,0.963,5066,True
+ep_132,welcome_to_night_vale,37 - The Auction,30.27,long_30min,data/raw/audio\ep_132.mp3,data/transcripts\ep_132.json,,transcribed,30.27,-0.93,True,31.2,en,0.992,3218,True
+ep_133,the_daily,The Rise of the Supreme Court’s So-Called Shadow Docket,28.38,long_30min,data/raw/audio\ep_133.mp3,data/transcripts\ep_133.json,,transcribed,28.38,2.08,False,26.3,en,0.951,4064,True
+ep_134,my_brother_my_brother_and_me,MaxFun Block Party: Movie Advice with Maximum Film,37.85,xlong_40_60min,data/raw/audio\ep_134.mp3,data/transcripts\ep_134.json,,transcribed,37.85,7.25,False,30.6,en,0.92,5486,True
+ep_135,darknet_diaries,128: Gollumfun (Part 1),64.77,xlong_40_60min,data/raw/audio\ep_135.mp3,data/transcripts\ep_135.json,,transcribed,64.77,3.67,False,61.1,en,0.999,12109,True
+ep_136,welcome_to_night_vale,Excerpt - The Halloween Moon by Joseph Fink,36.95,xlong_40_60min,data/raw/audio\ep_136.mp3,data/transcripts\ep_136.json,,transcribed,36.95,0.05,True,36.9,en,0.999,5332,True
+ep_137,npr_politics,NPR's Throughline Presents: 'She Got Next',62.92,xlong_40_60min,data/raw/audio\ep_137.mp3,data/transcripts\ep_137.json,,transcribed,62.92,0.92,True,62.0,en,0.993,8645,True
+ep_138,the_daily,'The Interview': Sally Rooney Thinks Career Growth Is Overrated,47.26,xlong_40_60min,data/raw/audio\ep_138.mp3,data/transcripts\ep_138.json,,transcribed,47.26,2.16,False,45.1,en,0.96,8103,True
+ep_139,the_moth,Liberating Yourself with Busy Philipps: The Moth Podcast,46.77,xlong_40_60min,data/raw/audio\ep_139.mp3,data/transcripts\ep_139.json,,transcribed,46.77,-2.93,False,49.7,en,0.995,7729,True
+ep_140,my_brother_my_brother_and_me,MBMBaM 752: A Complex Story About Beans,66.02,xlong_40_60min,data/raw/audio\ep_140.mp3,data/transcripts\ep_140.json,,transcribed,66.02,8.82,False,57.2,en,0.997,10346,True
+ep_141,ten_percent_happier,Why Am I Like This? | Glennon Doyle and Abby Wambach,53.16,xlong_40_60min,data/raw/audio\ep_141.mp3,data/transcripts\ep_141.json,,transcribed,53.16,1.36,True,51.8,en,0.997,9148,True
+ep_142,darknet_diaries,170: Phrack,48.66,xlong_40_60min,data/raw/audio\ep_142.mp3,data/transcripts\ep_142.json,,transcribed,48.66,3.66,False,45.0,en,0.999,8313,True
+ep_143,welcome_to_night_vale,The Best Worst ep 1: Cheers,49.44,xlong_40_60min,data/raw/audio\ep_143.mp3,data/transcripts\ep_143.json,,transcribed,49.44,-0.16,True,49.6,en,0.989,9586,True
+ep_144,npr_politics,Exposing The Secrets Of The January 6th Attack,49.5,xlong_40_60min,data/raw/audio\ep_144.mp3,data/transcripts\ep_144.json,,transcribed,49.5,1.7,True,47.8,en,0.983,8069,True
+ep_145,the_daily,"'The Interview': Jonathan Greenblatt on Antisemitism, Anti-Zionism and Free Speech",64.83,xlong_40_60min,data/raw/audio\ep_145.mp3,data/transcripts\ep_145.json,,transcribed,64.83,2.23,False,62.6,en,0.949,10386,True
+ep_146,the_moth,Starting Over: The Moth Radio Hour,50.63,xlong_40_60min,data/raw/audio\ep_146.mp3,data/transcripts\ep_146.json,,transcribed,50.63,-3.67,False,54.3,en,0.98,8183,True
+ep_147,my_brother_my_brother_and_me,MBMBaM 375: Massage Drone Switcheroo,64.96,xlong_40_60min,data/raw/audio\ep_147.mp3,data/transcripts\ep_147.json,,transcribed,64.96,0.36,True,64.6,en,0.998,11909,True
+ep_148,ten_percent_happier,Unseating the Inner Tyrant | Ajahn Sucitto,50.83,xlong_40_60min,data/raw/audio\ep_148.mp3,data/transcripts\ep_148.json,,transcribed,50.83,1.43,True,49.4,en,0.997,7615,True
+ep_149,darknet_diaries,39: 3 Alarm Lamp Scooter,54.06,xlong_40_60min,data/raw/audio\ep_149.mp3,data/transcripts\ep_149.json,,transcribed,54.06,3.66,False,50.4,en,0.992,9723,True

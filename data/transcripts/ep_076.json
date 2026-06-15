@@ -1,0 +1,1153 @@
+{
+  "language": "en",
+  "language_probability": 0.999,
+  "duration_sec": 1280.08,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.0,
+      "text": "This is the 10% happier podcast. I'm Dan Harris."
+    },
+    {
+      "start": 10.0,
+      "end": 24.4,
+      "text": "Hello there, how we doing. Today, we're going to talk about how to meditate with the brain"
+    },
+    {
+      "start": 24.4,
+      "end": 28.52,
+      "text": "you actually have as opposed to the one you wish you had. You're going to be hearing"
+    },
+    {
+      "start": 28.52,
+      "end": 34.08,
+      "text": "from the great meditation teacher and great friend of mine, Jeff Warren, who is hilariously"
+    },
+    {
+      "start": 34.08,
+      "end": 41.04,
+      "text": "and also admirably open about his ADHD and bipolar diagnoses. I do want to make one"
+    },
+    {
+      "start": 41.04,
+      "end": 44.72,
+      "text": "thing clear from the jump here. This is not just a conversation for people who have official"
+    },
+    {
+      "start": 44.72,
+      "end": 51.08,
+      "text": "labels or diagnoses. As Jeff points out, there may not even be such a thing as a neurotypical"
+    },
+    {
+      "start": 51.08,
+      "end": 58.44,
+      "text": "brain. Every one of us has quirks, sensitivities and idiosyncrasies that shape how we show"
+    },
+    {
+      "start": 58.44,
+      "end": 64.0,
+      "text": "up when we meditate. As you're about to hear, Jeff is relentlessly practical. He's going"
+    },
+    {
+      "start": 64.0,
+      "end": 68.6,
+      "text": "to break down how to figure out what works for you, whether that's deep breathing practice,"
+    },
+    {
+      "start": 68.6,
+      "end": 72.48,
+      "text": "open awareness, movement, journaling, just taking a bath, whatever. He talks about"
+    },
+    {
+      "start": 72.48,
+      "end": 78.68,
+      "text": "why paying attention to your own wiring is not self-indulgent. It's actually a foundation"
+    },
+    {
+      "start": 78.68,
+      "end": 84.86,
+      "text": "for clarity, regulation, and frankly, being less of a menace to everybody around you."
+    },
+    {
+      "start": 84.86,
+      "end": 89.64,
+      "text": "Just a few items of business before we dive in here. First, we will not be holding our"
+    },
+    {
+      "start": 89.64,
+      "end": 97.04,
+      "text": "weekly live this Tuesday, December 30th. I will be back with you live though three times"
+    },
+    {
+      "start": 97.04,
+      "end": 103.44,
+      "text": "during our New Year's Challenge. I'll be doing the regular live session on Tuesday"
+    },
+    {
+      "start": 103.44,
+      "end": 109.88,
+      "text": "the 6th at 4 p.m. Eastern. We do our live sessions every Tuesday at 4. But that week, when"
+    },
+    {
+      "start": 109.88,
+      "end": 115.88,
+      "text": "we'll also be doing our meditation challenge, I'll also be doing live sessions at 4 Eastern"
+    },
+    {
+      "start": 115.88,
+      "end": 121.8,
+      "text": "on the 8th and also on the 11th. Speaking of the meditation challenge and also speaking"
+    },
+    {
+      "start": 121.8,
+      "end": 128.38,
+      "text": "of our live video meditation and Q&A sessions, you can get both the challenge and our live"
+    },
+    {
+      "start": 128.38,
+      "end": 134.18,
+      "text": "sessions. And of course, this podcast without the ads on our new app, which is called 10%"
+    },
+    {
+      "start": 134.18,
+      "end": 139.74,
+      "text": "with Dan Harris. You can sign up at DanHarris.com. There's a free 30-day trial if you want"
+    },
+    {
+      "start": 139.74,
+      "end": 145.34,
+      "text": "to try before you buy. Alright, after the break, Jeff Warren in conversation with the executive"
+    },
+    {
+      "start": 145.34,
+      "end": 150.74,
+      "text": "producer of this show, DJ Cashmere. Hey, it's Dan. I just want to tell you about something"
+    },
+    {
+      "start": 150.74,
+      "end": 156.02,
+      "text": "I'm really proud of. The new community we are building over on my new app, which is"
+    },
+    {
+      "start": 156.02,
+      "end": 162.06,
+      "text": "called 10% with Dan Harris. Here's something I believe with no reservation. Taking care"
+    },
+    {
+      "start": 162.06,
+      "end": 167.96,
+      "text": "of your own mind is not selfish. It's actually essential if you want to show up for the world,"
+    },
+    {
+      "start": 167.96,
+      "end": 172.62,
+      "text": "if you want to deal with the various emergencies on the planet right now. There is, in fact,"
+    },
+    {
+      "start": 172.62,
+      "end": 177.1,
+      "text": "a geopolitical case for you to get your shit together. In other words, taking care of your"
+    },
+    {
+      "start": 177.1,
+      "end": 182.38,
+      "text": "own mind is good citizenship. I think about it like an upward spiral. You train your mind"
+    },
+    {
+      "start": 182.38,
+      "end": 186.34,
+      "text": "that makes you happier and less reactive. Because you're steadier, that improves your"
+    },
+    {
+      "start": 186.34,
+      "end": 192.18,
+      "text": "relationships with everybody around you. Because relationships are crucial to human happiness,"
+    },
+    {
+      "start": 192.18,
+      "end": 196.18,
+      "text": "you get even happier, then your relationships get even better, and up you go. Our mission"
+    },
+    {
+      "start": 196.18,
+      "end": 201.34,
+      "text": "over at this new app is to guide you through this process with a growing library of meditations"
+    },
+    {
+      "start": 201.34,
+      "end": 206.2,
+      "text": "from world-class teachers like Seven A. Slassey and Joseph Goldstein and on and on. Also,"
+    },
+    {
+      "start": 206.2,
+      "end": 211.94,
+      "text": "add free access to our full podcast archive, exclusive live stream events, where we guide"
+    },
+    {
+      "start": 211.94,
+      "end": 216.24,
+      "text": "meditations and take your questions. We do those every week and much more. Head on over"
+    },
+    {
+      "start": 216.24,
+      "end": 221.52,
+      "text": "to DanHarris.com. You can try it for two weeks free, and if you cannot afford a subscription,"
+    },
+    {
+      "start": 221.52,
+      "end": 228.52,
+      "text": "we'll give you one no questions asked. Jeff Warren, welcome back. DJ, could you be with"
+    },
+    {
+      "start": 228.52,
+      "end": 236.04,
+      "text": "you, bud? So, I'd be curious to hear from you a little bit today about how to"
+    },
+    {
+      "start": 236.04,
+      "end": 246.0,
+      "text": "practice with our own specific idiosyncratic brains, minds, nervous systems. I know you have"
+    },
+    {
+      "start": 246.0,
+      "end": 252.84,
+      "text": "been very open about your ADHD and bipolar, and you and I talked before starting this"
+    },
+    {
+      "start": 252.84,
+      "end": 259.08,
+      "text": "recording about how we've got both OCD and ADHD. In my little nuclear family unit, and"
+    },
+    {
+      "start": 259.08,
+      "end": 263.52,
+      "text": "I think the more I learn about neurodivergence, the more I wonder if neurotypical is even"
+    },
+    {
+      "start": 263.52,
+      "end": 270.68,
+      "text": "a thing at all. So, I would just be curious to hear from you broadly about, how do we"
+    },
+    {
+      "start": 270.68,
+      "end": 277.44,
+      "text": "befriend our own specific minds and figure out what doesn't work for us as we enter"
+    },
+    {
+      "start": 277.44,
+      "end": 283.68,
+      "text": "the practice? I mean, it's a huge question. It's the one I've spent my life trying to"
+    },
+    {
+      "start": 283.68,
+      "end": 287.88,
+      "text": "figure out for myself. I can talk personally about the things I've learned, but maybe"
+    },
+    {
+      "start": 287.88,
+      "end": 293.32,
+      "text": "just to say generally, it's also very immediate. Like you just said, I have my kids, my partner"
+    },
+    {
+      "start": 293.32,
+      "end": 298.44,
+      "text": "and autism and ADHD are a big part of our family group, and I've got my own stuff. So, I"
+    },
+    {
+      "start": 298.44,
+      "end": 301.88,
+      "text": "had to learn this in my practice for myself, and now I'm having to learn it as a parent."
+    },
+    {
+      "start": 301.88,
+      "end": 307.16,
+      "text": "Oh, my gosh, what's going to work to settle my guys? So, I'm really interested in this"
+    },
+    {
+      "start": 307.16,
+      "end": 313.24,
+      "text": "question. I think the most important principle is what works is what works. The right practice"
+    },
+    {
+      "start": 313.24,
+      "end": 317.88,
+      "text": "is the one that works for you, and there's almost always going to be a period of experimentation"
+    },
+    {
+      "start": 317.88,
+      "end": 322.36,
+      "text": "around that. Don't believe the monolithic stories even within the neurodivergence literature"
+    },
+    {
+      "start": 322.44,
+      "end": 327.88,
+      "text": "might say, oh, you're ADHD, you can't meditate, or you're this, you can't do that. There's"
+    },
+    {
+      "start": 327.88,
+      "end": 333.24,
+      "text": "different presentations of ADHD, but you may find that as an ADHD person, your capacity to"
+    },
+    {
+      "start": 333.24,
+      "end": 337.64,
+      "text": "hyperfocus lets you really get into the breath, and it turns out that you're just a natural"
+    },
+    {
+      "start": 337.64,
+      "end": 343.0,
+      "text": "meditator with that very simple, quote, accessible object that you often hear about in meditation."
+    },
+    {
+      "start": 343.0,
+      "end": 348.6,
+      "text": "On the other hand, you may be an ADHD person who is utterly intolerable, staying for more than"
+    },
+    {
+      "start": 348.6,
+      "end": 354.52,
+      "text": "a minute was something because there's just a claustrophobia of, in which case, you need to"
+    },
+    {
+      "start": 354.52,
+      "end": 359.08,
+      "text": "experiment. That's what I like exploring different meditation objects for. I like to"
+    },
+    {
+      "start": 359.08,
+      "end": 363.64,
+      "text": "get people to notice, what does it feel like to be with the breath? Does it feel claustrophobic"
+    },
+    {
+      "start": 363.64,
+      "end": 368.76,
+      "text": "or too much? Okay, can we expand out? What about the whole body, the feeling of the whole body?"
+    },
+    {
+      "start": 368.76,
+      "end": 372.52,
+      "text": "Okay, even that. What about expanding out more of an open awareness practice? I mean, my friend"
+    },
+    {
+      "start": 372.68,
+      "end": 377.48,
+      "text": "Ophosu with OCD, when he stumbled on open awareness practice, it was like, oh my god,"
+    },
+    {
+      "start": 378.04,
+      "end": 382.84,
+      "text": "that was the game changer for him, it gave him all this more space. So there's that. I weave in"
+    },
+    {
+      "start": 382.84,
+      "end": 388.6,
+      "text": "like how intolerable is the restlessness? So let's do a movement practice, you know, let's"
+    },
+    {
+      "start": 388.6,
+      "end": 393.4,
+      "text": "shake it off. You can totally work with that. There's so many ways to reconfigure the skills of"
+    },
+    {
+      "start": 393.4,
+      "end": 400.2,
+      "text": "meditation. This core skills are very first framing skill is just the, I care enough about myself to"
+    },
+    {
+      "start": 400.2,
+      "end": 405.32,
+      "text": "try to learn, to go through this learning, to notice that there's a difference in how I am. I'm"
+    },
+    {
+      "start": 405.32,
+      "end": 409.4,
+      "text": "going to learn about this. I'm going to read books about neurodivergence. I'm going to, you know,"
+    },
+    {
+      "start": 409.4,
+      "end": 413.0,
+      "text": "pay attention to some boards and hear what other people are saying about that. I'm going to go,"
+    },
+    {
+      "start": 413.0,
+      "end": 418.28,
+      "text": "yeah, that's true of me. I do have that. I'm going to care about thinking about how to implement"
+    },
+    {
+      "start": 418.28,
+      "end": 424.04,
+      "text": "self-regulation for myself, like my roommate is autistic and just had this massive autism burnout"
+    },
+    {
+      "start": 424.04,
+      "end": 428.76,
+      "text": "situation yesterday. I had to totally change her plans, but she knows enough about herself"
+    },
+    {
+      "start": 429.4,
+      "end": 435.24,
+      "text": "to know, to do that, because in the past, she's gone way too far and there's been these downstream"
+    },
+    {
+      "start": 435.24,
+      "end": 440.76,
+      "text": "causes. So she already has been in a process of learning about that and can say, oh, I can protect"
+    },
+    {
+      "start": 440.76,
+      "end": 445.72,
+      "text": "myself here. So I can change. So you have this high level caring about your difference, caring"
+    },
+    {
+      "start": 445.72,
+      "end": 451.24,
+      "text": "about yourself. That's one skill. And then you have the skill always within a practice of, where am I"
+    },
+    {
+      "start": 451.24,
+      "end": 457.24,
+      "text": "at? What do I need? The clarity. What can I pay attention to? That's not the usual stuff of my worries."
+    },
+    {
+      "start": 457.24,
+      "end": 461.88,
+      "text": "That's the concentration. So maybe I need to go for a walk in nature. Maybe I need to do a journaling"
+    },
+    {
+      "start": 461.88,
+      "end": 467.48,
+      "text": "practice or listen to some music or take a bath. Like those things can be regulating. And so the"
+    },
+    {
+      "start": 467.48,
+      "end": 471.96,
+      "text": "concentration is choosing where you want to put your attention. The clarity is learning"
+    },
+    {
+      "start": 471.96,
+      "end": 477.16,
+      "text": "where you're at. What's happening? The equanimity always super key. That's one that's not"
+    },
+    {
+      "start": 477.16,
+      "end": 481.72,
+      "text": "represented much in the neurodiversity literature, because there's not really a contemplative understanding"
+    },
+    {
+      "start": 481.8,
+      "end": 486.44,
+      "text": "there. There's like only your identity, be your identity, but the equanimity is like hold it"
+    },
+    {
+      "start": 486.44,
+      "end": 492.44,
+      "text": "lightly. Let yourself be in a humble place of learning. You know, notice the changeability of"
+    },
+    {
+      "start": 492.44,
+      "end": 500.92,
+      "text": "you. How the part of you that's noticing your ADD traits is not actually ADHD or OCD or anything."
+    },
+    {
+      "start": 500.92,
+      "end": 507.32,
+      "text": "And you can kind of begin to rest back in that. In other words, experiment. Learn from others."
+    },
+    {
+      "start": 507.4,
+      "end": 513.64,
+      "text": "See it as this necessary part about, oh, how am I wired? Once I can get clarity about how I'm"
+    },
+    {
+      "start": 513.64,
+      "end": 518.68,
+      "text": "wired, I can begin to communicate that to other people. I can communicate accommodations that I need"
+    },
+    {
+      "start": 518.68,
+      "end": 522.84,
+      "text": "or I let people know when I first meet them. Like they tell me their name. I'm like, awesome."
+    },
+    {
+      "start": 523.64,
+      "end": 528.2,
+      "text": "If I don't write this down on my phone, I'm going to instantly forget it because I'm ADHD and I have"
+    },
+    {
+      "start": 528.2,
+      "end": 533.4,
+      "text": "like a short-term memory buffer. That's like a micro-filament thin. I'm not going to remember this,"
+    },
+    {
+      "start": 533.4,
+      "end": 537.32,
+      "text": "but I'm going to write on my phone. If I don't write on my phone, I'm sorry. I'm going to forget."
+    },
+    {
+      "start": 537.32,
+      "end": 541.24,
+      "text": "Like I can at least communicate that up front now and having, because I have that insight"
+    },
+    {
+      "start": 541.24,
+      "end": 547.64,
+      "text": "and that actually creates a lot less suffering from me downstream. So that's kind of an ADHD"
+    },
+    {
+      "start": 547.64,
+      "end": 549.56,
+      "text": "answer to your question, but yeah."
+    },
+    {
+      "start": 551.0,
+      "end": 557.0,
+      "text": "Now, I love it. Let me see if I can try to reflect some of it back. I mean, just first to say,"
+    },
+    {
+      "start": 557.0,
+      "end": 562.2,
+      "text": "there are going to be plenty of folks listening who have one of these diagnoses and plenty of folks"
+    },
+    {
+      "start": 562.76,
+      "end": 567.08,
+      "text": "who don't. The folks who don't. That may be because they don't qualify for one of these. And it"
+    },
+    {
+      "start": 567.08,
+      "end": 573.72,
+      "text": "also may be just because they don't have one. But I think everything you're saying is relevant to"
+    },
+    {
+      "start": 573.72,
+      "end": 579.4,
+      "text": "every single person listening because every single brain and nervous system is by definition"
+    },
+    {
+      "start": 579.4,
+      "end": 583.56,
+      "text": "different in the same way that every fingerprint is different. Diversity is the rule."
+    },
+    {
+      "start": 583.56,
+      "end": 590.2,
+      "text": "Right. Right. So I feel like I'm hearing a couple of important things in here. One is just at a"
+    },
+    {
+      "start": 590.2,
+      "end": 597.08,
+      "text": "baseline, at an absolute baseline foundational first step is just the learning to give enough"
+    },
+    {
+      "start": 597.08,
+      "end": 605.0,
+      "text": "of a shit about yourself and have enough warmth towards yourself to start to try to understand"
+    },
+    {
+      "start": 605.0,
+      "end": 613.48,
+      "text": "how your specific brain body works, suffers, thrives. And then you mentioned this trifecta, which"
+    },
+    {
+      "start": 613.48,
+      "end": 617.56,
+      "text": "I know you mentioned on the show before. I think it comes from Shenzhen, but correct me if I'm"
+    },
+    {
+      "start": 617.56,
+      "end": 622.92,
+      "text": "wrong, but the trifect is the clarity, concentration, equanimity. These are sort of the three-legged"
+    },
+    {
+      "start": 622.92,
+      "end": 632.76,
+      "text": "stool of mindfulness and clarity in this context could range everywhere from clarity about your"
+    },
+    {
+      "start": 632.76,
+      "end": 639.48,
+      "text": "particular diagnosis or your brain or your nervous system or your body or your family's needs,"
+    },
+    {
+      "start": 639.48,
+      "end": 644.92,
+      "text": "clarity. And that's broadly, but that's also in a specific moment. Right. Like right now I need a"
+    },
+    {
+      "start": 644.92,
+      "end": 649.88,
+      "text": "bath right now. I need a walk right now. I need to sit right now. I need Netflix."
+    },
+    {
+      "start": 651.32,
+      "end": 657.08,
+      "text": "So clarity about who you are, what you need. Concentration, however you personally come by"
+    },
+    {
+      "start": 657.08,
+      "end": 661.72,
+      "text": "concentration and whatever concentration looks like for you, it could be hyperfocus on the breath,"
+    },
+    {
+      "start": 661.72,
+      "end": 666.76,
+      "text": "could be a much looser open awareness, could be something else. And then crucially you landed on"
+    },
+    {
+      "start": 666.76,
+      "end": 672.36,
+      "text": "that third leg of the stool, equanimity, which is about whatever the answers to any of the foregoing"
+    },
+    {
+      "start": 672.36,
+      "end": 680.84,
+      "text": "are, a basic alcanus with those answers and also holding them lightly because they like everything"
+    },
+    {
+      "start": 680.84,
+      "end": 687.32,
+      "text": "else are also impermanent. That was a masterful summary. Yeah, a couple of things in there. The"
+    },
+    {
+      "start": 688.76,
+      "end": 695.48,
+      "text": "concentration is about what do you want to devote your attention to that you've chosen for you."
+    },
+    {
+      "start": 695.48,
+      "end": 699.72,
+      "text": "You may already, most people already have a sense of certain things that regulate them."
+    },
+    {
+      "start": 699.8,
+      "end": 703.48,
+      "text": "It's what's interesting is that we often have a kind of intuitive sense of a practice already"
+    },
+    {
+      "start": 703.48,
+      "end": 708.04,
+      "text": "or we do. We know hanging out with this person or these friends is kind of like settles me in a"
+    },
+    {
+      "start": 708.04,
+      "end": 713.16,
+      "text": "deep way. I know going into nature is very settling. So I like to honor where people are already"
+    },
+    {
+      "start": 713.16,
+      "end": 717.72,
+      "text": "putting their attention. And that is the name of the game. You know, don't just put it on your worries,"
+    },
+    {
+      "start": 717.72,
+      "end": 722.28,
+      "text": "start to choose where you're going to put it for this period of time. That's what a practice is."
+    },
+    {
+      "start": 722.28,
+      "end": 726.44,
+      "text": "It's a kind of protected space where you set the intention where you're going to put your attention,"
+    },
+    {
+      "start": 726.44,
+      "end": 730.6,
+      "text": "including you're going to let yourself wander all over too because that's part of it that learning."
+    },
+    {
+      "start": 730.6,
+      "end": 736.12,
+      "text": "But that's one piece in there. And then the other piece, you know, maybe more of an empowering,"
+    },
+    {
+      "start": 736.12,
+      "end": 740.52,
+      "text": "well, first of all, there is no such thing as a neurotypical brain. That's everyone in the"
+    },
+    {
+      "start": 740.52,
+      "end": 745.48,
+      "text": "neurodiversity literature is very clear on that. Neurodiversity is the rule. Just like biological"
+    },
+    {
+      "start": 745.48,
+      "end": 750.76,
+      "text": "diversity is the rule with the word that may be more appropriate is more neuronormative that there"
+    },
+    {
+      "start": 750.76,
+      "end": 756.12,
+      "text": "are set of norms in the about how to function in the culture that some people find impossible to move"
+    },
+    {
+      "start": 756.12,
+      "end": 760.28,
+      "text": "along with. They really chave. But others feel like there's almost a set of cultural agreements that"
+    },
+    {
+      "start": 760.28,
+      "end": 765.08,
+      "text": "they can manage or make do with those who can make do with it, who can flow along with it are more"
+    },
+    {
+      "start": 765.08,
+      "end": 769.64,
+      "text": "aligned with the kind of neuronormative sort of way of being like they get, of course, they're going"
+    },
+    {
+      "start": 769.64,
+      "end": 774.36,
+      "text": "to have their uniqueness and differences in the way they're wired. But they're not the reason we came"
+    },
+    {
+      "start": 774.36,
+      "end": 778.84,
+      "text": "up with neurodiversity in the first place was the way to empower people who felt like they couldn't"
+    },
+    {
+      "start": 778.84,
+      "end": 783.88,
+      "text": "be in that. There was so much suffering caused by trying to mask or jam your way into this way of"
+    },
+    {
+      "start": 783.88,
+      "end": 788.44,
+      "text": "operating that where you're just wired differently. You were like a square pegging around whole."
+    },
+    {
+      "start": 788.44,
+      "end": 793.16,
+      "text": "So that's just a little bit about the what is neurotypical. It's like no one's neurotypical. We're"
+    },
+    {
+      "start": 793.16,
+      "end": 799.56,
+      "text": "all neurodiverse, but it's up to us to figure out how we are in order to flow into what's happening"
+    },
+    {
+      "start": 799.56,
+      "end": 804.12,
+      "text": "in the world. And then there's this. This is the exciting thing to put people in the moment. This"
+    },
+    {
+      "start": 804.12,
+      "end": 808.36,
+      "text": "is the expansion of consciousness in real time. This is the world we're living in."
+    },
+    {
+      "start": 808.44,
+      "end": 813.56,
+      "text": "Enormous demands are placed on us that have not been placed there before. In response, nature is"
+    },
+    {
+      "start": 813.56,
+      "end": 820.36,
+      "text": "creating even more diversity in nervous systems. If these nervous systems are there to be solutions,"
+    },
+    {
+      "start": 820.36,
+      "end": 824.68,
+      "text": "their creativity, their differences will be solutions to the world's problems. But not if they"
+    },
+    {
+      "start": 824.68,
+      "end": 829.56,
+      "text": "can't see how to work with themselves. Otherwise, they'll just add to the world's problems."
+    },
+    {
+      "start": 829.56,
+      "end": 834.6,
+      "text": "You know, we're in this time where neurodiversity is asking us it's saying where there used to be a"
+    },
+    {
+      "start": 834.6,
+      "end": 839.16,
+      "text": "club of saying, well, this is what it is to be human, this kind of a person. We get really close"
+    },
+    {
+      "start": 839.16,
+      "end": 843.56,
+      "text": "up into that fist and we see that it's lots of little spectrums of sociality, spectrums of"
+    },
+    {
+      "start": 843.56,
+      "end": 849.16,
+      "text": "sensitivity, spectrums of how we pay attention, spectrums of emotionality of a rouse of levels like"
+    },
+    {
+      "start": 849.16,
+      "end": 857.64,
+      "text": "there is this much more diverse, undulating octopus person. And our being is spread out through"
+    },
+    {
+      "start": 857.64,
+      "end": 861.72,
+      "text": "those different tentacles in different ways. And can we begin to get clear about what those"
+    },
+    {
+      "start": 861.72,
+      "end": 867.16,
+      "text": "different spectrums are? Oh, then we can we know ourselves more. We can reflect back to each"
+    },
+    {
+      "start": 867.16,
+      "end": 872.2,
+      "text": "other more. We can find ecosystems that we can all fit in as opposed to the opposite of that,"
+    },
+    {
+      "start": 872.2,
+      "end": 875.96,
+      "text": "which is like, this is how we got to do things. And then you're either in or you're out. And if"
+    },
+    {
+      "start": 875.96,
+      "end": 880.44,
+      "text": "you're out, all those resources are not going towards helping the world. You know, so that's how I"
+    },
+    {
+      "start": 880.44,
+      "end": 885.16,
+      "text": "see the big picture to have that curiosity this time is the cutting edge of what the world needs"
+    },
+    {
+      "start": 885.16,
+      "end": 889.32,
+      "text": "now because it'll be turning into the solutions to the world problems eventually, you know, if you're"
+    },
+    {
+      "start": 889.32,
+      "end": 895.0,
+      "text": "hopeful about it. That was such a rich answer. And I'll be thinking more after we hop about what"
+    },
+    {
+      "start": 895.0,
+      "end": 900.68,
+      "text": "you said about there's no neuro typical, but there's definitely neuro normative and what it feels like"
+    },
+    {
+      "start": 900.68,
+      "end": 905.0,
+      "text": "for people who fall outside of that. That's really helpful. I just want to ask one more question"
+    },
+    {
+      "start": 905.0,
+      "end": 911.16,
+      "text": "before I let you go here as I'm listening to you talk about not just the personal but and this is"
+    },
+    {
+      "start": 911.8,
+      "end": 917.56,
+      "text": "I hesitate to say this, but it's kind of a danism, but you know, the sort of geopolitical case for"
+    },
+    {
+      "start": 917.56,
+      "end": 922.12,
+      "text": "figuring out your own nervous system. It's putting me in mind of the conversations I've had over"
+    },
+    {
+      "start": 922.12,
+      "end": 928.04,
+      "text": "the last few months with Kyra Jewel with Don with Kara with Vinny with Seb, you know, with Christiana"
+    },
+    {
+      "start": 928.04,
+      "end": 933.4,
+      "text": "and all of these wonderful teachers. And over and over and over, we it doesn't seem to matter what"
+    },
+    {
+      "start": 933.4,
+      "end": 943.4,
+      "text": "the question even is we keep coming back to this same central tenet of the importance of being"
+    },
+    {
+      "start": 943.4,
+      "end": 949.48,
+      "text": "present enough with yourself and open enough with yourself to figure out what genuinely works for"
+    },
+    {
+      "start": 949.48,
+      "end": 954.04,
+      "text": "you. And that comes up in the context whether we're talking about like, how do I choose which"
+    },
+    {
+      "start": 954.04,
+      "end": 960.04,
+      "text": "meditation to do or what do I do when I'm in pain or how do I meditate with anger, right? Like the"
+    },
+    {
+      "start": 960.04,
+      "end": 965.64,
+      "text": "answer is always shot through with some sense of like, well, it depends, you know, learn to listen"
+    },
+    {
+      "start": 965.64,
+      "end": 970.92,
+      "text": "to yourself. And I guess as I've heard that answer comes through again and again over the last several"
+    },
+    {
+      "start": 970.92,
+      "end": 975.88,
+      "text": "months, I'm putting myself in the position of a listener who may be wondering something like,"
+    },
+    {
+      "start": 977.72,
+      "end": 983.32,
+      "text": "okay, but does that just mean like everything is on the table? How would I know when it isn't"
+    },
+    {
+      "start": 983.32,
+      "end": 989.56,
+      "text": "practice anymore? How would I know when the experiment isn't working? How would I know when trying"
+    },
+    {
+      "start": 989.56,
+      "end": 995.4,
+      "text": "on everything is taking me too far from myself, you know, and I need to pick something and try it"
+    },
+    {
+      "start": 995.4,
+      "end": 1000.84,
+      "text": "for a while, go deep instead of go wide. Can you just speak to that side of it to wrap us up here?"
+    },
+    {
+      "start": 1000.84,
+      "end": 1008.36,
+      "text": "Yeah, you know, the whole point of all of this is to locate yourself where you are."
+    },
+    {
+      "start": 1009.16,
+      "end": 1016.04,
+      "text": "You're back here. You're not overextended. You're right, present and available. It only ever asks"
+    },
+    {
+      "start": 1016.04,
+      "end": 1020.36,
+      "text": "that you're available in the fraction of this moment. That's it. From this place,"
+    },
+    {
+      "start": 1021.16,
+      "end": 1025.88,
+      "text": "what is the signal that wants to come through about where you want to put your attention, how you"
+    },
+    {
+      "start": 1025.88,
+      "end": 1031.24,
+      "text": "want to respond? It's always coming back to this place. So that's what you're looking for in a"
+    },
+    {
+      "start": 1031.24,
+      "end": 1037.4,
+      "text": "practice. Whatever practice you're trying out, does it bring you to that place? Does it help you"
+    },
+    {
+      "start": 1037.4,
+      "end": 1045.32,
+      "text": "find that place? And that's it. That is the measure of a successful practice. It's not any special"
+    },
+    {
+      "start": 1045.32,
+      "end": 1052.44,
+      "text": "effect happening inside the meditation itself. It's not some, it's is that ever more true for you."
+    },
+    {
+      "start": 1052.52,
+      "end": 1058.84,
+      "text": "And so some people are going to find that through they devote themselves to one thing, to the breath"
+    },
+    {
+      "start": 1058.84,
+      "end": 1063.16,
+      "text": "in a particular tradition, and they're finding that this is true. They're ever more present in that"
+    },
+    {
+      "start": 1063.16,
+      "end": 1067.96,
+      "text": "way. Great. Ain't broke. Don't fix it. There will be a necessary time of devoting yourself."
+    },
+    {
+      "start": 1067.96,
+      "end": 1072.12,
+      "text": "We're talking about you have to first get settled so that you can find that sense of"
+    },
+    {
+      "start": 1072.12,
+      "end": 1077.48,
+      "text": "presence. So whatever will settle you. If that's not you, you know, you may need to be a little more"
+    },
+    {
+      "start": 1077.48,
+      "end": 1082.36,
+      "text": "good exploring to figure out what's going to work. And that's just because you're wired that way."
+    },
+    {
+      "start": 1082.36,
+      "end": 1088.2,
+      "text": "You know, it's not obvious what that thing is, but the litmus test is in life. Are you more available"
+    },
+    {
+      "start": 1088.68,
+      "end": 1093.64,
+      "text": "and present for the signal of what wants to come true? What wants to happen? You never need to go"
+    },
+    {
+      "start": 1093.64,
+      "end": 1100.52,
+      "text": "beyond that. You only ever need to live in the micro thin filament layer of the moment. Boom. Back"
+    },
+    {
+      "start": 1100.6,
+      "end": 1108.68,
+      "text": "here. More settled. What wants to happen? Back here. More settled. What wants to happen? Whatever"
+    },
+    {
+      "start": 1108.68,
+      "end": 1114.68,
+      "text": "will support you in that, that's your practice. It might be a journaling practice. It might be your"
+    },
+    {
+      "start": 1114.68,
+      "end": 1119.16,
+      "text": "yoga practice. You're flowing with the breath. It helps you feel more settled. You know, and so you"
+    },
+    {
+      "start": 1119.96,
+      "end": 1124.76,
+      "text": "work with what you already know about yourself, but it's true. At a certain point, the way I get"
+    },
+    {
+      "start": 1124.76,
+      "end": 1128.76,
+      "text": "through my ADHD, I jump around all the time with different practices, but I'm always cultivating those"
+    },
+    {
+      "start": 1128.76,
+      "end": 1135.08,
+      "text": "skills. I know what they are. I'm always coming back to accepting what's happening in this moment."
+    },
+    {
+      "start": 1135.08,
+      "end": 1139.88,
+      "text": "What am I noticing here? What do I want to devote my attention to? You know, is that helpful?"
+    },
+    {
+      "start": 1140.6,
+      "end": 1146.84,
+      "text": "It's really helpful. Yeah. I think what I'm hearing, at least in part, is you can have"
+    },
+    {
+      "start": 1147.8,
+      "end": 1153.64,
+      "text": "a litmus test that you apply, whether it's to the one practice that you always do, or to the 40"
+    },
+    {
+      "start": 1153.64,
+      "end": 1159.16,
+      "text": "practices you're trying this month. Maybe that litmus test sounds something like, is this helping"
+    },
+    {
+      "start": 1159.16,
+      "end": 1164.68,
+      "text": "me be here? Is it helping me be settled? Is it helping me see more clearly about what wants to"
+    },
+    {
+      "start": 1164.68,
+      "end": 1169.88,
+      "text": "happen next? Or to go back to your framework from a few minutes ago, maybe the litmus test is like,"
+    },
+    {
+      "start": 1169.88,
+      "end": 1177.4,
+      "text": "am I more clear, more concentrated, more economist? But some version of not over complicating what"
+    },
+    {
+      "start": 1177.4,
+      "end": 1182.6,
+      "text": "it is that we're shooting for here, which is a kind of presence, a kind of calm, a kind of clarity."
+    },
+    {
+      "start": 1183.64,
+      "end": 1188.92,
+      "text": "And you can. Availability, so I like to say. Availability. I love that. And you can ask that of"
+    },
+    {
+      "start": 1188.92,
+      "end": 1195.32,
+      "text": "whatever it is you're trying today. Exactly. I'll say. Love it. Always such a pleasure. Thanks, man."
+    },
+    {
+      "start": 1195.32,
+      "end": 1196.12,
+      "text": "Great to DJ."
+    },
+    {
+      "start": 1203.4,
+      "end": 1207.56,
+      "text": "Thank you to Jeff. Thank you to DJ. Thank you as well to our incredible intern,"
+    },
+    {
+      "start": 1207.56,
+      "end": 1212.6,
+      "text": "Malika Tatavarti, for her editing help on this episode. Don't forget,"
+    },
+    {
+      "start": 1212.6,
+      "end": 1217.64,
+      "text": "we will not be doing our regularly scheduled live meditation and Q&A session this Tuesday,"
+    },
+    {
+      "start": 1217.64,
+      "end": 1225.16,
+      "text": "December 30th. I will be back live though three times during the week of January 5th. That's the"
+    },
+    {
+      "start": 1225.16,
+      "end": 1231.0,
+      "text": "week of our seven day meditation challenge. Our New Year's meditation challenge led by the great"
+    },
+    {
+      "start": 1231.0,
+      "end": 1236.12,
+      "text": "Joseph Goldstein. I'm going to do a live session on Tuesday as I always do a four eastern and then"
+    },
+    {
+      "start": 1236.12,
+      "end": 1241.0,
+      "text": "two more sessions, one on the eighth and one on the eleventh to hear your take on Joseph's"
+    },
+    {
+      "start": 1241.0,
+      "end": 1246.12,
+      "text": "meditations, answer your questions, et cetera, et cetera. If you want to join the challenge,"
+    },
+    {
+      "start": 1246.12,
+      "end": 1250.84,
+      "text": "and if you want to join our live sessions, you got to sign up over at Dan Harris.com for our new"
+    },
+    {
+      "start": 1250.84,
+      "end": 1257.08,
+      "text": "app, 10% with Dan Harris. And finally, thank you to everybody who worked so hard on this show."
+    },
+    {
+      "start": 1257.08,
+      "end": 1261.72,
+      "text": "Our producers are Tara Anderson and Eleanor Vasilie are recording and engineering is handled by the"
+    },
+    {
+      "start": 1261.72,
+      "end": 1266.52,
+      "text": "great folks over at Pod People. Lauren Smith is our managing producer, Marissa Schneiderman is our"
+    },
+    {
+      "start": 1266.52,
+      "end": 1271.96,
+      "text": "senior producer, DJ Kashmir is our executive producer, and Nick Thorburn of the band,"
+    },
+    {
+      "start": 1271.96,
+      "end": 1279.16,
+      "text": "Islands, wrote our theme."
+    }
+  ],
+  "full_text": "This is the 10% happier podcast. I'm Dan Harris. Hello there, how we doing. Today, we're going to talk about how to meditate with the brain you actually have as opposed to the one you wish you had. You're going to be hearing from the great meditation teacher and great friend of mine, Jeff Warren, who is hilariously and also admirably open about his ADHD and bipolar diagnoses. I do want to make one thing clear from the jump here. This is not just a conversation for people who have official labels or diagnoses. As Jeff points out, there may not even be such a thing as a neurotypical brain. Every one of us has quirks, sensitivities and idiosyncrasies that shape how we show up when we meditate. As you're about to hear, Jeff is relentlessly practical. He's going to break down how to figure out what works for you, whether that's deep breathing practice, open awareness, movement, journaling, just taking a bath, whatever. He talks about why paying attention to your own wiring is not self-indulgent. It's actually a foundation for clarity, regulation, and frankly, being less of a menace to everybody around you. Just a few items of business before we dive in here. First, we will not be holding our weekly live this Tuesday, December 30th. I will be back with you live though three times during our New Year's Challenge. I'll be doing the regular live session on Tuesday the 6th at 4 p.m. Eastern. We do our live sessions every Tuesday at 4. But that week, when we'll also be doing our meditation challenge, I'll also be doing live sessions at 4 Eastern on the 8th and also on the 11th. Speaking of the meditation challenge and also speaking of our live video meditation and Q&A sessions, you can get both the challenge and our live sessions. And of course, this podcast without the ads on our new app, which is called 10% with Dan Harris. You can sign up at DanHarris.com. There's a free 30-day trial if you want to try before you buy. Alright, after the break, Jeff Warren in conversation with the executive producer of this show, DJ Cashmere. Hey, it's Dan. I just want to tell you about something I'm really proud of. The new community we are building over on my new app, which is called 10% with Dan Harris. Here's something I believe with no reservation. Taking care of your own mind is not selfish. It's actually essential if you want to show up for the world, if you want to deal with the various emergencies on the planet right now. There is, in fact, a geopolitical case for you to get your shit together. In other words, taking care of your own mind is good citizenship. I think about it like an upward spiral. You train your mind that makes you happier and less reactive. Because you're steadier, that improves your relationships with everybody around you. Because relationships are crucial to human happiness, you get even happier, then your relationships get even better, and up you go. Our mission over at this new app is to guide you through this process with a growing library of meditations from world-class teachers like Seven A. Slassey and Joseph Goldstein and on and on. Also, add free access to our full podcast archive, exclusive live stream events, where we guide meditations and take your questions. We do those every week and much more. Head on over to DanHarris.com. You can try it for two weeks free, and if you cannot afford a subscription, we'll give you one no questions asked. Jeff Warren, welcome back. DJ, could you be with you, bud? So, I'd be curious to hear from you a little bit today about how to practice with our own specific idiosyncratic brains, minds, nervous systems. I know you have been very open about your ADHD and bipolar, and you and I talked before starting this recording about how we've got both OCD and ADHD. In my little nuclear family unit, and I think the more I learn about neurodivergence, the more I wonder if neurotypical is even a thing at all. So, I would just be curious to hear from you broadly about, how do we befriend our own specific minds and figure out what doesn't work for us as we enter the practice? I mean, it's a huge question. It's the one I've spent my life trying to figure out for myself. I can talk personally about the things I've learned, but maybe just to say generally, it's also very immediate. Like you just said, I have my kids, my partner and autism and ADHD are a big part of our family group, and I've got my own stuff. So, I had to learn this in my practice for myself, and now I'm having to learn it as a parent. Oh, my gosh, what's going to work to settle my guys? So, I'm really interested in this question. I think the most important principle is what works is what works. The right practice is the one that works for you, and there's almost always going to be a period of experimentation around that. Don't believe the monolithic stories even within the neurodivergence literature might say, oh, you're ADHD, you can't meditate, or you're this, you can't do that. There's different presentations of ADHD, but you may find that as an ADHD person, your capacity to hyperfocus lets you really get into the breath, and it turns out that you're just a natural meditator with that very simple, quote, accessible object that you often hear about in meditation. On the other hand, you may be an ADHD person who is utterly intolerable, staying for more than a minute was something because there's just a claustrophobia of, in which case, you need to experiment. That's what I like exploring different meditation objects for. I like to get people to notice, what does it feel like to be with the breath? Does it feel claustrophobic or too much? Okay, can we expand out? What about the whole body, the feeling of the whole body? Okay, even that. What about expanding out more of an open awareness practice? I mean, my friend Ophosu with OCD, when he stumbled on open awareness practice, it was like, oh my god, that was the game changer for him, it gave him all this more space. So there's that. I weave in like how intolerable is the restlessness? So let's do a movement practice, you know, let's shake it off. You can totally work with that. There's so many ways to reconfigure the skills of meditation. This core skills are very first framing skill is just the, I care enough about myself to try to learn, to go through this learning, to notice that there's a difference in how I am. I'm going to learn about this. I'm going to read books about neurodivergence. I'm going to, you know, pay attention to some boards and hear what other people are saying about that. I'm going to go, yeah, that's true of me. I do have that. I'm going to care about thinking about how to implement self-regulation for myself, like my roommate is autistic and just had this massive autism burnout situation yesterday. I had to totally change her plans, but she knows enough about herself to know, to do that, because in the past, she's gone way too far and there's been these downstream causes. So she already has been in a process of learning about that and can say, oh, I can protect myself here. So I can change. So you have this high level caring about your difference, caring about yourself. That's one skill. And then you have the skill always within a practice of, where am I at? What do I need? The clarity. What can I pay attention to? That's not the usual stuff of my worries. That's the concentration. So maybe I need to go for a walk in nature. Maybe I need to do a journaling practice or listen to some music or take a bath. Like those things can be regulating. And so the concentration is choosing where you want to put your attention. The clarity is learning where you're at. What's happening? The equanimity always super key. That's one that's not represented much in the neurodiversity literature, because there's not really a contemplative understanding there. There's like only your identity, be your identity, but the equanimity is like hold it lightly. Let yourself be in a humble place of learning. You know, notice the changeability of you. How the part of you that's noticing your ADD traits is not actually ADHD or OCD or anything. And you can kind of begin to rest back in that. In other words, experiment. Learn from others. See it as this necessary part about, oh, how am I wired? Once I can get clarity about how I'm wired, I can begin to communicate that to other people. I can communicate accommodations that I need or I let people know when I first meet them. Like they tell me their name. I'm like, awesome. If I don't write this down on my phone, I'm going to instantly forget it because I'm ADHD and I have like a short-term memory buffer. That's like a micro-filament thin. I'm not going to remember this, but I'm going to write on my phone. If I don't write on my phone, I'm sorry. I'm going to forget. Like I can at least communicate that up front now and having, because I have that insight and that actually creates a lot less suffering from me downstream. So that's kind of an ADHD answer to your question, but yeah. Now, I love it. Let me see if I can try to reflect some of it back. I mean, just first to say, there are going to be plenty of folks listening who have one of these diagnoses and plenty of folks who don't. The folks who don't. That may be because they don't qualify for one of these. And it also may be just because they don't have one. But I think everything you're saying is relevant to every single person listening because every single brain and nervous system is by definition different in the same way that every fingerprint is different. Diversity is the rule. Right. Right. So I feel like I'm hearing a couple of important things in here. One is just at a baseline, at an absolute baseline foundational first step is just the learning to give enough of a shit about yourself and have enough warmth towards yourself to start to try to understand how your specific brain body works, suffers, thrives. And then you mentioned this trifecta, which I know you mentioned on the show before. I think it comes from Shenzhen, but correct me if I'm wrong, but the trifect is the clarity, concentration, equanimity. These are sort of the three-legged stool of mindfulness and clarity in this context could range everywhere from clarity about your particular diagnosis or your brain or your nervous system or your body or your family's needs, clarity. And that's broadly, but that's also in a specific moment. Right. Like right now I need a bath right now. I need a walk right now. I need to sit right now. I need Netflix. So clarity about who you are, what you need. Concentration, however you personally come by concentration and whatever concentration looks like for you, it could be hyperfocus on the breath, could be a much looser open awareness, could be something else. And then crucially you landed on that third leg of the stool, equanimity, which is about whatever the answers to any of the foregoing are, a basic alcanus with those answers and also holding them lightly because they like everything else are also impermanent. That was a masterful summary. Yeah, a couple of things in there. The concentration is about what do you want to devote your attention to that you've chosen for you. You may already, most people already have a sense of certain things that regulate them. It's what's interesting is that we often have a kind of intuitive sense of a practice already or we do. We know hanging out with this person or these friends is kind of like settles me in a deep way. I know going into nature is very settling. So I like to honor where people are already putting their attention. And that is the name of the game. You know, don't just put it on your worries, start to choose where you're going to put it for this period of time. That's what a practice is. It's a kind of protected space where you set the intention where you're going to put your attention, including you're going to let yourself wander all over too because that's part of it that learning. But that's one piece in there. And then the other piece, you know, maybe more of an empowering, well, first of all, there is no such thing as a neurotypical brain. That's everyone in the neurodiversity literature is very clear on that. Neurodiversity is the rule. Just like biological diversity is the rule with the word that may be more appropriate is more neuronormative that there are set of norms in the about how to function in the culture that some people find impossible to move along with. They really chave. But others feel like there's almost a set of cultural agreements that they can manage or make do with those who can make do with it, who can flow along with it are more aligned with the kind of neuronormative sort of way of being like they get, of course, they're going to have their uniqueness and differences in the way they're wired. But they're not the reason we came up with neurodiversity in the first place was the way to empower people who felt like they couldn't be in that. There was so much suffering caused by trying to mask or jam your way into this way of operating that where you're just wired differently. You were like a square pegging around whole. So that's just a little bit about the what is neurotypical. It's like no one's neurotypical. We're all neurodiverse, but it's up to us to figure out how we are in order to flow into what's happening in the world. And then there's this. This is the exciting thing to put people in the moment. This is the expansion of consciousness in real time. This is the world we're living in. Enormous demands are placed on us that have not been placed there before. In response, nature is creating even more diversity in nervous systems. If these nervous systems are there to be solutions, their creativity, their differences will be solutions to the world's problems. But not if they can't see how to work with themselves. Otherwise, they'll just add to the world's problems. You know, we're in this time where neurodiversity is asking us it's saying where there used to be a club of saying, well, this is what it is to be human, this kind of a person. We get really close up into that fist and we see that it's lots of little spectrums of sociality, spectrums of sensitivity, spectrums of how we pay attention, spectrums of emotionality of a rouse of levels like there is this much more diverse, undulating octopus person. And our being is spread out through those different tentacles in different ways. And can we begin to get clear about what those different spectrums are? Oh, then we can we know ourselves more. We can reflect back to each other more. We can find ecosystems that we can all fit in as opposed to the opposite of that, which is like, this is how we got to do things. And then you're either in or you're out. And if you're out, all those resources are not going towards helping the world. You know, so that's how I see the big picture to have that curiosity this time is the cutting edge of what the world needs now because it'll be turning into the solutions to the world problems eventually, you know, if you're hopeful about it. That was such a rich answer. And I'll be thinking more after we hop about what you said about there's no neuro typical, but there's definitely neuro normative and what it feels like for people who fall outside of that. That's really helpful. I just want to ask one more question before I let you go here as I'm listening to you talk about not just the personal but and this is I hesitate to say this, but it's kind of a danism, but you know, the sort of geopolitical case for figuring out your own nervous system. It's putting me in mind of the conversations I've had over the last few months with Kyra Jewel with Don with Kara with Vinny with Seb, you know, with Christiana and all of these wonderful teachers. And over and over and over, we it doesn't seem to matter what the question even is we keep coming back to this same central tenet of the importance of being present enough with yourself and open enough with yourself to figure out what genuinely works for you. And that comes up in the context whether we're talking about like, how do I choose which meditation to do or what do I do when I'm in pain or how do I meditate with anger, right? Like the answer is always shot through with some sense of like, well, it depends, you know, learn to listen to yourself. And I guess as I've heard that answer comes through again and again over the last several months, I'm putting myself in the position of a listener who may be wondering something like, okay, but does that just mean like everything is on the table? How would I know when it isn't practice anymore? How would I know when the experiment isn't working? How would I know when trying on everything is taking me too far from myself, you know, and I need to pick something and try it for a while, go deep instead of go wide. Can you just speak to that side of it to wrap us up here? Yeah, you know, the whole point of all of this is to locate yourself where you are. You're back here. You're not overextended. You're right, present and available. It only ever asks that you're available in the fraction of this moment. That's it. From this place, what is the signal that wants to come through about where you want to put your attention, how you want to respond? It's always coming back to this place. So that's what you're looking for in a practice. Whatever practice you're trying out, does it bring you to that place? Does it help you find that place? And that's it. That is the measure of a successful practice. It's not any special effect happening inside the meditation itself. It's not some, it's is that ever more true for you. And so some people are going to find that through they devote themselves to one thing, to the breath in a particular tradition, and they're finding that this is true. They're ever more present in that way. Great. Ain't broke. Don't fix it. There will be a necessary time of devoting yourself. We're talking about you have to first get settled so that you can find that sense of presence. So whatever will settle you. If that's not you, you know, you may need to be a little more good exploring to figure out what's going to work. And that's just because you're wired that way. You know, it's not obvious what that thing is, but the litmus test is in life. Are you more available and present for the signal of what wants to come true? What wants to happen? You never need to go beyond that. You only ever need to live in the micro thin filament layer of the moment. Boom. Back here. More settled. What wants to happen? Back here. More settled. What wants to happen? Whatever will support you in that, that's your practice. It might be a journaling practice. It might be your yoga practice. You're flowing with the breath. It helps you feel more settled. You know, and so you work with what you already know about yourself, but it's true. At a certain point, the way I get through my ADHD, I jump around all the time with different practices, but I'm always cultivating those skills. I know what they are. I'm always coming back to accepting what's happening in this moment. What am I noticing here? What do I want to devote my attention to? You know, is that helpful? It's really helpful. Yeah. I think what I'm hearing, at least in part, is you can have a litmus test that you apply, whether it's to the one practice that you always do, or to the 40 practices you're trying this month. Maybe that litmus test sounds something like, is this helping me be here? Is it helping me be settled? Is it helping me see more clearly about what wants to happen next? Or to go back to your framework from a few minutes ago, maybe the litmus test is like, am I more clear, more concentrated, more economist? But some version of not over complicating what it is that we're shooting for here, which is a kind of presence, a kind of calm, a kind of clarity. And you can. Availability, so I like to say. Availability. I love that. And you can ask that of whatever it is you're trying today. Exactly. I'll say. Love it. Always such a pleasure. Thanks, man. Great to DJ. Thank you to Jeff. Thank you to DJ. Thank you as well to our incredible intern, Malika Tatavarti, for her editing help on this episode. Don't forget, we will not be doing our regularly scheduled live meditation and Q&A session this Tuesday, December 30th. I will be back live though three times during the week of January 5th. That's the week of our seven day meditation challenge. Our New Year's meditation challenge led by the great Joseph Goldstein. I'm going to do a live session on Tuesday as I always do a four eastern and then two more sessions, one on the eighth and one on the eleventh to hear your take on Joseph's meditations, answer your questions, et cetera, et cetera. If you want to join the challenge, and if you want to join our live sessions, you got to sign up over at Dan Harris.com for our new app, 10% with Dan Harris. And finally, thank you to everybody who worked so hard on this show. Our producers are Tara Anderson and Eleanor Vasilie are recording and engineering is handled by the great folks over at Pod People. Lauren Smith is our managing producer, Marissa Schneiderman is our senior producer, DJ Kashmir is our executive producer, and Nick Thorburn of the band, Islands, wrote our theme."
+}

@@ -1,0 +1,49 @@
+{
+  "feature_cols": [
+    "wpm_mean",
+    "wpm_std",
+    "wpm_vel_mean",
+    "wpm_vel_std",
+    "wpm_acc_mean",
+    "wpm_acc_std",
+    "rms_mean",
+    "rms_std",
+    "rms_vel_mean",
+    "rms_vel_std",
+    "rms_acc_mean",
+    "rms_acc_std",
+    "pitch_mean",
+    "pitch_std",
+    "pitch_vel_mean",
+    "pitch_vel_std",
+    "pitch_acc_mean",
+    "pitch_acc_std",
+    "misalignment_ratio"
+  ],
+  "fold_model_paths": [
+    "data/models\\xgb_fold_0.json",
+    "data/models\\xgb_fold_1.json",
+    "data/models\\xgb_fold_2.json",
+    "data/models\\xgb_fold_3.json",
+    "data/models\\xgb_fold_4.json"
+  ],
+  "oof_auc": 0.5824718045112782,
+  "per_fold_aucs": [
+    0.5028142589118199,
+    0.564625850340136,
+    0.7571428571428572,
+    0.5294117647058822,
+    0.676923076923077
+  ],
+  "n_episodes": 150,
+  "n_high_risk": 38,
+  "show_to_fold": {
+    "welcome_to_night_vale": 0,
+    "npr_politics": 0,
+    "darknet_diaries": 1,
+    "my_brother_my_brother_and_me": 1,
+    "the_moth": 2,
+    "ten_percent_happier": 3,
+    "the_daily": 4
+  }
+}

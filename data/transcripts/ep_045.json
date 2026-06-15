@@ -1,0 +1,993 @@
+{
+  "language": "en",
+  "language_probability": 0.887,
+  "duration_sec": 869.8,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.88,
+      "text": "This is our glass. On this American life, one thing we like is a good mystery. Sometimes"
+    },
+    {
+      "start": 5.88,
+      "end": 10.56,
+      "text": "about really big things, but most times, the little mysteries are the best."
+    },
+    {
+      "start": 10.56,
+      "end": 15.88,
+      "text": "Our lost and found is currently filled with pants. I don't know, I've never seen this happen."
+    },
+    {
+      "start": 15.88,
+      "end": 17.88,
+      "text": "This is true."
+    },
+    {
+      "start": 17.88,
+      "end": 24.04,
+      "text": "Mysteries have every size, each week, this American life, wherever you get your podcasts."
+    },
+    {
+      "start": 24.04,
+      "end": 29.68,
+      "text": "Hi, my name is Jackson. I'm currently sitting in a hotel in Japan"
+    },
+    {
+      "start": 29.68,
+      "end": 34.84,
+      "text": "catching up on American politics by the NPR politics podcast while I get ready to head"
+    },
+    {
+      "start": 34.84,
+      "end": 41.56,
+      "text": "to the bullet train from Tokyo to Kyoto. This podcast was recorded at 1.21 p.m. on Wednesday,"
+    },
+    {
+      "start": 41.56,
+      "end": 46.64,
+      "text": "July 2nd, 2025. Sounds pretty cool. Things may have changed by the time you hear this,"
+    },
+    {
+      "start": 46.64,
+      "end": 50.4,
+      "text": "but I'll be still trying to see the world to the extent that I can. Alright, here's the"
+    },
+    {
+      "start": 50.4,
+      "end": 51.4,
+      "text": "show."
+    },
+    {
+      "start": 51.4,
+      "end": 60.36,
+      "text": "Sounds like he's undercover. I hear those trains are so fast that you can't even get in"
+    },
+    {
+      "start": 60.36,
+      "end": 65.24,
+      "text": "an entire episode of the podcast. I was going to say, hey, is he listening to it on 2x speed?"
+    },
+    {
+      "start": 65.24,
+      "end": 68.88,
+      "text": "Hey, there, it's NPR politics podcast. I'm Deepa Shiveron. I cover the White House."
+    },
+    {
+      "start": 68.88,
+      "end": 71.68,
+      "text": "I'm Domenico Montenegro, Senior Political Editor and Correspondent."
+    },
+    {
+      "start": 71.68,
+      "end": 74.84,
+      "text": "And I'm Mara Liason, Senior National Political Correspondent."
+    },
+    {
+      "start": 74.84,
+      "end": 79.48,
+      "text": "And today on the show, Americans are still worried about the state of democracy. That's"
+    },
+    {
+      "start": 79.48,
+      "end": 84.52,
+      "text": "according to the latest NPR, PBS news, Mara's poll out this week. So Domenico, I want"
+    },
+    {
+      "start": 84.52,
+      "end": 90.28,
+      "text": "to start there. What does this poll say about how Americans feel about a very American thing?"
+    },
+    {
+      "start": 90.28,
+      "end": 94.16,
+      "text": "Yeah, well, three quarters of people say the democracy, they believe, is under serious"
+    },
+    {
+      "start": 94.16,
+      "end": 99.96,
+      "text": "threat. That included almost nine and 10 Democrats, 80% of independence, and a majority"
+    },
+    {
+      "start": 99.96,
+      "end": 105.64,
+      "text": "of Republicans, three quarters also described politically motivated violence in this country"
+    },
+    {
+      "start": 105.64,
+      "end": 110.96,
+      "text": "as a major problem. So we're seeing a lot of people really feel like on this 4th of July"
+    },
+    {
+      "start": 110.96,
+      "end": 116.04,
+      "text": "week, that they don't have a lot of confidence in the direction of the country or frankly,"
+    },
+    {
+      "start": 116.04,
+      "end": 118.84,
+      "text": "their political leadership. Just to put this into context, how do"
+    },
+    {
+      "start": 118.84,
+      "end": 122.08,
+      "text": "the numbers that you're looking at compare with previous polls that have been done? Are"
+    },
+    {
+      "start": 122.08,
+      "end": 124.8,
+      "text": "people getting more worried? Is it the same? What's this?"
+    },
+    {
+      "start": 124.8,
+      "end": 129.2,
+      "text": "Well, it's similar to what we found in April of this year, but it's different from 2023"
+    },
+    {
+      "start": 129.2,
+      "end": 134.2,
+      "text": "when 87% said that they felt that there was a serious threat to democracy. So what's"
+    },
+    {
+      "start": 134.2,
+      "end": 138.44,
+      "text": "the difference there is that that people think that things are getting better, not really"
+    },
+    {
+      "start": 138.44,
+      "end": 143.76,
+      "text": "its Republicans. When Democrat Joe Biden was president, 88% of Republicans said that there"
+    },
+    {
+      "start": 143.76,
+      "end": 149.04,
+      "text": "was a serious threat. In this survey, it was 57%. There wasn't much change among Democrats"
+    },
+    {
+      "start": 149.04,
+      "end": 155.24,
+      "text": "and independence. So we're seeing very different realities for what people in each party really"
+    },
+    {
+      "start": 155.24,
+      "end": 160.4,
+      "text": "see as the actual threat to democracy. No doubt Democrats see Trump and right-wing extremism"
+    },
+    {
+      "start": 160.48,
+      "end": 164.44,
+      "text": "as that threat for Republicans, it's different. Does that mean these questions are really"
+    },
+    {
+      "start": 164.44,
+      "end": 171.08,
+      "text": "a proxy for party ID? It's kind of like how when your own party's president is in office,"
+    },
+    {
+      "start": 171.08,
+      "end": 174.48,
+      "text": "you think the economy is pretty good, but if it's the other guy, you don't?"
+    },
+    {
+      "start": 174.48,
+      "end": 178.32,
+      "text": "To some extent, yes, but among Democrats, that wasn't the case. I think it's for Republicans"
+    },
+    {
+      "start": 178.32,
+      "end": 183.32,
+      "text": "mostly, because in 2023, Democrats were about 87% saying that there was a serious threat"
+    },
+    {
+      "start": 183.32,
+      "end": 190.08,
+      "text": "to democracy. Now that's 89%, not much different for independence. It was 88%. Now it's 80, slight"
+    },
+    {
+      "start": 190.08,
+      "end": 195.16,
+      "text": "decline, but really not much outside the margin of error. Republicans being 31 points different."
+    },
+    {
+      "start": 195.16,
+      "end": 199.76,
+      "text": "I think that shows you that they really feel good about where things are right now with"
+    },
+    {
+      "start": 199.76,
+      "end": 203.72,
+      "text": "Donald Trump for the most part. So democracy for Republicans is doing better"
+    },
+    {
+      "start": 203.72,
+      "end": 207.2,
+      "text": "under a Republican president in a way. Yeah, and I think we've seen that with a lot"
+    },
+    {
+      "start": 207.2,
+      "end": 211.64,
+      "text": "of different issues like moral ludes to on the economy, for example, when one party sees"
+    },
+    {
+      "start": 211.64,
+      "end": 214.96,
+      "text": "it differently than the other. There's also other things that might be some overlap"
+    },
+    {
+      "start": 214.96,
+      "end": 220.04,
+      "text": "in Venn diagram, which you know, we didn't ask about, but in interviews with people, we"
+    },
+    {
+      "start": 220.04,
+      "end": 223.72,
+      "text": "know that some people are very concerned. Many people are very concerned about polarization"
+    },
+    {
+      "start": 223.72,
+      "end": 228.6,
+      "text": "in the country, partisanship, civility, the way we talk to each other. And that does feel"
+    },
+    {
+      "start": 228.6,
+      "end": 233.88,
+      "text": "different than it did some 15 years ago. But so does that mean that voters define democracy"
+    },
+    {
+      "start": 233.88,
+      "end": 239.24,
+      "text": "as partisan? In other words, the democracy is doing better when my guys in office."
+    },
+    {
+      "start": 239.24,
+      "end": 243.12,
+      "text": "I think there's a broad range of what people define democracy as. And I think it's really"
+    },
+    {
+      "start": 243.12,
+      "end": 247.0,
+      "text": "a, you know, a temperature check for the health of the country. Yeah. Do you want to go"
+    },
+    {
+      "start": 247.0,
+      "end": 250.72,
+      "text": "something you mentioned earlier as political leadership? What did the poll say about how"
+    },
+    {
+      "start": 250.72,
+      "end": 254.48,
+      "text": "people feel about those in power? Yeah, they have very little confidence in their political"
+    },
+    {
+      "start": 254.48,
+      "end": 258.88,
+      "text": "leadership. You know, President Trump has just a 43% approval rating. Republicans in"
+    },
+    {
+      "start": 258.88,
+      "end": 264.76,
+      "text": "Congress are just at 35%, which is actually the highest in the time that Marissa been"
+    },
+    {
+      "start": 264.76,
+      "end": 271.04,
+      "text": "asking this question back to 2011. Democrats are just at 27%. And you know, Democrats are"
+    },
+    {
+      "start": 271.04,
+      "end": 277.0,
+      "text": "the reason that the party is so low. Only 44% of Democrats approve of the job the Democrats"
+    },
+    {
+      "start": 277.0,
+      "end": 282.72,
+      "text": "are doing in Congress. It's a 30 point difference from how Republicans feel about Republicans."
+    },
+    {
+      "start": 282.72,
+      "end": 287.92,
+      "text": "And I think this exposes a riff that we've seen in the party where we have younger progressives"
+    },
+    {
+      "start": 287.92,
+      "end": 292.72,
+      "text": "who don't really like how they've seen their party or the party that they lean most toward"
+    },
+    {
+      "start": 292.72,
+      "end": 297.88,
+      "text": "fight against Trump. And I think that that was highlighted, you know, in this past week"
+    },
+    {
+      "start": 297.88,
+      "end": 303.36,
+      "text": "with this mayoral election in New York, we had a primary on the Democratic side where"
+    },
+    {
+      "start": 303.36,
+      "end": 310.32,
+      "text": "a young progressive, who declares himself as a democratic socialist, Zoraan Mamdani, won."
+    },
+    {
+      "start": 310.32,
+      "end": 315.8,
+      "text": "So if he wins in that kind of race, and you had a lot of young voters going in his direction,"
+    },
+    {
+      "start": 315.8,
+      "end": 322.28,
+      "text": "it really does show this divide of younger voters who should be voting Democratic, but"
+    },
+    {
+      "start": 322.28,
+      "end": 327.12,
+      "text": "are saying that they don't feel like they have somebody who expresses a vision for the future"
+    },
+    {
+      "start": 327.2,
+      "end": 334.44,
+      "text": "as boldly as they want to see it. But older Democrats see his vision of a democratic socialist"
+    },
+    {
+      "start": 334.44,
+      "end": 339.36,
+      "text": "America as not one that can win nationally. And I think that's a rift that could play out and"
+    },
+    {
+      "start": 339.36,
+      "end": 343.88,
+      "text": "will probably continue to play out. Yeah. Well, Maura, I mean, we were talking yesterday on the pod"
+    },
+    {
+      "start": 343.88,
+      "end": 348.4,
+      "text": "about, you know, this, this big bill of, of Trump's that got passed through the Senate."
+    },
+    {
+      "start": 348.4,
+      "end": 353.88,
+      "text": "And Democrats obviously have a lot to, to go through in 2027, 2028. But some of this stuff is"
+    },
+    {
+      "start": 353.88,
+      "end": 359.32,
+      "text": "playing out more immediately than that, with how Democrats feel about Democrats in office."
+    },
+    {
+      "start": 359.68,
+      "end": 364.64,
+      "text": "That's right. I think what's so interesting to me about polling is how disconnected some"
+    },
+    {
+      "start": 364.64,
+      "end": 373.16,
+      "text": "people's opinions are about the economy, about different bills in Congress from their approval"
+    },
+    {
+      "start": 373.16,
+      "end": 378.64,
+      "text": "of the president or Congress. For instance, I wanted to ask Domenico right now, Donald Trump"
+    },
+    {
+      "start": 378.64,
+      "end": 383.84,
+      "text": "has a 43% approval rating. In the past, we would have said that's pretty bad. But"
+    },
+    {
+      "start": 383.84,
+      "end": 387.8,
+      "text": "since it's so static, he's been there for almost the whole time. Is that correct?"
+    },
+    {
+      "start": 388.12,
+      "end": 392.04,
+      "text": "Yeah. And I think that the polarization that we're seeing in the country just over the last 20"
+    },
+    {
+      "start": 392.04,
+      "end": 398.52,
+      "text": "years or so lends itself to the fact that presidents just generally haven't been above 50%."
+    },
+    {
+      "start": 398.84,
+      "end": 402.8,
+      "text": "One other thought I wanted to bring up with both of you as people in this poll are saying that,"
+    },
+    {
+      "start": 402.8,
+      "end": 406.84,
+      "text": "you know, they disapprove of their parties in Congress or are Democrats or just proving"
+    },
+    {
+      "start": 406.84,
+      "end": 411.08,
+      "text": "of Democrats, they disapprove their political leaders. At the same time, you know, incumbent"
+    },
+    {
+      "start": 411.08,
+      "end": 415.76,
+      "text": "politicians don't often get voted out. How do you explain that disconnect?"
+    },
+    {
+      "start": 416.0,
+      "end": 421.4,
+      "text": "You know, the funnel has sort of gotten tighter in this country for where these, you know,"
+    },
+    {
+      "start": 421.4,
+      "end": 427.12,
+      "text": "competitive seats and races are. We've seen a shrinking number of competitive seats over"
+    },
+    {
+      "start": 427.12,
+      "end": 432.56,
+      "text": "the long term, you know, some decades where both parties have been able to really redistrict"
+    },
+    {
+      "start": 432.88,
+      "end": 438.56,
+      "text": "and make compromise something that's not really incentivized because if you have a district"
+    },
+    {
+      "start": 438.56,
+      "end": 443.48,
+      "text": "that's really all one party, then that party wants to see you fight for those priorities."
+    },
+    {
+      "start": 443.64,
+      "end": 449.64,
+      "text": "Then you're seeing fewer and fewer people likely to wind up losing because there aren't"
+    },
+    {
+      "start": 449.64,
+      "end": 453.32,
+      "text": "many people who are crossover voters to vote you out. So that's one thing."
+    },
+    {
+      "start": 453.52,
+      "end": 458.0,
+      "text": "But I think there's also a lot of people who just don't feel at home in either party,"
+    },
+    {
+      "start": 458.0,
+      "end": 462.4,
+      "text": "but don't have any other choice. They're not approving of either party for the most part,"
+    },
+    {
+      "start": 462.52,
+      "end": 465.96,
+      "text": "but they've got to vote for someone or they stay home on the couch."
+    },
+    {
+      "start": 466.08,
+      "end": 469.44,
+      "text": "And we're seeing that a third to 40% of people, even in presidential elections,"
+    },
+    {
+      "start": 469.64,
+      "end": 473.32,
+      "text": "do make that choice, even though they're eligible to vote, they stay home."
+    },
+    {
+      "start": 473.84,
+      "end": 476.4,
+      "text": "All right, we're going to take a quick break and we'll be back in a moment."
+    },
+    {
+      "start": 478.84,
+      "end": 480.6,
+      "text": "Every episode of it's been a minute,"
+    },
+    {
+      "start": 480.8,
+      "end": 485.0,
+      "text": "NPR's What's Happening in Culture podcast starts by asking three questions."
+    },
+    {
+      "start": 485.12,
+      "end": 489.36,
+      "text": "Who? How? Why now? If the culture's asking it, we're talking about it."
+    },
+    {
+      "start": 489.84,
+      "end": 494.32,
+      "text": "At NPR, we stand for your right to be curious and indulge your cultural curiosity."
+    },
+    {
+      "start": 494.84,
+      "end": 497.84,
+      "text": "Follow, it's been a minute wherever you get your podcasts and we'll break down"
+    },
+    {
+      "start": 497.84,
+      "end": 499.96,
+      "text": "the zeitgeisty topics that are filling your feed."
+    },
+    {
+      "start": 502.6,
+      "end": 503.32,
+      "text": "And we're back."
+    },
+    {
+      "start": 503.52,
+      "end": 507.28,
+      "text": "Dominico, I want to ask about something that was key to Donald Trump's presidential"
+    },
+    {
+      "start": 507.28,
+      "end": 511.32,
+      "text": "campaign. And that, of course, is immigration policy and majority of people in this"
+    },
+    {
+      "start": 511.32,
+      "end": 514.88,
+      "text": "poll say they are displeased with what the administration has been doing."
+    },
+    {
+      "start": 515.24,
+      "end": 518.64,
+      "text": "Yeah. And Trump's immigration approval mirrors his overall approval rating,"
+    },
+    {
+      "start": 518.64,
+      "end": 521.64,
+      "text": "which is 43% approved, 52% disapprove."
+    },
+    {
+      "start": 521.64,
+      "end": 527.2,
+      "text": "So 43% of people say that Trump's deportation policies also have made the country safer."
+    },
+    {
+      "start": 527.4,
+      "end": 531.08,
+      "text": "54% of majority think that immigration and customs enforcement,"
+    },
+    {
+      "start": 531.12,
+      "end": 534.64,
+      "text": "ICE has gone too far in enforcing immigration laws."
+    },
+    {
+      "start": 534.88,
+      "end": 539.76,
+      "text": "Broadly speaking, a significant majority, 64% say America's openness to people"
+    },
+    {
+      "start": 539.76,
+      "end": 543.0,
+      "text": "from all over the world is essential to who we are as a nation."
+    },
+    {
+      "start": 543.0,
+      "end": 546.84,
+      "text": "That included 85% of Democrats, 68% of independents."
+    },
+    {
+      "start": 547.0,
+      "end": 552.88,
+      "text": "But on the flip side of this, 62% of Republicans agreed that if America is too open,"
+    },
+    {
+      "start": 553.08,
+      "end": 556.04,
+      "text": "it risks losing its identity as a nation."
+    },
+    {
+      "start": 556.28,
+      "end": 558.36,
+      "text": "This has been a really fundamental divide."
+    },
+    {
+      "start": 558.64,
+      "end": 563.72,
+      "text": "We saw that split also when it came to who people think should stay and who should go."
+    },
+    {
+      "start": 563.92,
+      "end": 567.28,
+      "text": "There's broad consensus on deporting those convicted of violent crimes."
+    },
+    {
+      "start": 567.48,
+      "end": 571.44,
+      "text": "And in the country without permanent legal status, 80% of people think that they should"
+    },
+    {
+      "start": 571.44,
+      "end": 577.24,
+      "text": "be deported. 58% also say to deport those who are convicted of nonviolent crimes."
+    },
+    {
+      "start": 577.44,
+      "end": 581.28,
+      "text": "But it gets trickier here for Trump, the further down you go, especially when it comes"
+    },
+    {
+      "start": 581.28,
+      "end": 583.0,
+      "text": "to students who have overstayed their visas."
+    },
+    {
+      "start": 583.0,
+      "end": 584.92,
+      "text": "There's a real split in the country on that."
+    },
+    {
+      "start": 585.12,
+      "end": 590.16,
+      "text": "And for industry workers, people in food and agricultural industries, 55% said"
+    },
+    {
+      "start": 590.16,
+      "end": 592.52,
+      "text": "that they oppose their deportations."
+    },
+    {
+      "start": 592.72,
+      "end": 597.64,
+      "text": "So actual views of immigration policy, much more nuanced than the politics certainly allows."
+    },
+    {
+      "start": 597.84,
+      "end": 604.32,
+      "text": "And you could see Trump following those shifting feelings on immigration almost like he was a metronome."
+    },
+    {
+      "start": 604.52,
+      "end": 610.24,
+      "text": "I mean, he said, oh, we're not going to deport people who work in agriculture or hotels."
+    },
+    {
+      "start": 610.44,
+      "end": 612.24,
+      "text": "And he went back and forth on that."
+    },
+    {
+      "start": 612.44,
+      "end": 613.56,
+      "text": "This is a complicated issue."
+    },
+    {
+      "start": 613.76,
+      "end": 619.8,
+      "text": "We saw in Trump's first term support for immigration in general went up over the course of his first term."
+    },
+    {
+      "start": 620.0,
+      "end": 621.4,
+      "text": "And it might do the same in the second."
+    },
+    {
+      "start": 621.6,
+      "end": 626.8,
+      "text": "Yeah, and he said this weekend that he wants to see a, quote, temporary pass for farmers and hotel owners."
+    },
+    {
+      "start": 627.28,
+      "end": 631.32,
+      "text": "But we haven't seen that trickle down to the Department of Homeland Security, which says"
+    },
+    {
+      "start": 631.52,
+      "end": 637.08,
+      "text": "that these immigration raids at workplaces are, quote, cornerstone to their deportation policies."
+    },
+    {
+      "start": 637.28,
+      "end": 642.96,
+      "text": "Another message that Trump ran on, especially in 2024 was an economic message, right?"
+    },
+    {
+      "start": 643.16,
+      "end": 645.64,
+      "text": "All the talk about the price of eggs and all these other things."
+    },
+    {
+      "start": 645.84,
+      "end": 648.68,
+      "text": "But in this poll, he's pretty under water on the economy too."
+    },
+    {
+      "start": 648.88,
+      "end": 649.88,
+      "text": "Yeah, it's really striking."
+    },
+    {
+      "start": 650.08,
+      "end": 654.88,
+      "text": "It's the worst rating of any of the three things that we'd asked about when it came to immigration."
+    },
+    {
+      "start": 655.04,
+      "end": 658.64,
+      "text": "Farm policy was 41% economics, the economy."
+    },
+    {
+      "start": 658.84,
+      "end": 664.72,
+      "text": "He was at 39% economic approval, including six and 10 independents who said that they"
+    },
+    {
+      "start": 664.92,
+      "end": 667.72,
+      "text": "disapproved of the job that he was doing on the economy."
+    },
+    {
+      "start": 667.92,
+      "end": 669.72,
+      "text": "That's a really inversion of his first term."
+    },
+    {
+      "start": 669.92,
+      "end": 677.52,
+      "text": "I went and looked back at Maris pulling through the Trump first term and their range on Trump's handling of economics."
+    },
+    {
+      "start": 677.72,
+      "end": 681.04,
+      "text": "His approval range from 45% to 53%."
+    },
+    {
+      "start": 681.24,
+      "end": 682.56,
+      "text": "It was never this low."
+    },
+    {
+      "start": 682.92,
+      "end": 685.92,
+      "text": "No, and we're still in the midst of this grand experiment."
+    },
+    {
+      "start": 686.12,
+      "end": 692.96,
+      "text": "Will a weak dollar and high tariffs bring back the golden age of the American economy, as Trump says it will, or"
+    },
+    {
+      "start": 693.16,
+      "end": 699.88,
+      "text": "will the vast majority of economists be right and say that this could lead to a fiscal crisis and inflation?"
+    },
+    {
+      "start": 700.08,
+      "end": 705.32,
+      "text": "Mara, I want to take a quick step back here too, because even if Trump is unpopular with these issues"
+    },
+    {
+      "start": 705.52,
+      "end": 710.72,
+      "text": "and even if his policies are unpopular, he's in a position where he doesn't have to run for reelection."
+    },
+    {
+      "start": 710.76,
+      "end": 715.4,
+      "text": "And Republicans in Congress are largely supportive of his plans."
+    },
+    {
+      "start": 715.6,
+      "end": 721.8,
+      "text": "But is this dissatisfaction with Trump, you know, potentially a warning for Republicans heading into next year's midterms?"
+    },
+    {
+      "start": 722.0,
+      "end": 725.0,
+      "text": "Well, there's certainly a lot of Republicans who think it is."
+    },
+    {
+      "start": 725.2,
+      "end": 731.76,
+      "text": "When you say he doesn't have to run for reelection, the Constitution actually prohibits him from running for reelection."
+    },
+    {
+      "start": 731.96,
+      "end": 736.24,
+      "text": "He can't serve a third term, whether it's consecutive or non consecutive."
+    },
+    {
+      "start": 736.52,
+      "end": 741.08,
+      "text": "But yes, the big question is, is Trump a kind of unique figure?"
+    },
+    {
+      "start": 741.28,
+      "end": 744.96,
+      "text": "Is the strong feelings that the Republican base have about Trump?"
+    },
+    {
+      "start": 745.16,
+      "end": 750.48,
+      "text": "Are those transferable to other candidates who are going to run in the midterms, to candidates who want to"
+    },
+    {
+      "start": 750.68,
+      "end": 752.76,
+      "text": "succeed him in 2028?"
+    },
+    {
+      "start": 752.96,
+      "end": 753.84,
+      "text": "We don't know that."
+    },
+    {
+      "start": 754.04,
+      "end": 759.48,
+      "text": "What I thought was really interesting, and I wanted to ask Domenico, you know, his overall approval rating is 43%."
+    },
+    {
+      "start": 759.68,
+      "end": 760.64,
+      "text": "That's very static."
+    },
+    {
+      "start": 760.84,
+      "end": 761.64,
+      "text": "He's been there for a while."
+    },
+    {
+      "start": 761.72,
+      "end": 767.2,
+      "text": "But 43% of people also strongly disapprove of the job he's doing."
+    },
+    {
+      "start": 767.4,
+      "end": 771.8,
+      "text": "Now, I can't remember a strong disapproved number that high of a president."
+    },
+    {
+      "start": 772.0,
+      "end": 777.16,
+      "text": "Well, we did start to see that creep up during the Biden presidency, where it was in the 40s of strongly disapproved."
+    },
+    {
+      "start": 777.36,
+      "end": 783.6,
+      "text": "But the intensity of opposition to Trump certainly means that he has a high floor and a low ceiling."
+    },
+    {
+      "start": 783.8,
+      "end": 787.64,
+      "text": "In other words, he's not going to go much higher than where he is."
+    },
+    {
+      "start": 787.64,
+      "end": 791.68,
+      "text": "He has a very small range of being able to get that approval rating up."
+    },
+    {
+      "start": 791.88,
+      "end": 798.32,
+      "text": "And I think that's part of why you see him cater to his base as much as he does because he has such a locked in group of people."
+    },
+    {
+      "start": 798.52,
+      "end": 804.16,
+      "text": "You know, 85% of the people who voted for Trump in 2020 voted for him in 2024,"
+    },
+    {
+      "start": 804.36,
+      "end": 807.92,
+      "text": "according to the Pew Research Center and their validated voter study that they did."
+    },
+    {
+      "start": 808.12,
+      "end": 811.92,
+      "text": "So he has this real locked in base of people, and he can't afford to lose them."
+    },
+    {
+      "start": 812.2,
+      "end": 813.64,
+      "text": "All right, we're going to leave it there for today."
+    },
+    {
+      "start": 813.84,
+      "end": 814.4,
+      "text": "I'm Deepa Shiver."
+    },
+    {
+      "start": 814.6,
+      "end": 815.6,
+      "text": "I cover the White House."
+    },
+    {
+      "start": 815.6,
+      "end": 818.44,
+      "text": "I'm Domenico Monsonaro, Senior Political Editor and Correspondent."
+    },
+    {
+      "start": 818.64,
+      "end": 821.68,
+      "text": "And I'm Mara Liason, Senior National Political Correspondent."
+    },
+    {
+      "start": 821.88,
+      "end": 824.28,
+      "text": "And thank you for listening to the NPR Politics Podcast."
+    },
+    {
+      "start": 830.88,
+      "end": 834.92,
+      "text": "See, every time they let me be on with Domenico, I think it's a red letter day."
+    },
+    {
+      "start": 835.12,
+      "end": 836.6,
+      "text": "Amara, I love how you say your name."
+    },
+    {
+      "start": 836.8,
+      "end": 839.08,
+      "text": "When you say your name, it sounds like wind chimes."
+    },
+    {
+      "start": 839.28,
+      "end": 842.16,
+      "text": "Oh, so nice."
+    },
+    {
+      "start": 842.36,
+      "end": 844.92,
+      "text": "I have a really funny story to tell you, but what I'll do to you."
+    },
+    {
+      "start": 844.92,
+      "end": 845.76,
+      "text": "Yeah, sounds good."
+    },
+    {
+      "start": 845.96,
+      "end": 850.32,
+      "text": "You know, every day on our first NPR's Golden Globe nominated Morning News Podcast,"
+    },
+    {
+      "start": 850.32,
+      "end": 854.4,
+      "text": "we bring you three essential stories at the heart of each story."
+    },
+    {
+      "start": 854.88,
+      "end": 856.92,
+      "text": "Our questions, what really happened?"
+    },
+    {
+      "start": 857.12,
+      "end": 858.12,
+      "text": "What really mattered?"
+    },
+    {
+      "start": 858.32,
+      "end": 860.2,
+      "text": "What happens next at NPR?"
+    },
+    {
+      "start": 860.2,
+      "end": 865.24,
+      "text": "We stand for your right to be curious and to follow the facts, follow a first"
+    },
+    {
+      "start": 865.24,
+      "end": 868.68,
+      "text": "wherever you get your podcasts and start your day knowing what matters and why."
+    }
+  ],
+  "full_text": "This is our glass. On this American life, one thing we like is a good mystery. Sometimes about really big things, but most times, the little mysteries are the best. Our lost and found is currently filled with pants. I don't know, I've never seen this happen. This is true. Mysteries have every size, each week, this American life, wherever you get your podcasts. Hi, my name is Jackson. I'm currently sitting in a hotel in Japan catching up on American politics by the NPR politics podcast while I get ready to head to the bullet train from Tokyo to Kyoto. This podcast was recorded at 1.21 p.m. on Wednesday, July 2nd, 2025. Sounds pretty cool. Things may have changed by the time you hear this, but I'll be still trying to see the world to the extent that I can. Alright, here's the show. Sounds like he's undercover. I hear those trains are so fast that you can't even get in an entire episode of the podcast. I was going to say, hey, is he listening to it on 2x speed? Hey, there, it's NPR politics podcast. I'm Deepa Shiveron. I cover the White House. I'm Domenico Montenegro, Senior Political Editor and Correspondent. And I'm Mara Liason, Senior National Political Correspondent. And today on the show, Americans are still worried about the state of democracy. That's according to the latest NPR, PBS news, Mara's poll out this week. So Domenico, I want to start there. What does this poll say about how Americans feel about a very American thing? Yeah, well, three quarters of people say the democracy, they believe, is under serious threat. That included almost nine and 10 Democrats, 80% of independence, and a majority of Republicans, three quarters also described politically motivated violence in this country as a major problem. So we're seeing a lot of people really feel like on this 4th of July week, that they don't have a lot of confidence in the direction of the country or frankly, their political leadership. Just to put this into context, how do the numbers that you're looking at compare with previous polls that have been done? Are people getting more worried? Is it the same? What's this? Well, it's similar to what we found in April of this year, but it's different from 2023 when 87% said that they felt that there was a serious threat to democracy. So what's the difference there is that that people think that things are getting better, not really its Republicans. When Democrat Joe Biden was president, 88% of Republicans said that there was a serious threat. In this survey, it was 57%. There wasn't much change among Democrats and independence. So we're seeing very different realities for what people in each party really see as the actual threat to democracy. No doubt Democrats see Trump and right-wing extremism as that threat for Republicans, it's different. Does that mean these questions are really a proxy for party ID? It's kind of like how when your own party's president is in office, you think the economy is pretty good, but if it's the other guy, you don't? To some extent, yes, but among Democrats, that wasn't the case. I think it's for Republicans mostly, because in 2023, Democrats were about 87% saying that there was a serious threat to democracy. Now that's 89%, not much different for independence. It was 88%. Now it's 80, slight decline, but really not much outside the margin of error. Republicans being 31 points different. I think that shows you that they really feel good about where things are right now with Donald Trump for the most part. So democracy for Republicans is doing better under a Republican president in a way. Yeah, and I think we've seen that with a lot of different issues like moral ludes to on the economy, for example, when one party sees it differently than the other. There's also other things that might be some overlap in Venn diagram, which you know, we didn't ask about, but in interviews with people, we know that some people are very concerned. Many people are very concerned about polarization in the country, partisanship, civility, the way we talk to each other. And that does feel different than it did some 15 years ago. But so does that mean that voters define democracy as partisan? In other words, the democracy is doing better when my guys in office. I think there's a broad range of what people define democracy as. And I think it's really a, you know, a temperature check for the health of the country. Yeah. Do you want to go something you mentioned earlier as political leadership? What did the poll say about how people feel about those in power? Yeah, they have very little confidence in their political leadership. You know, President Trump has just a 43% approval rating. Republicans in Congress are just at 35%, which is actually the highest in the time that Marissa been asking this question back to 2011. Democrats are just at 27%. And you know, Democrats are the reason that the party is so low. Only 44% of Democrats approve of the job the Democrats are doing in Congress. It's a 30 point difference from how Republicans feel about Republicans. And I think this exposes a riff that we've seen in the party where we have younger progressives who don't really like how they've seen their party or the party that they lean most toward fight against Trump. And I think that that was highlighted, you know, in this past week with this mayoral election in New York, we had a primary on the Democratic side where a young progressive, who declares himself as a democratic socialist, Zoraan Mamdani, won. So if he wins in that kind of race, and you had a lot of young voters going in his direction, it really does show this divide of younger voters who should be voting Democratic, but are saying that they don't feel like they have somebody who expresses a vision for the future as boldly as they want to see it. But older Democrats see his vision of a democratic socialist America as not one that can win nationally. And I think that's a rift that could play out and will probably continue to play out. Yeah. Well, Maura, I mean, we were talking yesterday on the pod about, you know, this, this big bill of, of Trump's that got passed through the Senate. And Democrats obviously have a lot to, to go through in 2027, 2028. But some of this stuff is playing out more immediately than that, with how Democrats feel about Democrats in office. That's right. I think what's so interesting to me about polling is how disconnected some people's opinions are about the economy, about different bills in Congress from their approval of the president or Congress. For instance, I wanted to ask Domenico right now, Donald Trump has a 43% approval rating. In the past, we would have said that's pretty bad. But since it's so static, he's been there for almost the whole time. Is that correct? Yeah. And I think that the polarization that we're seeing in the country just over the last 20 years or so lends itself to the fact that presidents just generally haven't been above 50%. One other thought I wanted to bring up with both of you as people in this poll are saying that, you know, they disapprove of their parties in Congress or are Democrats or just proving of Democrats, they disapprove their political leaders. At the same time, you know, incumbent politicians don't often get voted out. How do you explain that disconnect? You know, the funnel has sort of gotten tighter in this country for where these, you know, competitive seats and races are. We've seen a shrinking number of competitive seats over the long term, you know, some decades where both parties have been able to really redistrict and make compromise something that's not really incentivized because if you have a district that's really all one party, then that party wants to see you fight for those priorities. Then you're seeing fewer and fewer people likely to wind up losing because there aren't many people who are crossover voters to vote you out. So that's one thing. But I think there's also a lot of people who just don't feel at home in either party, but don't have any other choice. They're not approving of either party for the most part, but they've got to vote for someone or they stay home on the couch. And we're seeing that a third to 40% of people, even in presidential elections, do make that choice, even though they're eligible to vote, they stay home. All right, we're going to take a quick break and we'll be back in a moment. Every episode of it's been a minute, NPR's What's Happening in Culture podcast starts by asking three questions. Who? How? Why now? If the culture's asking it, we're talking about it. At NPR, we stand for your right to be curious and indulge your cultural curiosity. Follow, it's been a minute wherever you get your podcasts and we'll break down the zeitgeisty topics that are filling your feed. And we're back. Dominico, I want to ask about something that was key to Donald Trump's presidential campaign. And that, of course, is immigration policy and majority of people in this poll say they are displeased with what the administration has been doing. Yeah. And Trump's immigration approval mirrors his overall approval rating, which is 43% approved, 52% disapprove. So 43% of people say that Trump's deportation policies also have made the country safer. 54% of majority think that immigration and customs enforcement, ICE has gone too far in enforcing immigration laws. Broadly speaking, a significant majority, 64% say America's openness to people from all over the world is essential to who we are as a nation. That included 85% of Democrats, 68% of independents. But on the flip side of this, 62% of Republicans agreed that if America is too open, it risks losing its identity as a nation. This has been a really fundamental divide. We saw that split also when it came to who people think should stay and who should go. There's broad consensus on deporting those convicted of violent crimes. And in the country without permanent legal status, 80% of people think that they should be deported. 58% also say to deport those who are convicted of nonviolent crimes. But it gets trickier here for Trump, the further down you go, especially when it comes to students who have overstayed their visas. There's a real split in the country on that. And for industry workers, people in food and agricultural industries, 55% said that they oppose their deportations. So actual views of immigration policy, much more nuanced than the politics certainly allows. And you could see Trump following those shifting feelings on immigration almost like he was a metronome. I mean, he said, oh, we're not going to deport people who work in agriculture or hotels. And he went back and forth on that. This is a complicated issue. We saw in Trump's first term support for immigration in general went up over the course of his first term. And it might do the same in the second. Yeah, and he said this weekend that he wants to see a, quote, temporary pass for farmers and hotel owners. But we haven't seen that trickle down to the Department of Homeland Security, which says that these immigration raids at workplaces are, quote, cornerstone to their deportation policies. Another message that Trump ran on, especially in 2024 was an economic message, right? All the talk about the price of eggs and all these other things. But in this poll, he's pretty under water on the economy too. Yeah, it's really striking. It's the worst rating of any of the three things that we'd asked about when it came to immigration. Farm policy was 41% economics, the economy. He was at 39% economic approval, including six and 10 independents who said that they disapproved of the job that he was doing on the economy. That's a really inversion of his first term. I went and looked back at Maris pulling through the Trump first term and their range on Trump's handling of economics. His approval range from 45% to 53%. It was never this low. No, and we're still in the midst of this grand experiment. Will a weak dollar and high tariffs bring back the golden age of the American economy, as Trump says it will, or will the vast majority of economists be right and say that this could lead to a fiscal crisis and inflation? Mara, I want to take a quick step back here too, because even if Trump is unpopular with these issues and even if his policies are unpopular, he's in a position where he doesn't have to run for reelection. And Republicans in Congress are largely supportive of his plans. But is this dissatisfaction with Trump, you know, potentially a warning for Republicans heading into next year's midterms? Well, there's certainly a lot of Republicans who think it is. When you say he doesn't have to run for reelection, the Constitution actually prohibits him from running for reelection. He can't serve a third term, whether it's consecutive or non consecutive. But yes, the big question is, is Trump a kind of unique figure? Is the strong feelings that the Republican base have about Trump? Are those transferable to other candidates who are going to run in the midterms, to candidates who want to succeed him in 2028? We don't know that. What I thought was really interesting, and I wanted to ask Domenico, you know, his overall approval rating is 43%. That's very static. He's been there for a while. But 43% of people also strongly disapprove of the job he's doing. Now, I can't remember a strong disapproved number that high of a president. Well, we did start to see that creep up during the Biden presidency, where it was in the 40s of strongly disapproved. But the intensity of opposition to Trump certainly means that he has a high floor and a low ceiling. In other words, he's not going to go much higher than where he is. He has a very small range of being able to get that approval rating up. And I think that's part of why you see him cater to his base as much as he does because he has such a locked in group of people. You know, 85% of the people who voted for Trump in 2020 voted for him in 2024, according to the Pew Research Center and their validated voter study that they did. So he has this real locked in base of people, and he can't afford to lose them. All right, we're going to leave it there for today. I'm Deepa Shiver. I cover the White House. I'm Domenico Monsonaro, Senior Political Editor and Correspondent. And I'm Mara Liason, Senior National Political Correspondent. And thank you for listening to the NPR Politics Podcast. See, every time they let me be on with Domenico, I think it's a red letter day. Amara, I love how you say your name. When you say your name, it sounds like wind chimes. Oh, so nice. I have a really funny story to tell you, but what I'll do to you. Yeah, sounds good. You know, every day on our first NPR's Golden Globe nominated Morning News Podcast, we bring you three essential stories at the heart of each story. Our questions, what really happened? What really mattered? What happens next at NPR? We stand for your right to be curious and to follow the facts, follow a first wherever you get your podcasts and start your day knowing what matters and why."
+}

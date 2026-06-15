@@ -1,0 +1,1798 @@
+{
+  "language": "en",
+  "language_probability": 0.998,
+  "duration_sec": 2219.53,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.0,
+      "text": "I was having trouble sleeping one evening and I had gone to bed and then I woke up so I went"
+    },
+    {
+      "start": 10.0,
+      "end": 19.12,
+      "text": "downstairs to, oh, just farts around for a little bit and I turned on my computer and I was"
+    },
+    {
+      "start": 19.12,
+      "end": 29.04,
+      "text": "looking at my email and here was a message from my bank B of A saying that my account had dropped"
+    },
+    {
+      "start": 29.04,
+      "end": 40.4,
+      "text": "below $25 and at the time as it didn't trigger anything in me because I only, I knew I had about 30"
+    },
+    {
+      "start": 40.4,
+      "end": 50.8,
+      "text": "something dollars in it and it was an account that I used to keep money for equipment, materials,"
+    },
+    {
+      "start": 50.8,
+      "end": 57.52,
+      "text": "that type of thing for my business but anyway so I thought of that and just yeah okay fine and then"
+    },
+    {
+      "start": 57.52,
+      "end": 64.48,
+      "text": "I went back to sleep and when I finally got up in the morning all of a sudden I'm sitting"
+    },
+    {
+      "start": 64.48,
+      "end": 73.2,
+      "text": "and making my coffee and I'm going well why did my account go down below $25? I haven't"
+    },
+    {
+      "start": 73.2,
+      "end": 80.48,
+      "text": "used that account in a couple of weeks this is Tom he's just found out that somebody's used his"
+    },
+    {
+      "start": 80.48,
+      "end": 86.4,
+      "text": "credit card without his approval so obviously things are shot so I immediately called the bank"
+    },
+    {
+      "start": 86.4,
+      "end": 95.44,
+      "text": "and I said I don't know what's going on but I got a notice from B of A that I was overdrawn"
+    },
+    {
+      "start": 95.44,
+      "end": 101.76,
+      "text": "so their fraud department said okay fine and they started a deal and immediately notified me that"
+    },
+    {
+      "start": 101.76,
+      "end": 109.6,
+      "text": "my accounts were frozen and that I couldn't do anything so this was kind of a frustrating thing"
+    },
+    {
+      "start": 109.6,
+      "end": 112.88,
+      "text": "I'm sitting there saying to myself and how and the hell could that happen"
+    },
+    {
+      "start": 117.44,
+      "end": 120.08,
+      "text": "these are true stories from the dark side of the internet"
+    },
+    {
+      "start": 120.56,
+      "end": 137.28,
+      "text": "I'm Jack recider this is dark net diaries"
+    },
+    {
+      "start": 137.36,
+      "end": 150.4,
+      "text": "this episode is sponsored by draughta let's face it if you're leading GRC at your organization"
+    },
+    {
+      "start": 150.4,
+      "end": 156.4,
+      "text": "chances are you're drowning in a sea of spreadsheets every day balancing security risk and compliance"
+    },
+    {
+      "start": 156.4,
+      "end": 161.44,
+      "text": "in an ever-changing landscape of threats and regulatory frameworks can feel like running a never-ending"
+    },
+    {
+      "start": 162.4,
+      "end": 167.76,
+      "text": "enter draughta's agentic trust management platform designed for leaders like you draughta"
+    },
+    {
+      "start": 167.76,
+      "end": 173.2,
+      "text": "automates the tedious tasks security questionnaires responses continuous evidence collection and much"
+    },
+    {
+      "start": 173.2,
+      "end": 178.64,
+      "text": "more saving you hundreds of hours each year with draughta you can spend less time chasing documents"
+    },
+    {
+      "start": 178.64,
+      "end": 183.44,
+      "text": "and more time solving real security problems with draughta you also get access to a powerful"
+    },
+    {
+      "start": 183.44,
+      "end": 188.56,
+      "text": "trust center alive customizable product that supports you in expediting your never-ending security"
+    },
+    {
+      "start": 188.56,
+      "end": 194.0,
+      "text": "review requests in the deal process it's perfect for sharing your security posture with stakeholders"
+    },
+    {
+      "start": 194.0,
+      "end": 198.32,
+      "text": "or potential customers cutting down on the back and forth questions and building trust at every"
+    },
+    {
+      "start": 198.32,
+      "end": 204.96,
+      "text": "interaction ready to modernize your GRC program and take back your time visit draughta.com slash"
+    },
+    {
+      "start": 205.04,
+      "end": 212.96,
+      "text": "darknet diaries to learn more that's draughta spelled D-R-A-T-A draughta.com slash darknet diaries"
+    },
+    {
+      "start": 218.0,
+      "end": 223.6,
+      "text": "this episode is sponsored by Vanta what's the one thing in business that's spreading as fast as AI"
+    },
+    {
+      "start": 224.16,
+      "end": 230.72,
+      "text": "AI risk every new tool your team signs up for every vendor that turns on AI features every new"
+    },
+    {
+      "start": 230.72,
+      "end": 236.32,
+      "text": "integration each one is an opportunity for something to go wrong and most security programs weren't"
+    },
+    {
+      "start": 236.32,
+      "end": 243.28,
+      "text": "built for AI's pace of growth enter Vanta Vanta is the number one agentic trust platform used by"
+    },
+    {
+      "start": 243.28,
+      "end": 249.68,
+      "text": "over 16,000 fast moving companies like ramp cursor and Harvey to ensure they're always audit ready"
+    },
+    {
+      "start": 249.68,
+      "end": 255.04,
+      "text": "and now Vanta is helping companies like yours watch for the risks that show up between audits"
+    },
+    {
+      "start": 255.04,
+      "end": 261.04,
+      "text": "across your vendors your AI tools your whole environment how the Vanta agent works like a 24"
+    },
+    {
+      "start": 261.04,
+      "end": 266.64,
+      "text": "seven GRC engineer in the background finding issues drafting fixes for you and cutting vendor"
+    },
+    {
+      "start": 266.64,
+      "end": 272.24,
+      "text": "assessment time by up to 50 percent whether you're a fast growing startup or a global enterprise"
+    },
+    {
+      "start": 272.24,
+      "end": 277.36,
+      "text": "Vanta is here to help you automate your security and compliance and earn and prove trust get started"
+    },
+    {
+      "start": 277.36,
+      "end": 285.28,
+      "text": "today at vanta.com slash darknet that spelled V-A-N-T-A vanta.com slash darknet"
+    },
+    {
+      "start": 288.32,
+      "end": 292.0,
+      "text": "this is the story about a time when a major retail outlet got hacked"
+    },
+    {
+      "start": 292.56,
+      "end": 296.4,
+      "text": "I'm not going to give the name of the store or even when this occurred because all those"
+    },
+    {
+      "start": 296.4,
+      "end": 302.4,
+      "text": "details aren't important this story is fascinating enough without it this company is huge though"
+    },
+    {
+      "start": 302.4,
+      "end": 306.88,
+      "text": "they have thousands of stores in the US and many more all across Europe and Asia"
+    },
+    {
+      "start": 306.88,
+      "end": 312.08,
+      "text": "they do business both online and with physical stores all over the world and of course"
+    },
+    {
+      "start": 312.08,
+      "end": 315.6,
+      "text": "each of their physical stores have computers that are connected to the network"
+    },
+    {
+      "start": 316.64,
+      "end": 322.0,
+      "text": "the story starts out with an email one of the credit card brands had found some cards on the"
+    },
+    {
+      "start": 322.0,
+      "end": 327.68,
+      "text": "black market being sold and they were linked to this store the card brand emailed the store letting"
+    },
+    {
+      "start": 327.68,
+      "end": 332.96,
+      "text": "them know some cards that are on the black market have a common purchase point of these retail"
+    },
+    {
+      "start": 332.96,
+      "end": 339.04,
+      "text": "stores specifically they found 10 credit cards on the black market whose last purchase was to store"
+    },
+    {
+      "start": 339.76,
+      "end": 343.36,
+      "text": "now 10 credit cards found on the black market is not really that big of a deal"
+    },
+    {
+      "start": 343.36,
+      "end": 348.32,
+      "text": "especially when credit card dumps have tens of thousands of cards in them but the store wanted"
+    },
+    {
+      "start": 348.32,
+      "end": 354.56,
+      "text": "to investigate anyways so they called a consulting firm called Crowell and they asked Crowell to"
+    },
+    {
+      "start": 354.56,
+      "end": 359.6,
+      "text": "investigate their network and try to find if there was any traces of malware on it and they got"
+    },
+    {
+      "start": 359.6,
+      "end": 364.16,
+      "text": "a team to help them out let's meet two of the members of that team my name is Courtney Data"
+    },
+    {
+      "start": 364.16,
+      "end": 369.28,
+      "text": "I'm a senior managing consultant and my name is Matt Bromley both Courtney and Matt are incident"
+    },
+    {
+      "start": 369.28,
+      "end": 374.32,
+      "text": "responders their job is to go into a network that is breached or may have been breached and find"
+    },
+    {
+      "start": 374.32,
+      "end": 379.68,
+      "text": "isolate and fix the problems both of them are used to working on larger cases and specifically"
+    },
+    {
+      "start": 379.76,
+      "end": 385.76,
+      "text": "cases involving finance and retail so doing an incident response for a global retail company"
+    },
+    {
+      "start": 385.76,
+      "end": 390.48,
+      "text": "is what they're good at and these two got right to work looking for any signs of hackers in the"
+    },
+    {
+      "start": 390.48,
+      "end": 397.6,
+      "text": "network we usually start with two different approaches number one we'll start to understand what's"
+    },
+    {
+      "start": 397.6,
+      "end": 402.24,
+      "text": "already been out there so what type of data has been leaked and is it something that could actually"
+    },
+    {
+      "start": 402.24,
+      "end": 407.84,
+      "text": "be resulting from a breach that's kind of number one number two is we'll also come in and drop in"
+    },
+    {
+      "start": 407.92,
+      "end": 414.0,
+      "text": "whatever tech we use so the tool that we use primarily is carbon black which is an endpoint"
+    },
+    {
+      "start": 414.0,
+      "end": 418.96,
+      "text": "monitoring tool endpoint monitoring and analysis tool we use carbon black when we deploy that"
+    },
+    {
+      "start": 418.96,
+      "end": 423.44,
+      "text": "throughout the environment so it's usually that two step approach is to quantify the data that's"
+    },
+    {
+      "start": 423.44,
+      "end": 428.24,
+      "text": "been exposed drop in our tech and we start to kind of get deployment throughout the entire environment"
+    },
+    {
+      "start": 428.96,
+      "end": 437.6,
+      "text": "this particular customer has over 10,000 systems globally they're acting in every major country"
+    },
+    {
+      "start": 437.6,
+      "end": 443.6,
+      "text": "that's out there they've got the outlets in every single one if you will and we were deployed on"
+    },
+    {
+      "start": 443.6,
+      "end": 450.0,
+      "text": "a global scale to almost every system that they owned that was running Windows and that could handle"
+    },
+    {
+      "start": 450.0,
+      "end": 454.48,
+      "text": "the agent software so basically everything Windows XP and above the computers at each of these"
+    },
+    {
+      "start": 454.48,
+      "end": 460.56,
+      "text": "stores and antivirus running but it wasn't picking anything up and the endpoint monitoring software"
+    },
+    {
+      "start": 460.56,
+      "end": 467.2,
+      "text": "wasn't finding a lot either but the stores IT team had noticed one system was acting funny"
+    },
+    {
+      "start": 468.0,
+      "end": 474.16,
+      "text": "so they took it offline and asked Matt and Courtney to look into it so originally the company I"
+    },
+    {
+      "start": 474.16,
+      "end": 478.96,
+      "text": "had identified that first system for us it was actually already identified they had pulled it off"
+    },
+    {
+      "start": 478.96,
+      "end": 484.8,
+      "text": "line so that was somewhere where we were able to look and this particular system it looked like"
+    },
+    {
+      "start": 485.36,
+      "end": 489.92,
+      "text": "it looked like a bloody murder scene when you just take a look at this system it's just stuff"
+    },
+    {
+      "start": 490.0,
+      "end": 492.32,
+      "text": "everywhere there's malware all over the place"
+    },
+    {
+      "start": 495.04,
+      "end": 505.28,
+      "text": "and we also found several directories full of non-sensical binary data files that just didn't have"
+    },
+    {
+      "start": 505.28,
+      "end": 510.88,
+      "text": "much of anything inside of them but there was there was size to them and on Windows environments"
+    },
+    {
+      "start": 510.88,
+      "end": 516.8,
+      "text": "very rarely do you come across just kind of blobs of data that don't have any structure or purpose"
+    },
+    {
+      "start": 516.8,
+      "end": 522.64,
+      "text": "or are in the wrong place like these files were and we came across thousands of them and every single"
+    },
+    {
+      "start": 522.64,
+      "end": 531.6,
+      "text": "file believe it or not also had the same naming convention it was a six-digit date so month a"
+    },
+    {
+      "start": 531.6,
+      "end": 538.8,
+      "text": "month day year followed by a host name followed by a seemingly random string of digits these weird and"
+    },
+    {
+      "start": 538.8,
+      "end": 544.4,
+      "text": "unusual files were encrypted so neither the company or the team could see what was in them and"
+    },
+    {
+      "start": 544.4,
+      "end": 550.88,
+      "text": "based off of some of the information that we found in different logs we were able to basically track"
+    },
+    {
+      "start": 550.88,
+      "end": 560.64,
+      "text": "via different IP addresses where that account that was owned was that also reaching out too so from"
+    },
+    {
+      "start": 560.64,
+      "end": 565.92,
+      "text": "doing that we were able to see where it was reaching out and where they were pushing malware to"
+    },
+    {
+      "start": 565.92,
+      "end": 572.0,
+      "text": "from that machine as well and then in doing so we also found additional malware as we kept going"
+    },
+    {
+      "start": 572.0,
+      "end": 580.4,
+      "text": "out it was just more and more specific variations of the same malware so from there we were"
+    },
+    {
+      "start": 580.4,
+      "end": 585.52,
+      "text": "able to get most of it and then we got to a second major host machine and we were able to"
+    },
+    {
+      "start": 586.4,
+      "end": 591.28,
+      "text": "then spawn out from that one as well and then we got to a third one and we identified basically"
+    },
+    {
+      "start": 591.76,
+      "end": 602.56,
+      "text": "upwards of about 1200 compromised systems the malware sits on these systems scrapes all this data out"
+    },
+    {
+      "start": 602.56,
+      "end": 608.56,
+      "text": "of memory and then it pushes that data over the wire to the central repository system so this"
+    },
+    {
+      "start": 608.56,
+      "end": 613.28,
+      "text": "particular malware was writing to an output file so we knew that this malware was writing for"
+    },
+    {
+      "start": 613.28,
+      "end": 618.56,
+      "text": "a particular output file with a particular file extension so we were going looking across the"
+    },
+    {
+      "start": 618.56,
+      "end": 625.12,
+      "text": "network all the files with the same similar naming patterns and similar file extensions and"
+    },
+    {
+      "start": 625.12,
+      "end": 630.64,
+      "text": "we also looked at the different malware because some of them had a different naming convention"
+    },
+    {
+      "start": 630.64,
+      "end": 635.76,
+      "text": "in each of the different output files so we made sure we were able to determine all the"
+    },
+    {
+      "start": 635.76,
+      "end": 641.6,
+      "text": "output files we pulled them all together so at this point the team had found over 1000 computers"
+    },
+    {
+      "start": 641.6,
+      "end": 646.48,
+      "text": "all in the network with the same malware but here's the worst part want to guess what these"
+    },
+    {
+      "start": 646.48,
+      "end": 652.0,
+      "text": "computers were used for there the cash registers where where you go buy something and you swipe"
+    },
+    {
+      "start": 652.0,
+      "end": 656.96,
+      "text": "your card or you insert your card these days you insert a pen and chip sometimes you still swipe"
+    },
+    {
+      "start": 656.96,
+      "end": 663.12,
+      "text": "depending but the systems that are compromised are those particular those particular systems malware"
+    },
+    {
+      "start": 663.12,
+      "end": 669.76,
+      "text": "that exists on 1200 computers that our cash registers is terrifying so the team began studying"
+    },
+    {
+      "start": 669.76,
+      "end": 675.04,
+      "text": "this malware to try to understand what it's doing the output files were encrypted using XOR"
+    },
+    {
+      "start": 675.76,
+      "end": 680.48,
+      "text": "and the company couldn't decipher it but Matt and Courtney spent some time and eventually"
+    },
+    {
+      "start": 680.48,
+      "end": 687.44,
+      "text": "cracked the encryption they were able to see what was in those files what they saw confirmed"
+    },
+    {
+      "start": 687.44,
+      "end": 693.6,
+      "text": "their fears the malware was grabbing every credit card that was swiped on that register and putting it"
+    },
+    {
+      "start": 693.6,
+      "end": 699.6,
+      "text": "in this file the way that they were scraping cards where they were scraping from memory but"
+    },
+    {
+      "start": 699.6,
+      "end": 705.52,
+      "text": "they did it basically using 15 and 16 digit characters so they were pulling anything that was"
+    },
+    {
+      "start": 705.52,
+      "end": 710.8,
+      "text": "15 to 16 digits and usually it's followed by something along with lines that equals sign or"
+    },
+    {
+      "start": 710.8,
+      "end": 716.16,
+      "text": "some sort of the webinar and then it gives you the poor digit expiration number so based off of that"
+    },
+    {
+      "start": 716.16,
+      "end": 722.56,
+      "text": "that's where they were able to pull card data down from memory and using that basic algorithm"
+    },
+    {
+      "start": 722.56,
+      "end": 728.4,
+      "text": "they were able to get mostly positives but occasionally you get a few false positives and some of the"
+    },
+    {
+      "start": 728.4,
+      "end": 737.12,
+      "text": "things that are scraped this company is now in a nightmare scenario so many of their cash"
+    },
+    {
+      "start": 737.12,
+      "end": 742.0,
+      "text": "registers have malware on it that's scraping every credit card that's being processed and then"
+    },
+    {
+      "start": 742.0,
+      "end": 747.68,
+      "text": "sending that data out of the network as the credit card data leaks out of the company and into"
+    },
+    {
+      "start": 747.68,
+      "end": 752.96,
+      "text": "the wrong hands the criminals who get these cards can use them for themselves they do things like"
+    },
+    {
+      "start": 752.96,
+      "end": 758.32,
+      "text": "write the card data to a blank credit card and then withdraw cash from ATMs or use"
+    },
+    {
+      "start": 758.48,
+      "end": 764.24,
+      "text": "these cards to buy gift cards and sort of laundry the money the thieves found a spring of seemingly"
+    },
+    {
+      "start": 764.24,
+      "end": 771.04,
+      "text": "endless money and they were making some serious cash off this retail company our initial feeling was"
+    },
+    {
+      "start": 771.92,
+      "end": 776.72,
+      "text": "there's going to be a lot of data here like I don't know the initial thing that you think about"
+    },
+    {
+      "start": 776.72,
+      "end": 782.64,
+      "text": "and it's not it's like an investigator's curse you never you never want this number to be high"
+    },
+    {
+      "start": 782.64,
+      "end": 787.84,
+      "text": "but one of the first things you think about is how much data has been stolen how much data has"
+    },
+    {
+      "start": 787.84,
+      "end": 792.08,
+      "text": "actually been accessed because when you've gotten that much malware in an environment that big the"
+    },
+    {
+      "start": 792.08,
+      "end": 797.2,
+      "text": "first thing you have to think is I've just found thousands of output files what are the chances that"
+    },
+    {
+      "start": 797.2,
+      "end": 802.88,
+      "text": "I'm also looking at millions of credit card numbers you you never want to be in that target world"
+    },
+    {
+      "start": 802.88,
+      "end": 807.28,
+      "text": "right those tens of millions of numbers and that kind of stuff you never want to be there but unfortunately"
+    },
+    {
+      "start": 807.28,
+      "end": 811.28,
+      "text": "when you uncover a breach this big one of the things that creeps into your mind is you know please"
+    },
+    {
+      "start": 811.92,
+      "end": 821.12,
+      "text": "don't be that don't be that large but wait that was North America we found the exact same type"
+    },
+    {
+      "start": 821.12,
+      "end": 827.12,
+      "text": "of infrastructure in Europe as well as in Asia Pacific we had these central pivot points"
+    },
+    {
+      "start": 827.76,
+      "end": 832.96,
+      "text": "that the attackers were using basically as clearing houses and malware was directly writing"
+    },
+    {
+      "start": 832.96,
+      "end": 837.6,
+      "text": "over the wire right to these systems as they were going thousands of systems at a time so I"
+    },
+    {
+      "start": 837.6,
+      "end": 843.28,
+      "text": "simultaneously as well and like I said before the registers all had antivirus installed on it"
+    },
+    {
+      "start": 843.28,
+      "end": 849.68,
+      "text": "but it wasn't picking up this malware in particular so this is actually this actually a new variant"
+    },
+    {
+      "start": 849.68,
+      "end": 854.88,
+      "text": "that we we have we've uncovered it was not previously known so there's a couple of little surprises"
+    },
+    {
+      "start": 854.88,
+      "end": 861.6,
+      "text": "about this malware so first off it was it was an unknown variant but it's a derivative of tiny"
+    },
+    {
+      "start": 861.68,
+      "end": 869.28,
+      "text": "POS there's there's a legitimate tiny POS point of sales software then there's a tiny POS"
+    },
+    {
+      "start": 869.28,
+      "end": 877.2,
+      "text": "piece of malware and tiny POS is a piece of malware that is pretty I don't want to say sophisticated"
+    },
+    {
+      "start": 877.2,
+      "end": 882.96,
+      "text": "but for what it's able to do it's it's pretty well developed and and I'd say that you know knowing"
+    },
+    {
+      "start": 882.96,
+      "end": 888.32,
+      "text": "I just complimented a malware family but it's it's pretty well put together but the kicker hears"
+    },
+    {
+      "start": 888.32,
+      "end": 893.04,
+      "text": "every single piece of cartridge and malware that we came across on this case was less than six"
+    },
+    {
+      "start": 893.04,
+      "end": 902.72,
+      "text": "kilobiton size as we kept adding more and more source it was definitely a point where we're like"
+    },
+    {
+      "start": 902.72,
+      "end": 909.28,
+      "text": "are we gonna have millions of cards here I think especially as we saw the output files go higher"
+    },
+    {
+      "start": 909.28,
+      "end": 916.64,
+      "text": "and higher number um I was like oh well let's hope some of these overlap um yeah definitely"
+    },
+    {
+      "start": 916.64,
+      "end": 926.24,
+      "text": "no shit moment but wait but wait hold on it's worse than that about 80% of the systems"
+    },
+    {
+      "start": 926.8,
+      "end": 934.4,
+      "text": "was the point of sales the point of sale registers the other 20% was the back-of-house systems"
+    },
+    {
+      "start": 935.2,
+      "end": 940.96,
+      "text": "as well that the back-of-house systems that sit in the back of the store that no one has access to"
+    },
+    {
+      "start": 941.6,
+      "end": 946.24,
+      "text": "aside from you know the store themselves um but those systems had malware on them as well and"
+    },
+    {
+      "start": 946.24,
+      "end": 953.84,
+      "text": "those systems were also also had data that was being scraped in them too delivering this kind of"
+    },
+    {
+      "start": 953.84,
+      "end": 959.52,
+      "text": "news to the client is never easy the team had to call the client to tell them what they found"
+    },
+    {
+      "start": 960.24,
+      "end": 966.56,
+      "text": "yeah I would say it was us them and lawyers uh that that was that was a fun a fun chat so"
+    },
+    {
+      "start": 967.2,
+      "end": 972.96,
+      "text": "there's I guess to give you a very brief perspective there's always that moment of like you know"
+    },
+    {
+      "start": 972.96,
+      "end": 977.28,
+      "text": "when you receive that external alert or when your client receives that external alert there's"
+    },
+    {
+      "start": 977.28,
+      "end": 982.88,
+      "text": "always that moment of like is this bullshit you know or like how real is this um so when we had"
+    },
+    {
+      "start": 982.88,
+      "end": 989.12,
+      "text": "that call and we said hey FYI we have uncovered this um we haven't covered this malware we found"
+    },
+    {
+      "start": 989.12,
+      "end": 993.92,
+      "text": "what it's able to do we want to cover all these output files the very first reaction um because"
+    },
+    {
+      "start": 993.92,
+      "end": 1000.16,
+      "text": "the output files were encoded uh they actually had a a custom um a custom encoding that the"
+    },
+    {
+      "start": 1000.16,
+      "end": 1004.08,
+      "text": "malware was using because they were encoded there was a little bit of like well that that data is"
+    },
+    {
+      "start": 1004.08,
+      "end": 1008.16,
+      "text": "just garbage right there's nothing in there and we're like uh well we actually decoded it"
+    },
+    {
+      "start": 1010.16,
+      "end": 1015.2,
+      "text": "there was definitely a little bit of an oh shit on their part as well because it's it's very"
+    },
+    {
+      "start": 1015.2,
+      "end": 1020.64,
+      "text": "it becomes real uh once you once you find out that you know kind of your greatest fear has come"
+    },
+    {
+      "start": 1020.64,
+      "end": 1028.08,
+      "text": "true which is someone's been hanging out in your house for a while the lawyers uh they do a very"
+    },
+    {
+      "start": 1028.08,
+      "end": 1033.28,
+      "text": "good job of letting letting us get everything out and then they process it and then they come back"
+    },
+    {
+      "start": 1033.28,
+      "end": 1038.16,
+      "text": "and ask questions but uh there's there's there's always a little bit of agency they want to make"
+    },
+    {
+      "start": 1038.16,
+      "end": 1043.76,
+      "text": "sure you're correct um you know as if you're if if you come out of the gate you say yeah we have"
+    },
+    {
+      "start": 1043.76,
+      "end": 1048.96,
+      "text": "evidence of credit card of a credit card breach there's a lot of wheels that start to turn um you're"
+    },
+    {
+      "start": 1048.96,
+      "end": 1052.96,
+      "text": "on a clock depending on the state you know some states you're on you're on a clock then about"
+    },
+    {
+      "start": 1052.96,
+      "end": 1057.44,
+      "text": "disclosure that kind of stuff you've got to file for protection um with the credit card brands and"
+    },
+    {
+      "start": 1057.44,
+      "end": 1062.64,
+      "text": "everything like that so they are they ask as many questions as possible to make sure you're 100%"
+    },
+    {
+      "start": 1062.64,
+      "end": 1068.64,
+      "text": "positive and what you've seen backs up you know technically you can back up what it is you're saying"
+    },
+    {
+      "start": 1068.64,
+      "end": 1073.76,
+      "text": "because they know that there's a lot of money about to be spent based on that based on on that"
+    },
+    {
+      "start": 1073.76,
+      "end": 1082.08,
+      "text": "finding based on that opinion so next this is where court and I then fall into the quantification"
+    },
+    {
+      "start": 1082.08,
+      "end": 1088.72,
+      "text": "mode where now okay we've got a breach now we need to understand how wide how big and how much"
+    },
+    {
+      "start": 1088.72,
+      "end": 1093.68,
+      "text": "data is that risk here that's kind of the next step that you want to answer is there's how much data"
+    },
+    {
+      "start": 1093.68,
+      "end": 1098.4,
+      "text": "is actually at risk when you have one of these breaches here and just how far back does it go"
+    },
+    {
+      "start": 1098.4,
+      "end": 1103.28,
+      "text": "doing some digital forensics the team was able to see when the malware was originally installed"
+    },
+    {
+      "start": 1103.28,
+      "end": 1108.64,
+      "text": "and where it came from and from this investigation they found the hackers waiting the network for"
+    },
+    {
+      "start": 1108.64,
+      "end": 1117.28,
+      "text": "about seven to eight months they were in there they were in the network probably at least a"
+    },
+    {
+      "start": 1117.28,
+      "end": 1123.76,
+      "text": "solid month of just reconnaissance before they built their perfect piece of malware and then even"
+    },
+    {
+      "start": 1123.76,
+      "end": 1128.48,
+      "text": "throughout time they saw them they slight modifications to it as they kept going forward"
+    },
+    {
+      "start": 1129.2,
+      "end": 1133.04,
+      "text": "they knew exactly where to go get the credit cards on every system"
+    },
+    {
+      "start": 1139.68,
+      "end": 1145.76,
+      "text": "unfortunately the system that they first compromised with it first came into was no longer available"
+    },
+    {
+      "start": 1146.88,
+      "end": 1153.44,
+      "text": "I think I think firstly they came in with a fish only because there was very little exploit"
+    },
+    {
+      "start": 1153.52,
+      "end": 1158.64,
+      "text": "exploitation of systems even though there was a very vulnerable environment there was very little"
+    },
+    {
+      "start": 1158.64,
+      "end": 1162.88,
+      "text": "exploitation of those vulnerabilities and that made me again because they didn't need to do that"
+    },
+    {
+      "start": 1163.76,
+      "end": 1168.08,
+      "text": "so I don't want to rule that out immediately but I don't know most of these cases I always see"
+    },
+    {
+      "start": 1168.08,
+      "end": 1173.28,
+      "text": "start with some sort of a fish especially to set up the infrastructure that these guys had"
+    },
+    {
+      "start": 1173.28,
+      "end": 1177.52,
+      "text": "that the attackers had set up here it makes me want to think it was likely a targeted approach"
+    },
+    {
+      "start": 1178.4,
+      "end": 1182.72,
+      "text": "but you never know you never know until you find it fishing is when a hacker targets an"
+    },
+    {
+      "start": 1182.72,
+      "end": 1187.28,
+      "text": "employee to try to get them to click something they shouldn't click on it could be an email with"
+    },
+    {
+      "start": 1187.28,
+      "end": 1192.72,
+      "text": "a malicious link it could be a word document with macros enabled once the person clicks the malicious"
+    },
+    {
+      "start": 1192.72,
+      "end": 1200.64,
+      "text": "link that computer can become infected and then under control of the hacker and when the hacker is"
+    },
+    {
+      "start": 1200.64,
+      "end": 1206.24,
+      "text": "in the network they can move over to another machine to start setting up their malware with simple"
+    },
+    {
+      "start": 1206.24,
+      "end": 1213.68,
+      "text": "cocks on map and math we're scraping you know 600 stores five to 600 stores for a period of eight"
+    },
+    {
+      "start": 1213.68,
+      "end": 1220.16,
+      "text": "months and that period of time includes the summer it includes multiple sale weekends it includes"
+    },
+    {
+      "start": 1220.16,
+      "end": 1226.0,
+      "text": "the build up to Christmas and that kind of stuff you know including all those various time periods"
+    },
+    {
+      "start": 1226.56,
+      "end": 1233.12,
+      "text": "you could very easily get into the hundreds of thousands or four millions of carbs easily"
+    },
+    {
+      "start": 1233.2,
+      "end": 1236.08,
+      "text": "with with with kind of those considerations and those factors"
+    },
+    {
+      "start": 1239.84,
+      "end": 1244.96,
+      "text": "so the next step is let's get these let's get these output files parsed let's start to concatenate"
+    },
+    {
+      "start": 1244.96,
+      "end": 1250.32,
+      "text": "this data together and let's start to dedupe it and see just how much data we've got exposed here"
+    },
+    {
+      "start": 1251.84,
+      "end": 1255.84,
+      "text": "yeah i want to say it took us at least two weeks to get through all of the credit cards and"
+    },
+    {
+      "start": 1256.64,
+      "end": 1260.8,
+      "text": "really dedupe them and make sure that everything we had were actual card numbers"
+    },
+    {
+      "start": 1261.28,
+      "end": 1268.0,
+      "text": "something particular in this case that we ran into was credit cards that both like credit card"
+    },
+    {
+      "start": 1268.0,
+      "end": 1273.76,
+      "text": "numbers but weren't actually valid card numbers so that was something that we had to do a lot"
+    },
+    {
+      "start": 1273.76,
+      "end": 1280.32,
+      "text": "of duplication and verification with both on our end and with a little bit of help with the card"
+    },
+    {
+      "start": 1280.32,
+      "end": 1284.8,
+      "text": "brand so determine if what we were seeing were all actually card numbers"
+    },
+    {
+      "start": 1285.44,
+      "end": 1291.52,
+      "text": "we started uncovering card data that was expired"
+    },
+    {
+      "start": 1294.72,
+      "end": 1299.52,
+      "text": "we're like how are we on how are we finding so much credit for data that's expired like it's one"
+    },
+    {
+      "start": 1299.52,
+      "end": 1304.64,
+      "text": "thing if you find you know let's say you have 20 numbers from the day and you find one is"
+    },
+    {
+      "start": 1304.64,
+      "end": 1308.8,
+      "text": "expired you're like okay someone accidentally slighted an old card or something right"
+    },
+    {
+      "start": 1309.68,
+      "end": 1312.16,
+      "text": "but then you start to wonder you're like why am I seeing this and you're looking for"
+    },
+    {
+      "start": 1312.16,
+      "end": 1317.44,
+      "text": "a percentage of cards that have already expired what was happening in this case is if you remember"
+    },
+    {
+      "start": 1317.44,
+      "end": 1322.16,
+      "text": "earlier i mentioned that the malware was on the back of house systems the back of house systems were"
+    },
+    {
+      "start": 1322.16,
+      "end": 1330.08,
+      "text": "running sql servers and the sql servers had historical unencrypted track data that was being loaded"
+    },
+    {
+      "start": 1330.08,
+      "end": 1335.68,
+      "text": "into memory and the malware was picking that up they were picking up transactions from as long as four"
+    },
+    {
+      "start": 1335.68,
+      "end": 1345.44,
+      "text": "years ago so the attackers were effectively peeing back in time they were looking at transactions"
+    },
+    {
+      "start": 1345.44,
+      "end": 1351.12,
+      "text": "from three to four years ago that they had no they had no visibility which is another"
+    },
+    {
+      "start": 1351.12,
+      "end": 1357.36,
+      "text": "unique angle because most of this malware exists at the swipe or it exists to steal at the swipe"
+    },
+    {
+      "start": 1357.44,
+      "end": 1367.04,
+      "text": "this episode is sponsored by rippling let's face it any AI can give you business insights but rippling"
+    },
+    {
+      "start": 1367.04,
+      "end": 1373.04,
+      "text": "gives you AI that takes action across your global workforce so what makes them different rippling"
+    },
+    {
+      "start": 1373.04,
+      "end": 1379.2,
+      "text": "AI is built on your live global workforce data it's one platform giving you one unified source of"
+    },
+    {
+      "start": 1379.2,
+      "end": 1385.2,
+      "text": "truth with HR IT and finance connected from day one this means they can operate with the full"
+    },
+    {
+      "start": 1385.2,
+      "end": 1391.2,
+      "text": "context of your live business surfacing insights and taking action using your org chart and comp"
+    },
+    {
+      "start": 1391.2,
+      "end": 1396.56,
+      "text": "history and device inventory even tenure and so much more this means you can ask rippling AI"
+    },
+    {
+      "start": 1396.56,
+      "end": 1401.52,
+      "text": "something like who are my top performers this year and instantly receiver reports supported by"
+    },
+    {
+      "start": 1401.52,
+      "end": 1407.28,
+      "text": "your data it can take this report and suggest a retention strategy turning insight into action"
+    },
+    {
+      "start": 1407.28,
+      "end": 1413.6,
+      "text": "don't settle for AI that's all talk head to rippling dot AI slash darknet and get the only AI"
+    },
+    {
+      "start": 1413.6,
+      "end": 1418.64,
+      "text": "built to give you full visibility across your business and take complex actions across your"
+    },
+    {
+      "start": 1418.64,
+      "end": 1428.32,
+      "text": "entire organization that's rippling spelled R-I-P-P-L-I-N-G rippling dot AI slash darknet sign up for"
+    },
+    {
+      "start": 1428.32,
+      "end": 1437.52,
+      "text": "exclusive access today now the team is ready to begin removing the malware from the network they"
+    },
+    {
+      "start": 1437.52,
+      "end": 1442.88,
+      "text": "needed to understand every hole that was in the network and patch every one so that the hackers"
+    },
+    {
+      "start": 1442.88,
+      "end": 1449.04,
+      "text": "could not get back in we didn't actually have to take any of the source offline once we were"
+    },
+    {
+      "start": 1449.04,
+      "end": 1454.56,
+      "text": "able to really find those pivot points taking those offline or at least making sure that we had"
+    },
+    {
+      "start": 1454.56,
+      "end": 1460.56,
+      "text": "process blocking in place was able to stop it for the most part across the network yeah we ended"
+    },
+    {
+      "start": 1460.56,
+      "end": 1466.0,
+      "text": "up shutting down the clearing houses the central points that they were using we ended up taking"
+    },
+    {
+      "start": 1466.0,
+      "end": 1473.68,
+      "text": "those off first and then what you know waiting to see what would happen next we when the first"
+    },
+    {
+      "start": 1473.68,
+      "end": 1480.64,
+      "text": "time we kicked them out we actually saw them re-enter through Asia and within about three seconds of"
+    },
+    {
+      "start": 1480.64,
+      "end": 1492.4,
+      "text": "re-entering they had re-compromised 40 different systems I never want a company to actually be breached"
+    },
+    {
+      "start": 1492.4,
+      "end": 1498.56,
+      "text": "but part of my job is to find that stuff and part of Corby's job is to find that stuff so our initial"
+    },
+    {
+      "start": 1498.56,
+      "end": 1504.32,
+      "text": "reaction was first off like not shit you know we knew this is going to happen we didn't know it's"
+    },
+    {
+      "start": 1504.32,
+      "end": 1511.52,
+      "text": "going to happen this fast so that's reaction one reaction two usually what happens if you successfully"
+    },
+    {
+      "start": 1511.52,
+      "end": 1517.36,
+      "text": "kick an actor out 100% usually you'll see like a fishing campaign or something like they're trying"
+    },
+    {
+      "start": 1517.36,
+      "end": 1521.92,
+      "text": "to get back into the beginning to see them come through the network with that speed the next thing is"
+    },
+    {
+      "start": 1521.92,
+      "end": 1526.0,
+      "text": "like oh shit there's another back door out there which uh which we got to go track that which"
+    },
+    {
+      "start": 1526.0,
+      "end": 1530.8,
+      "text": "they're ended up being a system we didn't have visibility to number three there's that moment where"
+    },
+    {
+      "start": 1530.8,
+      "end": 1535.2,
+      "text": "you see how quickly the attack is doing what they're doing that speeds volumes to how long they've"
+    },
+    {
+      "start": 1535.2,
+      "end": 1539.36,
+      "text": "been in the network um you know if you're watching an attacker if you're seeing artifacts from an"
+    },
+    {
+      "start": 1539.36,
+      "end": 1544.24,
+      "text": "attacker very recently and it looks like they're fumbling around in the dark looking for a light switch"
+    },
+    {
+      "start": 1544.24,
+      "end": 1548.64,
+      "text": "then you're like there's a very sweet good chance it's pushing hasn't been here that long"
+    },
+    {
+      "start": 1548.64,
+      "end": 1555.2,
+      "text": "to watch someone repompromise four dozen machines and you know 10 seconds okay this person"
+    },
+    {
+      "start": 1555.2,
+      "end": 1560.08,
+      "text": "is come back home they put their feet up on the couch they know exactly where the remote is"
+    },
+    {
+      "start": 1560.08,
+      "end": 1564.8,
+      "text": "and you know it's it's a it's a very easy thing from the slide right back into"
+    },
+    {
+      "start": 1568.32,
+      "end": 1572.96,
+      "text": "I think it was interesting to see them come back in so quick but it was also interesting to see"
+    },
+    {
+      "start": 1573.04,
+      "end": 1579.28,
+      "text": "which tools they were immediately using um because at that point we had the live response there so"
+    },
+    {
+      "start": 1579.28,
+      "end": 1584.48,
+      "text": "we were able essentially to sit there and basically track what they were doing and see exactly"
+    },
+    {
+      "start": 1584.48,
+      "end": 1589.44,
+      "text": "how they were moving um we had some of these records before but it was just nice to actually"
+    },
+    {
+      "start": 1589.44,
+      "end": 1595.04,
+      "text": "sit there and be able to confirm like oh they came in through here okay well they ran an ip scanner"
+    },
+    {
+      "start": 1595.04,
+      "end": 1602.16,
+      "text": "and then they hard-coded and when they were able to log in to all these ip's in the matter of three"
+    },
+    {
+      "start": 1602.16,
+      "end": 1610.56,
+      "text": "minutes the team had discovered that besides the malware there were also back doors installed on"
+    },
+    {
+      "start": 1610.56,
+      "end": 1616.64,
+      "text": "many systems which is how the hackers kept getting back in they had added 350 backdoors however"
+    },
+    {
+      "start": 1616.64,
+      "end": 1623.36,
+      "text": "they weren't pushing the malware to be each like all 350 something had all the malware on it it was"
+    },
+    {
+      "start": 1623.36,
+      "end": 1628.8,
+      "text": "almost as if they were just allowing themselves access back in in case they'd ever got closed up"
+    },
+    {
+      "start": 1628.8,
+      "end": 1634.72,
+      "text": "but the team was able to find each and every backdoor and take every pivot point offline and stop"
+    },
+    {
+      "start": 1634.72,
+      "end": 1640.0,
+      "text": "any more credit cards from leaving the network it was a good feeling to finally get this malware"
+    },
+    {
+      "start": 1640.0,
+      "end": 1645.68,
+      "text": "on your control there's about a month where every call got worse and worse um so there was definitely"
+    },
+    {
+      "start": 1645.68,
+      "end": 1650.56,
+      "text": "a moment of uh really is this ever going to end you know you can definitely get um bad news for"
+    },
+    {
+      "start": 1650.56,
+      "end": 1657.28,
+      "text": "tea after a while but uh eventually once we started taking things offline uh it then turned into"
+    },
+    {
+      "start": 1657.28,
+      "end": 1662.08,
+      "text": "positivity and we were able to actually deliver good news calls which is you know hey we've"
+    },
+    {
+      "start": 1662.08,
+      "end": 1667.6,
+      "text": "actually remediated things so the attitude started to shift when once we had kind of figured out"
+    },
+    {
+      "start": 1667.6,
+      "end": 1672.64,
+      "text": "the way the global the attackers global infrastructure was set up but it was only you know it's only"
+    },
+    {
+      "start": 1672.64,
+      "end": 1676.64,
+      "text": "when you when you get to that point where you kind of mapped out the whole world that that you"
+    },
+    {
+      "start": 1676.64,
+      "end": 1682.96,
+      "text": "can start to actually breathe a little bit luckily this malware was not ingrained to the point where"
+    },
+    {
+      "start": 1683.04,
+      "end": 1688.0,
+      "text": "it kind of became symbiotic with the environment like some malware families do but uh"
+    },
+    {
+      "start": 1688.0,
+      "end": 1693.84,
+      "text": "this one was this one was pretty easy to delete and i don't say that as a challenge i say it as"
+    },
+    {
+      "start": 1693.84,
+      "end": 1698.4,
+      "text": "it was definitely a pain in the rear but uh it was it was simple enough to delete and then"
+    },
+    {
+      "start": 1698.4,
+      "end": 1702.72,
+      "text": "disable the services to prevent it from running again as the team was cleaning the malware off the"
+    },
+    {
+      "start": 1702.72,
+      "end": 1708.56,
+      "text": "network that gave some suggestions to the company to improve their security yeah some password"
+    },
+    {
+      "start": 1708.72,
+      "end": 1715.2,
+      "text": "changes were necessary um maybe something down line of changing their network infrastructure so"
+    },
+    {
+      "start": 1715.2,
+      "end": 1720.16,
+      "text": "it's not so flat um that was definitely one of the things that enabled this malware to get as far"
+    },
+    {
+      "start": 1720.16,
+      "end": 1727.36,
+      "text": "as it did because every system could essentially reach every other system um and that was similar"
+    },
+    {
+      "start": 1727.36,
+      "end": 1732.96,
+      "text": "password shared um administrator accounts like privileged privileged accounts that were"
+    },
+    {
+      "start": 1732.96,
+      "end": 1738.08,
+      "text": "accessible on many many machines across the network so i think this was a big learning point of"
+    },
+    {
+      "start": 1738.08,
+      "end": 1743.68,
+      "text": "how to properly secure your network and make sure your encryption is in place to prevent this from"
+    },
+    {
+      "start": 1743.68,
+      "end": 1750.48,
+      "text": "happening again to try to trace this hack down to the person who is responsible as sometimes impossible"
+    },
+    {
+      "start": 1751.12,
+      "end": 1755.92,
+      "text": "you can look for clues in the malware like the language that was used in writing it or the time"
+    },
+    {
+      "start": 1755.92,
+      "end": 1761.52,
+      "text": "zone that it's set to but these things are just small clues that aren't very strong trying to figure"
+    },
+    {
+      "start": 1761.52,
+      "end": 1766.16,
+      "text": "out who did a hack is called attribution i'm a firm believer that attribution doesn't doesn't"
+    },
+    {
+      "start": 1766.16,
+      "end": 1771.12,
+      "text": "doesn't really get you anywhere um unless you're sitting in a political or an executive role"
+    },
+    {
+      "start": 1771.12,
+      "end": 1777.92,
+      "text": "and you've got to make decisions off of who may be behind this keyboard and that kind of stuff um however"
+    },
+    {
+      "start": 1777.92,
+      "end": 1783.12,
+      "text": "it's always interesting to know uh the only thing i can say about this one is um one thing we haven't"
+    },
+    {
+      "start": 1783.12,
+      "end": 1788.4,
+      "text": "mentioned yet uh north america what there was one there was one server that was treated as a clearing"
+    },
+    {
+      "start": 1788.4,
+      "end": 1794.96,
+      "text": "house uh and then there was two additional systems that had backdoors on them in europe it was very much"
+    },
+    {
+      "start": 1794.96,
+      "end": 1799.84,
+      "text": "the same thing european and umia and and what not was very much the same way there was one or two"
+    },
+    {
+      "start": 1799.84,
+      "end": 1806.88,
+      "text": "systems that served at central pivot points asia on the other hand asia had somewhere it between"
+    },
+    {
+      "start": 1806.88,
+      "end": 1814.72,
+      "text": "three fifty and four hundred unique backdoors installed at it almost every system got a backdoor"
+    },
+    {
+      "start": 1815.6,
+      "end": 1824.32,
+      "text": "and a lot of the compromise itself actually started in asia um it actually started um in mostly"
+    },
+    {
+      "start": 1824.32,
+      "end": 1830.0,
+      "text": "southeast asia and that kind of stuff and that doesn't lend any attribution whatsoever it's just"
+    },
+    {
+      "start": 1830.0,
+      "end": 1834.72,
+      "text": "when you're going after credit card data it's a very interesting place to start if you catch my"
+    },
+    {
+      "start": 1834.72,
+      "end": 1842.24,
+      "text": "direct even if you pinpoint it that specifically what are you going to do right you're a you're a"
+    },
+    {
+      "start": 1842.24,
+      "end": 1847.76,
+      "text": "company that's headquartered in the united states what what recourse do you have you know you've got to"
+    },
+    {
+      "start": 1847.76,
+      "end": 1853.84,
+      "text": "get your network back up you've got to get to a point where you are um not you know you got to"
+    },
+    {
+      "start": 1853.84,
+      "end": 1857.92,
+      "text": "get to a point where you're not having to fight fires every day you don't really have time to"
+    },
+    {
+      "start": 1857.92,
+      "end": 1863.28,
+      "text": "what are you gonna hire a team to go after these guys or something like that you know I mean good"
+    },
+    {
+      "start": 1863.28,
+      "end": 1870.08,
+      "text": "love so what was the final number of credit cards that were stolen so that that number is I"
+    },
+    {
+      "start": 1870.08,
+      "end": 1876.16,
+      "text": "do the best of my knowledge still being sussed out but I think uh after everything we had come"
+    },
+    {
+      "start": 1876.16,
+      "end": 1883.44,
+      "text": "across we landed a little shy of a hundred thousand that was all which was a very surprising"
+    },
+    {
+      "start": 1883.44,
+      "end": 1888.24,
+      "text": "number and a good a very relieving number as well I don't know a lot about the current"
+    },
+    {
+      "start": 1888.24,
+      "end": 1893.04,
+      "text": "carting black market conditions but it's safe to say these are probably too many cards for these"
+    },
+    {
+      "start": 1893.04,
+      "end": 1898.08,
+      "text": "hackers to try to scrape money out of themselves so they're probably selling these cards and bulk"
+    },
+    {
+      "start": 1898.08,
+      "end": 1903.92,
+      "text": "somewhere and the cards go anywhere from ten dollars to a hundred dollars each so even if they"
+    },
+    {
+      "start": 1903.92,
+      "end": 1909.76,
+      "text": "got ten dollars per card that means these hackers made a million dollars off this company so now"
+    },
+    {
+      "start": 1909.76,
+      "end": 1915.04,
+      "text": "the company has to do it again to try to clean up the problem primarily then it falls on to the"
+    },
+    {
+      "start": 1915.68,
+      "end": 1920.56,
+      "text": "the company to work with the banks and work with the credit card companies and get you know"
+    },
+    {
+      "start": 1920.56,
+      "end": 1926.0,
+      "text": "get new cards out there this breach was publicly announced and they hit the news but the public's"
+    },
+    {
+      "start": 1926.0,
+      "end": 1934.56,
+      "text": "reaction to it wasn't a huge deal it was uh in short it was not as crazy as uh as you think um it"
+    },
+    {
+      "start": 1934.56,
+      "end": 1940.8,
+      "text": "was it was not that big of a deal uh and and I I say that because you've got predecessors like"
+    },
+    {
+      "start": 1940.8,
+      "end": 1946.56,
+      "text": "Home Depot and Target and you know some of those huge major breaches you've got predecessors like"
+    },
+    {
+      "start": 1946.56,
+      "end": 1953.28,
+      "text": "that which received weeks if not months of news um and this one was was not as prolific as that"
+    },
+    {
+      "start": 1953.92,
+      "end": 1959.44,
+      "text": "you know from from kind of the worldview that and then on top of it with the whole network"
+    },
+    {
+      "start": 1959.52,
+      "end": 1965.52,
+      "text": "infrastructure right now and how often we're almost seeing these uh reported in the news and some of"
+    },
+    {
+      "start": 1965.52,
+      "end": 1971.44,
+      "text": "the larger breaches that we've recently seen including social security numbers um I guess credit cards"
+    },
+    {
+      "start": 1971.44,
+      "end": 1976.0,
+      "text": "kind of a little bit fall to the back and I know you're always worried it gets stolen but in the back"
+    },
+    {
+      "start": 1976.0,
+      "end": 1981.04,
+      "text": "of a lot of people's minds are like oh just replace it get a new one besides this being a major"
+    },
+    {
+      "start": 1981.04,
+      "end": 1985.2,
+      "text": "headache for this company and even a bigger headache for the credit card companies and banks"
+    },
+    {
+      "start": 1985.84,
+      "end": 1991.2,
+      "text": "this also can severely impact the people whose cards got stolen at the beginning of this episode"
+    },
+    {
+      "start": 1991.2,
+      "end": 1997.6,
+      "text": "you started to hear from Tom it's possible that Tom's card data was stolen and sold on a black market"
+    },
+    {
+      "start": 1997.6,
+      "end": 2003.92,
+      "text": "just like in the story you just heard someone used his card fraudulently and his bank was investigating"
+    },
+    {
+      "start": 2003.92,
+      "end": 2010.08,
+      "text": "to see what went wrong so let's hear how his story pans out well the morning that they did it was"
+    },
+    {
+      "start": 2010.8,
+      "end": 2015.44,
+      "text": "12th or 13th of December so this effectively wiped out Christmas"
+    },
+    {
+      "start": 2018.0,
+      "end": 2026.88,
+      "text": "and I'm a licensed contractor and I receive some of my business through an outfit and with my"
+    },
+    {
+      "start": 2026.88,
+      "end": 2033.84,
+      "text": "accounts frozen and nothing able to go in or come out the first thing I found was that they"
+    },
+    {
+      "start": 2033.84,
+      "end": 2039.2,
+      "text": "stopped working for me and they said well your bill is overdue and your bill is overdrawn"
+    },
+    {
+      "start": 2039.2,
+      "end": 2049.52,
+      "text": "and we can't get any money so you're stopped until something happens but luckily I had a financial"
+    },
+    {
+      "start": 2049.52,
+      "end": 2061.2,
+      "text": "backup on this and so I was able to survive but I could not work until this was finally taken"
+    },
+    {
+      "start": 2061.2,
+      "end": 2065.76,
+      "text": "care of so it made a couple of months where things were very very difficult"
+    },
+    {
+      "start": 2073.12,
+      "end": 2083.04,
+      "text": "my main bank had gone through and they said okay we have found the problem and they had now put"
+    },
+    {
+      "start": 2083.04,
+      "end": 2088.08,
+      "text": "everything back the way it was supposed to be and I was now able to do business with the account"
+    },
+    {
+      "start": 2088.64,
+      "end": 2095.92,
+      "text": "but even having done that it still took a couple of months to get things squared away so it was"
+    },
+    {
+      "start": 2095.92,
+      "end": 2108.64,
+      "text": "a major interruption in my life Courtney and Matt gave a presentation at the Kasperski SAS summit"
+    },
+    {
+      "start": 2108.64,
+      "end": 2114.0,
+      "text": "earlier this year in their talk they went into detail about this new strain of malware they also"
+    },
+    {
+      "start": 2114.0,
+      "end": 2118.96,
+      "text": "reported this new strain of malware to the antivirus companies so it can be detected in the future"
+    },
+    {
+      "start": 2119.84,
+      "end": 2124.88,
+      "text": "Matt has since moved from crawl has now working at silence and has most recently been accepted"
+    },
+    {
+      "start": 2124.88,
+      "end": 2134.88,
+      "text": "as a sands instructor teaching digital forensics and incident response"
+    },
+    {
+      "start": 2135.28,
+      "end": 2145.92,
+      "text": "you've been listening to darknet diaries for show notes and links check out darknet diaries.com"
+    },
+    {
+      "start": 2146.56,
+      "end": 2151.12,
+      "text": "if you want more infosec podcasts there's one that does an episode almost every day"
+    },
+    {
+      "start": 2151.12,
+      "end": 2156.08,
+      "text": "we do a daily wrap-up of the news and interview some really smart people it's called the cyber wire"
+    },
+    {
+      "start": 2156.08,
+      "end": 2161.52,
+      "text": "and I recommend it for your daily commute a lot of you are asking how you can help with this show"
+    },
+    {
+      "start": 2161.6,
+      "end": 2166.0,
+      "text": "right now i'm just trying to grow the audience and it's hard to get the word out so you'd be a big"
+    },
+    {
+      "start": 2166.0,
+      "end": 2171.28,
+      "text": "help to me if you would tell others about this podcast think whose phone number you have of someone"
+    },
+    {
+      "start": 2171.28,
+      "end": 2176.72,
+      "text": "who might like this show and text them right now to tell them about it or post about it on social"
+    },
+    {
+      "start": 2176.72,
+      "end": 2182.16,
+      "text": "media or tell your co-workers these kinds of things make me super excited to make more episodes"
+    },
+    {
+      "start": 2182.16,
+      "end": 2187.84,
+      "text": "this show is made entirely by me jack re cider the music for this show including this song is made by"
+    },
+    {
+      "start": 2187.84,
+      "end": 2198.8,
+      "text": "break master cylinder hey one last thing i made something you might like i made a random password"
+    },
+    {
+      "start": 2198.8,
+      "end": 2203.44,
+      "text": "generator yeah it's a website that creates some fresh new random passwords for you just in case"
+    },
+    {
+      "start": 2203.44,
+      "end": 2208.64,
+      "text": "you ever need to create a random password i've got you covered oh and there's an extra feature too"
+    },
+    {
+      "start": 2208.64,
+      "end": 2213.04,
+      "text": "it has an api which allows you to use it in your own programs anyways if you want to check out"
+    },
+    {
+      "start": 2213.04,
+      "end": 2227.28,
+      "text": "the site it's called password wolf dot com that's password wolf dot com see you there"
+    }
+  ],
+  "full_text": "I was having trouble sleeping one evening and I had gone to bed and then I woke up so I went downstairs to, oh, just farts around for a little bit and I turned on my computer and I was looking at my email and here was a message from my bank B of A saying that my account had dropped below $25 and at the time as it didn't trigger anything in me because I only, I knew I had about 30 something dollars in it and it was an account that I used to keep money for equipment, materials, that type of thing for my business but anyway so I thought of that and just yeah okay fine and then I went back to sleep and when I finally got up in the morning all of a sudden I'm sitting and making my coffee and I'm going well why did my account go down below $25? I haven't used that account in a couple of weeks this is Tom he's just found out that somebody's used his credit card without his approval so obviously things are shot so I immediately called the bank and I said I don't know what's going on but I got a notice from B of A that I was overdrawn so their fraud department said okay fine and they started a deal and immediately notified me that my accounts were frozen and that I couldn't do anything so this was kind of a frustrating thing I'm sitting there saying to myself and how and the hell could that happen these are true stories from the dark side of the internet I'm Jack recider this is dark net diaries this episode is sponsored by draughta let's face it if you're leading GRC at your organization chances are you're drowning in a sea of spreadsheets every day balancing security risk and compliance in an ever-changing landscape of threats and regulatory frameworks can feel like running a never-ending enter draughta's agentic trust management platform designed for leaders like you draughta automates the tedious tasks security questionnaires responses continuous evidence collection and much more saving you hundreds of hours each year with draughta you can spend less time chasing documents and more time solving real security problems with draughta you also get access to a powerful trust center alive customizable product that supports you in expediting your never-ending security review requests in the deal process it's perfect for sharing your security posture with stakeholders or potential customers cutting down on the back and forth questions and building trust at every interaction ready to modernize your GRC program and take back your time visit draughta.com slash darknet diaries to learn more that's draughta spelled D-R-A-T-A draughta.com slash darknet diaries this episode is sponsored by Vanta what's the one thing in business that's spreading as fast as AI AI risk every new tool your team signs up for every vendor that turns on AI features every new integration each one is an opportunity for something to go wrong and most security programs weren't built for AI's pace of growth enter Vanta Vanta is the number one agentic trust platform used by over 16,000 fast moving companies like ramp cursor and Harvey to ensure they're always audit ready and now Vanta is helping companies like yours watch for the risks that show up between audits across your vendors your AI tools your whole environment how the Vanta agent works like a 24 seven GRC engineer in the background finding issues drafting fixes for you and cutting vendor assessment time by up to 50 percent whether you're a fast growing startup or a global enterprise Vanta is here to help you automate your security and compliance and earn and prove trust get started today at vanta.com slash darknet that spelled V-A-N-T-A vanta.com slash darknet this is the story about a time when a major retail outlet got hacked I'm not going to give the name of the store or even when this occurred because all those details aren't important this story is fascinating enough without it this company is huge though they have thousands of stores in the US and many more all across Europe and Asia they do business both online and with physical stores all over the world and of course each of their physical stores have computers that are connected to the network the story starts out with an email one of the credit card brands had found some cards on the black market being sold and they were linked to this store the card brand emailed the store letting them know some cards that are on the black market have a common purchase point of these retail stores specifically they found 10 credit cards on the black market whose last purchase was to store now 10 credit cards found on the black market is not really that big of a deal especially when credit card dumps have tens of thousands of cards in them but the store wanted to investigate anyways so they called a consulting firm called Crowell and they asked Crowell to investigate their network and try to find if there was any traces of malware on it and they got a team to help them out let's meet two of the members of that team my name is Courtney Data I'm a senior managing consultant and my name is Matt Bromley both Courtney and Matt are incident responders their job is to go into a network that is breached or may have been breached and find isolate and fix the problems both of them are used to working on larger cases and specifically cases involving finance and retail so doing an incident response for a global retail company is what they're good at and these two got right to work looking for any signs of hackers in the network we usually start with two different approaches number one we'll start to understand what's already been out there so what type of data has been leaked and is it something that could actually be resulting from a breach that's kind of number one number two is we'll also come in and drop in whatever tech we use so the tool that we use primarily is carbon black which is an endpoint monitoring tool endpoint monitoring and analysis tool we use carbon black when we deploy that throughout the environment so it's usually that two step approach is to quantify the data that's been exposed drop in our tech and we start to kind of get deployment throughout the entire environment this particular customer has over 10,000 systems globally they're acting in every major country that's out there they've got the outlets in every single one if you will and we were deployed on a global scale to almost every system that they owned that was running Windows and that could handle the agent software so basically everything Windows XP and above the computers at each of these stores and antivirus running but it wasn't picking anything up and the endpoint monitoring software wasn't finding a lot either but the stores IT team had noticed one system was acting funny so they took it offline and asked Matt and Courtney to look into it so originally the company I had identified that first system for us it was actually already identified they had pulled it off line so that was somewhere where we were able to look and this particular system it looked like it looked like a bloody murder scene when you just take a look at this system it's just stuff everywhere there's malware all over the place and we also found several directories full of non-sensical binary data files that just didn't have much of anything inside of them but there was there was size to them and on Windows environments very rarely do you come across just kind of blobs of data that don't have any structure or purpose or are in the wrong place like these files were and we came across thousands of them and every single file believe it or not also had the same naming convention it was a six-digit date so month a month day year followed by a host name followed by a seemingly random string of digits these weird and unusual files were encrypted so neither the company or the team could see what was in them and based off of some of the information that we found in different logs we were able to basically track via different IP addresses where that account that was owned was that also reaching out too so from doing that we were able to see where it was reaching out and where they were pushing malware to from that machine as well and then in doing so we also found additional malware as we kept going out it was just more and more specific variations of the same malware so from there we were able to get most of it and then we got to a second major host machine and we were able to then spawn out from that one as well and then we got to a third one and we identified basically upwards of about 1200 compromised systems the malware sits on these systems scrapes all this data out of memory and then it pushes that data over the wire to the central repository system so this particular malware was writing to an output file so we knew that this malware was writing for a particular output file with a particular file extension so we were going looking across the network all the files with the same similar naming patterns and similar file extensions and we also looked at the different malware because some of them had a different naming convention in each of the different output files so we made sure we were able to determine all the output files we pulled them all together so at this point the team had found over 1000 computers all in the network with the same malware but here's the worst part want to guess what these computers were used for there the cash registers where where you go buy something and you swipe your card or you insert your card these days you insert a pen and chip sometimes you still swipe depending but the systems that are compromised are those particular those particular systems malware that exists on 1200 computers that our cash registers is terrifying so the team began studying this malware to try to understand what it's doing the output files were encrypted using XOR and the company couldn't decipher it but Matt and Courtney spent some time and eventually cracked the encryption they were able to see what was in those files what they saw confirmed their fears the malware was grabbing every credit card that was swiped on that register and putting it in this file the way that they were scraping cards where they were scraping from memory but they did it basically using 15 and 16 digit characters so they were pulling anything that was 15 to 16 digits and usually it's followed by something along with lines that equals sign or some sort of the webinar and then it gives you the poor digit expiration number so based off of that that's where they were able to pull card data down from memory and using that basic algorithm they were able to get mostly positives but occasionally you get a few false positives and some of the things that are scraped this company is now in a nightmare scenario so many of their cash registers have malware on it that's scraping every credit card that's being processed and then sending that data out of the network as the credit card data leaks out of the company and into the wrong hands the criminals who get these cards can use them for themselves they do things like write the card data to a blank credit card and then withdraw cash from ATMs or use these cards to buy gift cards and sort of laundry the money the thieves found a spring of seemingly endless money and they were making some serious cash off this retail company our initial feeling was there's going to be a lot of data here like I don't know the initial thing that you think about and it's not it's like an investigator's curse you never you never want this number to be high but one of the first things you think about is how much data has been stolen how much data has actually been accessed because when you've gotten that much malware in an environment that big the first thing you have to think is I've just found thousands of output files what are the chances that I'm also looking at millions of credit card numbers you you never want to be in that target world right those tens of millions of numbers and that kind of stuff you never want to be there but unfortunately when you uncover a breach this big one of the things that creeps into your mind is you know please don't be that don't be that large but wait that was North America we found the exact same type of infrastructure in Europe as well as in Asia Pacific we had these central pivot points that the attackers were using basically as clearing houses and malware was directly writing over the wire right to these systems as they were going thousands of systems at a time so I simultaneously as well and like I said before the registers all had antivirus installed on it but it wasn't picking up this malware in particular so this is actually this actually a new variant that we we have we've uncovered it was not previously known so there's a couple of little surprises about this malware so first off it was it was an unknown variant but it's a derivative of tiny POS there's there's a legitimate tiny POS point of sales software then there's a tiny POS piece of malware and tiny POS is a piece of malware that is pretty I don't want to say sophisticated but for what it's able to do it's it's pretty well developed and and I'd say that you know knowing I just complimented a malware family but it's it's pretty well put together but the kicker hears every single piece of cartridge and malware that we came across on this case was less than six kilobiton size as we kept adding more and more source it was definitely a point where we're like are we gonna have millions of cards here I think especially as we saw the output files go higher and higher number um I was like oh well let's hope some of these overlap um yeah definitely no shit moment but wait but wait hold on it's worse than that about 80% of the systems was the point of sales the point of sale registers the other 20% was the back-of-house systems as well that the back-of-house systems that sit in the back of the store that no one has access to aside from you know the store themselves um but those systems had malware on them as well and those systems were also also had data that was being scraped in them too delivering this kind of news to the client is never easy the team had to call the client to tell them what they found yeah I would say it was us them and lawyers uh that that was that was a fun a fun chat so there's I guess to give you a very brief perspective there's always that moment of like you know when you receive that external alert or when your client receives that external alert there's always that moment of like is this bullshit you know or like how real is this um so when we had that call and we said hey FYI we have uncovered this um we haven't covered this malware we found what it's able to do we want to cover all these output files the very first reaction um because the output files were encoded uh they actually had a a custom um a custom encoding that the malware was using because they were encoded there was a little bit of like well that that data is just garbage right there's nothing in there and we're like uh well we actually decoded it there was definitely a little bit of an oh shit on their part as well because it's it's very it becomes real uh once you once you find out that you know kind of your greatest fear has come true which is someone's been hanging out in your house for a while the lawyers uh they do a very good job of letting letting us get everything out and then they process it and then they come back and ask questions but uh there's there's there's always a little bit of agency they want to make sure you're correct um you know as if you're if if you come out of the gate you say yeah we have evidence of credit card of a credit card breach there's a lot of wheels that start to turn um you're on a clock depending on the state you know some states you're on you're on a clock then about disclosure that kind of stuff you've got to file for protection um with the credit card brands and everything like that so they are they ask as many questions as possible to make sure you're 100% positive and what you've seen backs up you know technically you can back up what it is you're saying because they know that there's a lot of money about to be spent based on that based on on that finding based on that opinion so next this is where court and I then fall into the quantification mode where now okay we've got a breach now we need to understand how wide how big and how much data is that risk here that's kind of the next step that you want to answer is there's how much data is actually at risk when you have one of these breaches here and just how far back does it go doing some digital forensics the team was able to see when the malware was originally installed and where it came from and from this investigation they found the hackers waiting the network for about seven to eight months they were in there they were in the network probably at least a solid month of just reconnaissance before they built their perfect piece of malware and then even throughout time they saw them they slight modifications to it as they kept going forward they knew exactly where to go get the credit cards on every system unfortunately the system that they first compromised with it first came into was no longer available I think I think firstly they came in with a fish only because there was very little exploit exploitation of systems even though there was a very vulnerable environment there was very little exploitation of those vulnerabilities and that made me again because they didn't need to do that so I don't want to rule that out immediately but I don't know most of these cases I always see start with some sort of a fish especially to set up the infrastructure that these guys had that the attackers had set up here it makes me want to think it was likely a targeted approach but you never know you never know until you find it fishing is when a hacker targets an employee to try to get them to click something they shouldn't click on it could be an email with a malicious link it could be a word document with macros enabled once the person clicks the malicious link that computer can become infected and then under control of the hacker and when the hacker is in the network they can move over to another machine to start setting up their malware with simple cocks on map and math we're scraping you know 600 stores five to 600 stores for a period of eight months and that period of time includes the summer it includes multiple sale weekends it includes the build up to Christmas and that kind of stuff you know including all those various time periods you could very easily get into the hundreds of thousands or four millions of carbs easily with with with kind of those considerations and those factors so the next step is let's get these let's get these output files parsed let's start to concatenate this data together and let's start to dedupe it and see just how much data we've got exposed here yeah i want to say it took us at least two weeks to get through all of the credit cards and really dedupe them and make sure that everything we had were actual card numbers something particular in this case that we ran into was credit cards that both like credit card numbers but weren't actually valid card numbers so that was something that we had to do a lot of duplication and verification with both on our end and with a little bit of help with the card brand so determine if what we were seeing were all actually card numbers we started uncovering card data that was expired we're like how are we on how are we finding so much credit for data that's expired like it's one thing if you find you know let's say you have 20 numbers from the day and you find one is expired you're like okay someone accidentally slighted an old card or something right but then you start to wonder you're like why am I seeing this and you're looking for a percentage of cards that have already expired what was happening in this case is if you remember earlier i mentioned that the malware was on the back of house systems the back of house systems were running sql servers and the sql servers had historical unencrypted track data that was being loaded into memory and the malware was picking that up they were picking up transactions from as long as four years ago so the attackers were effectively peeing back in time they were looking at transactions from three to four years ago that they had no they had no visibility which is another unique angle because most of this malware exists at the swipe or it exists to steal at the swipe this episode is sponsored by rippling let's face it any AI can give you business insights but rippling gives you AI that takes action across your global workforce so what makes them different rippling AI is built on your live global workforce data it's one platform giving you one unified source of truth with HR IT and finance connected from day one this means they can operate with the full context of your live business surfacing insights and taking action using your org chart and comp history and device inventory even tenure and so much more this means you can ask rippling AI something like who are my top performers this year and instantly receiver reports supported by your data it can take this report and suggest a retention strategy turning insight into action don't settle for AI that's all talk head to rippling dot AI slash darknet and get the only AI built to give you full visibility across your business and take complex actions across your entire organization that's rippling spelled R-I-P-P-L-I-N-G rippling dot AI slash darknet sign up for exclusive access today now the team is ready to begin removing the malware from the network they needed to understand every hole that was in the network and patch every one so that the hackers could not get back in we didn't actually have to take any of the source offline once we were able to really find those pivot points taking those offline or at least making sure that we had process blocking in place was able to stop it for the most part across the network yeah we ended up shutting down the clearing houses the central points that they were using we ended up taking those off first and then what you know waiting to see what would happen next we when the first time we kicked them out we actually saw them re-enter through Asia and within about three seconds of re-entering they had re-compromised 40 different systems I never want a company to actually be breached but part of my job is to find that stuff and part of Corby's job is to find that stuff so our initial reaction was first off like not shit you know we knew this is going to happen we didn't know it's going to happen this fast so that's reaction one reaction two usually what happens if you successfully kick an actor out 100% usually you'll see like a fishing campaign or something like they're trying to get back into the beginning to see them come through the network with that speed the next thing is like oh shit there's another back door out there which uh which we got to go track that which they're ended up being a system we didn't have visibility to number three there's that moment where you see how quickly the attack is doing what they're doing that speeds volumes to how long they've been in the network um you know if you're watching an attacker if you're seeing artifacts from an attacker very recently and it looks like they're fumbling around in the dark looking for a light switch then you're like there's a very sweet good chance it's pushing hasn't been here that long to watch someone repompromise four dozen machines and you know 10 seconds okay this person is come back home they put their feet up on the couch they know exactly where the remote is and you know it's it's a it's a very easy thing from the slide right back into I think it was interesting to see them come back in so quick but it was also interesting to see which tools they were immediately using um because at that point we had the live response there so we were able essentially to sit there and basically track what they were doing and see exactly how they were moving um we had some of these records before but it was just nice to actually sit there and be able to confirm like oh they came in through here okay well they ran an ip scanner and then they hard-coded and when they were able to log in to all these ip's in the matter of three minutes the team had discovered that besides the malware there were also back doors installed on many systems which is how the hackers kept getting back in they had added 350 backdoors however they weren't pushing the malware to be each like all 350 something had all the malware on it it was almost as if they were just allowing themselves access back in in case they'd ever got closed up but the team was able to find each and every backdoor and take every pivot point offline and stop any more credit cards from leaving the network it was a good feeling to finally get this malware on your control there's about a month where every call got worse and worse um so there was definitely a moment of uh really is this ever going to end you know you can definitely get um bad news for tea after a while but uh eventually once we started taking things offline uh it then turned into positivity and we were able to actually deliver good news calls which is you know hey we've actually remediated things so the attitude started to shift when once we had kind of figured out the way the global the attackers global infrastructure was set up but it was only you know it's only when you when you get to that point where you kind of mapped out the whole world that that you can start to actually breathe a little bit luckily this malware was not ingrained to the point where it kind of became symbiotic with the environment like some malware families do but uh this one was this one was pretty easy to delete and i don't say that as a challenge i say it as it was definitely a pain in the rear but uh it was it was simple enough to delete and then disable the services to prevent it from running again as the team was cleaning the malware off the network that gave some suggestions to the company to improve their security yeah some password changes were necessary um maybe something down line of changing their network infrastructure so it's not so flat um that was definitely one of the things that enabled this malware to get as far as it did because every system could essentially reach every other system um and that was similar password shared um administrator accounts like privileged privileged accounts that were accessible on many many machines across the network so i think this was a big learning point of how to properly secure your network and make sure your encryption is in place to prevent this from happening again to try to trace this hack down to the person who is responsible as sometimes impossible you can look for clues in the malware like the language that was used in writing it or the time zone that it's set to but these things are just small clues that aren't very strong trying to figure out who did a hack is called attribution i'm a firm believer that attribution doesn't doesn't doesn't really get you anywhere um unless you're sitting in a political or an executive role and you've got to make decisions off of who may be behind this keyboard and that kind of stuff um however it's always interesting to know uh the only thing i can say about this one is um one thing we haven't mentioned yet uh north america what there was one there was one server that was treated as a clearing house uh and then there was two additional systems that had backdoors on them in europe it was very much the same thing european and umia and and what not was very much the same way there was one or two systems that served at central pivot points asia on the other hand asia had somewhere it between three fifty and four hundred unique backdoors installed at it almost every system got a backdoor and a lot of the compromise itself actually started in asia um it actually started um in mostly southeast asia and that kind of stuff and that doesn't lend any attribution whatsoever it's just when you're going after credit card data it's a very interesting place to start if you catch my direct even if you pinpoint it that specifically what are you going to do right you're a you're a company that's headquartered in the united states what what recourse do you have you know you've got to get your network back up you've got to get to a point where you are um not you know you got to get to a point where you're not having to fight fires every day you don't really have time to what are you gonna hire a team to go after these guys or something like that you know I mean good love so what was the final number of credit cards that were stolen so that that number is I do the best of my knowledge still being sussed out but I think uh after everything we had come across we landed a little shy of a hundred thousand that was all which was a very surprising number and a good a very relieving number as well I don't know a lot about the current carting black market conditions but it's safe to say these are probably too many cards for these hackers to try to scrape money out of themselves so they're probably selling these cards and bulk somewhere and the cards go anywhere from ten dollars to a hundred dollars each so even if they got ten dollars per card that means these hackers made a million dollars off this company so now the company has to do it again to try to clean up the problem primarily then it falls on to the the company to work with the banks and work with the credit card companies and get you know get new cards out there this breach was publicly announced and they hit the news but the public's reaction to it wasn't a huge deal it was uh in short it was not as crazy as uh as you think um it was it was not that big of a deal uh and and I I say that because you've got predecessors like Home Depot and Target and you know some of those huge major breaches you've got predecessors like that which received weeks if not months of news um and this one was was not as prolific as that you know from from kind of the worldview that and then on top of it with the whole network infrastructure right now and how often we're almost seeing these uh reported in the news and some of the larger breaches that we've recently seen including social security numbers um I guess credit cards kind of a little bit fall to the back and I know you're always worried it gets stolen but in the back of a lot of people's minds are like oh just replace it get a new one besides this being a major headache for this company and even a bigger headache for the credit card companies and banks this also can severely impact the people whose cards got stolen at the beginning of this episode you started to hear from Tom it's possible that Tom's card data was stolen and sold on a black market just like in the story you just heard someone used his card fraudulently and his bank was investigating to see what went wrong so let's hear how his story pans out well the morning that they did it was 12th or 13th of December so this effectively wiped out Christmas and I'm a licensed contractor and I receive some of my business through an outfit and with my accounts frozen and nothing able to go in or come out the first thing I found was that they stopped working for me and they said well your bill is overdue and your bill is overdrawn and we can't get any money so you're stopped until something happens but luckily I had a financial backup on this and so I was able to survive but I could not work until this was finally taken care of so it made a couple of months where things were very very difficult my main bank had gone through and they said okay we have found the problem and they had now put everything back the way it was supposed to be and I was now able to do business with the account but even having done that it still took a couple of months to get things squared away so it was a major interruption in my life Courtney and Matt gave a presentation at the Kasperski SAS summit earlier this year in their talk they went into detail about this new strain of malware they also reported this new strain of malware to the antivirus companies so it can be detected in the future Matt has since moved from crawl has now working at silence and has most recently been accepted as a sands instructor teaching digital forensics and incident response you've been listening to darknet diaries for show notes and links check out darknet diaries.com if you want more infosec podcasts there's one that does an episode almost every day we do a daily wrap-up of the news and interview some really smart people it's called the cyber wire and I recommend it for your daily commute a lot of you are asking how you can help with this show right now i'm just trying to grow the audience and it's hard to get the word out so you'd be a big help to me if you would tell others about this podcast think whose phone number you have of someone who might like this show and text them right now to tell them about it or post about it on social media or tell your co-workers these kinds of things make me super excited to make more episodes this show is made entirely by me jack re cider the music for this show including this song is made by break master cylinder hey one last thing i made something you might like i made a random password generator yeah it's a website that creates some fresh new random passwords for you just in case you ever need to create a random password i've got you covered oh and there's an extra feature too it has an api which allows you to use it in your own programs anyways if you want to check out the site it's called password wolf dot com that's password wolf dot com see you there"
+}

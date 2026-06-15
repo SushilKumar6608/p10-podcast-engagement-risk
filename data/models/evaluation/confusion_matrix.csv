@@ -1,0 +1,8 @@
+metric,value
+TN,93.0
+FP,19.0
+FN,25.0
+TP,13.0
+Precision,0.4062
+Recall,0.3421
+F1,0.3714

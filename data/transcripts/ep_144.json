@@ -1,0 +1,3618 @@
+{
+  "language": "en",
+  "language_probability": 0.983,
+  "duration_sec": 2962.96,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.84,
+      "text": "This is our glass. On this American life, one thing we like is a good mystery. Sometimes"
+    },
+    {
+      "start": 5.84,
+      "end": 10.56,
+      "text": "about really big things, but most times, the little mysteries are the best."
+    },
+    {
+      "start": 10.56,
+      "end": 15.16,
+      "text": "Our lost and found is currently filled with pants. I don't know, I've never seen this"
+    },
+    {
+      "start": 15.16,
+      "end": 18.0,
+      "text": "happen. This is true."
+    },
+    {
+      "start": 18.0,
+      "end": 26.4,
+      "text": "Mysteries of every size, each week, this American life, wherever you get your podcasts."
+    },
+    {
+      "start": 26.4,
+      "end": 33.44,
+      "text": "Hey there, it's the NPR Politics Podcast, and we are doing something different today."
+    },
+    {
+      "start": 33.44,
+      "end": 37.88,
+      "text": "As the House Select Committee investigating the January 6th insurrection concludes its"
+    },
+    {
+      "start": 37.88,
+      "end": 42.94,
+      "text": "public hearings for the summer, we examine its work and what it revealed. I'm Tamara"
+    },
+    {
+      "start": 42.94,
+      "end": 49.12,
+      "text": "Keith, and this is an NPR Politics Podcast special. We'll explore the role then President"
+    },
+    {
+      "start": 49.12,
+      "end": 51.48,
+      "text": "Trump played in what happened."
+    },
+    {
+      "start": 51.48,
+      "end": 56.8,
+      "text": "President Trump summoned the mob, assembled the mob, and lit the flame of this attack."
+    },
+    {
+      "start": 56.8,
+      "end": 62.24,
+      "text": "How Trump's inner circle pressured the Department of Justice to overturn election results."
+    },
+    {
+      "start": 62.24,
+      "end": 68.52,
+      "text": "Somebody should be put in charge of the Justice Department who isn't frightened of what's"
+    },
+    {
+      "start": 68.52,
+      "end": 70.4,
+      "text": "going to be done to their reputation."
+    },
+    {
+      "start": 70.4,
+      "end": 74.52,
+      "text": "The House Select Committee looking into the January 6th insurrection held eight hearings"
+    },
+    {
+      "start": 74.52,
+      "end": 79.68,
+      "text": "this summer. Over the next hour, we'll distill the testimony and evidence they presented"
+    },
+    {
+      "start": 79.68,
+      "end": 84.88,
+      "text": "and examine what might come next for former President Trump, his allies, and for American"
+    },
+    {
+      "start": 84.88,
+      "end": 86.28,
+      "text": "democracy."
+    },
+    {
+      "start": 86.28,
+      "end": 91.28,
+      "text": "Before these hearings began, many people thought they knew what happened on January 6th."
+    },
+    {
+      "start": 91.28,
+      "end": 95.32,
+      "text": "After all, we covered it all live on the radio as it happened."
+    },
+    {
+      "start": 95.32,
+      "end": 101.44,
+      "text": "There are hundreds and hundreds of people streaming up the Capitol, also potentially, have onto"
+    },
+    {
+      "start": 101.44,
+      "end": 107.48,
+      "text": "the grounds earlier they knocked down a small fence to come onto the ground. This was restricted"
+    },
+    {
+      "start": 107.48,
+      "end": 109.4,
+      "text": "to the area, but no longer."
+    },
+    {
+      "start": 109.4,
+      "end": 112.92,
+      "text": "But the hearings have exposed more detail about what happened that day."
+    },
+    {
+      "start": 112.92,
+      "end": 116.68,
+      "text": "We love Trump! We love Trump! We love Trump!"
+    },
+    {
+      "start": 116.68,
+      "end": 122.36,
+      "text": "Mike Pence, I hope you're going to stand up for the good of our constitution and for the"
+    },
+    {
+      "start": 122.36,
+      "end": 127.44,
+      "text": "good of our country, and if you're not, I'm going to be very disappointed in you."
+    },
+    {
+      "start": 127.44,
+      "end": 129.4,
+      "text": "I will tell you right now."
+    },
+    {
+      "start": 129.4,
+      "end": 131.4,
+      "text": "And in the weeks leading up to the riot."
+    },
+    {
+      "start": 131.4,
+      "end": 134.6,
+      "text": "We were getting ready to win this election."
+    },
+    {
+      "start": 134.6,
+      "end": 137.68,
+      "text": "Frankly, we did win this election."
+    },
+    {
+      "start": 137.68,
+      "end": 143.08,
+      "text": "That's election night 2020. It was as shocking as it was absurd. He hadn't won."
+    },
+    {
+      "start": 143.08,
+      "end": 147.72,
+      "text": "The race was still too close to call, but it wasn't looking good for Trump. Fox News had"
+    },
+    {
+      "start": 147.72,
+      "end": 152.32,
+      "text": "already called Arizona, typically red Arizona, for Joe Biden."
+    },
+    {
+      "start": 152.32,
+      "end": 157.2,
+      "text": "Rather than acknowledge the possibility he had lost, Donald Trump declared victory at"
+    },
+    {
+      "start": 157.2,
+      "end": 158.56,
+      "text": "the White House."
+    },
+    {
+      "start": 158.56,
+      "end": 163.44,
+      "text": "He had been laying the groundwork to do this for months, really years, with unfounded claims"
+    },
+    {
+      "start": 163.44,
+      "end": 164.6,
+      "text": "of fraud."
+    },
+    {
+      "start": 164.6,
+      "end": 168.76,
+      "text": "The committee played audio of Trump advisor Steve Bannon, who before the election even"
+    },
+    {
+      "start": 168.76,
+      "end": 173.52,
+      "text": "happened, predicted Trump would allege it was stolen, no matter what."
+    },
+    {
+      "start": 173.52,
+      "end": 178.84,
+      "text": "What Trump's going to do is clear victory, right? He's going to clear victory, but that"
+    },
+    {
+      "start": 178.84,
+      "end": 182.84,
+      "text": "doesn't mean he's going to win, right? He's going to say he's going to win."
+    },
+    {
+      "start": 182.84,
+      "end": 189.66,
+      "text": "So if Trump is, if Trump is losing by 10 or 11 o'clock at night, it's going to be even"
+    },
+    {
+      "start": 189.66,
+      "end": 190.66,
+      "text": "crazy."
+    },
+    {
+      "start": 190.66,
+      "end": 194.08,
+      "text": "No, because he just sit right there and said they stole it."
+    },
+    {
+      "start": 194.08,
+      "end": 198.8,
+      "text": "Never mind what Trump was saying, ballots continued to be counted into the weekend."
+    },
+    {
+      "start": 198.8,
+      "end": 201.76,
+      "text": "And the Saturday after election day, it was over."
+    },
+    {
+      "start": 201.76,
+      "end": 208.32,
+      "text": "Joseph R. Biden of Delaware is now president-elect of the United States with the parent award"
+    },
+    {
+      "start": 208.52,
+      "end": 214.12,
+      "text": "Donald Trump, along with his allies and supporters, became fixated on stopping Biden from assuming"
+    },
+    {
+      "start": 214.12,
+      "end": 215.12,
+      "text": "office."
+    },
+    {
+      "start": 215.12,
+      "end": 220.52,
+      "text": "It was a desperate scramble to alter reality, even as states certified their results."
+    },
+    {
+      "start": 220.52,
+      "end": 224.84,
+      "text": "And when the conventional legal challenges failed, Trump and those working to keep him in"
+    },
+    {
+      "start": 224.84,
+      "end": 228.08,
+      "text": "office went to extreme measures."
+    },
+    {
+      "start": 228.08,
+      "end": 231.4,
+      "text": "It all culminated on January 6, 2021."
+    },
+    {
+      "start": 231.4,
+      "end": 235.28,
+      "text": "The date Congress was to certify Joe Biden's victory."
+    },
+    {
+      "start": 235.28,
+      "end": 239.48,
+      "text": "Trump held a rally near the White House, doubling down on the lie that the election"
+    },
+    {
+      "start": 239.48,
+      "end": 240.48,
+      "text": "had been stolen."
+    },
+    {
+      "start": 240.48,
+      "end": 247.28,
+      "text": "Now it is up to Congress to confront this egregious assault on our democracy."
+    },
+    {
+      "start": 247.28,
+      "end": 251.36,
+      "text": "And after this, we're going to walk down, and I'll be there with you."
+    },
+    {
+      "start": 251.36,
+      "end": 257.64,
+      "text": "We're going to walk down, we're going to walk down, anyone you want, but I think right"
+    },
+    {
+      "start": 257.64,
+      "end": 263.76,
+      "text": "here we're going to walk down to the Capitol."
+    },
+    {
+      "start": 263.76,
+      "end": 271.0,
+      "text": "And we're going to cheer on our brave senators and congressmen and women, and we're probably"
+    },
+    {
+      "start": 271.0,
+      "end": 275.12,
+      "text": "not going to be cheering so much for some of them."
+    },
+    {
+      "start": 275.12,
+      "end": 280.28,
+      "text": "That rally was meant to pressure lawmakers, and then vice president Mike Pence to halt"
+    },
+    {
+      "start": 280.28,
+      "end": 283.6,
+      "text": "the process of the normal transition of power."
+    },
+    {
+      "start": 283.6,
+      "end": 287.6,
+      "text": "With the president wanted the vice president to do was not just wrong."
+    },
+    {
+      "start": 287.6,
+      "end": 290.6,
+      "text": "It was illegal and unconstitutional."
+    },
+    {
+      "start": 290.6,
+      "end": 294.8,
+      "text": "That's why I'm in Congresswoman Liz Cheney, vice chair of the select committee."
+    },
+    {
+      "start": 294.8,
+      "end": 299.96,
+      "text": "And one of its only two Republicans, through these hearings, key details have been filled"
+    },
+    {
+      "start": 299.96,
+      "end": 300.96,
+      "text": "in."
+    },
+    {
+      "start": 300.96,
+      "end": 304.48,
+      "text": "We've learned a lot about what was happening outside of the public eye."
+    },
+    {
+      "start": 304.48,
+      "end": 307.36,
+      "text": "What Trump knew, and said, and what he did."
+    },
+    {
+      "start": 307.36,
+      "end": 311.96,
+      "text": "I want to bring in NPR's Claudia Grasalas, who covers Congress, hey, Claudia."
+    },
+    {
+      "start": 311.96,
+      "end": 312.96,
+      "text": "Hi, Tim."
+    },
+    {
+      "start": 312.96,
+      "end": 315.72,
+      "text": "And NPR's Carrie Johnson, who covers the Justice Department."
+    },
+    {
+      "start": 315.72,
+      "end": 317.28,
+      "text": "Hey there, Tim."
+    },
+    {
+      "start": 317.28,
+      "end": 321.96,
+      "text": "So Carrie, illegal and unconstitutional, in the words of Liz Cheney."
+    },
+    {
+      "start": 321.96,
+      "end": 323.12,
+      "text": "What was the idea here?"
+    },
+    {
+      "start": 323.12,
+      "end": 327.4,
+      "text": "What did Donald Trump want the vice president to do on January 6th?"
+    },
+    {
+      "start": 327.4,
+      "end": 331.72,
+      "text": "Donald Trump won and vice president Mike Pence to overthrow the election results."
+    },
+    {
+      "start": 331.72,
+      "end": 336.64,
+      "text": "Basically mirroring an argument we've heard from a Trumpet legal advisor, John Eastman,"
+    },
+    {
+      "start": 336.64,
+      "end": 341.0,
+      "text": "that a federal judge has said more likely than not, amounted to a violation of criminal"
+    },
+    {
+      "start": 341.0,
+      "end": 343.24,
+      "text": "law, of obstruction of Congress."
+    },
+    {
+      "start": 343.24,
+      "end": 348.88,
+      "text": "He wanted Mike Pence to cast doubt on certain electors in certain states, throw out those"
+    },
+    {
+      "start": 348.88,
+      "end": 354.12,
+      "text": "electors, and make it easier to substitute a phony slate of electors for those legitimate"
+    },
+    {
+      "start": 354.12,
+      "end": 355.12,
+      "text": "votes."
+    },
+    {
+      "start": 355.12,
+      "end": 360.8,
+      "text": "Claudia, when President Trump told his supporters to go to the Capitol, including people who"
+    },
+    {
+      "start": 360.8,
+      "end": 363.64,
+      "text": "were armed, they did."
+    },
+    {
+      "start": 363.64,
+      "end": 365.56,
+      "text": "Who was in that crowd?"
+    },
+    {
+      "start": 365.56,
+      "end": 367.44,
+      "text": "They included regular people."
+    },
+    {
+      "start": 367.44,
+      "end": 369.96,
+      "text": "They included right-wing extremists."
+    },
+    {
+      "start": 369.96,
+      "end": 373.96,
+      "text": "This includes members of the proud boys, of the oath keepers."
+    },
+    {
+      "start": 373.96,
+      "end": 378.56,
+      "text": "People we saw armed with bear spray and using flagpoles as weapons."
+    },
+    {
+      "start": 378.56,
+      "end": 384.6,
+      "text": "And as we've learned now through these hearings, some in that crowd were armed with AR-15 rifles,"
+    },
+    {
+      "start": 384.6,
+      "end": 386.12,
+      "text": "glock pistols."
+    },
+    {
+      "start": 386.12,
+      "end": 391.24,
+      "text": "And we've also learned brass knuckles, knives, other sorts of weapons were in that crowd"
+    },
+    {
+      "start": 391.24,
+      "end": 395.8,
+      "text": "carried by these rally goers who later became rioters."
+    },
+    {
+      "start": 395.8,
+      "end": 398.28,
+      "text": "Some were organized, some were not."
+    },
+    {
+      "start": 398.28,
+      "end": 402.96,
+      "text": "And one of the things we learned in testimony from Cassidy Hutchinson, this is the former"
+    },
+    {
+      "start": 402.96,
+      "end": 409.2,
+      "text": "aide to Trump chief of staff, Mark Meadows, is that those in the crowd that were armed,"
+    },
+    {
+      "start": 409.2,
+      "end": 414.32,
+      "text": "that then President Trump knew, but he said, let them through, they're not here to hurt"
+    },
+    {
+      "start": 414.32,
+      "end": 415.32,
+      "text": "me."
+    },
+    {
+      "start": 415.32,
+      "end": 421.24,
+      "text": "Another big revelation from these hearings is that the president really did want to march"
+    },
+    {
+      "start": 421.24,
+      "end": 424.04,
+      "text": "to the Capitol with these rally goers."
+    },
+    {
+      "start": 424.04,
+      "end": 428.68,
+      "text": "We heard from one White House security official, whose voice was disguised, about why they"
+    },
+    {
+      "start": 428.68,
+      "end": 431.24,
+      "text": "didn't want to let the president do that."
+    },
+    {
+      "start": 431.24,
+      "end": 435.48,
+      "text": "One, I think the actual physical feasibility of doing it, and then also, we all knew what"
+    },
+    {
+      "start": 435.48,
+      "end": 439.76,
+      "text": "happened to him, what that meant, that this was no longer a rally, that this was going"
+    },
+    {
+      "start": 439.76,
+      "end": 443.72,
+      "text": "to move to something else if you physically want to the Capitol."
+    },
+    {
+      "start": 443.72,
+      "end": 448.32,
+      "text": "I don't know if you want to use the word instruction, could whatever, we all knew that this would"
+    },
+    {
+      "start": 448.32,
+      "end": 455.28,
+      "text": "move from a normal democratic public event into something else."
+    },
+    {
+      "start": 455.28,
+      "end": 460.28,
+      "text": "And as rioters descended on the Capitol to disrupt the proceedings, looking for members"
+    },
+    {
+      "start": 460.28,
+      "end": 465.84,
+      "text": "of Congress, looking for the vice president, there were real worries among those present"
+    },
+    {
+      "start": 465.84,
+      "end": 468.0,
+      "text": "that they could lose their lives."
+    },
+    {
+      "start": 468.0,
+      "end": 473.32,
+      "text": "One of the revelations we heard was actual audio from Mike Pence's security detail, raising"
+    },
+    {
+      "start": 473.32,
+      "end": 478.2,
+      "text": "concerns about members of the public rioters coming in the path there was smoke"
+    },
+    {
+      "start": 478.2,
+      "end": 483.32,
+      "text": "of unknown origin, and we heard that some of those security detail members feared for"
+    },
+    {
+      "start": 483.32,
+      "end": 488.8,
+      "text": "their own lives, and were calling out to their family members to possibly say goodbye."
+    },
+    {
+      "start": 488.8,
+      "end": 496.72,
+      "text": "We also learned in the last set of hearings that Trump didn't want to act to stop it, that"
+    },
+    {
+      "start": 496.72,
+      "end": 503.56,
+      "text": "he spent the day watching the attack on TV and calling lawmakers to pressure them to"
+    },
+    {
+      "start": 503.56,
+      "end": 508.96,
+      "text": "halt certification, even as even as the riot was unfolded."
+    },
+    {
+      "start": 508.96,
+      "end": 512.88,
+      "text": "Trump White House counsel Pat Cipolloni testified to the committee that a long list of people"
+    },
+    {
+      "start": 512.88,
+      "end": 517.48,
+      "text": "inside the White House, including Cipolloni, were desperately trying to get the president"
+    },
+    {
+      "start": 517.48,
+      "end": 519.96,
+      "text": "to tell these rioters to back down."
+    },
+    {
+      "start": 519.96,
+      "end": 523.76,
+      "text": "The one person in the White House who was none on that list was the president himself, Donald"
+    },
+    {
+      "start": 523.76,
+      "end": 524.76,
+      "text": "Trump."
+    },
+    {
+      "start": 524.76,
+      "end": 530.4,
+      "text": "Instead, Trump sent a tweet about Mike Pence while Pence was actively in danger, hiding"
+    },
+    {
+      "start": 530.4,
+      "end": 532.36,
+      "text": "in the U.S. Capitol."
+    },
+    {
+      "start": 532.36,
+      "end": 538.16,
+      "text": "Trump also called senators to try to further this election scheme, and we know as well that"
+    },
+    {
+      "start": 538.16,
+      "end": 543.28,
+      "text": "he called Rudy Giuliani, or had at least two phone calls with Rudy Giuliani, his lawyer."
+    },
+    {
+      "start": 543.28,
+      "end": 545.36,
+      "text": "Yeah, ain't cluddy yet."
+    },
+    {
+      "start": 545.36,
+      "end": 547.44,
+      "text": "He was calling members of Congress."
+    },
+    {
+      "start": 547.44,
+      "end": 550.2,
+      "text": "We know that, and we know that in more detail now."
+    },
+    {
+      "start": 550.2,
+      "end": 551.2,
+      "text": "Exactly."
+    },
+    {
+      "start": 551.2,
+      "end": 558.24,
+      "text": "We know between these hours, this 187 minutes as members of this panel have dubbed it, that"
+    },
+    {
+      "start": 558.24,
+      "end": 561.0,
+      "text": "then President Trump was largely out of sight."
+    },
+    {
+      "start": 561.0,
+      "end": 566.16,
+      "text": "He was not photographed, and there's gaps in logs in terms of exactly who he called, which"
+    },
+    {
+      "start": 566.16,
+      "end": 568.44,
+      "text": "senators did he get in touch with?"
+    },
+    {
+      "start": 568.44,
+      "end": 576.64,
+      "text": "And so, yes, it wasn't until he sent out a tweet around 417 PM that we heard from him again"
+    },
+    {
+      "start": 576.64,
+      "end": 578.92,
+      "text": "in terms of addressing this crowd."
+    },
+    {
+      "start": 578.92,
+      "end": 585.8,
+      "text": "And 417, it's notable that that was after federal law enforcement had begun arriving at the"
+    },
+    {
+      "start": 585.8,
+      "end": 593.44,
+      "text": "Capitol after backup was on the way, and that is when Trump tweeted this video, finally"
+    },
+    {
+      "start": 593.44,
+      "end": 600.06,
+      "text": "telling the rioters to go home, but also expressing love for them."
+    },
+    {
+      "start": 600.06,
+      "end": 606.48,
+      "text": "We have to have peace, so go home, we love you, you're very special."
+    },
+    {
+      "start": 606.48,
+      "end": 612.12,
+      "text": "People in the White House had been begging him to do something, begging him to do something,"
+    },
+    {
+      "start": 612.12,
+      "end": 617.16,
+      "text": "but Eric Hirschman, another White House official at the time basically said getting Trump"
+    },
+    {
+      "start": 617.16,
+      "end": 621.6,
+      "text": "to do much of anything that day was emotionally draining for the White House staff, and they"
+    },
+    {
+      "start": 621.6,
+      "end": 623.4,
+      "text": "could hardly get him to do anything."
+    },
+    {
+      "start": 623.4,
+      "end": 627.64,
+      "text": "They themselves were drained while members of Congress and the Vice President were still"
+    },
+    {
+      "start": 627.64,
+      "end": 629.44,
+      "text": "in danger in the Capitol."
+    },
+    {
+      "start": 629.44,
+      "end": 633.04,
+      "text": "Trump didn't call the Pentagon, Trump didn't call the Justice Department, he didn't call"
+    },
+    {
+      "start": 633.04,
+      "end": 634.04,
+      "text": "the FBI."
+    },
+    {
+      "start": 634.04,
+      "end": 639.08,
+      "text": "Instead, it seemed he had conversations with Rudy Giuliani and various senators."
+    },
+    {
+      "start": 639.08,
+      "end": 646.0,
+      "text": "And at one point, we heard GOP leader Kevin McCarthy called in to son-in-law Jared Kushner."
+    },
+    {
+      "start": 646.0,
+      "end": 652.26,
+      "text": "He was scared as the way Jared Kushner described him, desperate for help as they were under"
+    },
+    {
+      "start": 652.26,
+      "end": 653.26,
+      "text": "attack."
+    },
+    {
+      "start": 653.26,
+      "end": 657.72,
+      "text": "Yes, there was begging and pleading from all corners, from Fox News personalities, from his"
+    },
+    {
+      "start": 657.72,
+      "end": 658.72,
+      "text": "own children."
+    },
+    {
+      "start": 658.72,
+      "end": 663.88,
+      "text": "I mean, the list is basically everyone inundated, yes."
+    },
+    {
+      "start": 663.88,
+      "end": 671.2,
+      "text": "So once that tweet was finally sent, people did start going home, including former cabinet"
+    },
+    {
+      "start": 671.2,
+      "end": 677.32,
+      "text": "company worker Steven Ayers, who testified that he went to the Capitol because Trump told"
+    },
+    {
+      "start": 677.32,
+      "end": 682.6,
+      "text": "him to go and left when Trump put out that video saying to go home."
+    },
+    {
+      "start": 682.6,
+      "end": 687.18,
+      "text": "It's as soon as that come out, everybody started talking about it, and it seemed like it"
+    },
+    {
+      "start": 687.18,
+      "end": 693.32,
+      "text": "started to disperse some of the crowd, obviously, you know, once we got back to the hotel"
+    },
+    {
+      "start": 693.32,
+      "end": 697.12,
+      "text": "room, we seen that it was still going on, but it definitely disperseed a lot of the"
+    },
+    {
+      "start": 697.12,
+      "end": 698.12,
+      "text": "crowd."
+    },
+    {
+      "start": 698.12,
+      "end": 699.12,
+      "text": "And did you leave at that point?"
+    },
+    {
+      "start": 699.12,
+      "end": 700.12,
+      "text": "Yeah, we did."
+    },
+    {
+      "start": 700.12,
+      "end": 701.12,
+      "text": "Yeah, we left."
+    },
+    {
+      "start": 701.12,
+      "end": 703.16,
+      "text": "But Trump wasn't done."
+    },
+    {
+      "start": 703.16,
+      "end": 708.88,
+      "text": "He later tweeted, quote, these are the things and events that happen when a sacred landslide"
+    },
+    {
+      "start": 708.88,
+      "end": 715.36,
+      "text": "election victory is so unceremoniously and viciously stripped away from great patriots who have"
+    },
+    {
+      "start": 715.36,
+      "end": 719.12,
+      "text": "been badly and unfairly treated for so long."
+    },
+    {
+      "start": 719.12,
+      "end": 721.4,
+      "text": "Go home with love and in peace."
+    },
+    {
+      "start": 721.4,
+      "end": 726.6,
+      "text": "Remember this day forever, exclamation point."
+    },
+    {
+      "start": 726.6,
+      "end": 732.16,
+      "text": "Whatever Trump and his supporters thought marching on the Capitol would accomplish, it failed."
+    },
+    {
+      "start": 732.16,
+      "end": 738.8,
+      "text": "The Electoral College ballots had been protected, democracy had survived barely, and in the"
+    },
+    {
+      "start": 738.8,
+      "end": 743.16,
+      "text": "early morning hours of January 7, Congress finished its work."
+    },
+    {
+      "start": 743.16,
+      "end": 748.96,
+      "text": "The whole number of electors appointed to vote for president of the United States is 538."
+    },
+    {
+      "start": 748.96,
+      "end": 752.68,
+      "text": "Within that whole number, a majority is 270."
+    },
+    {
+      "start": 752.68,
+      "end": 756.28,
+      "text": "The votes for president of the United States are as follows."
+    },
+    {
+      "start": 756.28,
+      "end": 762.44,
+      "text": "Joseph Arbide in junior of the state of Delaware has received 306 votes."
+    },
+    {
+      "start": 762.44,
+      "end": 767.48,
+      "text": "Donald J. Trump of the state of Florida has received 232 votes."
+    },
+    {
+      "start": 767.48,
+      "end": 773.48,
+      "text": "The announcement of the state of the vote by the president of the Senate shall be deemed"
+    },
+    {
+      "start": 773.48,
+      "end": 778.48,
+      "text": "a sufficient declaration of the person's elected president and vice president of the"
+    },
+    {
+      "start": 778.48,
+      "end": 779.48,
+      "text": "United States."
+    },
+    {
+      "start": 779.48,
+      "end": 785.36,
+      "text": "All right, let's take a quick break and when we get back, the stew of conspiracy theories"
+    },
+    {
+      "start": 785.36,
+      "end": 790.76,
+      "text": "and bizarre legal tactics that led up to January 6."
+    },
+    {
+      "start": 790.76,
+      "end": 795.16,
+      "text": "Every episode of It's Been a Minute, NPR's What's Happening in Culture Podcast starts"
+    },
+    {
+      "start": 795.16,
+      "end": 796.92,
+      "text": "by asking three questions."
+    },
+    {
+      "start": 796.92,
+      "end": 797.92,
+      "text": "Who?"
+    },
+    {
+      "start": 797.92,
+      "end": 798.92,
+      "text": "How?"
+    },
+    {
+      "start": 798.92,
+      "end": 799.92,
+      "text": "Why now?"
+    },
+    {
+      "start": 799.92,
+      "end": 801.28,
+      "text": "If the culture's asking it, we're talking about it."
+    },
+    {
+      "start": 801.28,
+      "end": 806.16,
+      "text": "At NPR, we stand for your right to be curious and indulge your cultural curiosity."
+    },
+    {
+      "start": 806.16,
+      "end": 809.52,
+      "text": "Follow It's Been a Minute, wherever you get your podcasts and we'll break down the"
+    },
+    {
+      "start": 809.52,
+      "end": 814.44,
+      "text": "zeitgeisty topics that are feeling your feed."
+    },
+    {
+      "start": 814.44,
+      "end": 815.44,
+      "text": "And we're back."
+    },
+    {
+      "start": 815.44,
+      "end": 819.2,
+      "text": "Let's talk more about what we've learned from the House Select Committee investigating the"
+    },
+    {
+      "start": 819.2,
+      "end": 821.56,
+      "text": "January 6 insurrection."
+    },
+    {
+      "start": 821.56,
+      "end": 826.56,
+      "text": "From election day forward, there was a mad scramble by former president Trump and an ever"
+    },
+    {
+      "start": 826.56,
+      "end": 831.72,
+      "text": "shrinking circle of advisors and lawyers to overturn the results of a free and fair"
+    },
+    {
+      "start": 831.72,
+      "end": 833.84,
+      "text": "election that he lost."
+    },
+    {
+      "start": 833.84,
+      "end": 839.36,
+      "text": "NPR Congressional Correspondent Claudia Grisales is still with us, as is NPR's Carrie Johnson,"
+    },
+    {
+      "start": 839.36,
+      "end": 841.64,
+      "text": "who covers the Justice Department."
+    },
+    {
+      "start": 841.64,
+      "end": 845.64,
+      "text": "And let's bring in NPR National Political Correspondent, Mara Lyson."
+    },
+    {
+      "start": 845.64,
+      "end": 846.64,
+      "text": "Hey, Mara."
+    },
+    {
+      "start": 846.64,
+      "end": 847.64,
+      "text": "Hi there."
+    },
+    {
+      "start": 847.64,
+      "end": 851.28,
+      "text": "So I want to step back for just a second."
+    },
+    {
+      "start": 851.28,
+      "end": 856.0,
+      "text": "Over the past two months, there have been eight hearings, hours of testimony from the House"
+    },
+    {
+      "start": 856.0,
+      "end": 858.0,
+      "text": "Select Committee on January 6."
+    },
+    {
+      "start": 858.0,
+      "end": 863.6,
+      "text": "But this has been unlike any congressional hearing, I think any of us have covered before."
+    },
+    {
+      "start": 863.6,
+      "end": 865.88,
+      "text": "Yeah, it's really been different."
+    },
+    {
+      "start": 865.88,
+      "end": 873.44,
+      "text": "It's had an incredibly carefully produced presentation with videos, with a real narrative."
+    },
+    {
+      "start": 873.44,
+      "end": 877.48,
+      "text": "This was a committee that was absolutely determined to communicate the narrative of what happened"
+    },
+    {
+      "start": 877.48,
+      "end": 882.32,
+      "text": "on January 6 and Trump's responsibility on that day to the American people."
+    },
+    {
+      "start": 882.32,
+      "end": 889.04,
+      "text": "And I think that they succeeded in telling a story about Trump's involvement in January"
+    },
+    {
+      "start": 889.04,
+      "end": 891.4,
+      "text": "6 and the insurrection at the Capitol."
+    },
+    {
+      "start": 891.4,
+      "end": 894.96,
+      "text": "It remains to be seen what the political effects will be, but there's no doubt that they've"
+    },
+    {
+      "start": 894.96,
+      "end": 898.72,
+      "text": "told a clear and compelling narrative what the political effect of that will be remains"
+    },
+    {
+      "start": 898.72,
+      "end": 899.72,
+      "text": "to be seen."
+    },
+    {
+      "start": 899.72,
+      "end": 901.52,
+      "text": "And we will get to that later."
+    },
+    {
+      "start": 901.52,
+      "end": 905.72,
+      "text": "But I also want to just address something, which is that these hearings have been quite"
+    },
+    {
+      "start": 905.72,
+      "end": 907.2,
+      "text": "one-sided."
+    },
+    {
+      "start": 907.2,
+      "end": 910.92,
+      "text": "And that's because the Republican leader in the House, Kevin McCarthy, named members"
+    },
+    {
+      "start": 910.92,
+      "end": 915.84,
+      "text": "to the committee, who had been actively involved in trying to overturn the election results."
+    },
+    {
+      "start": 915.84,
+      "end": 919.4,
+      "text": "So House Speaker Nancy Pelosi rejected them."
+    },
+    {
+      "start": 919.4,
+      "end": 925.52,
+      "text": "And then rather than name different Republicans, McCarthy withdrew his party from the committee"
+    },
+    {
+      "start": 925.52,
+      "end": 926.52,
+      "text": "entirely."
+    },
+    {
+      "start": 926.52,
+      "end": 927.52,
+      "text": "Right, Claudia?"
+    },
+    {
+      "start": 927.52,
+      "end": 928.52,
+      "text": "Right exactly."
+    },
+    {
+      "start": 928.52,
+      "end": 935.32,
+      "text": "He wanted to include two members in that list, Jim Jordan of Ohio and Jim Banks of Indiana,"
+    },
+    {
+      "start": 935.32,
+      "end": 937.04,
+      "text": "on that committee."
+    },
+    {
+      "start": 937.04,
+      "end": 940.84,
+      "text": "And House Speaker Pelosi said, nope, I'm not going to accept these folks."
+    },
+    {
+      "start": 940.84,
+      "end": 942.48,
+      "text": "You're going to have to pick two others."
+    },
+    {
+      "start": 942.48,
+      "end": 946.16,
+      "text": "McCarthy said, well, then we're boycotting the whole thing."
+    },
+    {
+      "start": 946.16,
+      "end": 953.12,
+      "text": "And that left Pelosi with this very decisive moment to name her own Republicans to the committee."
+    },
+    {
+      "start": 953.12,
+      "end": 958.4,
+      "text": "And so she named Liz Cheney, the Wyoming Republican who had been ousted from her number three"
+    },
+    {
+      "start": 958.4,
+      "end": 964.56,
+      "text": "leadership posts with Republicans in the House and Adam Kinzinger from Illinois."
+    },
+    {
+      "start": 964.56,
+      "end": 970.0,
+      "text": "And when we look at how this committee has played out now, they have been some of the toughest"
+    },
+    {
+      "start": 970.0,
+      "end": 971.56,
+      "text": "voices in these hearings."
+    },
+    {
+      "start": 971.56,
+      "end": 976.88,
+      "text": "And obviously, Cheney has played a very big role in its leadership."
+    },
+    {
+      "start": 976.88,
+      "end": 981.32,
+      "text": "Over the course of the hearings, the committee spent a lot of time establishing a basic but"
+    },
+    {
+      "start": 981.32,
+      "end": 985.32,
+      "text": "key fact, which is that Trump lost the election."
+    },
+    {
+      "start": 985.32,
+      "end": 990.32,
+      "text": "And he knew it because everyone from junior press assistance to the White House Council"
+    },
+    {
+      "start": 990.32,
+      "end": 994.16,
+      "text": "to the Attorney General Bill Barr told him so."
+    },
+    {
+      "start": 994.16,
+      "end": 998.84,
+      "text": "And repeatedly, Carrie, yeah, the bill bar testimony in particular, something the committee has"
+    },
+    {
+      "start": 998.84,
+      "end": 1003.96,
+      "text": "gone back to repeatedly in part because Bill Barr is not a shrinking violet."
+    },
+    {
+      "start": 1003.96,
+      "end": 1007.56,
+      "text": "As Liz Cheney said, and Bill Barr is a rock ribbed Republican."
+    },
+    {
+      "start": 1007.56,
+      "end": 1010.12,
+      "text": "He's about as conservative as they come."
+    },
+    {
+      "start": 1010.12,
+      "end": 1014.56,
+      "text": "He said repeatedly that he looked into all of these allegations of fraud that Trump and"
+    },
+    {
+      "start": 1014.56,
+      "end": 1017.44,
+      "text": "his allies were making after the election."
+    },
+    {
+      "start": 1017.44,
+      "end": 1021.92,
+      "text": "And he called most of those allegations a word I can't use on the radio."
+    },
+    {
+      "start": 1021.92,
+      "end": 1024.4,
+      "text": "It's a barnyard epithet and not good."
+    },
+    {
+      "start": 1024.4,
+      "end": 1026.16,
+      "text": "Well, there you go."
+    },
+    {
+      "start": 1026.16,
+      "end": 1027.16,
+      "text": "Yes."
+    },
+    {
+      "start": 1027.16,
+      "end": 1032.64,
+      "text": "Barr said moreover that where there might have been very minor cases of fraud, nothing that"
+    },
+    {
+      "start": 1032.64,
+      "end": 1035.88,
+      "text": "would have affected the outcome of the federal election."
+    },
+    {
+      "start": 1035.88,
+      "end": 1041.68,
+      "text": "Now as a legal matter, there could be an argument that Trump would make that he still continue"
+    },
+    {
+      "start": 1041.68,
+      "end": 1047.2,
+      "text": "to believe this fanciful baseless theory about election fraud."
+    },
+    {
+      "start": 1047.2,
+      "end": 1052.4,
+      "text": "But you can't say he wasn't told again and again by Republicans in his own administration."
+    },
+    {
+      "start": 1052.4,
+      "end": 1053.4,
+      "text": "Right."
+    },
+    {
+      "start": 1053.4,
+      "end": 1057.76,
+      "text": "Trump really never did accept that he had lost the election."
+    },
+    {
+      "start": 1057.76,
+      "end": 1063.56,
+      "text": "He never moved on and instead he and this motley crew of lawyers and advisers jumped from"
+    },
+    {
+      "start": 1063.56,
+      "end": 1066.8,
+      "text": "one conspiracy theory to the next."
+    },
+    {
+      "start": 1066.8,
+      "end": 1072.2,
+      "text": "And you know, it can be really hard to follow the thread on these theories themselves, you"
+    },
+    {
+      "start": 1072.2,
+      "end": 1077.36,
+      "text": "know, about allegedly hacked voting machines and foreign intelligence operations and just"
+    },
+    {
+      "start": 1077.36,
+      "end": 1079.44,
+      "text": "really wild stuff."
+    },
+    {
+      "start": 1079.44,
+      "end": 1082.8,
+      "text": "But they are all unfounded."
+    },
+    {
+      "start": 1082.8,
+      "end": 1088.08,
+      "text": "And yet as the committee presented in detail, that did not stop Trump and his allies from"
+    },
+    {
+      "start": 1088.08,
+      "end": 1093.36,
+      "text": "applying pressure to people up and down the government from county election workers and"
+    },
+    {
+      "start": 1093.36,
+      "end": 1099.48,
+      "text": "volunteers to the acting US attorney general to the vice president of the United States"
+    },
+    {
+      "start": 1099.48,
+      "end": 1102.88,
+      "text": "to somehow try to change the outcome."
+    },
+    {
+      "start": 1102.88,
+      "end": 1107.06,
+      "text": "And I think this point was illustrated early on in the hearings when we heard from Bill"
+    },
+    {
+      "start": 1107.06,
+      "end": 1114.96,
+      "text": "Steppian, the former Trump campaign manager who talked about team normal versus team crazy."
+    },
+    {
+      "start": 1114.96,
+      "end": 1121.8,
+      "text": "And this was team crazy fueling these ideas of conspiracy theories that fueled this effort"
+    },
+    {
+      "start": 1121.8,
+      "end": 1124.8,
+      "text": "to try and overturn the elections results."
+    },
+    {
+      "start": 1124.8,
+      "end": 1128.12,
+      "text": "You know, one thing that stands out from all of this and we're going to hear a lot more"
+    },
+    {
+      "start": 1128.12,
+      "end": 1133.32,
+      "text": "of these voices as we go, but almost everyone testifying was a Republican."
+    },
+    {
+      "start": 1133.32,
+      "end": 1139.64,
+      "text": "And everyone testifying, Kerry, was a supporter at one time of Donald Trump."
+    },
+    {
+      "start": 1139.64,
+      "end": 1143.32,
+      "text": "Yeah, not just Republicans, people who work closely with the former president in the"
+    },
+    {
+      "start": 1143.32,
+      "end": 1149.56,
+      "text": "White House and outside on his campaigns, writing to each other in text messages, saying"
+    },
+    {
+      "start": 1149.56,
+      "end": 1155.44,
+      "text": "to this committee and videotaped and audio tape depositions that they believed in small"
+    },
+    {
+      "start": 1155.44,
+      "end": 1161.4,
+      "text": "ways and large ways that Trump was responsible for what happened for the violence that occurred"
+    },
+    {
+      "start": 1161.4,
+      "end": 1163.48,
+      "text": "at the Capitol on January 6th."
+    },
+    {
+      "start": 1163.48,
+      "end": 1169.48,
+      "text": "So team, help me run through some of the various efforts in these months between election"
+    },
+    {
+      "start": 1169.48,
+      "end": 1173.36,
+      "text": "day and January 6th that Trump and his allies took."
+    },
+    {
+      "start": 1173.36,
+      "end": 1174.84,
+      "text": "So let's start."
+    },
+    {
+      "start": 1174.84,
+      "end": 1176.36,
+      "text": "First, there were legal challenges."
+    },
+    {
+      "start": 1176.36,
+      "end": 1181.0,
+      "text": "Like, at least at the beginning, pretty traditional legal challenges that you might expect"
+    },
+    {
+      "start": 1181.0,
+      "end": 1182.0,
+      "text": "after an election."
+    },
+    {
+      "start": 1182.0,
+      "end": 1186.36,
+      "text": "Well, somewhat, maybe the first couple."
+    },
+    {
+      "start": 1187.08,
+      "end": 1192.68,
+      "text": "What's notable here is that I think people close to a former president, Trump, and Trump himself"
+    },
+    {
+      "start": 1192.68,
+      "end": 1195.32,
+      "text": "filed something like 62 lawsuits."
+    },
+    {
+      "start": 1195.32,
+      "end": 1201.16,
+      "text": "They lost nearly everyone, virtually everyone, including the lawsuits that were heard by"
+    },
+    {
+      "start": 1201.16,
+      "end": 1203.32,
+      "text": "Trump appointees to the federal bench."
+    },
+    {
+      "start": 1203.32,
+      "end": 1208.8,
+      "text": "At one point when members of what witnesses have been calling team crazy, reach the White"
+    },
+    {
+      "start": 1208.8,
+      "end": 1212.76,
+      "text": "House Council's office and we're asserting that the Justice Department should file more"
+    },
+    {
+      "start": 1212.76,
+      "end": 1216.12,
+      "text": "lawsuits and all these other people should file more lawsuits and directly go to this"
+    },
+    {
+      "start": 1216.12,
+      "end": 1219.08,
+      "text": "Supreme Court and all of this other stuff."
+    },
+    {
+      "start": 1219.08,
+      "end": 1223.28,
+      "text": "Former White House official Eric Hirschman said, are you trying to tell me that judges"
+    },
+    {
+      "start": 1223.28,
+      "end": 1226.28,
+      "text": "were biased in every single case here against us?"
+    },
+    {
+      "start": 1226.28,
+      "end": 1230.24,
+      "text": "Even the judges that we appointed, the matter speaks for itself."
+    },
+    {
+      "start": 1230.24,
+      "end": 1236.0,
+      "text": "And then there was also this effort to prevent states, including Georgia from certifying the"
+    },
+    {
+      "start": 1236.0,
+      "end": 1237.0,
+      "text": "election results."
+    },
+    {
+      "start": 1237.0,
+      "end": 1243.64,
+      "text": "And there was this call that the president made to the Secretary of State in Georgia, Brad"
+    },
+    {
+      "start": 1243.64,
+      "end": 1244.64,
+      "text": "Raffinsberger."
+    },
+    {
+      "start": 1244.64,
+      "end": 1256.4,
+      "text": "So, look, all I want to do is this, I just want to find 11,780 votes, which is one more"
+    },
+    {
+      "start": 1256.4,
+      "end": 1259.92,
+      "text": "that we have because we won the state."
+    },
+    {
+      "start": 1259.92,
+      "end": 1265.6,
+      "text": "But he didn't win the state and Claudia, we also heard from state officials in Pennsylvania"
+    },
+    {
+      "start": 1265.6,
+      "end": 1271.0,
+      "text": "and Arizona and very memorably election workers in Georgia whose lives had been upended"
+    },
+    {
+      "start": 1271.0,
+      "end": 1273.32,
+      "text": "by conspiracy theories."
+    },
+    {
+      "start": 1273.32,
+      "end": 1279.08,
+      "text": "Right, we heard from Shea Moss, this is the Fulton County election worker who was working"
+    },
+    {
+      "start": 1279.08,
+      "end": 1283.72,
+      "text": "at the time Trump called her out by name multiple times in public."
+    },
+    {
+      "start": 1283.72,
+      "end": 1288.88,
+      "text": "She and her mother had to go into hiding because of the threats they faced and she gave this"
+    },
+    {
+      "start": 1288.88,
+      "end": 1294.56,
+      "text": "very heartbreaking testimony before the committee in one of these public hearings."
+    },
+    {
+      "start": 1294.56,
+      "end": 1299.6,
+      "text": "And this is a result of these threats that she and her mother faced from Trump and his"
+    },
+    {
+      "start": 1299.6,
+      "end": 1300.6,
+      "text": "allies."
+    },
+    {
+      "start": 1300.6,
+      "end": 1304.36,
+      "text": "And then we also heard from Arizona how Speaker Rusty Bowers, this is a Republican about"
+    },
+    {
+      "start": 1304.36,
+      "end": 1308.28,
+      "text": "the pressure and threats he and his family faced from Trump and his allies with protesters"
+    },
+    {
+      "start": 1308.28,
+      "end": 1312.32,
+      "text": "showing up to his neighborhood, blasting music, approaching a neighbor with a weapon at"
+    },
+    {
+      "start": 1312.32,
+      "end": 1313.32,
+      "text": "one point."
+    },
+    {
+      "start": 1313.32,
+      "end": 1317.92,
+      "text": "But he said he told Trump he would not break his oath and he described what he saw as the"
+    },
+    {
+      "start": 1317.92,
+      "end": 1321.64,
+      "text": "Constitution as being divinely inspired."
+    },
+    {
+      "start": 1321.64,
+      "end": 1326.56,
+      "text": "And then Carrie, I want to turn to another tentacle of this, which is the pressure that was"
+    },
+    {
+      "start": 1326.56,
+      "end": 1331.32,
+      "text": "applied to the Justice Department to investigate, to find fraud that didn't exist, to maybe"
+    },
+    {
+      "start": 1331.32,
+      "end": 1337.56,
+      "text": "seize voting machines or the very least, raise enough suspicions to let someone else seize"
+    },
+    {
+      "start": 1337.56,
+      "end": 1338.56,
+      "text": "voting machines."
+    },
+    {
+      "start": 1338.56,
+      "end": 1343.28,
+      "text": "Yeah, there was remarkable testimony by the number two at the time official at the Justice"
+    },
+    {
+      "start": 1343.28,
+      "end": 1347.56,
+      "text": "Department at the end of the Trump era, where he said President Trump said to him, you"
+    },
+    {
+      "start": 1347.56,
+      "end": 1351.96,
+      "text": "know what, just say the election was corrupt and leave the rest to me and the Republican"
+    },
+    {
+      "start": 1351.96,
+      "end": 1353.64,
+      "text": "congressman on my side."
+    },
+    {
+      "start": 1353.64,
+      "end": 1355.8,
+      "text": "That was absolutely remarkable testimony."
+    },
+    {
+      "start": 1355.8,
+      "end": 1360.92,
+      "text": "We also heard from the former Acting Attorney General Jeff Rosen, Jeff Rosen says President"
+    },
+    {
+      "start": 1360.92,
+      "end": 1368.36,
+      "text": "Trump badgered him nearly every day since he took office in late December up until the"
+    },
+    {
+      "start": 1368.36,
+      "end": 1373.04,
+      "text": "insurrection, except for Christmas and New Year, sometimes there were late night demands"
+    },
+    {
+      "start": 1373.04,
+      "end": 1378.04,
+      "text": "to appear at the White House to bat down new conspiracy theories from President Trump"
+    },
+    {
+      "start": 1378.04,
+      "end": 1384.52,
+      "text": "and his advisors and Jeff Rosen testified memorably that the President wanted to install one"
+    },
+    {
+      "start": 1384.52,
+      "end": 1389.64,
+      "text": "of Rosen's own underlings, somebody Rosen and others considered to be unqualified, a man"
+    },
+    {
+      "start": 1389.64,
+      "end": 1394.28,
+      "text": "named Jeffrey Clark, who was an environmental lawyer, to actually lead the Justice Department"
+    },
+    {
+      "start": 1394.28,
+      "end": 1399.48,
+      "text": "because the President thought that Jeff Clark would do what Rosen, Richard Donohue and other"
+    },
+    {
+      "start": 1399.48,
+      "end": 1401.28,
+      "text": "DOJ officials would not."
+    },
+    {
+      "start": 1401.28,
+      "end": 1405.36,
+      "text": "We now know, of course, Jeff Clark has been the subject of a search warrant from federal"
+    },
+    {
+      "start": 1405.36,
+      "end": 1409.2,
+      "text": "agents and he's under a criminal investigation."
+    },
+    {
+      "start": 1409.2,
+      "end": 1412.2,
+      "text": "Let's jump back in time just for a second here."
+    },
+    {
+      "start": 1412.2,
+      "end": 1417.8,
+      "text": "By December 11th, all 50 states had certified the results of the election, and that was then"
+    },
+    {
+      "start": 1417.8,
+      "end": 1420.24,
+      "text": "going to be headed to Congress to finalize."
+    },
+    {
+      "start": 1420.24,
+      "end": 1422.6,
+      "text": "But Trump's team wasn't done."
+    },
+    {
+      "start": 1422.6,
+      "end": 1426.96,
+      "text": "On December 18th, there was this fateful meeting that we learned about in the hearings."
+    },
+    {
+      "start": 1426.96,
+      "end": 1434.04,
+      "text": "It was an hour's long, very contentious meeting at the White House, where Trump was trying"
+    },
+    {
+      "start": 1434.04,
+      "end": 1437.56,
+      "text": "to find a way to get around his loss."
+    },
+    {
+      "start": 1437.56,
+      "end": 1438.56,
+      "text": "Right."
+    },
+    {
+      "start": 1438.56,
+      "end": 1445.92,
+      "text": "And the way that he decided to try was to come up with these false slates of electors."
+    },
+    {
+      "start": 1445.92,
+      "end": 1453.32,
+      "text": "Electors are actual people who represent the majority vote in each state."
+    },
+    {
+      "start": 1453.32,
+      "end": 1458.76,
+      "text": "And the governor and the legislature approves them based on the will of the voters in that"
+    },
+    {
+      "start": 1458.76,
+      "end": 1459.76,
+      "text": "state."
+    },
+    {
+      "start": 1460.08,
+      "end": 1464.68,
+      "text": "He decided that in some of these battleground states that his supporters would just name"
+    },
+    {
+      "start": 1464.68,
+      "end": 1468.28,
+      "text": "themselves electors, and they created these false slates of electors."
+    },
+    {
+      "start": 1468.28,
+      "end": 1472.4,
+      "text": "They actually registered them in some cases with the National Archives."
+    },
+    {
+      "start": 1472.4,
+      "end": 1477.08,
+      "text": "The idea was that if you had these false slates of electors, in other words, they would be"
+    },
+    {
+      "start": 1477.08,
+      "end": 1483.0,
+      "text": "alternative slates to the slates that have already been sent to Congress, if you had that"
+    },
+    {
+      "start": 1483.0,
+      "end": 1488.24,
+      "text": "you would in effect force Congress to vote, to choose between the legitimate slates"
+    },
+    {
+      "start": 1488.32,
+      "end": 1490.88,
+      "text": "and these false pro-Trump ones."
+    },
+    {
+      "start": 1490.88,
+      "end": 1497.32,
+      "text": "That is the one, one of the very few situations that would force Congress to actually choose"
+    },
+    {
+      "start": 1497.32,
+      "end": 1498.64,
+      "text": "who won the election."
+    },
+    {
+      "start": 1498.64,
+      "end": 1505.36,
+      "text": "And if Congress were to choose, Republicans would presumably Republicans would have chosen"
+    },
+    {
+      "start": 1505.36,
+      "end": 1507.84,
+      "text": "the false pro-Trump slates of electors."
+    },
+    {
+      "start": 1507.84,
+      "end": 1512.96,
+      "text": "It never got to that, but that was the end game as Trump conceived of it."
+    },
+    {
+      "start": 1512.96,
+      "end": 1517.08,
+      "text": "But for this plan to work, Vice President Mike Pence would have had to have been on board."
+    },
+    {
+      "start": 1518.08,
+      "end": 1523.12,
+      "text": "He wasn't, but the pressure on him was intense."
+    },
+    {
+      "start": 1523.12,
+      "end": 1528.92,
+      "text": "Greg Jacob, a lawyer for the then Vice President, explained in testimony before the committee"
+    },
+    {
+      "start": 1528.92,
+      "end": 1534.44,
+      "text": "that what Trump wanted would have been unconstitutional, that Pence just couldn't do it."
+    },
+    {
+      "start": 1534.44,
+      "end": 1541.52,
+      "text": "No Vice President in 230 years of history had ever claimed to have that kind of authority,"
+    },
+    {
+      "start": 1541.52,
+      "end": 1547.96,
+      "text": "hadn't claimed authority to reject electoral votes, had not claimed authority to return electoral"
+    },
+    {
+      "start": 1547.96,
+      "end": 1549.76,
+      "text": "votes back to the states."
+    },
+    {
+      "start": 1549.76,
+      "end": 1555.32,
+      "text": "In the entire history of the United States, not once had a joint session, ever returned"
+    },
+    {
+      "start": 1555.32,
+      "end": 1558.4,
+      "text": "electoral votes back to the states to be counted."
+    },
+    {
+      "start": 1558.4,
+      "end": 1564.4,
+      "text": "Yeah, in fact, Pence and his legal advisors reached out to some experts, people like retired"
+    },
+    {
+      "start": 1564.4,
+      "end": 1569.0,
+      "text": "federal judge Michael Ludig, another icon of the conservative movement."
+    },
+    {
+      "start": 1569.0,
+      "end": 1573.72,
+      "text": "Ludig told Pence, advised Pence and his lawyers there was no way they could do this."
+    },
+    {
+      "start": 1573.72,
+      "end": 1577.72,
+      "text": "In fact, that the Vice President's role is supposed to be ceremonial or ministerial."
+    },
+    {
+      "start": 1577.72,
+      "end": 1582.08,
+      "text": "Pence did not have the power to do this, and he produced a legal memo to backpence up"
+    },
+    {
+      "start": 1582.08,
+      "end": 1583.08,
+      "text": "on that issue."
+    },
+    {
+      "start": 1583.08,
+      "end": 1589.0,
+      "text": "And had Pence done it, Ludig said it would have been a full-blown constitutional crisis."
+    },
+    {
+      "start": 1589.0,
+      "end": 1590.2,
+      "text": "No doubt about it."
+    },
+    {
+      "start": 1590.2,
+      "end": 1595.84,
+      "text": "Ludig has been out there warning about the danger and the persistent continuing danger to these"
+    },
+    {
+      "start": 1595.84,
+      "end": 1597.76,
+      "text": "kinds of ideas."
+    },
+    {
+      "start": 1597.76,
+      "end": 1603.68,
+      "text": "So Claudia, there was sort of a plan B or C or D or F. I'm not sure what where it was."
+    },
+    {
+      "start": 1603.68,
+      "end": 1610.72,
+      "text": "But after that late-night meeting, that knockdown drag-out fight on December 18th between"
+    },
+    {
+      "start": 1610.72,
+      "end": 1616.92,
+      "text": "team crazy and team normal, as some White House officials described it, in the early morning"
+    },
+    {
+      "start": 1616.92,
+      "end": 1622.72,
+      "text": "hours of December 19th, President Trump tweeted, and I'm quoting here, statistically"
+    },
+    {
+      "start": 1622.72,
+      "end": 1628.76,
+      "text": "impossible to have lost the 2020 election, big protest in DC on January 6th."
+    },
+    {
+      "start": 1628.76,
+      "end": 1633.16,
+      "text": "Be there will be wild exclamation point."
+    },
+    {
+      "start": 1633.16,
+      "end": 1637.56,
+      "text": "And that is a key date in the whole process."
+    },
+    {
+      "start": 1637.56,
+      "end": 1643.0,
+      "text": "And Claudia, the House Committee has honed in on this tweet as part of their case against"
+    },
+    {
+      "start": 1643.0,
+      "end": 1644.0,
+      "text": "Donald Trump."
+    },
+    {
+      "start": 1644.0,
+      "end": 1645.0,
+      "text": "Right."
+    },
+    {
+      "start": 1645.0,
+      "end": 1649.72,
+      "text": "Some would argue that tweet is what sealed the fate for the attack on the Capitol on"
+    },
+    {
+      "start": 1649.72,
+      "end": 1650.72,
+      "text": "January 6th."
+    },
+    {
+      "start": 1650.72,
+      "end": 1652.16,
+      "text": "This is an important day."
+    },
+    {
+      "start": 1652.16,
+      "end": 1657.96,
+      "text": "It is set by law as the date Congress would gather, count the votes of the Electoral College,"
+    },
+    {
+      "start": 1657.96,
+      "end": 1661.0,
+      "text": "and it is supposed to be purely ceremonial."
+    },
+    {
+      "start": 1661.0,
+      "end": 1663.92,
+      "text": "But Trump wanted it to be something more as we've heard."
+    },
+    {
+      "start": 1663.92,
+      "end": 1670.0,
+      "text": "He targeted the Electoral Count Act and saw a weakness there to try and force then by"
+    },
+    {
+      "start": 1670.0,
+      "end": 1675.96,
+      "text": "President Mike Pence to try and overturn the results out of this constitutional role"
+    },
+    {
+      "start": 1675.96,
+      "end": 1682.08,
+      "text": "that he was assigned through this and instead try and stop this certification."
+    },
+    {
+      "start": 1682.08,
+      "end": 1688.04,
+      "text": "You know, the Committee very, very assertively presented evidence that groups, right-wing"
+    },
+    {
+      "start": 1688.04,
+      "end": 1693.46,
+      "text": "groups, militias, people involved in the oath keepers, the proud boys, and other movements"
+    },
+    {
+      "start": 1693.46,
+      "end": 1696.24,
+      "text": "we've been hearing so much about since January 6th."
+    },
+    {
+      "start": 1696.24,
+      "end": 1701.04,
+      "text": "They interpreted that tweet as a call to arms and they used conservative social media in"
+    },
+    {
+      "start": 1701.04,
+      "end": 1704.92,
+      "text": "other sites to start planning for that day."
+    },
+    {
+      "start": 1704.92,
+      "end": 1709.72,
+      "text": "Having what became a violent and deadly day at the U.S. Capitol."
+    },
+    {
+      "start": 1709.72,
+      "end": 1713.2,
+      "text": "Mara, I want to bring you back in here."
+    },
+    {
+      "start": 1713.2,
+      "end": 1719.0,
+      "text": "At the time that all of this was happening, it could have seemed like a series of political"
+    },
+    {
+      "start": 1719.0,
+      "end": 1726.16,
+      "text": "stunts or, you know, just utterly absurd efforts to do something that would just on its"
+    },
+    {
+      "start": 1726.16,
+      "end": 1731.2,
+      "text": "face wasn't possible and made no sense in our constitutional system."
+    },
+    {
+      "start": 1731.2,
+      "end": 1737.4,
+      "text": "And yet it seems as though these hearings are pulling it together in a way to say no,"
+    },
+    {
+      "start": 1737.4,
+      "end": 1738.96,
+      "text": "these weren't just stunts."
+    },
+    {
+      "start": 1738.96,
+      "end": 1742.12,
+      "text": "This was an actual effort to do something."
+    },
+    {
+      "start": 1742.12,
+      "end": 1743.6,
+      "text": "It was definitely an effort."
+    },
+    {
+      "start": 1743.6,
+      "end": 1751.12,
+      "text": "It looked incompetent and bumbling at times, but the Trump team, the team crazy, whatever"
+    },
+    {
+      "start": 1751.12,
+      "end": 1755.12,
+      "text": "you want to call them, were pulling on every thread they could to see if they could unravel"
+    },
+    {
+      "start": 1755.12,
+      "end": 1756.28,
+      "text": "the election."
+    },
+    {
+      "start": 1756.28,
+      "end": 1757.28,
+      "text": "What they've done."
+    },
+    {
+      "start": 1757.28,
+      "end": 1760.0,
+      "text": "Now the Committee talked about this in their earlier hearings and we're going to see"
+    },
+    {
+      "start": 1760.0,
+      "end": 1763.68,
+      "text": "if they put this kind of narrative in their final report."
+    },
+    {
+      "start": 1763.68,
+      "end": 1768.28,
+      "text": "The Committee says this kind of effort to undermine American democracy, to make it easy"
+    },
+    {
+      "start": 1768.28,
+      "end": 1774.96,
+      "text": "for one party to, in essence, rig an election or fix it even after the fact, is ongoing."
+    },
+    {
+      "start": 1774.96,
+      "end": 1780.88,
+      "text": "And what you've seen, not just in these hearings, but also in all of these new laws that are"
+    },
+    {
+      "start": 1780.88,
+      "end": 1785.64,
+      "text": "being passed in states that have Republican majority state legislatures to make it"
+    },
+    {
+      "start": 1785.64,
+      "end": 1789.84,
+      "text": "harder to vote, to make it easier for the legislator to subvert the vote after the"
+    },
+    {
+      "start": 1789.84,
+      "end": 1794.84,
+      "text": "fact, to make it easier for Republicans to put their own partisans in charge of counting"
+    },
+    {
+      "start": 1794.84,
+      "end": 1796.76,
+      "text": "the vote and certifying the vote."
+    },
+    {
+      "start": 1796.76,
+      "end": 1801.32,
+      "text": "So these challenges to free and fair elections in the United States are not over at all."
+    },
+    {
+      "start": 1801.32,
+      "end": 1805.16,
+      "text": "As a matter of fact, I think they're just going to get more sophisticated and probably"
+    },
+    {
+      "start": 1805.16,
+      "end": 1807.96,
+      "text": "more competent and effective as we move forward."
+    },
+    {
+      "start": 1807.96,
+      "end": 1812.92,
+      "text": "In a way, the former president opened the door to something that had been almost unthinkable"
+    },
+    {
+      "start": 1812.92,
+      "end": 1818.4,
+      "text": "in American politics, which was losing and then refusing to admit that you lost."
+    },
+    {
+      "start": 1818.84,
+      "end": 1820.92,
+      "text": "All right, we're going to take another quick break."
+    },
+    {
+      "start": 1820.92,
+      "end": 1823.16,
+      "text": "Claudio, thank you for your reporting."
+    },
+    {
+      "start": 1823.16,
+      "end": 1824.6,
+      "text": "Great to be with you, thanks."
+    },
+    {
+      "start": 1824.6,
+      "end": 1826.8,
+      "text": "Carrie and Mara, stay with us for a moment."
+    },
+    {
+      "start": 1826.8,
+      "end": 1831.2,
+      "text": "When we come back, what do these hearings mean for the political ambitions of former president"
+    },
+    {
+      "start": 1831.2,
+      "end": 1833.72,
+      "text": "Trump, the state of American democracy?"
+    },
+    {
+      "start": 1833.72,
+      "end": 1837.6,
+      "text": "And could there be more criminal prosecutions?"
+    },
+    {
+      "start": 1837.6,
+      "end": 1842.52,
+      "text": "Every story from shortwave and peer science podcast starts with a question."
+    },
+    {
+      "start": 1842.52,
+      "end": 1844.52,
+      "text": "Like, why do we have nightmares?"
+    },
+    {
+      "start": 1844.52,
+      "end": 1847.4,
+      "text": "How does AI affect my energy bill?"
+    },
+    {
+      "start": 1847.4,
+      "end": 1852.84,
+      "text": "At NPR, we are here for your right to be curious about the world around you."
+    },
+    {
+      "start": 1852.84,
+      "end": 1857.8,
+      "text": "Follow shortwave wherever you get your podcast because the more you ask, the more interesting"
+    },
+    {
+      "start": 1857.8,
+      "end": 1862.16,
+      "text": "the world gets."
+    },
+    {
+      "start": 1862.16,
+      "end": 1863.16,
+      "text": "And we're back."
+    },
+    {
+      "start": 1863.16,
+      "end": 1868.6,
+      "text": "Still recapping the House Select Committee's investigation into the January 6th insurrection."
+    },
+    {
+      "start": 1868.6,
+      "end": 1872.92,
+      "text": "And I want to bring in NPR senior political editor and correspondent Ron Elving."
+    },
+    {
+      "start": 1872.92,
+      "end": 1873.92,
+      "text": "Hi, Ron."
+    },
+    {
+      "start": 1873.92,
+      "end": 1875.08,
+      "text": "Good to be with you, Tam."
+    },
+    {
+      "start": 1875.08,
+      "end": 1876.08,
+      "text": "Good to have you here."
+    },
+    {
+      "start": 1876.08,
+      "end": 1880.04,
+      "text": "And Carrie Johnson and Mara Lyson are still here with us."
+    },
+    {
+      "start": 1880.04,
+      "end": 1883.16,
+      "text": "Let us start with a huge question for all of you here."
+    },
+    {
+      "start": 1883.16,
+      "end": 1886.96,
+      "text": "And one, I still have after all of these hearings."
+    },
+    {
+      "start": 1886.96,
+      "end": 1893.08,
+      "text": "So they laid out a multi-pronged effort by Trump and his allies to reverse the results"
+    },
+    {
+      "start": 1893.08,
+      "end": 1895.6,
+      "text": "of the 2020 election."
+    },
+    {
+      "start": 1895.6,
+      "end": 1900.08,
+      "text": "But did the committee explain to the American people how he actually planned to succeed"
+    },
+    {
+      "start": 1900.08,
+      "end": 1901.4,
+      "text": "at staying in power?"
+    },
+    {
+      "start": 1901.4,
+      "end": 1904.52,
+      "text": "Yeah, I think the committee explained how he planned to do it."
+    },
+    {
+      "start": 1904.52,
+      "end": 1907.48,
+      "text": "It seemed kind of like a crazy half-baked plan."
+    },
+    {
+      "start": 1907.48,
+      "end": 1912.84,
+      "text": "But he wanted to put pressure on Congress, whether it was through Vice President Pence or"
+    },
+    {
+      "start": 1912.84,
+      "end": 1920.0,
+      "text": "just the sheer power of the mob up there, that they would not certify the electoral college"
+    },
+    {
+      "start": 1920.0,
+      "end": 1924.2,
+      "text": "results that declared Joe Biden the winner of the election, that they wouldn't certify"
+    },
+    {
+      "start": 1924.2,
+      "end": 1925.2,
+      "text": "that."
+    },
+    {
+      "start": 1925.2,
+      "end": 1930.52,
+      "text": "In some cases, he wanted the electoral count to go back to the states to prolong it, to"
+    },
+    {
+      "start": 1930.52,
+      "end": 1933.0,
+      "text": "just kind of play for time."
+    },
+    {
+      "start": 1933.0,
+      "end": 1934.32,
+      "text": "So he could dig up something."
+    },
+    {
+      "start": 1934.32,
+      "end": 1937.6,
+      "text": "He hadn't dug up any evidence of fraud up until now, but that's what he thought he could"
+    },
+    {
+      "start": 1937.6,
+      "end": 1938.6,
+      "text": "do."
+    },
+    {
+      "start": 1938.6,
+      "end": 1939.6,
+      "text": "And he still hasn't."
+    },
+    {
+      "start": 1939.6,
+      "end": 1940.6,
+      "text": "And he still hasn't."
+    },
+    {
+      "start": 1940.6,
+      "end": 1947.12,
+      "text": "As a matter of fact, even recently, he's been asking states to do recounts even now."
+    },
+    {
+      "start": 1947.12,
+      "end": 1948.12,
+      "text": "It's 2022."
+    },
+    {
+      "start": 1948.12,
+      "end": 1949.12,
+      "text": "Yep."
+    },
+    {
+      "start": 1949.12,
+      "end": 1950.12,
+      "text": "It's 2022."
+    },
+    {
+      "start": 1950.12,
+      "end": 1951.12,
+      "text": "Ron."
+    },
+    {
+      "start": 1951.12,
+      "end": 1954.92,
+      "text": "And back when we were still in January of 2021, we know that there were states around the"
+    },
+    {
+      "start": 1954.92,
+      "end": 1960.12,
+      "text": "country that had been closely divided, Pennsylvania, Georgia, others, where there were"
+    },
+    {
+      "start": 1960.12,
+      "end": 1964.36,
+      "text": "slates of what they were calling alternative electors."
+    },
+    {
+      "start": 1964.36,
+      "end": 1968.96,
+      "text": "One could also call them fraud electors, who were putting themselves forward and saying,"
+    },
+    {
+      "start": 1968.96,
+      "end": 1973.12,
+      "text": "hey, we'll go to the state capital and vote on the electoral college."
+    },
+    {
+      "start": 1973.12,
+      "end": 1978.32,
+      "text": "We'll offer ourselves as an opportunity for the state legislature and our state to decertify"
+    },
+    {
+      "start": 1978.32,
+      "end": 1983.36,
+      "text": "the results that have already been registered and do this all over again."
+    },
+    {
+      "start": 1983.36,
+      "end": 1989.04,
+      "text": "So there was a connection there that never got made, but which obviously trumpened some"
+    },
+    {
+      "start": 1989.04,
+      "end": 1992.0,
+      "text": "of whatever we want to call them, team crazy."
+    },
+    {
+      "start": 1992.0,
+      "end": 1993.0,
+      "text": "We're contemplating."
+    },
+    {
+      "start": 1993.0,
+      "end": 1995.6,
+      "text": "I want to ask another end game question here."
+    },
+    {
+      "start": 1995.6,
+      "end": 2000.96,
+      "text": "Vice chair of the committee, the committee's top Republican Liz Cheney said something that"
+    },
+    {
+      "start": 2000.96,
+      "end": 2002.96,
+      "text": "I think offers a clue."
+    },
+    {
+      "start": 2002.96,
+      "end": 2008.32,
+      "text": "Can a president who is willing to make the choices Donald Trump made during the violence"
+    },
+    {
+      "start": 2008.32,
+      "end": 2016.24,
+      "text": "of January 6th ever be trusted with any position of authority in our great nation again?"
+    },
+    {
+      "start": 2017.24,
+      "end": 2020.32,
+      "text": "Well, that certainly is Liz Cheney's top goal."
+    },
+    {
+      "start": 2020.32,
+      "end": 2026.0,
+      "text": "She believes that if Trump is somehow disqualified from running again, that American democracy"
+    },
+    {
+      "start": 2026.0,
+      "end": 2027.32,
+      "text": "will be a lot safer."
+    },
+    {
+      "start": 2027.32,
+      "end": 2033.28,
+      "text": "There are people who think that Trump is without Trump is just as big a danger going forward,"
+    },
+    {
+      "start": 2033.28,
+      "end": 2038.8,
+      "text": "but there's no doubt that Liz Cheney set out to expose Donald Trump as being unfit."
+    },
+    {
+      "start": 2038.8,
+      "end": 2042.84,
+      "text": "And I think that the January 6th hearings have dented Trump's image."
+    },
+    {
+      "start": 2042.84,
+      "end": 2046.2,
+      "text": "I think he was an 800 pound gorilla when the hearings started."
+    },
+    {
+      "start": 2046.2,
+      "end": 2047.76,
+      "text": "Now he's a 700 pound gorilla."
+    },
+    {
+      "start": 2047.76,
+      "end": 2048.92,
+      "text": "He's still a pretty big gorilla."
+    },
+    {
+      "start": 2048.92,
+      "end": 2053.32,
+      "text": "He commands a lot of support in the Republican Party, but you can see more and more Republicans"
+    },
+    {
+      "start": 2053.32,
+      "end": 2058.04,
+      "text": "being willing to speak out against him, not every candidate that he endorsed in primary"
+    },
+    {
+      "start": 2058.04,
+      "end": 2060.0,
+      "text": "races has won."
+    },
+    {
+      "start": 2060.0,
+      "end": 2061.4,
+      "text": "So I think she succeeded."
+    },
+    {
+      "start": 2061.4,
+      "end": 2064.84,
+      "text": "The question is, is that goal enough?"
+    },
+    {
+      "start": 2064.84,
+      "end": 2067.0,
+      "text": "Kerry, you cover the Justice Department."
+    },
+    {
+      "start": 2067.0,
+      "end": 2069.8,
+      "text": "This would seem to offer another angle on this."
+    },
+    {
+      "start": 2069.8,
+      "end": 2074.8,
+      "text": "A lot of these hearings seem to be laying the groundwork for criminal investigations."
+    },
+    {
+      "start": 2074.8,
+      "end": 2079.92,
+      "text": "The Chair of the Committee, Mississippi Democrat Benny Thompson, seemed to suggest that it"
+    },
+    {
+      "start": 2079.92,
+      "end": 2081.92,
+      "text": "was necessary."
+    },
+    {
+      "start": 2081.92,
+      "end": 2089.16,
+      "text": "If there's no accountability for January 6th, for every part of this scheme, I feel that"
+    },
+    {
+      "start": 2089.16,
+      "end": 2094.44,
+      "text": "we will not overcome the ongoing threat to our democracy."
+    },
+    {
+      "start": 2094.44,
+      "end": 2096.68,
+      "text": "But what does accountability look like, Kerry?"
+    },
+    {
+      "start": 2096.68,
+      "end": 2102.16,
+      "text": "Well, we've got more than 850 people being prosecuted for the events of January 6th,"
+    },
+    {
+      "start": 2102.16,
+      "end": 2103.16,
+      "text": "already."
+    },
+    {
+      "start": 2103.16,
+      "end": 2108.88,
+      "text": "A large number of them were at the Capitol that day, broke into the Capitol, ransacked"
+    },
+    {
+      "start": 2108.88,
+      "end": 2114.08,
+      "text": "the building, beat up Capitol police and DC police officers."
+    },
+    {
+      "start": 2114.08,
+      "end": 2119.44,
+      "text": "But we do have some evidence that the Justice Department is working up from the ground level."
+    },
+    {
+      "start": 2119.44,
+      "end": 2125.4,
+      "text": "There are two very important sets of criminal charges that deal with seditious conspiracy,"
+    },
+    {
+      "start": 2125.4,
+      "end": 2129.08,
+      "text": "a conspiracy to overthrow the government by use of force."
+    },
+    {
+      "start": 2129.08,
+      "end": 2134.4,
+      "text": "And leaders of two right-wing groups, the proud boys and the oath keepers, are facing"
+    },
+    {
+      "start": 2134.4,
+      "end": 2136.6,
+      "text": "those seditious conspiracy charges."
+    },
+    {
+      "start": 2136.6,
+      "end": 2140.12,
+      "text": "DOJ has gotten guilty police from some of those insiders."
+    },
+    {
+      "start": 2140.12,
+      "end": 2144.04,
+      "text": "The casers are supposed to go to trial later this year and early next year."
+    },
+    {
+      "start": 2144.04,
+      "end": 2148.8,
+      "text": "But Kerry, those are the highest level people who have faced consequences."
+    },
+    {
+      "start": 2148.8,
+      "end": 2153.4,
+      "text": "Most of these people are regular guys like that cabinet factory worker that we heard"
+    },
+    {
+      "start": 2153.4,
+      "end": 2156.4,
+      "text": "from earlier."
+    },
+    {
+      "start": 2156.4,
+      "end": 2163.52,
+      "text": "And yet there seem to have been no consequences thus far, legal consequences for former President"
+    },
+    {
+      "start": 2163.52,
+      "end": 2171.68,
+      "text": "Trump or a Rudy Giuliani or some of his closest allies who were involved in this effort."
+    },
+    {
+      "start": 2171.68,
+      "end": 2173.68,
+      "text": "Do you think that it will get there?"
+    },
+    {
+      "start": 2173.68,
+      "end": 2177.68,
+      "text": "Or I'm sure you're asking, you're looking for signs."
+    },
+    {
+      "start": 2177.68,
+      "end": 2179.32,
+      "text": "You know, we do have some signs."
+    },
+    {
+      "start": 2179.32,
+      "end": 2183.44,
+      "text": "The Attorney General, Merit Garland, doesn't like to do a lot of public speaking earlier"
+    },
+    {
+      "start": 2183.44,
+      "end": 2184.44,
+      "text": "this year."
+    },
+    {
+      "start": 2184.44,
+      "end": 2189.56,
+      "text": "He gave us an NPR me an exclusive interview where he basically said people are working 24-7"
+    },
+    {
+      "start": 2189.56,
+      "end": 2190.56,
+      "text": "on this."
+    },
+    {
+      "start": 2190.56,
+      "end": 2194.28,
+      "text": "This is the most urgent investigation in the history of the Justice Department."
+    },
+    {
+      "start": 2194.28,
+      "end": 2198.84,
+      "text": "And that they are not going to shy away from cases that might have political implications"
+    },
+    {
+      "start": 2198.84,
+      "end": 2201.08,
+      "text": "or political overtones."
+    },
+    {
+      "start": 2201.08,
+      "end": 2203.48,
+      "text": "That hasn't stopped the criticism."
+    },
+    {
+      "start": 2203.48,
+      "end": 2205.28,
+      "text": "That hasn't stopped the pressure."
+    },
+    {
+      "start": 2205.28,
+      "end": 2209.68,
+      "text": "Garland is under enormous pressure even from some people in the White House and their"
+    },
+    {
+      "start": 2209.68,
+      "end": 2215.04,
+      "text": "public statements and certainly from Democratic and Republican members of this committee."
+    },
+    {
+      "start": 2215.04,
+      "end": 2220.84,
+      "text": "So much pressure, Tim, that Garland was asked about it at a press conference and he responded"
+    },
+    {
+      "start": 2220.84,
+      "end": 2222.32,
+      "text": "with some frustration."
+    },
+    {
+      "start": 2222.32,
+      "end": 2229.32,
+      "text": "This is the most wide-ranging investigation and the most important investigation that"
+    },
+    {
+      "start": 2229.32,
+      "end": 2232.44,
+      "text": "the Justice Department has ever entered into."
+    },
+    {
+      "start": 2232.44,
+      "end": 2240.44,
+      "text": "And we have done so because this effort to upend a legitimate election transferring"
+    },
+    {
+      "start": 2240.44,
+      "end": 2247.44,
+      "text": "power from one administration to another cuts at the fundamental of American democracy."
+    },
+    {
+      "start": 2247.44,
+      "end": 2249.88,
+      "text": "We have to get this right."
+    },
+    {
+      "start": 2249.88,
+      "end": 2254.6,
+      "text": "We have to get this right, he said, and he knows better than anybody that if you are actually"
+    },
+    {
+      "start": 2254.6,
+      "end": 2259.48,
+      "text": "going to investigate in a criminal way a former president of the United States and try"
+    },
+    {
+      "start": 2259.48,
+      "end": 2264.68,
+      "text": "to bring charges against that kind of person, you may not lose."
+    },
+    {
+      "start": 2264.68,
+      "end": 2267.92,
+      "text": "It's just a fact that Justice Department is considering."
+    },
+    {
+      "start": 2267.92,
+      "end": 2269.92,
+      "text": "That said, there are signs."
+    },
+    {
+      "start": 2269.92,
+      "end": 2272.88,
+      "text": "There are signs that DOJ is moving up the ladder."
+    },
+    {
+      "start": 2272.88,
+      "end": 2277.92,
+      "text": "We do have federal grand jury subpoenas to some of these fake electors in the States."
+    },
+    {
+      "start": 2277.92,
+      "end": 2283.44,
+      "text": "We know that organizers and planners of the political rally that immediately preceded the assault"
+    },
+    {
+      "start": 2283.44,
+      "end": 2287.4,
+      "text": "on the Capitol have been subpoenaed by a federal grand jury at least one."
+    },
+    {
+      "start": 2287.4,
+      "end": 2292.16,
+      "text": "The rally Alexander has testified for several hours before a grand jury here and we do know"
+    },
+    {
+      "start": 2292.16,
+      "end": 2297.16,
+      "text": "that some close Trump allies, people like Rudy Giuliani and Sidney Powell, lawyers who"
+    },
+    {
+      "start": 2297.16,
+      "end": 2302.0,
+      "text": "advance some of these theories for Trump, have been under investigation for semi-related"
+    },
+    {
+      "start": 2302.0,
+      "end": 2303.0,
+      "text": "matters."
+    },
+    {
+      "start": 2303.0,
+      "end": 2305.44,
+      "text": "We haven't seen any public charges."
+    },
+    {
+      "start": 2305.44,
+      "end": 2310.8,
+      "text": "There's no public accusations of wrongdoing in terms of indictments or criminal complaints,"
+    },
+    {
+      "start": 2310.8,
+      "end": 2314.92,
+      "text": "but those DOJ investigations are simmering beneath the surface."
+    },
+    {
+      "start": 2314.92,
+      "end": 2319.68,
+      "text": "The question is, where are they going to lead and how quickly are they going to be resolved?"
+    },
+    {
+      "start": 2319.68,
+      "end": 2323.48,
+      "text": "Is this the thing where on the top of the water it just looks like a duck and underneath"
+    },
+    {
+      "start": 2323.48,
+      "end": 2326.32,
+      "text": "they're paddling like crazy or we just don't know?"
+    },
+    {
+      "start": 2326.32,
+      "end": 2330.64,
+      "text": "They're paddling like crazy, but tam lawyers who have worked inside the Justice Department"
+    },
+    {
+      "start": 2330.64,
+      "end": 2335.68,
+      "text": "people who have built these massive cases, maybe not at this level, but pretty big levels,"
+    },
+    {
+      "start": 2335.68,
+      "end": 2340.16,
+      "text": "say they are perplexed as to why we have not heard anybody from the Trump White House"
+    },
+    {
+      "start": 2340.16,
+      "end": 2343.2,
+      "text": "testify before a federal grand jury in some of these matters."
+    },
+    {
+      "start": 2343.2,
+      "end": 2347.72,
+      "text": "They are perplexed about why we have seen no public signs that Justice Department says"
+    },
+    {
+      "start": 2347.72,
+      "end": 2348.72,
+      "text": "they're working."
+    },
+    {
+      "start": 2348.72,
+      "end": 2353.92,
+      "text": "We're going to keep watching and asking questions and bird-dogging this issue."
+    },
+    {
+      "start": 2353.92,
+      "end": 2357.88,
+      "text": "Ron Elving, how consequential have these hearings been?"
+    },
+    {
+      "start": 2357.88,
+      "end": 2362.68,
+      "text": "These hearings have been more consequential than expected, and you know how important"
+    },
+    {
+      "start": 2362.68,
+      "end": 2365.08,
+      "text": "expectations are in Washington."
+    },
+    {
+      "start": 2365.08,
+      "end": 2370.24,
+      "text": "It's almost more important to exceed expectations than to do well, and they have clearly done"
+    },
+    {
+      "start": 2370.24,
+      "end": 2371.24,
+      "text": "so."
+    },
+    {
+      "start": 2371.24,
+      "end": 2375.64,
+      "text": "The latest polling, including NPR, PBS, NewsHour, Marist Poll, show that more than half the"
+    },
+    {
+      "start": 2375.64,
+      "end": 2381.48,
+      "text": "country is paying some attention at least to the January 6th panel, and these prosecutorial"
+    },
+    {
+      "start": 2381.48,
+      "end": 2385.24,
+      "text": "presentations that they've made have been highly effective, everyone seems to agree about"
+    },
+    {
+      "start": 2385.24,
+      "end": 2386.24,
+      "text": "that."
+    },
+    {
+      "start": 2386.24,
+      "end": 2391.38,
+      "text": "Relatively few Americans expected to see Trump indicted before these hearings began and"
+    },
+    {
+      "start": 2391.38,
+      "end": 2396.16,
+      "text": "six intends still don't, according to our poll, but half the country now says he should"
+    },
+    {
+      "start": 2396.16,
+      "end": 2397.16,
+      "text": "be."
+    },
+    {
+      "start": 2397.16,
+      "end": 2404.02,
+      "text": "That may be the key takeaway from all of this, the pressure, if you will, preparing the"
+    },
+    {
+      "start": 2404.02,
+      "end": 2409.32,
+      "text": "landing strip for Merrick Garland to make his decision cannot be discounted."
+    },
+    {
+      "start": 2409.32,
+      "end": 2414.76,
+      "text": "A lot of people have compared these hearings to the Watergate hearings, and it may be too"
+    },
+    {
+      "start": 2414.76,
+      "end": 2419.2,
+      "text": "early to make an actual comparison, but I'd like you to try anyway."
+    },
+    {
+      "start": 2419.2,
+      "end": 2423.8,
+      "text": "One of the things about Watergate that was impressive was the way Howard Baker, who was the ranking"
+    },
+    {
+      "start": 2423.8,
+      "end": 2430.08,
+      "text": "Republican on that special committee in the summer of 1973, the way he stepped up, Howard"
+    },
+    {
+      "start": 2430.08,
+      "end": 2436.4,
+      "text": "Baker really sacrificed his own career as a aspiring Republican nominee for president"
+    },
+    {
+      "start": 2436.4,
+      "end": 2442.0,
+      "text": "back in that era, in order to do what he saw as the right thing and identifying what Richard"
+    },
+    {
+      "start": 2442.0,
+      "end": 2445.28,
+      "text": "Nixon had done that was an impeachable offense."
+    },
+    {
+      "start": 2445.28,
+      "end": 2450.0,
+      "text": "We wondered if there would be anyone who could play that role in these hearings, and Liz"
+    },
+    {
+      "start": 2450.0,
+      "end": 2452.44,
+      "text": "Cheney clearly has."
+    },
+    {
+      "start": 2452.44,
+      "end": 2457.0,
+      "text": "She's going to lose in all likelihood in her primary next month in Wyoming."
+    },
+    {
+      "start": 2457.0,
+      "end": 2461.88,
+      "text": "That'll be the end of her congressional career at least for now, but she has made the same"
+    },
+    {
+      "start": 2461.88,
+      "end": 2468.92,
+      "text": "sort of sacrifice and I think had an extraordinary effect in terms of making these hearings effective"
+    },
+    {
+      "start": 2468.92,
+      "end": 2473.8,
+      "text": "and making them bipartisan and ultimately making them consequential."
+    },
+    {
+      "start": 2473.8,
+      "end": 2480.88,
+      "text": "I guess we should say that Liz Cheney faces a primary challenge from a pro-Trump Republican"
+    },
+    {
+      "start": 2480.88,
+      "end": 2488.64,
+      "text": "who has many Trump allies working for her and in her corner, and Liz Cheney is suffering"
+    },
+    {
+      "start": 2488.64,
+      "end": 2489.92,
+      "text": "in the polls."
+    },
+    {
+      "start": 2489.92,
+      "end": 2497.44,
+      "text": "The other Republican on that committee, Adam Kinzinger, is retiring and he's young."
+    },
+    {
+      "start": 2497.44,
+      "end": 2505.36,
+      "text": "People who voted to impeach Trump over this have either retired or are being retired by"
+    },
+    {
+      "start": 2505.36,
+      "end": 2508.68,
+      "text": "primary challenges."
+    },
+    {
+      "start": 2508.68,
+      "end": 2514.4,
+      "text": "Standing up to the former president who still carries a lot of weight in his party, Mara,"
+    },
+    {
+      "start": 2514.4,
+      "end": 2517.24,
+      "text": "it continues to be perilous for Republicans."
+    },
+    {
+      "start": 2517.24,
+      "end": 2521.08,
+      "text": "There's no doubt that Donald Trump remains the dominant figure in the Republican Party."
+    },
+    {
+      "start": 2521.08,
+      "end": 2522.6,
+      "text": "He was before these hearings."
+    },
+    {
+      "start": 2522.6,
+      "end": 2524.36,
+      "text": "He remains that way after the hearings."
+    },
+    {
+      "start": 2524.36,
+      "end": 2529.84,
+      "text": "But I would argue that his reputation has been diminished, but there's no doubt that"
+    },
+    {
+      "start": 2529.84,
+      "end": 2535.88,
+      "text": "Liz Cheney's goal, which was to unmask him as somebody who was unfit for office because"
+    },
+    {
+      "start": 2535.88,
+      "end": 2541.24,
+      "text": "he didn't want to abide by democratic rules and norms, tried to overthrow the government"
+    },
+    {
+      "start": 2541.24,
+      "end": 2544.72,
+      "text": "and refused a peaceful transfer of power, that he was unfit."
+    },
+    {
+      "start": 2544.72,
+      "end": 2549.08,
+      "text": "And I think that I don't know how many voters she's convinced of that, but there's no"
+    },
+    {
+      "start": 2549.08,
+      "end": 2551.32,
+      "text": "doubt that Donald Trump's star has dimmed."
+    },
+    {
+      "start": 2551.32,
+      "end": 2554.92,
+      "text": "You can just see it in the number of Republicans who are willing to say they don't want him"
+    },
+    {
+      "start": 2554.92,
+      "end": 2561.24,
+      "text": "to run again, who are willing to criticize him a little bit more loudly in public."
+    },
+    {
+      "start": 2561.24,
+      "end": 2562.4,
+      "text": "And I think that that's significant."
+    },
+    {
+      "start": 2562.4,
+      "end": 2568.28,
+      "text": "Yeah, I mean, there's been relatively little coordinated public defense of Trump as this"
+    },
+    {
+      "start": 2568.28,
+      "end": 2570.96,
+      "text": "arguably very one-sided hearing has gone forward."
+    },
+    {
+      "start": 2570.96,
+      "end": 2574.92,
+      "text": "In part, that's because Republicans want to just say Republicans who are allied with Trump"
+    },
+    {
+      "start": 2574.92,
+      "end": 2579.44,
+      "text": "just want to say, oh, this is boring, this is a non-starter, don't worry, ignore this,"
+    },
+    {
+      "start": 2579.44,
+      "end": 2580.64,
+      "text": "everybody."
+    },
+    {
+      "start": 2580.64,
+      "end": 2584.92,
+      "text": "But I guess I'm wondering, like, do we know whether it's breaking through?"
+    },
+    {
+      "start": 2584.92,
+      "end": 2589.64,
+      "text": "Well, we know it's breaking through in the poll data that Ron just cited, but what's"
+    },
+    {
+      "start": 2589.64,
+      "end": 2593.0,
+      "text": "really interesting about the Republican response to this?"
+    },
+    {
+      "start": 2593.0,
+      "end": 2598.08,
+      "text": "Yes, they decided to boycott the committee, but there's been no counter narrative."
+    },
+    {
+      "start": 2598.08,
+      "end": 2603.68,
+      "text": "Only Donald Trump, in his tweets, has been insisting that this is a fake committee."
+    },
+    {
+      "start": 2603.68,
+      "end": 2607.68,
+      "text": "He really won the election, but where is the course of Republicans saying that what Donald"
+    },
+    {
+      "start": 2607.68,
+      "end": 2610.56,
+      "text": "Trump did that day was just fine."
+    },
+    {
+      "start": 2610.56,
+      "end": 2613.2,
+      "text": "You're just not hearing a counter narrative from the Republican Party."
+    },
+    {
+      "start": 2613.2,
+      "end": 2616.64,
+      "text": "You are hearing that the committee is one-sided."
+    },
+    {
+      "start": 2616.64,
+      "end": 2624.64,
+      "text": "There's no chance for cross-examination, but you're not hearing anyone say that the narrative"
+    },
+    {
+      "start": 2624.64,
+      "end": 2627.64,
+      "text": "the committee is producing is wrong."
+    },
+    {
+      "start": 2627.64,
+      "end": 2631.04,
+      "text": "And there's another narrative where Donald Trump did everything right."
+    },
+    {
+      "start": 2631.04,
+      "end": 2632.76,
+      "text": "You're just not hearing that."
+    },
+    {
+      "start": 2632.76,
+      "end": 2638.8,
+      "text": "And yet, we are still seeing people today, this year, now, more than a year and a half"
+    },
+    {
+      "start": 2638.8,
+      "end": 2643.0,
+      "text": "into President Biden's term, who say the 2020 election was stolen."
+    },
+    {
+      "start": 2643.0,
+      "end": 2646.56,
+      "text": "There are people running on that platform in the midterms for congressional races, for"
+    },
+    {
+      "start": 2646.56,
+      "end": 2649.16,
+      "text": "Secretary of State, for governors."
+    },
+    {
+      "start": 2649.16,
+      "end": 2655.0,
+      "text": "There are actual insurrectionists who will be on the ballot in November."
+    },
+    {
+      "start": 2655.0,
+      "end": 2661.88,
+      "text": "And as committee member Republican Adam Kinzinger of Illinois argued, this is not over."
+    },
+    {
+      "start": 2661.88,
+      "end": 2667.4,
+      "text": "The forces Donald Trump ignited that day have not gone away."
+    },
+    {
+      "start": 2667.4,
+      "end": 2673.92,
+      "text": "The militant, intolerant ideologies, the militias, the alienation, and the disaffection, the"
+    },
+    {
+      "start": 2673.92,
+      "end": 2676.88,
+      "text": "weird fantasies and disinformation."
+    },
+    {
+      "start": 2676.88,
+      "end": 2680.88,
+      "text": "They're all still out there, ready to go."
+    },
+    {
+      "start": 2680.88,
+      "end": 2683.36,
+      "text": "That's the elephant in the room."
+    },
+    {
+      "start": 2683.36,
+      "end": 2686.24,
+      "text": "Kerry, the guard rebels held."
+    },
+    {
+      "start": 2686.24,
+      "end": 2691.32,
+      "text": "They held, but barely Tim, if President Trump had different people in power at the Justice"
+    },
+    {
+      "start": 2691.32,
+      "end": 2695.84,
+      "text": "Department, people who would have been to his will, I'm not at all clear that we would"
+    },
+    {
+      "start": 2695.84,
+      "end": 2700.12,
+      "text": "be talking about this situation in this way today."
+    },
+    {
+      "start": 2700.12,
+      "end": 2704.28,
+      "text": "And in fact, to the extent that lessons have been learned by people close to President"
+    },
+    {
+      "start": 2704.28,
+      "end": 2711.16,
+      "text": "Trump, there's already a lot of reporting that he's thinking about more loyal people"
+    },
+    {
+      "start": 2711.16,
+      "end": 2715.08,
+      "text": "for these jobs in the Justice Department, the intelligence community, and elsewhere in"
+    },
+    {
+      "start": 2715.08,
+      "end": 2716.08,
+      "text": "the government."
+    },
+    {
+      "start": 2716.08,
+      "end": 2722.48,
+      "text": "If he runs again and in fact wins, the other principle that's on my mind right now is"
+    },
+    {
+      "start": 2722.48,
+      "end": 2724.48,
+      "text": "one we've kind of taken for granted."
+    },
+    {
+      "start": 2724.48,
+      "end": 2731.9,
+      "text": "One that no person is above the law, and we've seen the Justice Department not prosecute"
+    },
+    {
+      "start": 2731.9,
+      "end": 2735.72,
+      "text": "someone who's a sitting president because they're a sitting president, that's basically"
+    },
+    {
+      "start": 2735.72,
+      "end": 2742.52,
+      "text": "what happened in the Robert Mueller investigation into the Russia matters during the Trump administration."
+    },
+    {
+      "start": 2742.52,
+      "end": 2749.16,
+      "text": "Now the question is, Trump has not faced at least not yet any consequences for the Mueller"
+    },
+    {
+      "start": 2749.16,
+      "end": 2750.16,
+      "text": "probe."
+    },
+    {
+      "start": 2750.16,
+      "end": 2751.16,
+      "text": "He was impeached twice."
+    },
+    {
+      "start": 2751.16,
+      "end": 2755.68,
+      "text": "And including once over the events of January 6th, and it didn't go anywhere, the open"
+    },
+    {
+      "start": 2755.68,
+      "end": 2761.8,
+      "text": "question now is, if there is a criminal case to be made, if against the former president,"
+    },
+    {
+      "start": 2761.8,
+      "end": 2766.96,
+      "text": "will this Justice Department have the medal to do it and have the resources to do it?"
+    },
+    {
+      "start": 2766.96,
+      "end": 2774.92,
+      "text": "So Ron, to end here, what is the ultimate impact of January 6th in the way U.S. democracy"
+    },
+    {
+      "start": 2774.92,
+      "end": 2775.92,
+      "text": "functions?"
+    },
+    {
+      "start": 2776.48,
+      "end": 2781.88,
+      "text": "As the U.S. learned lessons, are America's institutions resilient enough to withstand"
+    },
+    {
+      "start": 2781.88,
+      "end": 2784.08,
+      "text": "this kind of pressure in the future?"
+    },
+    {
+      "start": 2784.08,
+      "end": 2788.92,
+      "text": "There is a positive story to take away from this, and it has far more to do with these"
+    },
+    {
+      "start": 2788.92,
+      "end": 2792.56,
+      "text": "hearings and some of the other reactions we've been talking about."
+    },
+    {
+      "start": 2792.56,
+      "end": 2798.8,
+      "text": "The agreement of senators, which may actually change the law, to reform the Electoral"
+    },
+    {
+      "start": 2798.8,
+      "end": 2804.28,
+      "text": "Count Act, this ancient daughtering compromise from the 19th century that was still around"
+    },
+    {
+      "start": 2804.28,
+      "end": 2809.36,
+      "text": "to create this opportunity for Trump to do this on January 6th, 2021."
+    },
+    {
+      "start": 2809.36,
+      "end": 2813.04,
+      "text": "Because there was ambiguity in that law, you're saying that there is now an effort, a"
+    },
+    {
+      "start": 2813.04,
+      "end": 2817.2,
+      "text": "foot, a bipartisan effort to get rid of the ambiguity."
+    },
+    {
+      "start": 2817.2,
+      "end": 2818.2,
+      "text": "That's right."
+    },
+    {
+      "start": 2818.2,
+      "end": 2821.64,
+      "text": "We have something from Senator Collins and Senator Manchin that looks like it might be able"
+    },
+    {
+      "start": 2821.64,
+      "end": 2823.8,
+      "text": "to get to 60 votes in the Senate."
+    },
+    {
+      "start": 2823.8,
+      "end": 2830.96,
+      "text": "And if so, that is a particular mess that has plagued the dynamics, if you will, the"
+    },
+    {
+      "start": 2830.96,
+      "end": 2834.64,
+      "text": "mechanics of presidential elections for 150 years."
+    },
+    {
+      "start": 2834.64,
+      "end": 2835.64,
+      "text": "We could get rid of that."
+    },
+    {
+      "start": 2835.64,
+      "end": 2840.2,
+      "text": "That would be a very big plus, but that's not ultimately the most important thing."
+    },
+    {
+      "start": 2840.2,
+      "end": 2845.4,
+      "text": "The most important thing is to restore confidence in the American public that their votes are"
+    },
+    {
+      "start": 2845.4,
+      "end": 2850.16,
+      "text": "being accurately counted, that no one can steal an election in a state let alone in the"
+    },
+    {
+      "start": 2850.16,
+      "end": 2851.68,
+      "text": "whole country."
+    },
+    {
+      "start": 2851.68,
+      "end": 2857.76,
+      "text": "And that faith was lost because it was undermined by essentially one man and all the people"
+    },
+    {
+      "start": 2857.76,
+      "end": 2860.44,
+      "text": "that he motivated to help him."
+    },
+    {
+      "start": 2860.44,
+      "end": 2866.44,
+      "text": "That needs to be corrected so the wound that was inflicted on January 6th can be healed."
+    },
+    {
+      "start": 2866.44,
+      "end": 2873.48,
+      "text": "And insofar as we see that going forward, that is a positive story out of all of this."
+    },
+    {
+      "start": 2873.48,
+      "end": 2875.32,
+      "text": "We're going to leave it there for now."
+    },
+    {
+      "start": 2875.32,
+      "end": 2880.56,
+      "text": "Many thanks to you three, Ron Elving, Marlaison and Carrie Johnson, and to Claudia Grossellis"
+    },
+    {
+      "start": 2880.56,
+      "end": 2882.52,
+      "text": "for joining us earlier."
+    },
+    {
+      "start": 2882.52,
+      "end": 2885.08,
+      "text": "And there will be more on this front, come September."
+    },
+    {
+      "start": 2885.08,
+      "end": 2890.12,
+      "text": "The committee announced they're taking August to interview more people, gather more evidence"
+    },
+    {
+      "start": 2890.12,
+      "end": 2892.6,
+      "text": "and more hearings are to come."
+    },
+    {
+      "start": 2892.6,
+      "end": 2898.6,
+      "text": "Dores have opened, new subpoenas have been issued, and the dam has begun to break."
+    },
+    {
+      "start": 2898.6,
+      "end": 2904.0,
+      "text": "In the meantime, you can get more political insight and information each day on the radio"
+    },
+    {
+      "start": 2904.0,
+      "end": 2910.48,
+      "text": "head to stations.npr.org or just ask your smart speaker to play in PR."
+    },
+    {
+      "start": 2910.48,
+      "end": 2915.56,
+      "text": "Our executive producer is Muthani Maturi, our editors are Eric McDaniel, Krishnadev Calamer"
+    },
+    {
+      "start": 2915.56,
+      "end": 2917.04,
+      "text": "and Arnie Cypole."
+    },
+    {
+      "start": 2917.04,
+      "end": 2921.32,
+      "text": "Our producers are Casey Morrell, Elena Moore and Lexi Shapittle."
+    },
+    {
+      "start": 2921.32,
+      "end": 2927.52,
+      "text": "Maya Rosenberg is our intern, and our engineer is Jay Ciz, thanks to Brandon Carter."
+    },
+    {
+      "start": 2927.52,
+      "end": 2937.84,
+      "text": "I'm Tamara Keith and thank you for listening to the NPR Politics Podcast."
+    },
+    {
+      "start": 2937.84,
+      "end": 2940.84,
+      "text": "See you in September."
+    },
+    {
+      "start": 2940.84,
+      "end": 2945.56,
+      "text": "On consider this NPR's afternoon news podcast, we cover everything from politics to the economy"
+    },
+    {
+      "start": 2945.56,
+      "end": 2950.32,
+      "text": "to the world, but every story starts with a question."
+    },
+    {
+      "start": 2950.32,
+      "end": 2955.56,
+      "text": "And NPR, we stand for your right to be curious to make sense of the biggest story of the day"
+    },
+    {
+      "start": 2955.56,
+      "end": 2958.8,
+      "text": "and what it means for you."
+    },
+    {
+      "start": 2958.8,
+      "end": 2961.16,
+      "text": "Follow consider this wherever you get your podcasts."
+    }
+  ],
+  "full_text": "This is our glass. On this American life, one thing we like is a good mystery. Sometimes about really big things, but most times, the little mysteries are the best. Our lost and found is currently filled with pants. I don't know, I've never seen this happen. This is true. Mysteries of every size, each week, this American life, wherever you get your podcasts. Hey there, it's the NPR Politics Podcast, and we are doing something different today. As the House Select Committee investigating the January 6th insurrection concludes its public hearings for the summer, we examine its work and what it revealed. I'm Tamara Keith, and this is an NPR Politics Podcast special. We'll explore the role then President Trump played in what happened. President Trump summoned the mob, assembled the mob, and lit the flame of this attack. How Trump's inner circle pressured the Department of Justice to overturn election results. Somebody should be put in charge of the Justice Department who isn't frightened of what's going to be done to their reputation. The House Select Committee looking into the January 6th insurrection held eight hearings this summer. Over the next hour, we'll distill the testimony and evidence they presented and examine what might come next for former President Trump, his allies, and for American democracy. Before these hearings began, many people thought they knew what happened on January 6th. After all, we covered it all live on the radio as it happened. There are hundreds and hundreds of people streaming up the Capitol, also potentially, have onto the grounds earlier they knocked down a small fence to come onto the ground. This was restricted to the area, but no longer. But the hearings have exposed more detail about what happened that day. We love Trump! We love Trump! We love Trump! Mike Pence, I hope you're going to stand up for the good of our constitution and for the good of our country, and if you're not, I'm going to be very disappointed in you. I will tell you right now. And in the weeks leading up to the riot. We were getting ready to win this election. Frankly, we did win this election. That's election night 2020. It was as shocking as it was absurd. He hadn't won. The race was still too close to call, but it wasn't looking good for Trump. Fox News had already called Arizona, typically red Arizona, for Joe Biden. Rather than acknowledge the possibility he had lost, Donald Trump declared victory at the White House. He had been laying the groundwork to do this for months, really years, with unfounded claims of fraud. The committee played audio of Trump advisor Steve Bannon, who before the election even happened, predicted Trump would allege it was stolen, no matter what. What Trump's going to do is clear victory, right? He's going to clear victory, but that doesn't mean he's going to win, right? He's going to say he's going to win. So if Trump is, if Trump is losing by 10 or 11 o'clock at night, it's going to be even crazy. No, because he just sit right there and said they stole it. Never mind what Trump was saying, ballots continued to be counted into the weekend. And the Saturday after election day, it was over. Joseph R. Biden of Delaware is now president-elect of the United States with the parent award Donald Trump, along with his allies and supporters, became fixated on stopping Biden from assuming office. It was a desperate scramble to alter reality, even as states certified their results. And when the conventional legal challenges failed, Trump and those working to keep him in office went to extreme measures. It all culminated on January 6, 2021. The date Congress was to certify Joe Biden's victory. Trump held a rally near the White House, doubling down on the lie that the election had been stolen. Now it is up to Congress to confront this egregious assault on our democracy. And after this, we're going to walk down, and I'll be there with you. We're going to walk down, we're going to walk down, anyone you want, but I think right here we're going to walk down to the Capitol. And we're going to cheer on our brave senators and congressmen and women, and we're probably not going to be cheering so much for some of them. That rally was meant to pressure lawmakers, and then vice president Mike Pence to halt the process of the normal transition of power. With the president wanted the vice president to do was not just wrong. It was illegal and unconstitutional. That's why I'm in Congresswoman Liz Cheney, vice chair of the select committee. And one of its only two Republicans, through these hearings, key details have been filled in. We've learned a lot about what was happening outside of the public eye. What Trump knew, and said, and what he did. I want to bring in NPR's Claudia Grasalas, who covers Congress, hey, Claudia. Hi, Tim. And NPR's Carrie Johnson, who covers the Justice Department. Hey there, Tim. So Carrie, illegal and unconstitutional, in the words of Liz Cheney. What was the idea here? What did Donald Trump want the vice president to do on January 6th? Donald Trump won and vice president Mike Pence to overthrow the election results. Basically mirroring an argument we've heard from a Trumpet legal advisor, John Eastman, that a federal judge has said more likely than not, amounted to a violation of criminal law, of obstruction of Congress. He wanted Mike Pence to cast doubt on certain electors in certain states, throw out those electors, and make it easier to substitute a phony slate of electors for those legitimate votes. Claudia, when President Trump told his supporters to go to the Capitol, including people who were armed, they did. Who was in that crowd? They included regular people. They included right-wing extremists. This includes members of the proud boys, of the oath keepers. People we saw armed with bear spray and using flagpoles as weapons. And as we've learned now through these hearings, some in that crowd were armed with AR-15 rifles, glock pistols. And we've also learned brass knuckles, knives, other sorts of weapons were in that crowd carried by these rally goers who later became rioters. Some were organized, some were not. And one of the things we learned in testimony from Cassidy Hutchinson, this is the former aide to Trump chief of staff, Mark Meadows, is that those in the crowd that were armed, that then President Trump knew, but he said, let them through, they're not here to hurt me. Another big revelation from these hearings is that the president really did want to march to the Capitol with these rally goers. We heard from one White House security official, whose voice was disguised, about why they didn't want to let the president do that. One, I think the actual physical feasibility of doing it, and then also, we all knew what happened to him, what that meant, that this was no longer a rally, that this was going to move to something else if you physically want to the Capitol. I don't know if you want to use the word instruction, could whatever, we all knew that this would move from a normal democratic public event into something else. And as rioters descended on the Capitol to disrupt the proceedings, looking for members of Congress, looking for the vice president, there were real worries among those present that they could lose their lives. One of the revelations we heard was actual audio from Mike Pence's security detail, raising concerns about members of the public rioters coming in the path there was smoke of unknown origin, and we heard that some of those security detail members feared for their own lives, and were calling out to their family members to possibly say goodbye. We also learned in the last set of hearings that Trump didn't want to act to stop it, that he spent the day watching the attack on TV and calling lawmakers to pressure them to halt certification, even as even as the riot was unfolded. Trump White House counsel Pat Cipolloni testified to the committee that a long list of people inside the White House, including Cipolloni, were desperately trying to get the president to tell these rioters to back down. The one person in the White House who was none on that list was the president himself, Donald Trump. Instead, Trump sent a tweet about Mike Pence while Pence was actively in danger, hiding in the U.S. Capitol. Trump also called senators to try to further this election scheme, and we know as well that he called Rudy Giuliani, or had at least two phone calls with Rudy Giuliani, his lawyer. Yeah, ain't cluddy yet. He was calling members of Congress. We know that, and we know that in more detail now. Exactly. We know between these hours, this 187 minutes as members of this panel have dubbed it, that then President Trump was largely out of sight. He was not photographed, and there's gaps in logs in terms of exactly who he called, which senators did he get in touch with? And so, yes, it wasn't until he sent out a tweet around 417 PM that we heard from him again in terms of addressing this crowd. And 417, it's notable that that was after federal law enforcement had begun arriving at the Capitol after backup was on the way, and that is when Trump tweeted this video, finally telling the rioters to go home, but also expressing love for them. We have to have peace, so go home, we love you, you're very special. People in the White House had been begging him to do something, begging him to do something, but Eric Hirschman, another White House official at the time basically said getting Trump to do much of anything that day was emotionally draining for the White House staff, and they could hardly get him to do anything. They themselves were drained while members of Congress and the Vice President were still in danger in the Capitol. Trump didn't call the Pentagon, Trump didn't call the Justice Department, he didn't call the FBI. Instead, it seemed he had conversations with Rudy Giuliani and various senators. And at one point, we heard GOP leader Kevin McCarthy called in to son-in-law Jared Kushner. He was scared as the way Jared Kushner described him, desperate for help as they were under attack. Yes, there was begging and pleading from all corners, from Fox News personalities, from his own children. I mean, the list is basically everyone inundated, yes. So once that tweet was finally sent, people did start going home, including former cabinet company worker Steven Ayers, who testified that he went to the Capitol because Trump told him to go and left when Trump put out that video saying to go home. It's as soon as that come out, everybody started talking about it, and it seemed like it started to disperse some of the crowd, obviously, you know, once we got back to the hotel room, we seen that it was still going on, but it definitely disperseed a lot of the crowd. And did you leave at that point? Yeah, we did. Yeah, we left. But Trump wasn't done. He later tweeted, quote, these are the things and events that happen when a sacred landslide election victory is so unceremoniously and viciously stripped away from great patriots who have been badly and unfairly treated for so long. Go home with love and in peace. Remember this day forever, exclamation point. Whatever Trump and his supporters thought marching on the Capitol would accomplish, it failed. The Electoral College ballots had been protected, democracy had survived barely, and in the early morning hours of January 7, Congress finished its work. The whole number of electors appointed to vote for president of the United States is 538. Within that whole number, a majority is 270. The votes for president of the United States are as follows. Joseph Arbide in junior of the state of Delaware has received 306 votes. Donald J. Trump of the state of Florida has received 232 votes. The announcement of the state of the vote by the president of the Senate shall be deemed a sufficient declaration of the person's elected president and vice president of the United States. All right, let's take a quick break and when we get back, the stew of conspiracy theories and bizarre legal tactics that led up to January 6. Every episode of It's Been a Minute, NPR's What's Happening in Culture Podcast starts by asking three questions. Who? How? Why now? If the culture's asking it, we're talking about it. At NPR, we stand for your right to be curious and indulge your cultural curiosity. Follow It's Been a Minute, wherever you get your podcasts and we'll break down the zeitgeisty topics that are feeling your feed. And we're back. Let's talk more about what we've learned from the House Select Committee investigating the January 6 insurrection. From election day forward, there was a mad scramble by former president Trump and an ever shrinking circle of advisors and lawyers to overturn the results of a free and fair election that he lost. NPR Congressional Correspondent Claudia Grisales is still with us, as is NPR's Carrie Johnson, who covers the Justice Department. And let's bring in NPR National Political Correspondent, Mara Lyson. Hey, Mara. Hi there. So I want to step back for just a second. Over the past two months, there have been eight hearings, hours of testimony from the House Select Committee on January 6. But this has been unlike any congressional hearing, I think any of us have covered before. Yeah, it's really been different. It's had an incredibly carefully produced presentation with videos, with a real narrative. This was a committee that was absolutely determined to communicate the narrative of what happened on January 6 and Trump's responsibility on that day to the American people. And I think that they succeeded in telling a story about Trump's involvement in January 6 and the insurrection at the Capitol. It remains to be seen what the political effects will be, but there's no doubt that they've told a clear and compelling narrative what the political effect of that will be remains to be seen. And we will get to that later. But I also want to just address something, which is that these hearings have been quite one-sided. And that's because the Republican leader in the House, Kevin McCarthy, named members to the committee, who had been actively involved in trying to overturn the election results. So House Speaker Nancy Pelosi rejected them. And then rather than name different Republicans, McCarthy withdrew his party from the committee entirely. Right, Claudia? Right exactly. He wanted to include two members in that list, Jim Jordan of Ohio and Jim Banks of Indiana, on that committee. And House Speaker Pelosi said, nope, I'm not going to accept these folks. You're going to have to pick two others. McCarthy said, well, then we're boycotting the whole thing. And that left Pelosi with this very decisive moment to name her own Republicans to the committee. And so she named Liz Cheney, the Wyoming Republican who had been ousted from her number three leadership posts with Republicans in the House and Adam Kinzinger from Illinois. And when we look at how this committee has played out now, they have been some of the toughest voices in these hearings. And obviously, Cheney has played a very big role in its leadership. Over the course of the hearings, the committee spent a lot of time establishing a basic but key fact, which is that Trump lost the election. And he knew it because everyone from junior press assistance to the White House Council to the Attorney General Bill Barr told him so. And repeatedly, Carrie, yeah, the bill bar testimony in particular, something the committee has gone back to repeatedly in part because Bill Barr is not a shrinking violet. As Liz Cheney said, and Bill Barr is a rock ribbed Republican. He's about as conservative as they come. He said repeatedly that he looked into all of these allegations of fraud that Trump and his allies were making after the election. And he called most of those allegations a word I can't use on the radio. It's a barnyard epithet and not good. Well, there you go. Yes. Barr said moreover that where there might have been very minor cases of fraud, nothing that would have affected the outcome of the federal election. Now as a legal matter, there could be an argument that Trump would make that he still continue to believe this fanciful baseless theory about election fraud. But you can't say he wasn't told again and again by Republicans in his own administration. Right. Trump really never did accept that he had lost the election. He never moved on and instead he and this motley crew of lawyers and advisers jumped from one conspiracy theory to the next. And you know, it can be really hard to follow the thread on these theories themselves, you know, about allegedly hacked voting machines and foreign intelligence operations and just really wild stuff. But they are all unfounded. And yet as the committee presented in detail, that did not stop Trump and his allies from applying pressure to people up and down the government from county election workers and volunteers to the acting US attorney general to the vice president of the United States to somehow try to change the outcome. And I think this point was illustrated early on in the hearings when we heard from Bill Steppian, the former Trump campaign manager who talked about team normal versus team crazy. And this was team crazy fueling these ideas of conspiracy theories that fueled this effort to try and overturn the elections results. You know, one thing that stands out from all of this and we're going to hear a lot more of these voices as we go, but almost everyone testifying was a Republican. And everyone testifying, Kerry, was a supporter at one time of Donald Trump. Yeah, not just Republicans, people who work closely with the former president in the White House and outside on his campaigns, writing to each other in text messages, saying to this committee and videotaped and audio tape depositions that they believed in small ways and large ways that Trump was responsible for what happened for the violence that occurred at the Capitol on January 6th. So team, help me run through some of the various efforts in these months between election day and January 6th that Trump and his allies took. So let's start. First, there were legal challenges. Like, at least at the beginning, pretty traditional legal challenges that you might expect after an election. Well, somewhat, maybe the first couple. What's notable here is that I think people close to a former president, Trump, and Trump himself filed something like 62 lawsuits. They lost nearly everyone, virtually everyone, including the lawsuits that were heard by Trump appointees to the federal bench. At one point when members of what witnesses have been calling team crazy, reach the White House Council's office and we're asserting that the Justice Department should file more lawsuits and all these other people should file more lawsuits and directly go to this Supreme Court and all of this other stuff. Former White House official Eric Hirschman said, are you trying to tell me that judges were biased in every single case here against us? Even the judges that we appointed, the matter speaks for itself. And then there was also this effort to prevent states, including Georgia from certifying the election results. And there was this call that the president made to the Secretary of State in Georgia, Brad Raffinsberger. So, look, all I want to do is this, I just want to find 11,780 votes, which is one more that we have because we won the state. But he didn't win the state and Claudia, we also heard from state officials in Pennsylvania and Arizona and very memorably election workers in Georgia whose lives had been upended by conspiracy theories. Right, we heard from Shea Moss, this is the Fulton County election worker who was working at the time Trump called her out by name multiple times in public. She and her mother had to go into hiding because of the threats they faced and she gave this very heartbreaking testimony before the committee in one of these public hearings. And this is a result of these threats that she and her mother faced from Trump and his allies. And then we also heard from Arizona how Speaker Rusty Bowers, this is a Republican about the pressure and threats he and his family faced from Trump and his allies with protesters showing up to his neighborhood, blasting music, approaching a neighbor with a weapon at one point. But he said he told Trump he would not break his oath and he described what he saw as the Constitution as being divinely inspired. And then Carrie, I want to turn to another tentacle of this, which is the pressure that was applied to the Justice Department to investigate, to find fraud that didn't exist, to maybe seize voting machines or the very least, raise enough suspicions to let someone else seize voting machines. Yeah, there was remarkable testimony by the number two at the time official at the Justice Department at the end of the Trump era, where he said President Trump said to him, you know what, just say the election was corrupt and leave the rest to me and the Republican congressman on my side. That was absolutely remarkable testimony. We also heard from the former Acting Attorney General Jeff Rosen, Jeff Rosen says President Trump badgered him nearly every day since he took office in late December up until the insurrection, except for Christmas and New Year, sometimes there were late night demands to appear at the White House to bat down new conspiracy theories from President Trump and his advisors and Jeff Rosen testified memorably that the President wanted to install one of Rosen's own underlings, somebody Rosen and others considered to be unqualified, a man named Jeffrey Clark, who was an environmental lawyer, to actually lead the Justice Department because the President thought that Jeff Clark would do what Rosen, Richard Donohue and other DOJ officials would not. We now know, of course, Jeff Clark has been the subject of a search warrant from federal agents and he's under a criminal investigation. Let's jump back in time just for a second here. By December 11th, all 50 states had certified the results of the election, and that was then going to be headed to Congress to finalize. But Trump's team wasn't done. On December 18th, there was this fateful meeting that we learned about in the hearings. It was an hour's long, very contentious meeting at the White House, where Trump was trying to find a way to get around his loss. Right. And the way that he decided to try was to come up with these false slates of electors. Electors are actual people who represent the majority vote in each state. And the governor and the legislature approves them based on the will of the voters in that state. He decided that in some of these battleground states that his supporters would just name themselves electors, and they created these false slates of electors. They actually registered them in some cases with the National Archives. The idea was that if you had these false slates of electors, in other words, they would be alternative slates to the slates that have already been sent to Congress, if you had that you would in effect force Congress to vote, to choose between the legitimate slates and these false pro-Trump ones. That is the one, one of the very few situations that would force Congress to actually choose who won the election. And if Congress were to choose, Republicans would presumably Republicans would have chosen the false pro-Trump slates of electors. It never got to that, but that was the end game as Trump conceived of it. But for this plan to work, Vice President Mike Pence would have had to have been on board. He wasn't, but the pressure on him was intense. Greg Jacob, a lawyer for the then Vice President, explained in testimony before the committee that what Trump wanted would have been unconstitutional, that Pence just couldn't do it. No Vice President in 230 years of history had ever claimed to have that kind of authority, hadn't claimed authority to reject electoral votes, had not claimed authority to return electoral votes back to the states. In the entire history of the United States, not once had a joint session, ever returned electoral votes back to the states to be counted. Yeah, in fact, Pence and his legal advisors reached out to some experts, people like retired federal judge Michael Ludig, another icon of the conservative movement. Ludig told Pence, advised Pence and his lawyers there was no way they could do this. In fact, that the Vice President's role is supposed to be ceremonial or ministerial. Pence did not have the power to do this, and he produced a legal memo to backpence up on that issue. And had Pence done it, Ludig said it would have been a full-blown constitutional crisis. No doubt about it. Ludig has been out there warning about the danger and the persistent continuing danger to these kinds of ideas. So Claudia, there was sort of a plan B or C or D or F. I'm not sure what where it was. But after that late-night meeting, that knockdown drag-out fight on December 18th between team crazy and team normal, as some White House officials described it, in the early morning hours of December 19th, President Trump tweeted, and I'm quoting here, statistically impossible to have lost the 2020 election, big protest in DC on January 6th. Be there will be wild exclamation point. And that is a key date in the whole process. And Claudia, the House Committee has honed in on this tweet as part of their case against Donald Trump. Right. Some would argue that tweet is what sealed the fate for the attack on the Capitol on January 6th. This is an important day. It is set by law as the date Congress would gather, count the votes of the Electoral College, and it is supposed to be purely ceremonial. But Trump wanted it to be something more as we've heard. He targeted the Electoral Count Act and saw a weakness there to try and force then by President Mike Pence to try and overturn the results out of this constitutional role that he was assigned through this and instead try and stop this certification. You know, the Committee very, very assertively presented evidence that groups, right-wing groups, militias, people involved in the oath keepers, the proud boys, and other movements we've been hearing so much about since January 6th. They interpreted that tweet as a call to arms and they used conservative social media in other sites to start planning for that day. Having what became a violent and deadly day at the U.S. Capitol. Mara, I want to bring you back in here. At the time that all of this was happening, it could have seemed like a series of political stunts or, you know, just utterly absurd efforts to do something that would just on its face wasn't possible and made no sense in our constitutional system. And yet it seems as though these hearings are pulling it together in a way to say no, these weren't just stunts. This was an actual effort to do something. It was definitely an effort. It looked incompetent and bumbling at times, but the Trump team, the team crazy, whatever you want to call them, were pulling on every thread they could to see if they could unravel the election. What they've done. Now the Committee talked about this in their earlier hearings and we're going to see if they put this kind of narrative in their final report. The Committee says this kind of effort to undermine American democracy, to make it easy for one party to, in essence, rig an election or fix it even after the fact, is ongoing. And what you've seen, not just in these hearings, but also in all of these new laws that are being passed in states that have Republican majority state legislatures to make it harder to vote, to make it easier for the legislator to subvert the vote after the fact, to make it easier for Republicans to put their own partisans in charge of counting the vote and certifying the vote. So these challenges to free and fair elections in the United States are not over at all. As a matter of fact, I think they're just going to get more sophisticated and probably more competent and effective as we move forward. In a way, the former president opened the door to something that had been almost unthinkable in American politics, which was losing and then refusing to admit that you lost. All right, we're going to take another quick break. Claudio, thank you for your reporting. Great to be with you, thanks. Carrie and Mara, stay with us for a moment. When we come back, what do these hearings mean for the political ambitions of former president Trump, the state of American democracy? And could there be more criminal prosecutions? Every story from shortwave and peer science podcast starts with a question. Like, why do we have nightmares? How does AI affect my energy bill? At NPR, we are here for your right to be curious about the world around you. Follow shortwave wherever you get your podcast because the more you ask, the more interesting the world gets. And we're back. Still recapping the House Select Committee's investigation into the January 6th insurrection. And I want to bring in NPR senior political editor and correspondent Ron Elving. Hi, Ron. Good to be with you, Tam. Good to have you here. And Carrie Johnson and Mara Lyson are still here with us. Let us start with a huge question for all of you here. And one, I still have after all of these hearings. So they laid out a multi-pronged effort by Trump and his allies to reverse the results of the 2020 election. But did the committee explain to the American people how he actually planned to succeed at staying in power? Yeah, I think the committee explained how he planned to do it. It seemed kind of like a crazy half-baked plan. But he wanted to put pressure on Congress, whether it was through Vice President Pence or just the sheer power of the mob up there, that they would not certify the electoral college results that declared Joe Biden the winner of the election, that they wouldn't certify that. In some cases, he wanted the electoral count to go back to the states to prolong it, to just kind of play for time. So he could dig up something. He hadn't dug up any evidence of fraud up until now, but that's what he thought he could do. And he still hasn't. And he still hasn't. As a matter of fact, even recently, he's been asking states to do recounts even now. It's 2022. Yep. It's 2022. Ron. And back when we were still in January of 2021, we know that there were states around the country that had been closely divided, Pennsylvania, Georgia, others, where there were slates of what they were calling alternative electors. One could also call them fraud electors, who were putting themselves forward and saying, hey, we'll go to the state capital and vote on the electoral college. We'll offer ourselves as an opportunity for the state legislature and our state to decertify the results that have already been registered and do this all over again. So there was a connection there that never got made, but which obviously trumpened some of whatever we want to call them, team crazy. We're contemplating. I want to ask another end game question here. Vice chair of the committee, the committee's top Republican Liz Cheney said something that I think offers a clue. Can a president who is willing to make the choices Donald Trump made during the violence of January 6th ever be trusted with any position of authority in our great nation again? Well, that certainly is Liz Cheney's top goal. She believes that if Trump is somehow disqualified from running again, that American democracy will be a lot safer. There are people who think that Trump is without Trump is just as big a danger going forward, but there's no doubt that Liz Cheney set out to expose Donald Trump as being unfit. And I think that the January 6th hearings have dented Trump's image. I think he was an 800 pound gorilla when the hearings started. Now he's a 700 pound gorilla. He's still a pretty big gorilla. He commands a lot of support in the Republican Party, but you can see more and more Republicans being willing to speak out against him, not every candidate that he endorsed in primary races has won. So I think she succeeded. The question is, is that goal enough? Kerry, you cover the Justice Department. This would seem to offer another angle on this. A lot of these hearings seem to be laying the groundwork for criminal investigations. The Chair of the Committee, Mississippi Democrat Benny Thompson, seemed to suggest that it was necessary. If there's no accountability for January 6th, for every part of this scheme, I feel that we will not overcome the ongoing threat to our democracy. But what does accountability look like, Kerry? Well, we've got more than 850 people being prosecuted for the events of January 6th, already. A large number of them were at the Capitol that day, broke into the Capitol, ransacked the building, beat up Capitol police and DC police officers. But we do have some evidence that the Justice Department is working up from the ground level. There are two very important sets of criminal charges that deal with seditious conspiracy, a conspiracy to overthrow the government by use of force. And leaders of two right-wing groups, the proud boys and the oath keepers, are facing those seditious conspiracy charges. DOJ has gotten guilty police from some of those insiders. The casers are supposed to go to trial later this year and early next year. But Kerry, those are the highest level people who have faced consequences. Most of these people are regular guys like that cabinet factory worker that we heard from earlier. And yet there seem to have been no consequences thus far, legal consequences for former President Trump or a Rudy Giuliani or some of his closest allies who were involved in this effort. Do you think that it will get there? Or I'm sure you're asking, you're looking for signs. You know, we do have some signs. The Attorney General, Merit Garland, doesn't like to do a lot of public speaking earlier this year. He gave us an NPR me an exclusive interview where he basically said people are working 24-7 on this. This is the most urgent investigation in the history of the Justice Department. And that they are not going to shy away from cases that might have political implications or political overtones. That hasn't stopped the criticism. That hasn't stopped the pressure. Garland is under enormous pressure even from some people in the White House and their public statements and certainly from Democratic and Republican members of this committee. So much pressure, Tim, that Garland was asked about it at a press conference and he responded with some frustration. This is the most wide-ranging investigation and the most important investigation that the Justice Department has ever entered into. And we have done so because this effort to upend a legitimate election transferring power from one administration to another cuts at the fundamental of American democracy. We have to get this right. We have to get this right, he said, and he knows better than anybody that if you are actually going to investigate in a criminal way a former president of the United States and try to bring charges against that kind of person, you may not lose. It's just a fact that Justice Department is considering. That said, there are signs. There are signs that DOJ is moving up the ladder. We do have federal grand jury subpoenas to some of these fake electors in the States. We know that organizers and planners of the political rally that immediately preceded the assault on the Capitol have been subpoenaed by a federal grand jury at least one. The rally Alexander has testified for several hours before a grand jury here and we do know that some close Trump allies, people like Rudy Giuliani and Sidney Powell, lawyers who advance some of these theories for Trump, have been under investigation for semi-related matters. We haven't seen any public charges. There's no public accusations of wrongdoing in terms of indictments or criminal complaints, but those DOJ investigations are simmering beneath the surface. The question is, where are they going to lead and how quickly are they going to be resolved? Is this the thing where on the top of the water it just looks like a duck and underneath they're paddling like crazy or we just don't know? They're paddling like crazy, but tam lawyers who have worked inside the Justice Department people who have built these massive cases, maybe not at this level, but pretty big levels, say they are perplexed as to why we have not heard anybody from the Trump White House testify before a federal grand jury in some of these matters. They are perplexed about why we have seen no public signs that Justice Department says they're working. We're going to keep watching and asking questions and bird-dogging this issue. Ron Elving, how consequential have these hearings been? These hearings have been more consequential than expected, and you know how important expectations are in Washington. It's almost more important to exceed expectations than to do well, and they have clearly done so. The latest polling, including NPR, PBS, NewsHour, Marist Poll, show that more than half the country is paying some attention at least to the January 6th panel, and these prosecutorial presentations that they've made have been highly effective, everyone seems to agree about that. Relatively few Americans expected to see Trump indicted before these hearings began and six intends still don't, according to our poll, but half the country now says he should be. That may be the key takeaway from all of this, the pressure, if you will, preparing the landing strip for Merrick Garland to make his decision cannot be discounted. A lot of people have compared these hearings to the Watergate hearings, and it may be too early to make an actual comparison, but I'd like you to try anyway. One of the things about Watergate that was impressive was the way Howard Baker, who was the ranking Republican on that special committee in the summer of 1973, the way he stepped up, Howard Baker really sacrificed his own career as a aspiring Republican nominee for president back in that era, in order to do what he saw as the right thing and identifying what Richard Nixon had done that was an impeachable offense. We wondered if there would be anyone who could play that role in these hearings, and Liz Cheney clearly has. She's going to lose in all likelihood in her primary next month in Wyoming. That'll be the end of her congressional career at least for now, but she has made the same sort of sacrifice and I think had an extraordinary effect in terms of making these hearings effective and making them bipartisan and ultimately making them consequential. I guess we should say that Liz Cheney faces a primary challenge from a pro-Trump Republican who has many Trump allies working for her and in her corner, and Liz Cheney is suffering in the polls. The other Republican on that committee, Adam Kinzinger, is retiring and he's young. People who voted to impeach Trump over this have either retired or are being retired by primary challenges. Standing up to the former president who still carries a lot of weight in his party, Mara, it continues to be perilous for Republicans. There's no doubt that Donald Trump remains the dominant figure in the Republican Party. He was before these hearings. He remains that way after the hearings. But I would argue that his reputation has been diminished, but there's no doubt that Liz Cheney's goal, which was to unmask him as somebody who was unfit for office because he didn't want to abide by democratic rules and norms, tried to overthrow the government and refused a peaceful transfer of power, that he was unfit. And I think that I don't know how many voters she's convinced of that, but there's no doubt that Donald Trump's star has dimmed. You can just see it in the number of Republicans who are willing to say they don't want him to run again, who are willing to criticize him a little bit more loudly in public. And I think that that's significant. Yeah, I mean, there's been relatively little coordinated public defense of Trump as this arguably very one-sided hearing has gone forward. In part, that's because Republicans want to just say Republicans who are allied with Trump just want to say, oh, this is boring, this is a non-starter, don't worry, ignore this, everybody. But I guess I'm wondering, like, do we know whether it's breaking through? Well, we know it's breaking through in the poll data that Ron just cited, but what's really interesting about the Republican response to this? Yes, they decided to boycott the committee, but there's been no counter narrative. Only Donald Trump, in his tweets, has been insisting that this is a fake committee. He really won the election, but where is the course of Republicans saying that what Donald Trump did that day was just fine. You're just not hearing a counter narrative from the Republican Party. You are hearing that the committee is one-sided. There's no chance for cross-examination, but you're not hearing anyone say that the narrative the committee is producing is wrong. And there's another narrative where Donald Trump did everything right. You're just not hearing that. And yet, we are still seeing people today, this year, now, more than a year and a half into President Biden's term, who say the 2020 election was stolen. There are people running on that platform in the midterms for congressional races, for Secretary of State, for governors. There are actual insurrectionists who will be on the ballot in November. And as committee member Republican Adam Kinzinger of Illinois argued, this is not over. The forces Donald Trump ignited that day have not gone away. The militant, intolerant ideologies, the militias, the alienation, and the disaffection, the weird fantasies and disinformation. They're all still out there, ready to go. That's the elephant in the room. Kerry, the guard rebels held. They held, but barely Tim, if President Trump had different people in power at the Justice Department, people who would have been to his will, I'm not at all clear that we would be talking about this situation in this way today. And in fact, to the extent that lessons have been learned by people close to President Trump, there's already a lot of reporting that he's thinking about more loyal people for these jobs in the Justice Department, the intelligence community, and elsewhere in the government. If he runs again and in fact wins, the other principle that's on my mind right now is one we've kind of taken for granted. One that no person is above the law, and we've seen the Justice Department not prosecute someone who's a sitting president because they're a sitting president, that's basically what happened in the Robert Mueller investigation into the Russia matters during the Trump administration. Now the question is, Trump has not faced at least not yet any consequences for the Mueller probe. He was impeached twice. And including once over the events of January 6th, and it didn't go anywhere, the open question now is, if there is a criminal case to be made, if against the former president, will this Justice Department have the medal to do it and have the resources to do it? So Ron, to end here, what is the ultimate impact of January 6th in the way U.S. democracy functions? As the U.S. learned lessons, are America's institutions resilient enough to withstand this kind of pressure in the future? There is a positive story to take away from this, and it has far more to do with these hearings and some of the other reactions we've been talking about. The agreement of senators, which may actually change the law, to reform the Electoral Count Act, this ancient daughtering compromise from the 19th century that was still around to create this opportunity for Trump to do this on January 6th, 2021. Because there was ambiguity in that law, you're saying that there is now an effort, a foot, a bipartisan effort to get rid of the ambiguity. That's right. We have something from Senator Collins and Senator Manchin that looks like it might be able to get to 60 votes in the Senate. And if so, that is a particular mess that has plagued the dynamics, if you will, the mechanics of presidential elections for 150 years. We could get rid of that. That would be a very big plus, but that's not ultimately the most important thing. The most important thing is to restore confidence in the American public that their votes are being accurately counted, that no one can steal an election in a state let alone in the whole country. And that faith was lost because it was undermined by essentially one man and all the people that he motivated to help him. That needs to be corrected so the wound that was inflicted on January 6th can be healed. And insofar as we see that going forward, that is a positive story out of all of this. We're going to leave it there for now. Many thanks to you three, Ron Elving, Marlaison and Carrie Johnson, and to Claudia Grossellis for joining us earlier. And there will be more on this front, come September. The committee announced they're taking August to interview more people, gather more evidence and more hearings are to come. Dores have opened, new subpoenas have been issued, and the dam has begun to break. In the meantime, you can get more political insight and information each day on the radio head to stations.npr.org or just ask your smart speaker to play in PR. Our executive producer is Muthani Maturi, our editors are Eric McDaniel, Krishnadev Calamer and Arnie Cypole. Our producers are Casey Morrell, Elena Moore and Lexi Shapittle. Maya Rosenberg is our intern, and our engineer is Jay Ciz, thanks to Brandon Carter. I'm Tamara Keith and thank you for listening to the NPR Politics Podcast. See you in September. On consider this NPR's afternoon news podcast, we cover everything from politics to the economy to the world, but every story starts with a question. And NPR, we stand for your right to be curious to make sense of the biggest story of the day and what it means for you. Follow consider this wherever you get your podcasts."
+}

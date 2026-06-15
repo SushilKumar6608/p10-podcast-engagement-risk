@@ -1,0 +1,4828 @@
+{
+  "language": "en",
+  "language_probability": 0.949,
+  "duration_sec": 3881.14,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.0,
+      "text": "Hi, I'm Neera Scrum, Madison, Wisconsin. I would like to share my subscription for NY Times with my family members."
+    },
+    {
+      "start": 8.0,
+      "end": 14.0,
+      "text": "I should be able to share recipes from NYT cooking and wire culture articles for athletic articles."
+    },
+    {
+      "start": 14.0,
+      "end": 20.0,
+      "text": "We are a family of four. I would like them to have access to the subscription, too. Thank you."
+    },
+    {
+      "start": 20.0,
+      "end": 24.0,
+      "text": "Neeraj, we heard you. It's why we created the New York Times Family subscription."
+    },
+    {
+      "start": 24.0,
+      "end": 28.0,
+      "text": "One subscription up to four separate logins for anyone in your life."
+    },
+    {
+      "start": 28.0,
+      "end": 32.0,
+      "text": "Find out more at NYtimes.com slash family."
+    },
+    {
+      "start": 37.0,
+      "end": 42.0,
+      "text": "From the New York Times, this is the interview. I'm Lulugar, Cienovaro."
+    },
+    {
+      "start": 43.0,
+      "end": 46.0,
+      "text": "Hamas is attacked in Israel on October 7th."
+    },
+    {
+      "start": 46.0,
+      "end": 53.0,
+      "text": "And Israel's nearly two-year war in Gaza have convulsed not only the region, but America itself."
+    },
+    {
+      "start": 54.0,
+      "end": 61.0,
+      "text": "Here in the US, arise in anti-Semitism and questions around how criticism of Israel relates to anti-Semitism,"
+    },
+    {
+      "start": 61.0,
+      "end": 71.0,
+      "text": "have become central to debates around free speech, immigration, national security, and fundamentally what it means to feel safe and welcome in this country."
+    },
+    {
+      "start": 73.0,
+      "end": 79.0,
+      "text": "Navigating all those debates is Jonathan Greenblatt. He's the head of the Anti-Defamation League or ADL."
+    },
+    {
+      "start": 80.0,
+      "end": 89.0,
+      "text": "Founded more than a hundred years ago, the ADL's stated mission is to, quote, stop the defamation of the Jewish people and to secure justice and fair treatment to all."
+    },
+    {
+      "start": 90.0,
+      "end": 98.0,
+      "text": "Under Greenblatt's decade-long tenure, the ADL has tracked a precipitous rise in anti-Semitic incidents across the country."
+    },
+    {
+      "start": 98.0,
+      "end": 104.0,
+      "text": "At the same time, pro-Palestinian advocates and others, within and outside the Jewish community say,"
+    },
+    {
+      "start": 104.0,
+      "end": 111.0,
+      "text": "the organization has entered the political fray in ways that put it intention with its founding civil rights mission."
+    },
+    {
+      "start": 111.0,
+      "end": 118.0,
+      "text": "I also wanted to ask Greenblatt about the war and how critics of the Israeli government, including some Jews, talk about it."
+    },
+    {
+      "start": 119.0,
+      "end": 123.0,
+      "text": "Here's my conversation with the ADL's Jonathan Greenblatt."
+    },
+    {
+      "start": 128.0,
+      "end": 131.0,
+      "text": "Thank you so much for joining the interview. I'm so glad you're here today."
+    },
+    {
+      "start": 131.0,
+      "end": 133.0,
+      "text": "Thank you so much for having me, Lulu."
+    },
+    {
+      "start": 133.0,
+      "end": 142.0,
+      "text": "I want to start with a big question that I know you think about a lot, which is, what is the situation in your estimation for Jews in America right now?"
+    },
+    {
+      "start": 142.0,
+      "end": 147.0,
+      "text": "I think this is a time of great concern for Jews all over the United States."
+    },
+    {
+      "start": 147.0,
+      "end": 154.0,
+      "text": "You know, at ADL, we track anti-Semitism, we measure attitudes, and we also track incidents."
+    },
+    {
+      "start": 154.0,
+      "end": 158.0,
+      "text": "And we've never really seen a time like this, at least not in recent memory."
+    },
+    {
+      "start": 158.0,
+      "end": 167.0,
+      "text": "So on the one hand, elevated our intense anti-Semitic attitudes as a percent of the population have more than doubled in the last five years."
+    },
+    {
+      "start": 167.0,
+      "end": 169.0,
+      "text": "And we also track incidents."
+    },
+    {
+      "start": 169.0,
+      "end": 183.0,
+      "text": "What I can tell you is, last year, 2024 was the worst year we had ever recorded in terms of acts of harassment, vandalism, and violence directed at Jewish people or Jewish institutions."
+    },
+    {
+      "start": 183.0,
+      "end": 189.0,
+      "text": "That was the fifth time in the last six years that we've broken a new record."
+    },
+    {
+      "start": 189.0,
+      "end": 198.0,
+      "text": "And if I look back over the 10 years since I became ADL CEO, the numbers up 10X where it was when I started on the job."
+    },
+    {
+      "start": 198.0,
+      "end": 205.0,
+      "text": "That's why I wanted to have you here today because you have been in charge of the ADL since 2015."
+    },
+    {
+      "start": 205.0,
+      "end": 210.0,
+      "text": "And this is a moment in America where anti-Semitism is up."
+    },
+    {
+      "start": 210.0,
+      "end": 213.0,
+      "text": "It's an increasing problem. It's at the center of our politics."
+    },
+    {
+      "start": 213.0,
+      "end": 220.0,
+      "text": "It's at the center of debates about hate, free speech, and, of course, Israel and the war and Gaza."
+    },
+    {
+      "start": 220.0,
+      "end": 225.0,
+      "text": "I'd like to understand, though, first, a little bit about you and how you came to this work."
+    },
+    {
+      "start": 225.0,
+      "end": 226.0,
+      "text": "Sure."
+    },
+    {
+      "start": 226.0,
+      "end": 227.0,
+      "text": "You grew up in Connecticut."
+    },
+    {
+      "start": 227.0,
+      "end": 228.0,
+      "text": "It's true."
+    },
+    {
+      "start": 228.0,
+      "end": 229.0,
+      "text": "A little town in Connecticut."
+    },
+    {
+      "start": 229.0,
+      "end": 233.0,
+      "text": "Can you just tell me a little bit about your experience as a young Jewish person there?"
+    },
+    {
+      "start": 233.0,
+      "end": 239.0,
+      "text": "Yeah, I was born in New Haven and raised in Trumble, Connecticut, which is a nice but somewhat non-descript place."
+    },
+    {
+      "start": 239.0,
+      "end": 241.0,
+      "text": "There was a Jewish population not too big."
+    },
+    {
+      "start": 241.0,
+      "end": 248.0,
+      "text": "And, you know, anti-Semitism, I mean, I experienced some of it where I had pennies thrown at me in middle school."
+    },
+    {
+      "start": 248.0,
+      "end": 256.0,
+      "text": "And I'd comments made to me in high school by people who I didn't like and sometimes even friends might say something like,"
+    },
+    {
+      "start": 256.0,
+      "end": 259.0,
+      "text": "oh, you really jude me down."
+    },
+    {
+      "start": 259.0,
+      "end": 265.0,
+      "text": "So I had comments like that in moments like that, but it was not the foremost thing in my life."
+    },
+    {
+      "start": 265.0,
+      "end": 271.0,
+      "text": "However, I'm the grandson of a Holocaust survivor from Germany and all my grandparents were from Europe."
+    },
+    {
+      "start": 271.0,
+      "end": 277.0,
+      "text": "All came to the United States fleeing persecution, seeking opportunity, you know, wanting refuge."
+    },
+    {
+      "start": 277.0,
+      "end": 280.0,
+      "text": "So for me, anti-Semitism wasn't in the foreground."
+    },
+    {
+      "start": 280.0,
+      "end": 283.0,
+      "text": "It was always in the background, I would say."
+    },
+    {
+      "start": 283.0,
+      "end": 286.0,
+      "text": "Did you grow up with a strong sense of your Jewish identity?"
+    },
+    {
+      "start": 286.0,
+      "end": 294.0,
+      "text": "Oh, yes. I grew up in a home that wasn't overly religious, but we were very sort of Jewishly identified."
+    },
+    {
+      "start": 294.0,
+      "end": 297.0,
+      "text": "I went to synagogue. I was bar mitzvah."
+    },
+    {
+      "start": 297.0,
+      "end": 302.0,
+      "text": "I grew up in a very Zionist home, right, very supportive of the state of Israel."
+    },
+    {
+      "start": 302.0,
+      "end": 308.0,
+      "text": "But for me being Jewish was always something I did sort of behind the scenes at home."
+    },
+    {
+      "start": 308.0,
+      "end": 312.0,
+      "text": "It was never part of my public life until I took this job."
+    },
+    {
+      "start": 312.0,
+      "end": 314.0,
+      "text": "Yeah, to do a little bit of your bio."
+    },
+    {
+      "start": 314.0,
+      "end": 317.0,
+      "text": "After college, you worked in both the public and private sectors."
+    },
+    {
+      "start": 317.0,
+      "end": 320.0,
+      "text": "You started a bottled water company."
+    },
+    {
+      "start": 320.0,
+      "end": 324.0,
+      "text": "You worked in tech and then you went to the Obama administration."
+    },
+    {
+      "start": 324.0,
+      "end": 327.0,
+      "text": "And in 2015, as we mentioned, you were hired to lead the ADL."
+    },
+    {
+      "start": 327.0,
+      "end": 331.0,
+      "text": "And you took over from Abe Foxman who had led that organization for a long time."
+    },
+    {
+      "start": 331.0,
+      "end": 333.0,
+      "text": "He was there for 50 years."
+    },
+    {
+      "start": 333.0,
+      "end": 339.0,
+      "text": "For listeners who don't know what the ADL is, how would you describe it?"
+    },
+    {
+      "start": 339.0,
+      "end": 343.0,
+      "text": "So the ADL is the oldest anti-hate organization in America."
+    },
+    {
+      "start": 343.0,
+      "end": 348.0,
+      "text": "It was founded in 1913 in the wake of the Leo Frank trial."
+    },
+    {
+      "start": 348.0,
+      "end": 355.0,
+      "text": "And at the time the United States, Jews suffered from what we might characterize today in our vernacular as systemic discrimination."
+    },
+    {
+      "start": 355.0,
+      "end": 357.0,
+      "text": "Couldn't work in any professions."
+    },
+    {
+      "start": 357.0,
+      "end": 358.0,
+      "text": "Couldn't go to university."
+    },
+    {
+      "start": 358.0,
+      "end": 361.0,
+      "text": "Couldn't go to many universities or their numbers were artificially kept down."
+    },
+    {
+      "start": 361.0,
+      "end": 364.0,
+      "text": "Couldn't get medical treatment at many institutions."
+    },
+    {
+      "start": 364.0,
+      "end": 367.0,
+      "text": "Couldn't buy homes in many places, went on and on."
+    },
+    {
+      "start": 367.0,
+      "end": 373.0,
+      "text": "And in that moment, this man Leo Frank, who came from New York, went down to Atlanta to manage a family business,"
+    },
+    {
+      "start": 373.0,
+      "end": 375.0,
+      "text": "was falsely accused of a crime."
+    },
+    {
+      "start": 375.0,
+      "end": 379.0,
+      "text": "The death of a girl that was found strangled to death in the building that he managed."
+    },
+    {
+      "start": 379.0,
+      "end": 384.0,
+      "text": "falsely accused, wrongly convicted, and then ultimately lynched."
+    },
+    {
+      "start": 384.0,
+      "end": 386.0,
+      "text": "He was hung from a tree by a mob."
+    },
+    {
+      "start": 386.0,
+      "end": 391.0,
+      "text": "And so in that moment, ADL was founded."
+    },
+    {
+      "start": 391.0,
+      "end": 395.0,
+      "text": "And what's interesting about the organization is when we were created,"
+    },
+    {
+      "start": 395.0,
+      "end": 400.0,
+      "text": "again, a hundred some ideas ago, they wrote a mission statement that we still used today."
+    },
+    {
+      "start": 400.0,
+      "end": 407.0,
+      "text": "That ADL was created to quote stop the defamation of the Jewish people and secure justice in virtue even to all."
+    },
+    {
+      "start": 407.0,
+      "end": 412.0,
+      "text": "So long before theories of intersectionality or notions of social justice were prevalent,"
+    },
+    {
+      "start": 412.0,
+      "end": 418.0,
+      "text": "the founders of ADL at a time when Jews in this country were a small minority still are,"
+    },
+    {
+      "start": 418.0,
+      "end": 424.0,
+      "text": "but were, you know, didn't have much cultural influence, didn't have much of political standing."
+    },
+    {
+      "start": 424.0,
+      "end": 429.0,
+      "text": "These people thought we will fight for ourselves and we will fight for others."
+    },
+    {
+      "start": 429.0,
+      "end": 433.0,
+      "text": "Jews can only be safe if everyone is safe."
+    },
+    {
+      "start": 433.0,
+      "end": 442.0,
+      "text": "Before we get to this moment, I do want to understand how the organization has changed over time or not during your tenure."
+    },
+    {
+      "start": 442.0,
+      "end": 447.0,
+      "text": "I looked at the ADL's annual audit of anti-Semitic incidents for 2016,"
+    },
+    {
+      "start": 447.0,
+      "end": 456.0,
+      "text": "which, as you mentioned, is one of the core functions you track what anti-Semitic incidents are happening and how many."
+    },
+    {
+      "start": 456.0,
+      "end": 460.0,
+      "text": "And topping the list at that time was the rise of the alt-right."
+    },
+    {
+      "start": 460.0,
+      "end": 467.0,
+      "text": "Looking from that period onwards, you start to see the focus of the audit's shift."
+    },
+    {
+      "start": 467.0,
+      "end": 477.0,
+      "text": "And one of the things that becomes part of what you start highlighting in these audits is anti-Israel sentiment on the left."
+    },
+    {
+      "start": 477.0,
+      "end": 479.0,
+      "text": "Can you explain why that was?"
+    },
+    {
+      "start": 479.0,
+      "end": 486.0,
+      "text": "Sure. So first of all, I don't think the audit has sort of altogether changed by any stretch of the imagination."
+    },
+    {
+      "start": 486.0,
+      "end": 489.0,
+      "text": "Like, I don't agree with that characterization."
+    },
+    {
+      "start": 489.0,
+      "end": 495.0,
+      "text": "The audit may evolve relative to the times and circumstances dictate that we respond to them,"
+    },
+    {
+      "start": 495.0,
+      "end": 499.0,
+      "text": "but we have a very rigorous methodological process."
+    },
+    {
+      "start": 499.0,
+      "end": 502.0,
+      "text": "I mean, we are very exacting what we count."
+    },
+    {
+      "start": 502.0,
+      "end": 506.0,
+      "text": "So someone says something happened, we don't report that."
+    },
+    {
+      "start": 506.0,
+      "end": 511.0,
+      "text": "An anti-Israel rally on its own, we don't count that."
+    },
+    {
+      "start": 511.0,
+      "end": 519.0,
+      "text": "We only count where we can determine with sufficient conviction that there was actual anti-Semitism."
+    },
+    {
+      "start": 519.0,
+      "end": 526.0,
+      "text": "So this is very important. I mean, I think last year we tracked over 5,000 anti-Israel rallies,"
+    },
+    {
+      "start": 526.0,
+      "end": 532.0,
+      "text": "the majority of which are not in the audit because we didn't see evidence of anti-Semitism at them."
+    },
+    {
+      "start": 532.0,
+      "end": 536.0,
+      "text": "So marching down the street and saying free Palestine is not anti-Semitic."
+    },
+    {
+      "start": 536.0,
+      "end": 545.0,
+      "text": "There is this fiction that ADL or other groups look at every instance where Israel is criticized and call that anti-Semitism."
+    },
+    {
+      "start": 545.0,
+      "end": 549.0,
+      "text": "That is not the case."
+    },
+    {
+      "start": 549.0,
+      "end": 553.0,
+      "text": "I want to absolutely dig into how you determine this."
+    },
+    {
+      "start": 553.0,
+      "end": 561.0,
+      "text": "I guess I just meant what was happening in the culture at that moment that brought these incidents to the forefront."
+    },
+    {
+      "start": 561.0,
+      "end": 563.0,
+      "text": "Well, I think one thing that we started to see."
+    },
+    {
+      "start": 563.0,
+      "end": 565.0,
+      "text": "Because there is a difference from what we saw earlier."
+    },
+    {
+      "start": 565.0,
+      "end": 573.0,
+      "text": "And I think there's a difference in the intensity and the pervasiveness of this sort of hate where people feel,"
+    },
+    {
+      "start": 573.0,
+      "end": 577.0,
+      "text": "and again, it's sort of a trend of the last decade, the last 10 years."
+    },
+    {
+      "start": 577.0,
+      "end": 580.0,
+      "text": "I think anti-Semitism has been normalized in the culture."
+    },
+    {
+      "start": 580.0,
+      "end": 587.0,
+      "text": "And I think people are now saying things and doing things in public spaces that just weren't the case."
+    },
+    {
+      "start": 587.0,
+      "end": 591.0,
+      "text": "So I would look back at a pivotal point as 2021."
+    },
+    {
+      "start": 591.0,
+      "end": 595.0,
+      "text": "So there wasn't Israeli action in Gaza."
+    },
+    {
+      "start": 595.0,
+      "end": 602.0,
+      "text": "And suddenly here you had Jewish people being attacked in broad daylight in response to that."
+    },
+    {
+      "start": 602.0,
+      "end": 608.0,
+      "text": "So I'm not talking about somebody vandalizing a synagogue in the middle of the night, although that's also reprehensible."
+    },
+    {
+      "start": 608.0,
+      "end": 613.0,
+      "text": "I'm not talking about breaking the window of a kosher restaurant against reprehensible."
+    },
+    {
+      "start": 613.0,
+      "end": 622.0,
+      "text": "But like right up the road from where we are in Times Square, a Jewish man was savagely beaten in broad daylight in public."
+    },
+    {
+      "start": 622.0,
+      "end": 625.0,
+      "text": "The only thing he was doing was walking."
+    },
+    {
+      "start": 625.0,
+      "end": 627.0,
+      "text": "And so that got our attention."
+    },
+    {
+      "start": 627.0,
+      "end": 629.0,
+      "text": "It seemed like something had changed."
+    },
+    {
+      "start": 629.0,
+      "end": 633.0,
+      "text": "Now, to be clear, like war is bad, you've covered it."
+    },
+    {
+      "start": 633.0,
+      "end": 635.0,
+      "text": "You know it better than I do."
+    },
+    {
+      "start": 635.0,
+      "end": 637.0,
+      "text": "All war is bad."
+    },
+    {
+      "start": 637.0,
+      "end": 643.0,
+      "text": "But it triggered something here kind of open season on Jews that we hadn't seen before."
+    },
+    {
+      "start": 643.0,
+      "end": 647.0,
+      "text": "What do you think the reason for that was?"
+    },
+    {
+      "start": 647.0,
+      "end": 652.0,
+      "text": "So I think number one, polarization and sort of cynicism,"
+    },
+    {
+      "start": 652.0,
+      "end": 654.0,
+      "text": "creating an environment where scapegoating happens."
+    },
+    {
+      "start": 654.0,
+      "end": 657.0,
+      "text": "And Jews play this perennial role as the scapegoat."
+    },
+    {
+      "start": 657.0,
+      "end": 660.0,
+      "text": "It's lasted throughout the ages."
+    },
+    {
+      "start": 660.0,
+      "end": 664.0,
+      "text": "I think secondly, Lulu, extremists feel emboldened."
+    },
+    {
+      "start": 664.0,
+      "end": 670.0,
+      "text": "Extremists have increasingly feel emboldened, like they can move into the culture and they don't get called out."
+    },
+    {
+      "start": 670.0,
+      "end": 674.0,
+      "text": "And we see it particularly on the right where we've seen people with extreme right wing views,"
+    },
+    {
+      "start": 674.0,
+      "end": 676.0,
+      "text": "literally in positions of authority."
+    },
+    {
+      "start": 676.0,
+      "end": 684.0,
+      "text": "We've seen it on the left, where people with radical left wing views are sort of moving into, again, the sort of commentary it as well."
+    },
+    {
+      "start": 684.0,
+      "end": 686.0,
+      "text": "I think it's a very problematic."
+    },
+    {
+      "start": 686.0,
+      "end": 691.0,
+      "text": "And I think number three, social media has sort of whipped all of this up into a frenzy."
+    },
+    {
+      "start": 691.0,
+      "end": 695.0,
+      "text": "So those things together created very combustible conditions."
+    },
+    {
+      "start": 695.0,
+      "end": 702.0,
+      "text": "And I think that continues to create a very fragile, dangerous environment today."
+    },
+    {
+      "start": 702.0,
+      "end": 709.0,
+      "text": "I mean, what you're describing, of course, only got more intense after the events of October 7th,"
+    },
+    {
+      "start": 709.0,
+      "end": 711.0,
+      "text": "the atrocities committed in Israel."
+    },
+    {
+      "start": 711.0,
+      "end": 714.0,
+      "text": "Israel's response in Gaza, what we've seen there."
+    },
+    {
+      "start": 714.0,
+      "end": 721.0,
+      "text": "It's turbocharged the debate about what anti-Semitism is and has turbocharged anti-Semitism itself."
+    },
+    {
+      "start": 721.0,
+      "end": 728.0,
+      "text": "When that happened on October 7th, understanding all this lead up that you had seen and been a part of."
+    },
+    {
+      "start": 728.0,
+      "end": 736.0,
+      "text": "Did you think at that point that what the ADL was going to be called on to do would be different or change in some way?"
+    },
+    {
+      "start": 737.0,
+      "end": 739.0,
+      "text": "Well, let me explain. I'll tell you what happened."
+    },
+    {
+      "start": 739.0,
+      "end": 745.0,
+      "text": "October 7th, of course, was a Saturday and there are six, seven hours ahead in the Middle East."
+    },
+    {
+      "start": 745.0,
+      "end": 750.0,
+      "text": "So it's the middle of the night in my phone rings, very unusual."
+    },
+    {
+      "start": 750.0,
+      "end": 754.0,
+      "text": "And I answer the phone. It's the woman who heads up my office in Jerusalem."
+    },
+    {
+      "start": 754.0,
+      "end": 759.0,
+      "text": "And she says, Jonathan, I'm in our bomb shelter in Modine."
+    },
+    {
+      "start": 759.0,
+      "end": 762.0,
+      "text": "There's thousands of missiles being fired at the country."
+    },
+    {
+      "start": 762.0,
+      "end": 765.0,
+      "text": "There are missiles and we put on CNN."
+    },
+    {
+      "start": 765.0,
+      "end": 767.0,
+      "text": "And it wasn't even being reported on CNN yet."
+    },
+    {
+      "start": 767.0,
+      "end": 770.0,
+      "text": "So we were confused. It's really going on."
+    },
+    {
+      "start": 770.0,
+      "end": 775.0,
+      "text": "But it became very clear because my phone was then buzzing and buzzing and buzzing."
+    },
+    {
+      "start": 775.0,
+      "end": 777.0,
+      "text": "That something really big was going on."
+    },
+    {
+      "start": 777.0,
+      "end": 780.0,
+      "text": "So I ended up going into the office. We halted it."
+    },
+    {
+      "start": 780.0,
+      "end": 785.0,
+      "text": "And we were fairly sort of overwhelmed and stunned."
+    },
+    {
+      "start": 785.0,
+      "end": 787.0,
+      "text": "I mean, it was terrifying."
+    },
+    {
+      "start": 787.0,
+      "end": 790.0,
+      "text": "But then what happened, Lulu was then in the afternoon."
+    },
+    {
+      "start": 790.0,
+      "end": 792.0,
+      "text": "We were getting different kind of reports."
+    },
+    {
+      "start": 792.0,
+      "end": 795.0,
+      "text": "I remember getting a call or text."
+    },
+    {
+      "start": 795.0,
+      "end": 800.0,
+      "text": "It was somewhere here in the city by NYU of like a rally,"
+    },
+    {
+      "start": 800.0,
+      "end": 806.0,
+      "text": "like a pro Hamas rally that was taking place, where people were cheering what had happened."
+    },
+    {
+      "start": 806.0,
+      "end": 809.0,
+      "text": "And then we started getting reports of similar things."
+    },
+    {
+      "start": 809.0,
+      "end": 815.0,
+      "text": "And then we started seeing all the tweets, all the posts, the hang glider emojis,"
+    },
+    {
+      "start": 815.0,
+      "end": 817.0,
+      "text": "the people celebrating."
+    },
+    {
+      "start": 817.0,
+      "end": 820.0,
+      "text": "And this was really astonishing."
+    },
+    {
+      "start": 820.0,
+      "end": 829.0,
+      "text": "Meaning what I had not seen up until that time was this like public outpouring of hate."
+    },
+    {
+      "start": 829.0,
+      "end": 831.0,
+      "text": "And that was really."
+    },
+    {
+      "start": 831.0,
+      "end": 834.0,
+      "text": "I think a lot of us in the Jewish community ask like what's going on?"
+    },
+    {
+      "start": 834.0,
+      "end": 836.0,
+      "text": "You know, what's the mood?"
+    },
+    {
+      "start": 836.0,
+      "end": 839.0,
+      "text": "I think people are still reeling from that today."
+    },
+    {
+      "start": 839.0,
+      "end": 841.0,
+      "text": "I know I am."
+    },
+    {
+      "start": 841.0,
+      "end": 850.0,
+      "text": "Did you feel like because of the severity of the reaction that you had to focus more on?"
+    },
+    {
+      "start": 850.0,
+      "end": 858.0,
+      "text": "Israel and did it change your perception of how you had to look at what was happening here in America?"
+    },
+    {
+      "start": 858.0,
+      "end": 859.0,
+      "text": "I wouldn't say that."
+    },
+    {
+      "start": 859.0,
+      "end": 860.0,
+      "text": "No."
+    },
+    {
+      "start": 860.0,
+      "end": 864.0,
+      "text": "So I wouldn't say that because what was happening there meant we had to change our approach here."
+    },
+    {
+      "start": 864.0,
+      "end": 865.0,
+      "text": "No."
+    },
+    {
+      "start": 866.0,
+      "end": 868.0,
+      "text": "But we did have to start to think about."
+    },
+    {
+      "start": 868.0,
+      "end": 875.0,
+      "text": "We hadn't seen things before like people graffitiing you know synagogues with free Gaza."
+    },
+    {
+      "start": 875.0,
+      "end": 881.0,
+      "text": "We hadn't seen things before like people painting red triangles on people's homes for the audience."
+    },
+    {
+      "start": 881.0,
+      "end": 886.0,
+      "text": "The red triangles the symbol that Hamas uses to target their victims."
+    },
+    {
+      "start": 886.0,
+      "end": 888.0,
+      "text": "We hadn't seen that before."
+    },
+    {
+      "start": 888.0,
+      "end": 892.0,
+      "text": "So to answer your question, it wasn't like oh, there's a war over there."
+    },
+    {
+      "start": 892.0,
+      "end": 895.0,
+      "text": "Therefore we must change."
+    },
+    {
+      "start": 895.0,
+      "end": 900.0,
+      "text": "But what it was was something is now happening over here."
+    },
+    {
+      "start": 900.0,
+      "end": 909.0,
+      "text": "And we've got to be paying attention to this and trying to understand how did we get to the place where college students think it's normal"
+    },
+    {
+      "start": 909.0,
+      "end": 915.0,
+      "text": "to surround someone who is wearing a kippah and call them a baby killer."
+    },
+    {
+      "start": 915.0,
+      "end": 924.0,
+      "text": "Someone who is simply identifiably Jewish, suddenly being targeted and victimized by people claiming you're committing genocide."
+    },
+    {
+      "start": 924.0,
+      "end": 935.0,
+      "text": "I mean, obviously holding Jewish people or any group of people collectively responsible is anti-Semitic or again racist or xenophobic."
+    },
+    {
+      "start": 935.0,
+      "end": 939.0,
+      "text": "The prevalence with which that is happening here totally astonished me."
+    },
+    {
+      "start": 939.0,
+      "end": 941.0,
+      "text": "I wouldn't have guessed it."
+    },
+    {
+      "start": 941.0,
+      "end": 945.0,
+      "text": "I mean, we've seen indisputable acts of anti-Semitic violence."
+    },
+    {
+      "start": 945.0,
+      "end": 954.0,
+      "text": "I mean, we have the fatal shooting of two Israeli embassy employees in D.C., the fire bombing in Colorado and June against peaceful protesters,"
+    },
+    {
+      "start": 954.0,
+      "end": 960.0,
+      "text": "calling for the release of the hostages, arson at Pennsylvania Governor Josh Shapiro's home."
+    },
+    {
+      "start": 960.0,
+      "end": 970.0,
+      "text": "So there have been many high profile cases of violence against Jews in this country and that is terrible."
+    },
+    {
+      "start": 970.0,
+      "end": 981.0,
+      "text": "There is a debate that I want to understand a little bit more your perspective on about what constitutes anti-Semitism in this country."
+    },
+    {
+      "start": 981.0,
+      "end": 990.0,
+      "text": "Because we have pro-Palestinian speech, we have criticism of the Israeli government, we have anti-Zionism and we have anti-Semitism."
+    },
+    {
+      "start": 990.0,
+      "end": 993.0,
+      "text": "How do you distinguish between those?"
+    },
+    {
+      "start": 993.0,
+      "end": 998.0,
+      "text": "Look, criticism of Israel is not anti-Semitic."
+    },
+    {
+      "start": 998.0,
+      "end": 1003.0,
+      "text": "It's a different organization which criticizes Israeli government, Israeli politicians, Israeli policies."
+    },
+    {
+      "start": 1003.0,
+      "end": 1007.0,
+      "text": "I point you to ADL.org because we do it."
+    },
+    {
+      "start": 1007.0,
+      "end": 1011.0,
+      "text": "There is a robust debate in the Jewish community."
+    },
+    {
+      "start": 1011.0,
+      "end": 1017.0,
+      "text": "And I think you see heated criticism in the Jewish community of policies of the Israeli government."
+    },
+    {
+      "start": 1017.0,
+      "end": 1025.0,
+      "text": "When it crosses the line is when it's not a criticism of Israeli policy per se."
+    },
+    {
+      "start": 1025.0,
+      "end": 1031.0,
+      "text": "But we see things like, for example, number one, the demonization of all Israeli people."
+    },
+    {
+      "start": 1031.0,
+      "end": 1038.0,
+      "text": "Demonizing an entire group of people for a positive government you don't like, I would say that's anti-Semitism."
+    },
+    {
+      "start": 1038.0,
+      "end": 1044.0,
+      "text": "Secondly, delegitimizing the state itself, it's right to exist."
+    },
+    {
+      "start": 1044.0,
+      "end": 1046.0,
+      "text": "And then number three, double standards."
+    },
+    {
+      "start": 1046.0,
+      "end": 1050.0,
+      "text": "When you use double standards, when you talk about Israel versus other countries."
+    },
+    {
+      "start": 1050.0,
+      "end": 1060.0,
+      "text": "So when I see demonization or delegitimization double standards, that's where I think about, is this really criticism of Israel or is this something else?"
+    },
+    {
+      "start": 1060.0,
+      "end": 1062.0,
+      "text": "Now, let's talk about anti-Zionism."
+    },
+    {
+      "start": 1062.0,
+      "end": 1065.0,
+      "text": "And by the way, to talk about anti-Zionism, we talk about Zionism."
+    },
+    {
+      "start": 1065.0,
+      "end": 1067.0,
+      "text": "Please define it."
+    },
+    {
+      "start": 1067.0,
+      "end": 1068.0,
+      "text": "We'll talk about it."
+    },
+    {
+      "start": 1068.0,
+      "end": 1076.0,
+      "text": "So Zionism is simply put the right of the Jewish people to self-determination in their ancient homeland."
+    },
+    {
+      "start": 1076.0,
+      "end": 1077.0,
+      "text": "That's what it is."
+    },
+    {
+      "start": 1077.0,
+      "end": 1081.0,
+      "text": "Zionism is essential to the Jewish tradition."
+    },
+    {
+      "start": 1081.0,
+      "end": 1088.0,
+      "text": "The idea of Jews returning to Israel, we've been talking about it since Moses, literally."
+    },
+    {
+      "start": 1088.0,
+      "end": 1098.0,
+      "text": "Political Zionism is new or 125 years, but that notion of self-determination in the homeland doesn't exclude Palestinians, doesn't exclude any other group."
+    },
+    {
+      "start": 1098.0,
+      "end": 1103.0,
+      "text": "It's saying Jews have the right, this sort of liberation movement to go back to where they're from."
+    },
+    {
+      "start": 1103.0,
+      "end": 1108.0,
+      "text": "Anti-Zionism is the belief that Jews do not have that right."
+    },
+    {
+      "start": 1108.0,
+      "end": 1115.0,
+      "text": "It is an ideology which is committed to saying we will do what we can to prevent Jewish self-determination in their homeland."
+    },
+    {
+      "start": 1115.0,
+      "end": 1125.0,
+      "text": "Anti-Zionism is an ideology of nihilism, Lulu, which would literally seek to not just delegitimize but eliminate the Jewish state."
+    },
+    {
+      "start": 1125.0,
+      "end": 1127.0,
+      "text": "And that's a very problematic."
+    },
+    {
+      "start": 1127.0,
+      "end": 1130.0,
+      "text": "So you have equated anti-Zionism with anti-Semitism."
+    },
+    {
+      "start": 1130.0,
+      "end": 1131.0,
+      "text": "It is."
+    },
+    {
+      "start": 1132.0,
+      "end": 1137.0,
+      "text": "And I will say that in preparation for this conversation, I talk to a lot of different people."
+    },
+    {
+      "start": 1137.0,
+      "end": 1151.0,
+      "text": "And one of the things I heard is that anti-Zionism for them is a desire to have the rights of Palestinians be equal to the rights of Jews in Israel and the Palestinian territories,"
+    },
+    {
+      "start": 1151.0,
+      "end": 1159.0,
+      "text": "which would ultimately mean that the country is not majority Jewish, the idea of sort of, I guess, the one state solution, if you will."
+    },
+    {
+      "start": 1159.0,
+      "end": 1164.0,
+      "text": "Is that definition of anti-Zionism to you anti-Semitic?"
+    },
+    {
+      "start": 1164.0,
+      "end": 1178.0,
+      "text": "Well, look, if you believe that only Jewish people don't have the right to self-determination, that's anti-Semitic because it's holding out Jews to a double standard you don't accord to other people."
+    },
+    {
+      "start": 1179.0,
+      "end": 1186.0,
+      "text": "So if you believe my definition of Zionism, which is really not my definition, it's widely accepted."
+    },
+    {
+      "start": 1186.0,
+      "end": 1191.0,
+      "text": "It's peculiar to me how anti-Zionism isn't the opposite of that."
+    },
+    {
+      "start": 1191.0,
+      "end": 1198.0,
+      "text": "How people choose to interpret it, to embellish it, just sort of dress it up as something other than what it is."
+    },
+    {
+      "start": 1198.0,
+      "end": 1206.0,
+      "text": "But the reality is, if you believe how I laid out Zionism, then anti-Zionism is pretty simple."
+    },
+    {
+      "start": 1207.0,
+      "end": 1233.0,
+      "text": "I think the challenge is, if someone defines their view of anti-Zionism in a way that allows for Jews to exist in a state of Israel but that grants Palestinians rights, but you're seeing that as anti-Semitic, people don't feel like they have the space to have a different view without being tagged with something that, as we have already established, is pretty serious."
+    },
+    {
+      "start": 1233.0,
+      "end": 1241.0,
+      "text": "Well, let's look in fairness. I can appreciate that for some people. This idea is an abstraction."
+    },
+    {
+      "start": 1241.0,
+      "end": 1250.0,
+      "text": "Oh, anti-Zionism. It means such and such to me. I get that. But let me tell you what anti-Zionism doesn't mean to me, but what it results in."
+    },
+    {
+      "start": 1250.0,
+      "end": 1258.0,
+      "text": "It's a lunatic trying to burn down the governor's mansion with his family sleeping in it because of his, quote, position on Palestine."
+    },
+    {
+      "start": 1258.0,
+      "end": 1264.0,
+      "text": "It is, again, fire bombing elderly people because you want to quote end all Zionists."
+    },
+    {
+      "start": 1264.0,
+      "end": 1280.0,
+      "text": "I think in talking to people who are self-described anti-Zionists, starting with the idea that that is the way that they feel that everyone should have rights in Israel and Palestine and Palestinian territories,"
+    },
+    {
+      "start": 1280.0,
+      "end": 1286.0,
+      "text": "to then extrapolate that they are somehow connected to murder, arson, seems..."
+    },
+    {
+      "start": 1286.0,
+      "end": 1288.0,
+      "text": "I am not connecting those people really."
+    },
+    {
+      "start": 1288.0,
+      "end": 1290.0,
+      "text": "That's kind of a slide of hand."
+    },
+    {
+      "start": 1290.0,
+      "end": 1293.0,
+      "text": "No, but I'm really not trying to do a slide of hand. I'm just trying to understand."
+    },
+    {
+      "start": 1293.0,
+      "end": 1301.0,
+      "text": "You say that anti-Zionism leads to, that is the inevitable end to this kind of belief."
+    },
+    {
+      "start": 1301.0,
+      "end": 1312.0,
+      "text": "And so I think what people would say who might hold those beliefs is that is a sort of exaggeration and slide of hand because they don't want the annihilation of Jews."
+    },
+    {
+      "start": 1312.0,
+      "end": 1320.0,
+      "text": "They might not want that. They might not understand what it means. They might not be steeped in the context."
+    },
+    {
+      "start": 1320.0,
+      "end": 1328.0,
+      "text": "They might not be familiar with all of the history. But all I know is what I see every day."
+    },
+    {
+      "start": 1328.0,
+      "end": 1337.0,
+      "text": "All I know is the thousands and thousands of people who contact us because they have been, as I've described already, targeted and victimized."
+    },
+    {
+      "start": 1337.0,
+      "end": 1340.0,
+      "text": "Not because of what they believe, but because of who they are."
+    },
+    {
+      "start": 1340.0,
+      "end": 1353.0,
+      "text": "And again, when you normalize language, like from the river to the sea, when you normalize language, like globalizing to Fada, when you normalize language, like Israel is a Nazi state,"
+    },
+    {
+      "start": 1353.0,
+      "end": 1362.0,
+      "text": "this create the conditions in which people feel not just compelled, but almost obligated Lulu to do horrible things."
+    },
+    {
+      "start": 1362.0,
+      "end": 1370.0,
+      "text": "So I think ideas have consequences and it starts with words. And what I am saying to you is, again, Zionism is one thing."
+    },
+    {
+      "start": 1370.0,
+      "end": 1378.0,
+      "text": "The opposite of that is not some, well look, let's have an ideal one state where everyone is, I'm not talking about that."
+    },
+    {
+      "start": 1378.0,
+      "end": 1384.0,
+      "text": "I'm focused here in America on the felt experience of Jewish people."
+    },
+    {
+      "start": 1384.0,
+      "end": 1395.0,
+      "text": "I'm sure you saw my colleague as reclines recent peace on divisions within the Jewish community because this is not just an active debate outside of the Jewish community."
+    },
+    {
+      "start": 1395.0,
+      "end": 1401.0,
+      "text": "These definitions and how they're interpreted are also very vigorously debated within the Jewish community."
+    },
+    {
+      "start": 1402.0,
+      "end": 1413.0,
+      "text": "And in that piece he argues that the war in Gaza and Israel's actions over the past year there have broken the consensus around the central place Israel has for American Jews."
+    },
+    {
+      "start": 1413.0,
+      "end": 1420.0,
+      "text": "And there was this one line in the piece that really struck me about how we think about the idea of self-determination."
+    },
+    {
+      "start": 1420.0,
+      "end": 1427.0,
+      "text": "And he writes, and I'm quoting here, the question is not whether Israel has the right to exist, it is whether Israel has the right to dominate."
+    },
+    {
+      "start": 1427.0,
+      "end": 1442.0,
+      "text": "Israel does exist, right? But the question is does Israel have the right to dominate, which is what has caused so much consternation about how Israel exercises its right to exist?"
+    },
+    {
+      "start": 1442.0,
+      "end": 1450.0,
+      "text": "So it's, it's just important that I come back to my focus really every single day is the lived experience of Jewish people here."
+    },
+    {
+      "start": 1450.0,
+      "end": 1461.0,
+      "text": "So I am not someone who is opining on the politics and the geostrategic issues. That's important. Israel has the luxury of doing that as a columnist. I don't."
+    },
+    {
+      "start": 1461.0,
+      "end": 1478.0,
+      "text": "The reason I delve into this is because you brought it up when we are discussing words like anti-zionism at the crux of that debate, of course, is this idea that you believe anti-zionism means the destruction of the Jewish state and other people interpret it."
+    },
+    {
+      "start": 1478.0,
+      "end": 1485.0,
+      "text": "As the current incarnation of how Israel expresses its right to exist over the domination of the Palestinians."
+    },
+    {
+      "start": 1485.0,
+      "end": 1493.0,
+      "text": "Like again, I just disagree with this, I disagree with characterizing something with this phenomenon, something that it isn't."
+    },
+    {
+      "start": 1493.0,
+      "end": 1498.0,
+      "text": "So again, so I come back to that and I won't concede that point because I don't think it's correct."
+    },
+    {
+      "start": 1498.0,
+      "end": 1508.0,
+      "text": "And then secondly, as it relates to Israel, look, the reality is is the country inside the state of Israel has equal rights for its Arab citizens."
+    },
+    {
+      "start": 1508.0,
+      "end": 1520.0,
+      "text": "Whether they are of the Druze faith or the Christian faith or the Muslim faith, whether they self-identify as Palestinians or Bedouins or Arab Israelis."
+    },
+    {
+      "start": 1520.0,
+      "end": 1531.0,
+      "text": "You've spent a lot of time there. And I would say at a minimum, you know, there are many examples of treatment that is not equitable."
+    },
+    {
+      "start": 1531.0,
+      "end": 1537.0,
+      "text": "And I think that's what's so hard for many people about the clear distinction that you're sort of making."
+    },
+    {
+      "start": 1537.0,
+      "end": 1548.0,
+      "text": "It's a democracy unlike all the other countries in the region. It's imperfect like all democracies on the planet, including the one we're living in today."
+    },
+    {
+      "start": 1548.0,
+      "end": 1556.0,
+      "text": "And we hold it to a very high standard because it's a democracy. But we may object to certain things practices that that state is doing."
+    },
+    {
+      "start": 1556.0,
+      "end": 1562.0,
+      "text": "And yet somehow people use that to rationalize and justify actions against American Jews here."
+    },
+    {
+      "start": 1562.0,
+      "end": 1569.0,
+      "text": "I don't know that any rational person is supporting Jews being treated badly in America."
+    },
+    {
+      "start": 1569.0,
+      "end": 1574.0,
+      "text": "What I'm trying to understand is this definition here, right?"
+    },
+    {
+      "start": 1574.0,
+      "end": 1582.0,
+      "text": "About what are these different buckets? How are they defined? And then how does that actually play out in real life in the United States?"
+    },
+    {
+      "start": 1582.0,
+      "end": 1587.0,
+      "text": "So for example, I want to talk a little bit about the situation on US college campuses."
+    },
+    {
+      "start": 1587.0,
+      "end": 1594.0,
+      "text": "Because shortly after October 7th, the ADL and the Brandeis Center wrote a letter to nearly 200 universities."
+    },
+    {
+      "start": 1594.0,
+      "end": 1609.0,
+      "text": "You said that the group students for justice in Palestine, which is a group that the ADL has focused on, should be investigated for materially supporting a foreign terrorist organization, which can carry a penalty of up to 20 years in prison."
+    },
+    {
+      "start": 1610.0,
+      "end": 1623.0,
+      "text": "Critics of that letter and that position have said that the ADL is trying to suppress pro-Palestinian speech because the definition of material support for terrorism is actually vague in the statues."
+    },
+    {
+      "start": 1623.0,
+      "end": 1624.0,
+      "text": "Let's talk about it."
+    },
+    {
+      "start": 1624.0,
+      "end": 1627.0,
+      "text": "Yeah, can you explain why that letter and what that means?"
+    },
+    {
+      "start": 1627.0,
+      "end": 1628.0,
+      "text": "Let's talk about the letter."
+    },
+    {
+      "start": 1628.0,
+      "end": 1634.0,
+      "text": "And so just to sort of set the stage, I believe in a two-state solution."
+    },
+    {
+      "start": 1634.0,
+      "end": 1642.0,
+      "text": "I believe that Israelis will never truly have safety and security unless Palestinians also have a degree of dignity and equality in a state of their own."
+    },
+    {
+      "start": 1642.0,
+      "end": 1644.0,
+      "text": "Let's just establish that. Let's make sure that's clear."
+    },
+    {
+      "start": 1644.0,
+      "end": 1646.0,
+      "text": "But let's talk about SJP."
+    },
+    {
+      "start": 1646.0,
+      "end": 1652.0,
+      "text": "So as I mentioned earlier, October 7th was this extraordinary moment."
+    },
+    {
+      "start": 1652.0,
+      "end": 1656.0,
+      "text": "We all went to the office when we were there on the 8th and all the day since."
+    },
+    {
+      "start": 1656.0,
+      "end": 1669.0,
+      "text": "And on the 8th, the person who runs our center on extremism, the group at ADL, which monitors and disrupts extremist threats, he reached out to me and said, you need to see this."
+    },
+    {
+      "start": 1669.0,
+      "end": 1678.0,
+      "text": "And one of our people was in an SJP national chat on October the 8th."
+    },
+    {
+      "start": 1678.0,
+      "end": 1686.0,
+      "text": "And in the chat, they released or published for people to use who were in the SJP chat."
+    },
+    {
+      "start": 1686.0,
+      "end": 1694.0,
+      "text": "An organizing toolkit, discussion guides in plural, and talking points about what had happened on the 7th."
+    },
+    {
+      "start": 1695.0,
+      "end": 1702.0,
+      "text": "Now mind you, we were lit really, still trying to figure out what was going on on the 8th. I'm sure you remember you were covering the story."
+    },
+    {
+      "start": 1702.0,
+      "end": 1712.0,
+      "text": "They were still fighting going on. We didn't know exactly what had happened, who had perpetrated it, and yet SJP on the 8th already had their narrative very well developed."
+    },
+    {
+      "start": 1712.0,
+      "end": 1723.0,
+      "text": "One of the things that caught our attention on the 8th is Lulu. They went from referring to the state of Israel as Israel in their materials to only referring to it as the Zionist entity."
+    },
+    {
+      "start": 1723.0,
+      "end": 1733.0,
+      "text": "Now, you know this for your audience. Zionist entity is how the Islamic Republic of Iran and Hamas and Khazbullah refer to Israel."
+    },
+    {
+      "start": 1733.0,
+      "end": 1743.0,
+      "text": "On the 8th, they used terms like genocide to describe what was happening in Gaza. And they also talked about they were sort of phrasing what had happened on the 7th,"
+    },
+    {
+      "start": 1743.0,
+      "end": 1748.0,
+      "text": "who was really still happening, the kind of direct conflict with the Zionist entity."
+    },
+    {
+      "start": 1748.0,
+      "end": 1756.0,
+      "text": "So, when we saw this, this definitely got our attention. This is not what you see from other groups on campus."
+    },
+    {
+      "start": 1756.0,
+      "end": 1777.0,
+      "text": "There was a level of language here that seemed wholesale-adopted from Hamas, and then what we proceeded to see was SJP continued to amplify and spread narratives through their social media, through their on-the-ground protests and use tactics"
+    },
+    {
+      "start": 1777.0,
+      "end": 1783.0,
+      "text": "that were way beyond anything we'd ever seen before from groups criticizing Israel on college campuses."
+    },
+    {
+      "start": 1783.0,
+      "end": 1796.0,
+      "text": "Well, let me ask you this, because this Supreme Court held in 2010 that that law that you asked them to be looked into over, only applies to actions performed in coordination with,"
+    },
+    {
+      "start": 1796.0,
+      "end": 1803.0,
+      "text": "and I'm quoting here, at the direction of a terrorist organization and not to independent advocacy."
+    },
+    {
+      "start": 1803.0,
+      "end": 1807.0,
+      "text": "So, are you saying that you believe those materials came from Hamas?"
+    },
+    {
+      "start": 1807.0,
+      "end": 1812.0,
+      "text": "Well, I can tell you that directly, I don't know where it was coming from."
+    },
+    {
+      "start": 1812.0,
+      "end": 1827.0,
+      "text": "We felt like this was a group with a pattern of behavior that already had our attention, that was clearly signaling, not signaling, expressing a desire to escalate right here, and we thought it merited attention."
+    },
+    {
+      "start": 1827.0,
+      "end": 1829.0,
+      "text": "I absolutely stand by that."
+    },
+    {
+      "start": 1829.0,
+      "end": 1835.0,
+      "text": "Does that mean that they're in direct question, but I don't know what it meant was we identified again."
+    },
+    {
+      "start": 1835.0,
+      "end": 1848.0,
+      "text": "But 200 schools, students being looked into for material support for terrorism, I mean, that is a very serious allegation that the Supreme Court already looked at and said,"
+    },
+    {
+      "start": 1848.0,
+      "end": 1852.0,
+      "text": "basically, you have to be in direct coordination with the terrorist entity."
+    },
+    {
+      "start": 1852.0,
+      "end": 1856.0,
+      "text": "I mean, again, I'm just wondering, did you believe that that's what was happening?"
+    },
+    {
+      "start": 1856.0,
+      "end": 1864.0,
+      "text": "The language they were using, the tactics they were expressing support for were in direct alignment with a terrorist organization."
+    },
+    {
+      "start": 1864.0,
+      "end": 1873.0,
+      "text": "That is a different thing, though, than actually being directed by and in communication with a terrorist organization."
+    },
+    {
+      "start": 1873.0,
+      "end": 1877.0,
+      "text": "You know, we track extremists, and we've been doing it for decades and decades and decades."
+    },
+    {
+      "start": 1877.0,
+      "end": 1888.0,
+      "text": "This gives us the ability to degree of pattern recognition, and we clearly saw extraordinarily concerning behavior that led us to think this needs to be looked at."
+    },
+    {
+      "start": 1888.0,
+      "end": 1895.0,
+      "text": "Guess what? All of our concerns have borne out to be correct about what was going to happen on those campuses."
+    },
+    {
+      "start": 1895.0,
+      "end": 1906.0,
+      "text": "Since those days, Jewish students have been targeted, victimized and vilified in large part by campaigns organized and executed by SJP."
+    },
+    {
+      "start": 1906.0,
+      "end": 1915.0,
+      "text": "Like, that's literally happened on our campuses, and I can go line by line and tell you the stories for all the individuals who have experienced this."
+    },
+    {
+      "start": 1915.0,
+      "end": 1922.0,
+      "text": "I don't want to belabor the point. I just think it's slightly different what you're talking about, what actually happened on campuses,"
+    },
+    {
+      "start": 1922.0,
+      "end": 1928.0,
+      "text": "and the accusation of material support for terrorism. Those are those slightly different things."
+    },
+    {
+      "start": 1928.0,
+      "end": 1939.0,
+      "text": "So look, on March 5th at the takeover of the Barnard Library right here in New York City, Quad which is the SJP, they banned the SJP chapter at Columbia for its behavior,"
+    },
+    {
+      "start": 1939.0,
+      "end": 1948.0,
+      "text": "and the students immediately reconstituted it as Quad, that's what they call it, and those students literally handed out Hamas literature."
+    },
+    {
+      "start": 1948.0,
+      "end": 1956.0,
+      "text": "How do I know that? Because I went to the campus the following morning, and the students who were there in the library as it was taken over by the Quad students said,"
+    },
+    {
+      "start": 1956.0,
+      "end": 1963.0,
+      "text": "here Jonathan, look at what they were handing out, pamphlets that said Hamas media office on it."
+    },
+    {
+      "start": 1963.0,
+      "end": 1967.0,
+      "text": "I'll bring one to the next time we meet so you can see it for yourself."
+    },
+    {
+      "start": 1967.0,
+      "end": 1976.0,
+      "text": "So look, did Hamas send that to them? Did they download it? I don't really know what the process was of coordinating,"
+    },
+    {
+      "start": 1977.0,
+      "end": 1986.0,
+      "text": "but you can't hand out ISIS literature in front of low library at Columbia. I guess you could, and you may be detained for doing that."
+    },
+    {
+      "start": 1986.0,
+      "end": 1989.0,
+      "text": "Is that speech or is that conduct?"
+    },
+    {
+      "start": 1989.0,
+      "end": 1996.0,
+      "text": "In the same vein, I'd like to understand your position on Macmoud Khalil, the Columbia University graduate,"
+    },
+    {
+      "start": 1996.0,
+      "end": 2002.0,
+      "text": "who was initially detained under a different law, that says his actions were a foreign policy threat,"
+    },
+    {
+      "start": 2002.0,
+      "end": 2009.0,
+      "text": "and that he can be deported because of that. He is, of course, married to an American. He has a green card."
+    },
+    {
+      "start": 2009.0,
+      "end": 2014.0,
+      "text": "The ADL supported his arrest when it happened, posting on X."
+    },
+    {
+      "start": 2014.0,
+      "end": 2020.0,
+      "text": "We appreciate the Trump administration's broad, bold set of efforts to counter campus anti-Semitism."
+    },
+    {
+      "start": 2020.0,
+      "end": 2027.0,
+      "text": "Again, I'm quoting, and this action further illustrates that resolved by holding alleged perpetrators responsible for their actions."
+    },
+    {
+      "start": 2028.0,
+      "end": 2036.0,
+      "text": "Are you comfortable with the way this administration has been using the threat of deportation against protesters?"
+    },
+    {
+      "start": 2036.0,
+      "end": 2048.0,
+      "text": "Okay, so a few things. First of all, like we deeply profoundly believe as an organization that, again, we've been doing civil rights for over a hundred years,"
+    },
+    {
+      "start": 2048.0,
+      "end": 2058.0,
+      "text": "in freedom of speech, freedom of expression, the ability to protest, without fear of political or reprisal."
+    },
+    {
+      "start": 2058.0,
+      "end": 2065.0,
+      "text": "This is fundamental to our belief system, and so for me, it's not about speech, it's about conduct."
+    },
+    {
+      "start": 2065.0,
+      "end": 2072.0,
+      "text": "There's lots of ways you can protest the actions of what's happening, of the Israeli government, things in the Middle East,"
+    },
+    {
+      "start": 2072.0,
+      "end": 2077.0,
+      "text": "without using violent rhetoric or justifying violence."
+    },
+    {
+      "start": 2077.0,
+      "end": 2083.0,
+      "text": "So, again, there's lots of groups who do this, Lulu, who don't use this kind of language or these tactics."
+    },
+    {
+      "start": 2083.0,
+      "end": 2092.0,
+      "text": "I mean, I will say on CNN, Julio said publicly, anti-Semitism in any form of racism has no place on campus and in this movement."
+    },
+    {
+      "start": 2092.0,
+      "end": 2097.0,
+      "text": "And when asked if he wouldn't condemn Hamas at the same time in that same interview."
+    },
+    {
+      "start": 2097.0,
+      "end": 2105.0,
+      "text": "I would ask you though about, again, the legal repercussions for some of these issues over speech."
+    },
+    {
+      "start": 2105.0,
+      "end": 2108.0,
+      "text": "That's what I'm asking."
+    },
+    {
+      "start": 2108.0,
+      "end": 2115.0,
+      "text": "If you read the full sort of post, what I said when Mr. Khalil was detained was that he needed due process."
+    },
+    {
+      "start": 2115.0,
+      "end": 2123.0,
+      "text": "And I continue to believe he and every other person who is detained or arrested or all of that."
+    },
+    {
+      "start": 2123.0,
+      "end": 2129.0,
+      "text": "Like due process is also fundamental to our legal system, fundamental to-"
+    },
+    {
+      "start": 2129.0,
+      "end": 2133.0,
+      "text": "That law though had been very rarely used at that point."
+    },
+    {
+      "start": 2133.0,
+      "end": 2141.0,
+      "text": "I mean, and this is where language becomes so important because at the trial, which is about his deportations and others,"
+    },
+    {
+      "start": 2141.0,
+      "end": 2145.0,
+      "text": "a senior State Department official testified."
+    },
+    {
+      "start": 2145.0,
+      "end": 2151.0,
+      "text": "Student visa holders are having their social media screened for criticism of Israel, including the current one Gaza."
+    },
+    {
+      "start": 2151.0,
+      "end": 2156.0,
+      "text": "And this State Department official said that that is the practice at the moment."
+    },
+    {
+      "start": 2156.0,
+      "end": 2163.0,
+      "text": "And in his testimony, this official said, and I'm quoting, in my understanding, anti-Semites will sometimes try to hide their views"
+    },
+    {
+      "start": 2163.0,
+      "end": 2165.0,
+      "text": "and say that they're not against Jews."
+    },
+    {
+      "start": 2165.0,
+      "end": 2168.0,
+      "text": "They're just against Israel, which is a farcical argument."
+    },
+    {
+      "start": 2168.0,
+      "end": 2170.0,
+      "text": "He added, it's just a dodge."
+    },
+    {
+      "start": 2170.0,
+      "end": 2173.0,
+      "text": "And so I'm just wondering how you think this is all being implemented."
+    },
+    {
+      "start": 2173.0,
+      "end": 2178.0,
+      "text": "I mean, should students not get visas if they've criticized Israel?"
+    },
+    {
+      "start": 2178.0,
+      "end": 2181.0,
+      "text": "Look, of course, that's absurd."
+    },
+    {
+      "start": 2182.0,
+      "end": 2186.0,
+      "text": "So, what I'm focused on is not what people think but what they do."
+    },
+    {
+      "start": 2186.0,
+      "end": 2192.0,
+      "text": "This is why these conversations about anti-sionism as if or some abstraction are kind of problematic for me,"
+    },
+    {
+      "start": 2192.0,
+      "end": 2196.0,
+      "text": "because I deal in the reality, again, the lip-experienced Jewish students."
+    },
+    {
+      "start": 2196.0,
+      "end": 2197.0,
+      "text": "But I'm saying."
+    },
+    {
+      "start": 2197.0,
+      "end": 2203.0,
+      "text": "But this is a reality of how this is now being implemented by policy in this government."
+    },
+    {
+      "start": 2203.0,
+      "end": 2205.0,
+      "text": "I got to be frank."
+    },
+    {
+      "start": 2205.0,
+      "end": 2210.0,
+      "text": "I don't know who that State Department official was, but I don't agree that you can keep people out of the United States"
+    },
+    {
+      "start": 2210.0,
+      "end": 2215.0,
+      "text": "because they are anti-Semitic or racist or sexist or express any other prejudices."
+    },
+    {
+      "start": 2215.0,
+      "end": 2218.0,
+      "text": "I don't believe in this concept of thought police."
+    },
+    {
+      "start": 2218.0,
+      "end": 2220.0,
+      "text": "That's not what we do at ADL."
+    },
+    {
+      "start": 2220.0,
+      "end": 2225.0,
+      "text": "And I certainly wouldn't want to see that codified into the criminal code."
+    },
+    {
+      "start": 2225.0,
+      "end": 2234.0,
+      "text": "I mean, one concern that I've heard is that, and again, referring to what the State Department official said and the actions of this administration,"
+    },
+    {
+      "start": 2234.0,
+      "end": 2243.0,
+      "text": "is that this government might be using anti-Semitism, selectively to screen people with whom it might be ideologically opposed."
+    },
+    {
+      "start": 2243.0,
+      "end": 2245.0,
+      "text": "Well, obviously that would be a problem."
+    },
+    {
+      "start": 2245.0,
+      "end": 2250.0,
+      "text": "Like I don't think anti-Semitism should be used as a political football by elected officials from either side."
+    },
+    {
+      "start": 2250.0,
+      "end": 2255.0,
+      "text": "And so to the extent that the Trump administration or any administration would use it as a pretext"
+    },
+    {
+      "start": 2255.0,
+      "end": 2260.0,
+      "text": "to go after people who they don't like or with whom they don't agree on a broader set of issues,"
+    },
+    {
+      "start": 2260.0,
+      "end": 2263.0,
+      "text": "today, I wouldn't agree with that."
+    },
+    {
+      "start": 2263.0,
+      "end": 2267.0,
+      "text": "All right, we're going to leave it here because we're actually at time."
+    },
+    {
+      "start": 2267.0,
+      "end": 2268.0,
+      "text": "Oh, wow."
+    },
+    {
+      "start": 2268.0,
+      "end": 2269.0,
+      "text": "Although we have lots..."
+    },
+    {
+      "start": 2269.0,
+      "end": 2270.0,
+      "text": "This went fast."
+    },
+    {
+      "start": 2270.0,
+      "end": 2271.0,
+      "text": "This went fast."
+    },
+    {
+      "start": 2271.0,
+      "end": 2273.0,
+      "text": "We've been in it, but we're going to talk again and there's plenty more to talk about."
+    },
+    {
+      "start": 2273.0,
+      "end": 2274.0,
+      "text": "Super good."
+    },
+    {
+      "start": 2274.0,
+      "end": 2275.0,
+      "text": "I really appreciate your time."
+    },
+    {
+      "start": 2275.0,
+      "end": 2277.0,
+      "text": "Look, I appreciate your questions."
+    },
+    {
+      "start": 2280.0,
+      "end": 2283.0,
+      "text": "After the break, I talked to Greenblad again."
+    },
+    {
+      "start": 2283.0,
+      "end": 2288.0,
+      "text": "And we get into criticisms that the ADL has gotten too close to the Trump administration."
+    },
+    {
+      "start": 2289.0,
+      "end": 2296.0,
+      "text": "I just don't even agree with the premise that we are somehow aligning with the right or aligning with the administration."
+    },
+    {
+      "start": 2296.0,
+      "end": 2298.0,
+      "text": "We are an institution at ADL."
+    },
+    {
+      "start": 2298.0,
+      "end": 2303.0,
+      "text": "And one of the features about being an institution is you work with the other institutions."
+    },
+    {
+      "start": 2303.0,
+      "end": 2315.0,
+      "text": "I'm opening up Crossplay."
+    },
+    {
+      "start": 2315.0,
+      "end": 2316.0,
+      "text": "I've been playing against Dan."
+    },
+    {
+      "start": 2316.0,
+      "end": 2317.0,
+      "text": "My colleague gets a New York Times."
+    },
+    {
+      "start": 2317.0,
+      "end": 2322.0,
+      "text": "I'm going to play stoop STUPE across the Trick Ward multiplier square."
+    },
+    {
+      "start": 2322.0,
+      "end": 2324.0,
+      "text": "Kat's played another move."
+    },
+    {
+      "start": 2324.0,
+      "end": 2326.0,
+      "text": "Oh, and she did have an S."
+    },
+    {
+      "start": 2326.0,
+      "end": 2328.0,
+      "text": "She played stoop for 36 points."
+    },
+    {
+      "start": 2328.0,
+      "end": 2331.0,
+      "text": "I've got a Z, which is 10 points."
+    },
+    {
+      "start": 2331.0,
+      "end": 2334.0,
+      "text": "If I can put my X over there, I can make box."
+    },
+    {
+      "start": 2334.0,
+      "end": 2336.0,
+      "text": "I have two A's in some T's."
+    },
+    {
+      "start": 2336.0,
+      "end": 2338.0,
+      "text": "I'm guessing Tanga is not a word."
+    },
+    {
+      "start": 2338.0,
+      "end": 2339.0,
+      "text": "Let's see."
+    },
+    {
+      "start": 2339.0,
+      "end": 2340.0,
+      "text": "Tanga is a word."
+    },
+    {
+      "start": 2340.0,
+      "end": 2341.0,
+      "text": "Oh."
+    },
+    {
+      "start": 2341.0,
+      "end": 2343.0,
+      "text": "Don't know what Tanga means."
+    },
+    {
+      "start": 2343.0,
+      "end": 2344.0,
+      "text": "So I'm going to press down on the word."
+    },
+    {
+      "start": 2344.0,
+      "end": 2346.0,
+      "text": "And oh, the definition popped up."
+    },
+    {
+      "start": 2346.0,
+      "end": 2348.0,
+      "text": "Former monetary unit of Tajikistan."
+    },
+    {
+      "start": 2348.0,
+      "end": 2351.0,
+      "text": "And something every time I play this game."
+    },
+    {
+      "start": 2351.0,
+      "end": 2353.0,
+      "text": "Even though I'm about 50 points ahead."
+    },
+    {
+      "start": 2353.0,
+      "end": 2356.0,
+      "text": "One thing I've learned in Crossplay is that the game is never over."
+    },
+    {
+      "start": 2356.0,
+      "end": 2358.0,
+      "text": "I just got a notification and Dan played his last turn."
+    },
+    {
+      "start": 2358.0,
+      "end": 2359.0,
+      "text": "Let's see who won."
+    },
+    {
+      "start": 2359.0,
+      "end": 2361.0,
+      "text": "It's so close."
+    },
+    {
+      "start": 2361.0,
+      "end": 2363.0,
+      "text": "But I did win."
+    },
+    {
+      "start": 2363.0,
+      "end": 2366.0,
+      "text": "New York Times game subscribers get full access to Crossplay."
+    },
+    {
+      "start": 2366.0,
+      "end": 2368.0,
+      "text": "Our first two-player word game."
+    },
+    {
+      "start": 2368.0,
+      "end": 2371.0,
+      "text": "Subscribe now for a special offer on all of our games."
+    },
+    {
+      "start": 2384.0,
+      "end": 2385.0,
+      "text": "Hi."
+    },
+    {
+      "start": 2385.0,
+      "end": 2386.0,
+      "text": "Nice to see you again."
+    },
+    {
+      "start": 2386.0,
+      "end": 2387.0,
+      "text": "Nice to see you again."
+    },
+    {
+      "start": 2388.0,
+      "end": 2392.0,
+      "text": "Since we last spoke, a lot has happened in the war in Gaza."
+    },
+    {
+      "start": 2392.0,
+      "end": 2397.0,
+      "text": "And, you know, there is mounting outrage in Israel over terrible images"
+    },
+    {
+      "start": 2397.0,
+      "end": 2402.0,
+      "text": "of one of the hostages having to dig his own grave looking incredibly gaunt."
+    },
+    {
+      "start": 2402.0,
+      "end": 2404.0,
+      "text": "I think starved is the word."
+    },
+    {
+      "start": 2404.0,
+      "end": 2405.0,
+      "text": "I think starved is the word."
+    },
+    {
+      "start": 2405.0,
+      "end": 2409.0,
+      "text": "And we've seen a mounting international outcry that has also been voiced"
+    },
+    {
+      "start": 2409.0,
+      "end": 2412.0,
+      "text": "in Israel over the mass starvation in Gaza."
+    },
+    {
+      "start": 2412.0,
+      "end": 2416.0,
+      "text": "The beloved and prominent Israeli author David Grossman has now called"
+    },
+    {
+      "start": 2416.0,
+      "end": 2418.0,
+      "text": "what's happening to Gaza a genocide."
+    },
+    {
+      "start": 2418.0,
+      "end": 2421.0,
+      "text": "And he said that with immense pain and a broken heart,"
+    },
+    {
+      "start": 2421.0,
+      "end": 2423.0,
+      "text": "that the occupation has corrupted us."
+    },
+    {
+      "start": 2423.0,
+      "end": 2425.0,
+      "text": "That's a quote from him."
+    },
+    {
+      "start": 2425.0,
+      "end": 2429.0,
+      "text": "And I did wonder what you feel about that characterization."
+    },
+    {
+      "start": 2429.0,
+      "end": 2433.0,
+      "text": "Coming from someone who's often seen as a moral compass in Israel."
+    },
+    {
+      "start": 2433.0,
+      "end": 2437.0,
+      "text": "Well, look, I think David is an extraordinary author."
+    },
+    {
+      "start": 2437.0,
+      "end": 2443.0,
+      "text": "And in many ways, one of the muses of the Jewish state who sacrificed so much."
+    },
+    {
+      "start": 2444.0,
+      "end": 2448.0,
+      "text": "I don't begrudge him at all of his heartfelt opinions."
+    },
+    {
+      "start": 2448.0,
+      "end": 2455.0,
+      "text": "Look, the situation in Gaza is a tragedy of immense proportions."
+    },
+    {
+      "start": 2455.0,
+      "end": 2463.0,
+      "text": "The suffering, the starvation, it is heart wrenching."
+    },
+    {
+      "start": 2463.0,
+      "end": 2465.0,
+      "text": "Like it pains me every day."
+    },
+    {
+      "start": 2465.0,
+      "end": 2470.0,
+      "text": "I would never report to be a moral compass like David Grossman."
+    },
+    {
+      "start": 2470.0,
+      "end": 2475.0,
+      "text": "But I do feel that my job requires me to have a kind of moral clarity."
+    },
+    {
+      "start": 2475.0,
+      "end": 2481.0,
+      "text": "And on the use of words, I mean, this is what we've been discussing in different ways."
+    },
+    {
+      "start": 2481.0,
+      "end": 2482.0,
+      "text": "Yeah."
+    },
+    {
+      "start": 2482.0,
+      "end": 2487.0,
+      "text": "And so I guess having heard that the word genocide is viewed when used against"
+    },
+    {
+      "start": 2487.0,
+      "end": 2492.0,
+      "text": "Israeli state as basically an attack on Israel's existence itself."
+    },
+    {
+      "start": 2492.0,
+      "end": 2497.0,
+      "text": "I just wonder if you view it that way or if you don't."
+    },
+    {
+      "start": 2498.0,
+      "end": 2502.0,
+      "text": "Well, again, like I don't begrudge David."
+    },
+    {
+      "start": 2502.0,
+      "end": 2507.0,
+      "text": "I do think what's happening in Gaza is a terrible catastrophic situation."
+    },
+    {
+      "start": 2507.0,
+      "end": 2509.0,
+      "text": "I don't think it's a genocide."
+    },
+    {
+      "start": 2509.0,
+      "end": 2513.0,
+      "text": "Because that's a legal definition, which means an intentional effort."
+    },
+    {
+      "start": 2513.0,
+      "end": 2516.0,
+      "text": "And I don't have the dictionary in front of me."
+    },
+    {
+      "start": 2516.0,
+      "end": 2518.0,
+      "text": "What does it say?"
+    },
+    {
+      "start": 2518.0,
+      "end": 2520.0,
+      "text": "I mean, it's a UN, right?"
+    },
+    {
+      "start": 2520.0,
+      "end": 2522.0,
+      "text": "We should say it's a legal definition."
+    },
+    {
+      "start": 2522.0,
+      "end": 2525.0,
+      "text": "And it says any of the following acts committed with intent to destroy"
+    },
+    {
+      "start": 2525.0,
+      "end": 2528.0,
+      "text": "a part, a national, ethical, racial, or religious group,"
+    },
+    {
+      "start": 2528.0,
+      "end": 2532.0,
+      "text": "such as killing members of the group, causing serious bodily or mental harm"
+    },
+    {
+      "start": 2532.0,
+      "end": 2534.0,
+      "text": "to members of the group deliberately,"
+    },
+    {
+      "start": 2534.0,
+      "end": 2539.0,
+      "text": "inflicting on the group conditions of life calculated to bring about its physical destruction"
+    },
+    {
+      "start": 2539.0,
+      "end": 2543.0,
+      "text": "in whole or part, imposing measures intended to prevent births within the group,"
+    },
+    {
+      "start": 2543.0,
+      "end": 2546.0,
+      "text": "forcibly transferring children of the group to another group."
+    },
+    {
+      "start": 2546.0,
+      "end": 2550.0,
+      "text": "So in fairness, I don't have that definition in front of me, right?"
+    },
+    {
+      "start": 2550.0,
+      "end": 2553.0,
+      "text": "And I haven't read it like you have before this."
+    },
+    {
+      "start": 2553.0,
+      "end": 2559.0,
+      "text": "But what I'll simply say is that I don't believe the Israeli government is committing genocide."
+    },
+    {
+      "start": 2559.0,
+      "end": 2565.0,
+      "text": "I don't think they're intentionally trying to destroy or annihilate a group of people."
+    },
+    {
+      "start": 2565.0,
+      "end": 2568.0,
+      "text": "I do think this is a war that was started by Hamas."
+    },
+    {
+      "start": 2568.0,
+      "end": 2574.0,
+      "text": "I do think Hamas has made the decision to black market and whore the aid that comes in."
+    },
+    {
+      "start": 2574.0,
+      "end": 2580.0,
+      "text": "The Hamas government has chosen to build tunnels below not to create protective structures above."
+    },
+    {
+      "start": 2580.0,
+      "end": 2586.0,
+      "text": "So we could ask ourselves questions about who is really bringing the catastrophe to the gods and people."
+    },
+    {
+      "start": 2586.0,
+      "end": 2591.0,
+      "text": "But look, at the end of the day, for me, it's not about how we define these things."
+    },
+    {
+      "start": 2591.0,
+      "end": 2595.0,
+      "text": "Again, we talked about this last time. Antiseinism is an interpretation."
+    },
+    {
+      "start": 2595.0,
+      "end": 2600.0,
+      "text": "It's a fact. And the pain and hunger and tragedy in Gaza is a fact."
+    },
+    {
+      "start": 2600.0,
+      "end": 2603.0,
+      "text": "And the deaths of civilians are a fact."
+    },
+    {
+      "start": 2603.0,
+      "end": 2606.0,
+      "text": "And the status of the hostages is a fact."
+    },
+    {
+      "start": 2606.0,
+      "end": 2611.0,
+      "text": "So the facts can tell me to say, without any hesitation, this war needs to end."
+    },
+    {
+      "start": 2611.0,
+      "end": 2613.0,
+      "text": "The hostages need to come home."
+    },
+    {
+      "start": 2613.0,
+      "end": 2616.0,
+      "text": "The aid needs to flow in."
+    },
+    {
+      "start": 2616.0,
+      "end": 2621.0,
+      "text": "And we need people on both sides to be able to live in some degree, some motor come of peace."
+    },
+    {
+      "start": 2621.0,
+      "end": 2622.0,
+      "text": "That's what I want."
+    },
+    {
+      "start": 2622.0,
+      "end": 2625.0,
+      "text": "The reason I bring up the use of the word genocide."
+    },
+    {
+      "start": 2625.0,
+      "end": 2631.0,
+      "text": "And we should also say that the former Prime Minister of Israel is now calling Israel's actions war crimes."
+    },
+    {
+      "start": 2631.0,
+      "end": 2634.0,
+      "text": "So again, use of these words."
+    },
+    {
+      "start": 2634.0,
+      "end": 2644.0,
+      "text": "Is that these questions on the words that one uses are at the heart of what I hear many people asking about this war, including Jews, which is,"
+    },
+    {
+      "start": 2644.0,
+      "end": 2649.0,
+      "text": "how can they support Zionism if this is the current manifestation of Zionism?"
+    },
+    {
+      "start": 2649.0,
+      "end": 2656.0,
+      "text": "Look, it's like how can you support Islam if Ayatollah Khomeini is the progenitor of it?"
+    },
+    {
+      "start": 2656.0,
+      "end": 2660.0,
+      "text": "How can you support Christianity if the Crusades happen?"
+    },
+    {
+      "start": 2660.0,
+      "end": 2669.0,
+      "text": "How can you support America if you disagree with President Trump's policies or even in the face of larger scale disasters like slavery?"
+    },
+    {
+      "start": 2669.0,
+      "end": 2674.0,
+      "text": "So again, Zionism is the right of a people to self-determination."
+    },
+    {
+      "start": 2674.0,
+      "end": 2677.0,
+      "text": "You can be upset with the policies of a government."
+    },
+    {
+      "start": 2677.0,
+      "end": 2684.0,
+      "text": "But again, if you didn't say in the wake of enslavement of Africans, America should be destroyed."
+    },
+    {
+      "start": 2684.0,
+      "end": 2689.0,
+      "text": "If you didn't say in the wake of the Crusades, Christianity has no legitimacy."
+    },
+    {
+      "start": 2689.0,
+      "end": 2695.0,
+      "text": "Don't say in the wake of the oppression of women for centuries, Islam has no right."
+    },
+    {
+      "start": 2695.0,
+      "end": 2699.0,
+      "text": "Then why would you feel differently about this?"
+    },
+    {
+      "start": 2699.0,
+      "end": 2704.0,
+      "text": "I think what people have been struggling with."
+    },
+    {
+      "start": 2704.0,
+      "end": 2709.0,
+      "text": "And I'm just trying to clarify for you why I find the presentation so problematic."
+    },
+    {
+      "start": 2709.0,
+      "end": 2716.0,
+      "text": "What people are trying to understand is how far that right to self-determination extends."
+    },
+    {
+      "start": 2716.0,
+      "end": 2724.0,
+      "text": "If self-determination means having a nation that is majority Jewish, does the right to self-determination permit Israel to deny others?"
+    },
+    {
+      "start": 2724.0,
+      "end": 2726.0,
+      "text": "There's civil and human rights to maintain it."
+    },
+    {
+      "start": 2726.0,
+      "end": 2728.0,
+      "text": "Well look, I think that's fair."
+    },
+    {
+      "start": 2728.0,
+      "end": 2737.0,
+      "text": "It's a reasonable question to ask, and the reality is that people inside the state of Israel have civil and human rights."
+    },
+    {
+      "start": 2737.0,
+      "end": 2745.0,
+      "text": "So at the end of the day, if you're looking for a country anywhere in the world that treats everyone perfectly, I don't think you'll find one."
+    },
+    {
+      "start": 2745.0,
+      "end": 2753.0,
+      "text": "If you're looking for a country in the Middle East, a democracy with corrective capacity, that's the state of Israel."
+    },
+    {
+      "start": 2753.0,
+      "end": 2759.0,
+      "text": "And the rights that are enjoyed by minorities there, if you just compare it to other countries in the region."
+    },
+    {
+      "start": 2759.0,
+      "end": 2767.0,
+      "text": "Muslims and Jews and religious minorities and ethnic minorities have more rights in Israel than in any other country in the region."
+    },
+    {
+      "start": 2767.0,
+      "end": 2773.0,
+      "text": "I do want to bring the conversation back to the US and the work that the ADL is doing."
+    },
+    {
+      "start": 2773.0,
+      "end": 2778.0,
+      "text": "The ADL just came out with a report rating states on how they're doing on combating anti-semitism."
+    },
+    {
+      "start": 2778.0,
+      "end": 2781.0,
+      "text": "Can you talk me through briefly why you wanted to look at states?"
+    },
+    {
+      "start": 2781.0,
+      "end": 2785.0,
+      "text": "What was the sort of purpose of breaking it down in that way?"
+    },
+    {
+      "start": 2785.0,
+      "end": 2787.0,
+      "text": "Because I think it's the first time you've done it, right?"
+    },
+    {
+      "start": 2787.0,
+      "end": 2788.0,
+      "text": "First time we've done it."
+    },
+    {
+      "start": 2788.0,
+      "end": 2792.0,
+      "text": "So we call it the Jewish policy index."
+    },
+    {
+      "start": 2792.0,
+      "end": 2802.0,
+      "text": "And indeed, it takes a state by state view about policies and practices to evaluate how they are doing in the work of fighting anti-semitism and hate."
+    },
+    {
+      "start": 2802.0,
+      "end": 2806.0,
+      "text": "It's data driven, it's grounded in evidence."
+    },
+    {
+      "start": 2806.0,
+      "end": 2811.0,
+      "text": "You can see that we basically tear the states into three different categories."
+    },
+    {
+      "start": 2811.0,
+      "end": 2815.0,
+      "text": "Let's say, okay, better and best."
+    },
+    {
+      "start": 2815.0,
+      "end": 2819.0,
+      "text": "And we lay out why we think they are doing as such."
+    },
+    {
+      "start": 2819.0,
+      "end": 2820.0,
+      "text": "Again, what are their laws?"
+    },
+    {
+      "start": 2820.0,
+      "end": 2821.0,
+      "text": "What are their practices?"
+    },
+    {
+      "start": 2821.0,
+      "end": 2823.0,
+      "text": "What are their policies?"
+    },
+    {
+      "start": 2823.0,
+      "end": 2828.0,
+      "text": "So that a state that is okay can see the path forward to do better."
+    },
+    {
+      "start": 2829.0,
+      "end": 2831.0,
+      "text": "And it's a work in progress."
+    },
+    {
+      "start": 2831.0,
+      "end": 2835.0,
+      "text": "My hope would be is that over the next year in the ensuing years,"
+    },
+    {
+      "start": 2835.0,
+      "end": 2839.0,
+      "text": "we'll work with all of the states, again, Republicans or Democrats,"
+    },
+    {
+      "start": 2839.0,
+      "end": 2845.0,
+      "text": "whoever might be in office to try to demonstrate how they can pursue a path forward"
+    },
+    {
+      "start": 2845.0,
+      "end": 2848.0,
+      "text": "that will keep their Jewish citizens as safe and secure as possible"
+    },
+    {
+      "start": 2848.0,
+      "end": 2854.0,
+      "text": "and allow them to enjoy the same rights, the same privileges as do all other people in that state."
+    },
+    {
+      "start": 2854.0,
+      "end": 2857.0,
+      "text": "You know, on this idea of working with both parties, the forward,"
+    },
+    {
+      "start": 2857.0,
+      "end": 2861.0,
+      "text": "which is a progressive Jewish outlet, reported a few months ago"
+    },
+    {
+      "start": 2861.0,
+      "end": 2865.0,
+      "text": "that in a speech to Republican attorneys general this summer,"
+    },
+    {
+      "start": 2865.0,
+      "end": 2868.0,
+      "text": "you know, you said that student activists were frothing at the mouth,"
+    },
+    {
+      "start": 2868.0,
+      "end": 2871.0,
+      "text": "looking like they just came out of Mosul,"
+    },
+    {
+      "start": 2871.0,
+      "end": 2874.0,
+      "text": "you said that there is a convergence of what I call the radical left"
+    },
+    {
+      "start": 2874.0,
+      "end": 2876.0,
+      "text": "and Islamist groups here in the US,"
+    },
+    {
+      "start": 2876.0,
+      "end": 2880.0,
+      "text": "and you praised the Trump administration's punishing of universities"
+    },
+    {
+      "start": 2880.0,
+      "end": 2883.0,
+      "text": "like Harvard and others saying, God bless Secretary McMahon,"
+    },
+    {
+      "start": 2883.0,
+      "end": 2886.0,
+      "text": "referring to the Secretary of Education."
+    },
+    {
+      "start": 2886.0,
+      "end": 2890.0,
+      "text": "I know you made those comments in what you considered to be a closed or meeting"
+    },
+    {
+      "start": 2890.0,
+      "end": 2893.0,
+      "text": "where there were Republican attorneys general,"
+    },
+    {
+      "start": 2893.0,
+      "end": 2896.0,
+      "text": "but is there anything you'd like to clarify about that?"
+    },
+    {
+      "start": 2896.0,
+      "end": 2898.0,
+      "text": "Absolutely."
+    },
+    {
+      "start": 2898.0,
+      "end": 2901.0,
+      "text": "So number one, I certainly was talking about activists,"
+    },
+    {
+      "start": 2901.0,
+      "end": 2904.0,
+      "text": "but only those who are completely masked,"
+    },
+    {
+      "start": 2904.0,
+      "end": 2907.0,
+      "text": "who don't show their identity,"
+    },
+    {
+      "start": 2907.0,
+      "end": 2909.0,
+      "text": "who are dressed like other people we've seen,"
+    },
+    {
+      "start": 2909.0,
+      "end": 2912.0,
+      "text": "unfortunately, on the field of battle,"
+    },
+    {
+      "start": 2912.0,
+      "end": 2918.0,
+      "text": "those student activists who are screaming and harassing and threatening other students."
+    },
+    {
+      "start": 2918.0,
+      "end": 2920.0,
+      "text": "So that's number one."
+    },
+    {
+      "start": 2920.0,
+      "end": 2922.0,
+      "text": "So when I say frothing at the mouth,"
+    },
+    {
+      "start": 2922.0,
+      "end": 2926.0,
+      "text": "I was referring to that very small percentage of these activists."
+    },
+    {
+      "start": 2926.0,
+      "end": 2929.0,
+      "text": "Number two, I also talked about, as you said,"
+    },
+    {
+      "start": 2929.0,
+      "end": 2933.0,
+      "text": "the administration's approach to dealing with the anti-Semitism of the campuses"
+    },
+    {
+      "start": 2933.0,
+      "end": 2935.0,
+      "text": "and I praised Secretary McMahon."
+    },
+    {
+      "start": 2935.0,
+      "end": 2937.0,
+      "text": "And I should say right here front,"
+    },
+    {
+      "start": 2937.0,
+      "end": 2939.0,
+      "text": "I have worked with the prior Education Secretary"
+    },
+    {
+      "start": 2939.0,
+      "end": 2941.0,
+      "text": "and I've worked with this Education Secretary."
+    },
+    {
+      "start": 2941.0,
+      "end": 2945.0,
+      "text": "And I credit the Biden administration for their national strategy to counter"
+    },
+    {
+      "start": 2945.0,
+      "end": 2947.0,
+      "text": "anti-Semitism, a really important document."
+    },
+    {
+      "start": 2947.0,
+      "end": 2950.0,
+      "text": "No one had done what the Biden administration had done before"
+    },
+    {
+      "start": 2950.0,
+      "end": 2953.0,
+      "text": "in elevating anti-Semitism to a federal priority"
+    },
+    {
+      "start": 2953.0,
+      "end": 2957.0,
+      "text": "and ADL and full disclosure worked with them on that,"
+    },
+    {
+      "start": 2957.0,
+      "end": 2960.0,
+      "text": "and they get a lot of credit for adopting the plan."
+    },
+    {
+      "start": 2960.0,
+      "end": 2962.0,
+      "text": "And then I give credit to the Trump administration"
+    },
+    {
+      "start": 2962.0,
+      "end": 2966.0,
+      "text": "for actually implementing aspects of the plan and taking a strong view"
+    },
+    {
+      "start": 2966.0,
+      "end": 2968.0,
+      "text": "again in the face of real,"
+    },
+    {
+      "start": 2968.0,
+      "end": 2972.0,
+      "text": "not imagined real acts of hate, real acts of discrimination."
+    },
+    {
+      "start": 2972.0,
+      "end": 2976.0,
+      "text": "Now that being said, I praised Secretary McMahon in that meeting."
+    },
+    {
+      "start": 2976.0,
+      "end": 2978.0,
+      "text": "Maybe I went a little overboard saying,"
+    },
+    {
+      "start": 2978.0,
+      "end": 2979.0,
+      "text": "God bless."
+    },
+    {
+      "start": 2979.0,
+      "end": 2982.0,
+      "text": "And at the same time, when I met with Secretary McMahon,"
+    },
+    {
+      "start": 2982.0,
+      "end": 2985.0,
+      "text": "I met with her in her office and told her,"
+    },
+    {
+      "start": 2985.0,
+      "end": 2989.0,
+      "text": "yes, I appreciate what you're doing on these universities leaning in."
+    },
+    {
+      "start": 2989.0,
+      "end": 2992.0,
+      "text": "And I'm worried about overreach"
+    },
+    {
+      "start": 2992.0,
+      "end": 2996.0,
+      "text": "because going too far could not only, you know,"
+    },
+    {
+      "start": 2996.0,
+      "end": 2999.0,
+      "text": "harm the universities, it harms our whole country."
+    },
+    {
+      "start": 2999.0,
+      "end": 3003.0,
+      "text": "And the fact of the matter is pulling back funding for research"
+    },
+    {
+      "start": 3003.0,
+      "end": 3006.0,
+      "text": "can have lots of deleterious impacts."
+    },
+    {
+      "start": 3006.0,
+      "end": 3009.0,
+      "text": "So I said to her into the anti-Semitism task force,"
+    },
+    {
+      "start": 3009.0,
+      "end": 3013.0,
+      "text": "yes, lean in, but don't go too far."
+    },
+    {
+      "start": 3013.0,
+      "end": 3016.0,
+      "text": "What would be a sign that this administration has over corrected"
+    },
+    {
+      "start": 3016.0,
+      "end": 3017.0,
+      "text": "in your view?"
+    },
+    {
+      "start": 3017.0,
+      "end": 3020.0,
+      "text": "That's a good question."
+    },
+    {
+      "start": 3020.0,
+      "end": 3025.0,
+      "text": "Well, I think to the extent that research stopped happening,"
+    },
+    {
+      "start": 3025.0,
+      "end": 3028.0,
+      "text": "PhDs stopped being granted,"
+    },
+    {
+      "start": 3028.0,
+      "end": 3030.0,
+      "text": "breakthrough innovation was halted."
+    },
+    {
+      "start": 3030.0,
+      "end": 3034.0,
+      "text": "Those would be things that would be evidence to me of it going too far."
+    },
+    {
+      "start": 3034.0,
+      "end": 3038.0,
+      "text": "On the other hand, like we've just saw the settlement with Columbia,"
+    },
+    {
+      "start": 3038.0,
+      "end": 3040.0,
+      "text": "there was another recent settlement."
+    },
+    {
+      "start": 3040.0,
+      "end": 3042.0,
+      "text": "Those are encouraging because it shows me"
+    },
+    {
+      "start": 3042.0,
+      "end": 3045.0,
+      "text": "that schools demonstrate they're going to take this seriously"
+    },
+    {
+      "start": 3045.0,
+      "end": 3048.0,
+      "text": "and the administration shows that they're going to work with them"
+    },
+    {
+      "start": 3048.0,
+      "end": 3049.0,
+      "text": "and reinstate the funding."
+    },
+    {
+      "start": 3049.0,
+      "end": 3052.0,
+      "text": "That's a good outcome for everybody, I think."
+    },
+    {
+      "start": 3052.0,
+      "end": 3055.0,
+      "text": "I've heard the concern and the criticism"
+    },
+    {
+      "start": 3055.0,
+      "end": 3058.0,
+      "text": "that the ADL is sort of increasingly aligning itself"
+    },
+    {
+      "start": 3058.0,
+      "end": 3061.0,
+      "text": "with the administration, with Israel, with the right"
+    },
+    {
+      "start": 3061.0,
+      "end": 3064.0,
+      "text": "and it's sacrificing its longstanding commitment"
+    },
+    {
+      "start": 3064.0,
+      "end": 3065.0,
+      "text": "to broader civil rights."
+    },
+    {
+      "start": 3065.0,
+      "end": 3067.0,
+      "text": "I mean, in between our two conversations,"
+    },
+    {
+      "start": 3067.0,
+      "end": 3070.0,
+      "text": "there was a New York magazine article that came out"
+    },
+    {
+      "start": 3070.0,
+      "end": 3072.0,
+      "text": "sort of reflecting some of those criticisms"
+    },
+    {
+      "start": 3072.0,
+      "end": 3075.0,
+      "text": "which you have roundly rejected, we should say."
+    },
+    {
+      "start": 3075.0,
+      "end": 3077.0,
+      "text": "But I'm wondering, do you see how the intensity"
+    },
+    {
+      "start": 3077.0,
+      "end": 3080.0,
+      "text": "of the language you used in that meeting"
+    },
+    {
+      "start": 3080.0,
+      "end": 3083.0,
+      "text": "could lead someone to that conclusion?"
+    },
+    {
+      "start": 3083.0,
+      "end": 3087.0,
+      "text": "I mean, first of all, the piece that you're referring to"
+    },
+    {
+      "start": 3087.0,
+      "end": 3090.0,
+      "text": "relied almost entirely on vague anonymous sources."
+    },
+    {
+      "start": 3090.0,
+      "end": 3093.0,
+      "text": "I'm surprised that you're even asking me about it."
+    },
+    {
+      "start": 3093.0,
+      "end": 3097.0,
+      "text": "To be honest, that said, again,"
+    },
+    {
+      "start": 3097.0,
+      "end": 3100.0,
+      "text": "we helped to write the national strategy"
+    },
+    {
+      "start": 3100.0,
+      "end": 3104.0,
+      "text": "to counter anti-Semitism, released by the Biden administration."
+    },
+    {
+      "start": 3104.0,
+      "end": 3107.0,
+      "text": "We were deeply involved in that."
+    },
+    {
+      "start": 3107.0,
+      "end": 3109.0,
+      "text": "We are working as well with the Trump administration."
+    },
+    {
+      "start": 3109.0,
+      "end": 3110.0,
+      "text": "This is what we do."
+    },
+    {
+      "start": 3110.0,
+      "end": 3112.0,
+      "text": "I just don't even agree with the premise"
+    },
+    {
+      "start": 3112.0,
+      "end": 3115.0,
+      "text": "that we are somehow aligning with the right"
+    },
+    {
+      "start": 3115.0,
+      "end": 3117.0,
+      "text": "or aligning with the administration."
+    },
+    {
+      "start": 3117.0,
+      "end": 3119.0,
+      "text": "We are an institution at ADL."
+    },
+    {
+      "start": 3119.0,
+      "end": 3122.0,
+      "text": "And one of the features about being an institution"
+    },
+    {
+      "start": 3122.0,
+      "end": 3125.0,
+      "text": "is you work with the other institutions."
+    },
+    {
+      "start": 3125.0,
+      "end": 3130.0,
+      "text": "So I get and I take the feedback and I hear the criticism"
+    },
+    {
+      "start": 3130.0,
+      "end": 3132.0,
+      "text": "and I simply would say that we've worked"
+    },
+    {
+      "start": 3132.0,
+      "end": 3135.0,
+      "text": "with presidential administrations over generations."
+    },
+    {
+      "start": 3135.0,
+      "end": 3137.0,
+      "text": "Right and left, we don't agree with them on everything"
+    },
+    {
+      "start": 3137.0,
+      "end": 3139.0,
+      "text": "but where we can find common ground we try"
+    },
+    {
+      "start": 3139.0,
+      "end": 3141.0,
+      "text": "and where we have a point of disagreement."
+    },
+    {
+      "start": 3141.0,
+      "end": 3142.0,
+      "text": "We make that known."
+    },
+    {
+      "start": 3142.0,
+      "end": 3144.0,
+      "text": "Last few questions."
+    },
+    {
+      "start": 3144.0,
+      "end": 3145.0,
+      "text": "I want to keep going."
+    },
+    {
+      "start": 3145.0,
+      "end": 3146.0,
+      "text": "Like, I appreciate it."
+    },
+    {
+      "start": 3146.0,
+      "end": 3148.0,
+      "text": "No, I appreciate it."
+    },
+    {
+      "start": 3148.0,
+      "end": 3152.0,
+      "text": "You know, you're engaging with what are thorny and challenging questions"
+    },
+    {
+      "start": 3152.0,
+      "end": 3154.0,
+      "text": "that are part of our national debate."
+    },
+    {
+      "start": 3154.0,
+      "end": 3155.0,
+      "text": "Yep."
+    },
+    {
+      "start": 3155.0,
+      "end": 3161.0,
+      "text": "So I know you've looked at a lot of the polling"
+    },
+    {
+      "start": 3161.0,
+      "end": 3163.0,
+      "text": "as I have that Israel has lost a lot of support,"
+    },
+    {
+      "start": 3163.0,
+      "end": 3166.0,
+      "text": "even among Jews, especially among young Jews."
+    },
+    {
+      "start": 3167.0,
+      "end": 3169.0,
+      "text": "Do you ever worry that you might have positioned the ADL"
+    },
+    {
+      "start": 3169.0,
+      "end": 3172.0,
+      "text": "in such a way that the younger generation of Jews"
+    },
+    {
+      "start": 3172.0,
+      "end": 3174.0,
+      "text": "won't see you as defending them"
+    },
+    {
+      "start": 3174.0,
+      "end": 3177.0,
+      "text": "and the things that they believe in?"
+    },
+    {
+      "start": 3177.0,
+      "end": 3179.0,
+      "text": "Well, it's interesting."
+    },
+    {
+      "start": 3179.0,
+      "end": 3181.0,
+      "text": "90% of Jews in the polling that I've seen"
+    },
+    {
+      "start": 3181.0,
+      "end": 3183.0,
+      "text": "and the Conservatives that I've seen"
+    },
+    {
+      "start": 3183.0,
+      "end": 3186.0,
+      "text": "believe in the right of the state of Israel to exist."
+    },
+    {
+      "start": 3186.0,
+      "end": 3188.0,
+      "text": "IE, they are Zionists."
+    },
+    {
+      "start": 3188.0,
+      "end": 3191.0,
+      "text": "And so to young Jewish people,"
+    },
+    {
+      "start": 3191.0,
+      "end": 3194.0,
+      "text": "the vast majority of them identify with"
+    },
+    {
+      "start": 3194.0,
+      "end": 3197.0,
+      "text": "and feel positively about their Jewish identity"
+    },
+    {
+      "start": 3197.0,
+      "end": 3199.0,
+      "text": "and have a strong association with the state of Israel."
+    },
+    {
+      "start": 3199.0,
+      "end": 3201.0,
+      "text": "All the data shows this."
+    },
+    {
+      "start": 3201.0,
+      "end": 3204.0,
+      "text": "And so I think the majority of them,"
+    },
+    {
+      "start": 3204.0,
+      "end": 3205.0,
+      "text": "from whom I've heard,"
+    },
+    {
+      "start": 3205.0,
+      "end": 3207.0,
+      "text": "appreciate the work that ADL does for them"
+    },
+    {
+      "start": 3207.0,
+      "end": 3209.0,
+      "text": "in their communities."
+    },
+    {
+      "start": 3209.0,
+      "end": 3212.0,
+      "text": "So I don't really think about this question."
+    },
+    {
+      "start": 3212.0,
+      "end": 3214.0,
+      "text": "How have you positioned ADL?"
+    },
+    {
+      "start": 3214.0,
+      "end": 3217.0,
+      "text": "ADL has had a core position."
+    },
+    {
+      "start": 3217.0,
+      "end": 3220.0,
+      "text": "So you think young Jews who might"
+    },
+    {
+      "start": 3220.0,
+      "end": 3222.0,
+      "text": "self-describe as anti-Zionist"
+    },
+    {
+      "start": 3222.0,
+      "end": 3225.0,
+      "text": "or have problems with the state of Israel"
+    },
+    {
+      "start": 3225.0,
+      "end": 3226.0,
+      "text": "at the moment,"
+    },
+    {
+      "start": 3226.0,
+      "end": 3228.0,
+      "text": "you think that they should..."
+    },
+    {
+      "start": 3228.0,
+      "end": 3229.0,
+      "text": "No, but..."
+    },
+    {
+      "start": 3229.0,
+      "end": 3231.0,
+      "text": "Well, come on, wait."
+    },
+    {
+      "start": 3231.0,
+      "end": 3233.0,
+      "text": "But I have problems with policies"
+    },
+    {
+      "start": 3233.0,
+      "end": 3235.0,
+      "text": "of the state of Israel."
+    },
+    {
+      "start": 3235.0,
+      "end": 3236.0,
+      "text": "But when you talk about the young Jews"
+    },
+    {
+      "start": 3236.0,
+      "end": 3238.0,
+      "text": "that define as anti-Zionist Lulu,"
+    },
+    {
+      "start": 3238.0,
+      "end": 3241.0,
+      "text": "there are young Hispanic people"
+    },
+    {
+      "start": 3241.0,
+      "end": 3244.0,
+      "text": "who support President Trump's policies at the border."
+    },
+    {
+      "start": 3244.0,
+      "end": 3245.0,
+      "text": "Okay?"
+    },
+    {
+      "start": 3245.0,
+      "end": 3247.0,
+      "text": "There are young Hispanic people"
+    },
+    {
+      "start": 3247.0,
+      "end": 3249.0,
+      "text": "who voted for President Trump."
+    },
+    {
+      "start": 3249.0,
+      "end": 3250.0,
+      "text": "But the vast majority"
+    },
+    {
+      "start": 3250.0,
+      "end": 3252.0,
+      "text": "and the mainstream organizations,"
+    },
+    {
+      "start": 3252.0,
+      "end": 3254.0,
+      "text": "fighting for the rights of immigrants,"
+    },
+    {
+      "start": 3254.0,
+      "end": 3255.0,
+      "text": "don't agree with that."
+    },
+    {
+      "start": 3255.0,
+      "end": 3256.0,
+      "text": "But there are some who do."
+    },
+    {
+      "start": 3256.0,
+      "end": 3257.0,
+      "text": "There are some who do."
+    },
+    {
+      "start": 3257.0,
+      "end": 3259.0,
+      "text": "Look, there's blacks for Trump"
+    },
+    {
+      "start": 3259.0,
+      "end": 3260.0,
+      "text": "and there's a whole movement"
+    },
+    {
+      "start": 3260.0,
+      "end": 3262.0,
+      "text": "among a portion of African Americans"
+    },
+    {
+      "start": 3262.0,
+      "end": 3264.0,
+      "text": "who deeply believe in the President."
+    },
+    {
+      "start": 3264.0,
+      "end": 3267.0,
+      "text": "But like, would you say to the NAACP CEO,"
+    },
+    {
+      "start": 3267.0,
+      "end": 3269.0,
+      "text": "why don't you represent them?"
+    },
+    {
+      "start": 3269.0,
+      "end": 3270.0,
+      "text": "No, it's less than..."
+    },
+    {
+      "start": 3270.0,
+      "end": 3271.0,
+      "text": "Why don't you represent them?"
+    },
+    {
+      "start": 3271.0,
+      "end": 3273.0,
+      "text": "It's more a question of"
+    },
+    {
+      "start": 3273.0,
+      "end": 3274.0,
+      "text": "as an organization"
+    },
+    {
+      "start": 3274.0,
+      "end": 3276.0,
+      "text": "that helps define anti-Semitism"
+    },
+    {
+      "start": 3276.0,
+      "end": 3278.0,
+      "text": "and has defined it as anti-Zionism."
+    },
+    {
+      "start": 3278.0,
+      "end": 3280.0,
+      "text": "At a moment when these things were being debated,"
+    },
+    {
+      "start": 3280.0,
+      "end": 3282.0,
+      "text": "I mean, I hate to come back to this,"
+    },
+    {
+      "start": 3282.0,
+      "end": 3285.0,
+      "text": "but we've seen express that a lot of..."
+    },
+    {
+      "start": 3285.0,
+      "end": 3287.0,
+      "text": "And I've heard it from them."
+    },
+    {
+      "start": 3287.0,
+      "end": 3288.0,
+      "text": "A lot of young Jews"
+    },
+    {
+      "start": 3288.0,
+      "end": 3289.0,
+      "text": "and I've heard it from..."
+    },
+    {
+      "start": 3289.0,
+      "end": 3290.0,
+      "text": "What?"
+    },
+    {
+      "start": 3290.0,
+      "end": 3292.0,
+      "text": "Members of the Jewish community that there is..."
+    },
+    {
+      "start": 3292.0,
+      "end": 3294.0,
+      "text": "Like, I understand anecdotally"
+    },
+    {
+      "start": 3294.0,
+      "end": 3296.0,
+      "text": "you may have heard it from some people."
+    },
+    {
+      "start": 3296.0,
+      "end": 3298.0,
+      "text": "I believe there may be a bit of a selection bias there."
+    },
+    {
+      "start": 3298.0,
+      "end": 3299.0,
+      "text": "Like, let me ask,"
+    },
+    {
+      "start": 3299.0,
+      "end": 3301.0,
+      "text": "have you gone to any of the mainstream synagogues"
+    },
+    {
+      "start": 3301.0,
+      "end": 3303.0,
+      "text": "like in New York City?"
+    },
+    {
+      "start": 3303.0,
+      "end": 3305.0,
+      "text": "Like the ones with the largest membership"
+    },
+    {
+      "start": 3305.0,
+      "end": 3307.0,
+      "text": "and ask them?"
+    },
+    {
+      "start": 3307.0,
+      "end": 3308.0,
+      "text": "Like, I would encourage you."
+    },
+    {
+      "start": 3308.0,
+      "end": 3310.0,
+      "text": "Go to 92 Why."
+    },
+    {
+      "start": 3310.0,
+      "end": 3312.0,
+      "text": "Go to the West Side JCC."
+    },
+    {
+      "start": 3312.0,
+      "end": 3314.0,
+      "text": "Go to Central Park Avenue."
+    },
+    {
+      "start": 3314.0,
+      "end": 3316.0,
+      "text": "Road of Sholam."
+    },
+    {
+      "start": 3316.0,
+      "end": 3317.0,
+      "text": "Go to KJ."
+    },
+    {
+      "start": 3317.0,
+      "end": 3320.0,
+      "text": "Like go to all these large Jewish synagogues"
+    },
+    {
+      "start": 3320.0,
+      "end": 3322.0,
+      "text": "and ask where their young people are."
+    },
+    {
+      "start": 3322.0,
+      "end": 3324.0,
+      "text": "Like, again, you can go to Brooklyn"
+    },
+    {
+      "start": 3324.0,
+      "end": 3326.0,
+      "text": "and find three synagogues"
+    },
+    {
+      "start": 3326.0,
+      "end": 3328.0,
+      "text": "or by the way."
+    },
+    {
+      "start": 3328.0,
+      "end": 3330.0,
+      "text": "And I appreciate you answering the question."
+    },
+    {
+      "start": 3330.0,
+      "end": 3333.0,
+      "text": "I am simply from the things that I've seen."
+    },
+    {
+      "start": 3333.0,
+      "end": 3335.0,
+      "text": "But you're giving the audience"
+    },
+    {
+      "start": 3335.0,
+      "end": 3338.0,
+      "text": "a very narrow bias view,"
+    },
+    {
+      "start": 3338.0,
+      "end": 3340.0,
+      "text": "as if that's where all Jewish young people are."
+    },
+    {
+      "start": 3340.0,
+      "end": 3341.0,
+      "text": "I'm asking a question"
+    },
+    {
+      "start": 3341.0,
+      "end": 3342.0,
+      "text": "and you're responding and saying,"
+    },
+    {
+      "start": 3342.0,
+      "end": 3344.0,
+      "text": "that's not where you think it is"
+    },
+    {
+      "start": 3344.0,
+      "end": 3345.0,
+      "text": "and you're not worried about it."
+    },
+    {
+      "start": 3345.0,
+      "end": 3347.0,
+      "text": "Well, I'm responding to the question"
+    },
+    {
+      "start": 3347.0,
+      "end": 3348.0,
+      "text": "and saying,"
+    },
+    {
+      "start": 3348.0,
+      "end": 3349.0,
+      "text": "I don't think on a day-to-day basis"
+    },
+    {
+      "start": 3349.0,
+      "end": 3351.0,
+      "text": "how my position in ADL"
+    },
+    {
+      "start": 3351.0,
+      "end": 3353.0,
+      "text": "I'm focused on defending the Jewish people."
+    },
+    {
+      "start": 3353.0,
+      "end": 3356.0,
+      "text": "And those who want to pontificate"
+    },
+    {
+      "start": 3356.0,
+      "end": 3358.0,
+      "text": "like, it must be nice..."
+    },
+    {
+      "start": 3358.0,
+      "end": 3360.0,
+      "text": "This is not you."
+    },
+    {
+      "start": 3360.0,
+      "end": 3361.0,
+      "text": "This is not you."
+    },
+    {
+      "start": 3361.0,
+      "end": 3362.0,
+      "text": "But it must be nice for those people"
+    },
+    {
+      "start": 3362.0,
+      "end": 3364.0,
+      "text": "in the commentary to have these views."
+    },
+    {
+      "start": 3364.0,
+      "end": 3367.0,
+      "text": "And so, yeah, I do think it is fair to say"
+    },
+    {
+      "start": 3367.0,
+      "end": 3369.0,
+      "text": "many Jewish people are upset about the war,"
+    },
+    {
+      "start": 3369.0,
+      "end": 3371.0,
+      "text": "aspects of its prosecution,"
+    },
+    {
+      "start": 3371.0,
+      "end": 3373.0,
+      "text": "the human toll, et cetera."
+    },
+    {
+      "start": 3373.0,
+      "end": 3375.0,
+      "text": "That doesn't mean they think we should"
+    },
+    {
+      "start": 3375.0,
+      "end": 3377.0,
+      "text": "eliminate the Jewish state."
+    },
+    {
+      "start": 3377.0,
+      "end": 3378.0,
+      "text": "And I think that's the,"
+    },
+    {
+      "start": 3378.0,
+      "end": 3380.0,
+      "text": "that's sort of the logic behind your question."
+    },
+    {
+      "start": 3380.0,
+      "end": 3382.0,
+      "text": "That's why I don't agree with the logic, Lulu."
+    },
+    {
+      "start": 3382.0,
+      "end": 3384.0,
+      "text": "There's so much you get right."
+    },
+    {
+      "start": 3384.0,
+      "end": 3385.0,
+      "text": "And I think on this,"
+    },
+    {
+      "start": 3385.0,
+      "end": 3387.0,
+      "text": "you're just wrong."
+    },
+    {
+      "start": 3387.0,
+      "end": 3389.0,
+      "text": "You know, we started this conversation"
+    },
+    {
+      "start": 3389.0,
+      "end": 3391.0,
+      "text": "talking about how this is a terrible time"
+    },
+    {
+      "start": 3391.0,
+      "end": 3393.0,
+      "text": "for American Jews."
+    },
+    {
+      "start": 3393.0,
+      "end": 3395.0,
+      "text": "No matter how they feel about the war."
+    },
+    {
+      "start": 3395.0,
+      "end": 3396.0,
+      "text": "Yeah."
+    },
+    {
+      "start": 3396.0,
+      "end": 3397.0,
+      "text": "And, you know,"
+    },
+    {
+      "start": 3397.0,
+      "end": 3399.0,
+      "text": "you've spent the last 10 years of your life"
+    },
+    {
+      "start": 3399.0,
+      "end": 3402.0,
+      "text": "focused on protecting Jews in this country."
+    },
+    {
+      "start": 3402.0,
+      "end": 3405.0,
+      "text": "What do you want your audience to understand"
+    },
+    {
+      "start": 3405.0,
+      "end": 3409.0,
+      "text": "about how they can help fight anti-Semitism?"
+    },
+    {
+      "start": 3409.0,
+      "end": 3411.0,
+      "text": "Like, to the ordinary person."
+    },
+    {
+      "start": 3411.0,
+      "end": 3414.0,
+      "text": "Yeah, to the ordinary person."
+    },
+    {
+      "start": 3414.0,
+      "end": 3416.0,
+      "text": "That's a good question."
+    },
+    {
+      "start": 3416.0,
+      "end": 3418.0,
+      "text": "I deal with so many people"
+    },
+    {
+      "start": 3418.0,
+      "end": 3420.0,
+      "text": "who are dealing with pain."
+    },
+    {
+      "start": 3420.0,
+      "end": 3422.0,
+      "text": "But usually it's ADL coming in"
+    },
+    {
+      "start": 3422.0,
+      "end": 3424.0,
+      "text": "to try to help them."
+    },
+    {
+      "start": 3424.0,
+      "end": 3425.0,
+      "text": "You know,"
+    },
+    {
+      "start": 3425.0,
+      "end": 3429.0,
+      "text": "but on a person-to-person human level."
+    },
+    {
+      "start": 3429.0,
+      "end": 3431.0,
+      "text": "Look, I really believe in this idea"
+    },
+    {
+      "start": 3431.0,
+      "end": 3433.0,
+      "text": "of sort of radical empathy"
+    },
+    {
+      "start": 3433.0,
+      "end": 3435.0,
+      "text": "in being there for others."
+    },
+    {
+      "start": 3435.0,
+      "end": 3436.0,
+      "text": "Not because it's a quid pro quo,"
+    },
+    {
+      "start": 3436.0,
+      "end": 3438.0,
+      "text": "but because it's the right thing to do"
+    },
+    {
+      "start": 3438.0,
+      "end": 3440.0,
+      "text": "and opening your heart."
+    },
+    {
+      "start": 3440.0,
+      "end": 3443.0,
+      "text": "So I guess what I would say to the non-Jewish person"
+    },
+    {
+      "start": 3443.0,
+      "end": 3446.0,
+      "text": "at the individual level is to,"
+    },
+    {
+      "start": 3446.0,
+      "end": 3448.0,
+      "text": "number one,"
+    },
+    {
+      "start": 3448.0,
+      "end": 3450.0,
+      "text": "when you see something say something,"
+    },
+    {
+      "start": 3450.0,
+      "end": 3452.0,
+      "text": "like, speak up,"
+    },
+    {
+      "start": 3452.0,
+      "end": 3454.0,
+      "text": "and try to have that radical empathy"
+    },
+    {
+      "start": 3454.0,
+      "end": 3457.0,
+      "text": "for your Jewish peer or colleague"
+    },
+    {
+      "start": 3457.0,
+      "end": 3459.0,
+      "text": "or friend or family member"
+    },
+    {
+      "start": 3459.0,
+      "end": 3461.0,
+      "text": "and go to them and try to,"
+    },
+    {
+      "start": 3461.0,
+      "end": 3462.0,
+      "text": "when something happens,"
+    },
+    {
+      "start": 3462.0,
+      "end": 3463.0,
+      "text": "I could say something."
+    },
+    {
+      "start": 3463.0,
+      "end": 3464.0,
+      "text": "Number two,"
+    },
+    {
+      "start": 3464.0,
+      "end": 3466.0,
+      "text": "I think we can all educate ourselves"
+    },
+    {
+      "start": 3466.0,
+      "end": 3468.0,
+      "text": "and get the facts."
+    },
+    {
+      "start": 3468.0,
+      "end": 3469.0,
+      "text": "And I think for me,"
+    },
+    {
+      "start": 3469.0,
+      "end": 3471.0,
+      "text": "in an environment where young people"
+    },
+    {
+      "start": 3471.0,
+      "end": 3473.0,
+      "text": "aren't getting their news from the times"
+    },
+    {
+      "start": 3473.0,
+      "end": 3474.0,
+      "text": "or from TikTok,"
+    },
+    {
+      "start": 3474.0,
+      "end": 3476.0,
+      "text": "I think it behooves all of us"
+    },
+    {
+      "start": 3476.0,
+      "end": 3477.0,
+      "text": "to try to be,"
+    },
+    {
+      "start": 3477.0,
+      "end": 3479.0,
+      "text": "if you will digitally litter it, right?"
+    },
+    {
+      "start": 3479.0,
+      "end": 3481.0,
+      "text": "And so to take sources,"
+    },
+    {
+      "start": 3481.0,
+      "end": 3483.0,
+      "text": "take information from a variety of sources,"
+    },
+    {
+      "start": 3483.0,
+      "end": 3484.0,
+      "text": "we better understand the issues,"
+    },
+    {
+      "start": 3484.0,
+      "end": 3486.0,
+      "text": "rather than taking one source"
+    },
+    {
+      "start": 3486.0,
+      "end": 3487.0,
+      "text": "and thinking,"
+    },
+    {
+      "start": 3487.0,
+      "end": 3488.0,
+      "text": "now I know it all."
+    },
+    {
+      "start": 3488.0,
+      "end": 3490.0,
+      "text": "And then I think number three,"
+    },
+    {
+      "start": 3490.0,
+      "end": 3492.0,
+      "text": "like I think showing up matters,"
+    },
+    {
+      "start": 3492.0,
+      "end": 3493.0,
+      "text": "you know?"
+    },
+    {
+      "start": 3493.0,
+      "end": 3496.0,
+      "text": "One of the most powerful things that I did in my job,"
+    },
+    {
+      "start": 3496.0,
+      "end": 3498.0,
+      "text": "that I did in my job was when"
+    },
+    {
+      "start": 3498.0,
+      "end": 3500.0,
+      "text": "Reverend Al Sharpton and I went down to Florida"
+    },
+    {
+      "start": 3500.0,
+      "end": 3503.0,
+      "text": "for a memorial service"
+    },
+    {
+      "start": 3503.0,
+      "end": 3505.0,
+      "text": "after a young black woman was shot and killed"
+    },
+    {
+      "start": 3505.0,
+      "end": 3508.0,
+      "text": "in an act of senseless violence."
+    },
+    {
+      "start": 3508.0,
+      "end": 3510.0,
+      "text": "And being there in that black church,"
+    },
+    {
+      "start": 3510.0,
+      "end": 3512.0,
+      "text": "kind of environment I hadn't been in before."
+    },
+    {
+      "start": 3512.0,
+      "end": 3514.0,
+      "text": "And just being present,"
+    },
+    {
+      "start": 3514.0,
+      "end": 3516.0,
+      "text": "just showing up really mattered."
+    },
+    {
+      "start": 3516.0,
+      "end": 3518.0,
+      "text": "And I got lots of positive feedback"
+    },
+    {
+      "start": 3518.0,
+      "end": 3519.0,
+      "text": "from the pushers,"
+    },
+    {
+      "start": 3519.0,
+      "end": 3521.0,
+      "text": "we probably did expect to see the head of the ADL,"
+    },
+    {
+      "start": 3521.0,
+      "end": 3523.0,
+      "text": "like sitting in the pews for this service."
+    },
+    {
+      "start": 3523.0,
+      "end": 3525.0,
+      "text": "Showing up,"
+    },
+    {
+      "start": 3525.0,
+      "end": 3527.0,
+      "text": "we can all show up in lots of ways,"
+    },
+    {
+      "start": 3527.0,
+      "end": 3530.0,
+      "text": "but showing up for another community,"
+    },
+    {
+      "start": 3530.0,
+      "end": 3532.0,
+      "text": "maybe in a way that's unexpected,"
+    },
+    {
+      "start": 3532.0,
+      "end": 3536.0,
+      "text": "a small gesture can be incredibly meaningful."
+    },
+    {
+      "start": 3537.0,
+      "end": 3539.0,
+      "text": "So I guess those are the things I would say."
+    },
+    {
+      "start": 3539.0,
+      "end": 3541.0,
+      "text": "Speak up, learn the issues,"
+    },
+    {
+      "start": 3541.0,
+      "end": 3544.0,
+      "text": "and show up when you can."
+    },
+    {
+      "start": 3544.0,
+      "end": 3547.0,
+      "text": "Finally, Gaza has frayed a lot of relationships."
+    },
+    {
+      "start": 3547.0,
+      "end": 3548.0,
+      "text": "I've seen it, you've seen it,"
+    },
+    {
+      "start": 3548.0,
+      "end": 3550.0,
+      "text": "institutions, governments."
+    },
+    {
+      "start": 3550.0,
+      "end": 3553.0,
+      "text": "And I'm wondering how you look at that at the ADL"
+    },
+    {
+      "start": 3553.0,
+      "end": 3557.0,
+      "text": "because you have been in the crux"
+    },
+    {
+      "start": 3557.0,
+      "end": 3559.0,
+      "text": "of many of these debates."
+    },
+    {
+      "start": 3559.0,
+      "end": 3562.0,
+      "text": "And they are controversial"
+    },
+    {
+      "start": 3562.0,
+      "end": 3564.0,
+      "text": "and they are difficult as we have seen."
+    },
+    {
+      "start": 3564.0,
+      "end": 3568.0,
+      "text": "So how do you think an organization like yours"
+    },
+    {
+      "start": 3568.0,
+      "end": 3570.0,
+      "text": "comes out the other side of it?"
+    },
+    {
+      "start": 3570.0,
+      "end": 3572.0,
+      "text": "Oh."
+    },
+    {
+      "start": 3572.0,
+      "end": 3574.0,
+      "text": "So let me break this into different parts."
+    },
+    {
+      "start": 3574.0,
+      "end": 3576.0,
+      "text": "So number one, we deal with anti-Semitism."
+    },
+    {
+      "start": 3576.0,
+      "end": 3579.0,
+      "text": "And I'm afraid that the anti-Semitism"
+    },
+    {
+      "start": 3579.0,
+      "end": 3581.0,
+      "text": "we've seen to rise to such high levels."
+    },
+    {
+      "start": 3581.0,
+      "end": 3583.0,
+      "text": "I hope and believe it will come down."
+    },
+    {
+      "start": 3583.0,
+      "end": 3585.0,
+      "text": "I don't know if it's going to get back"
+    },
+    {
+      "start": 3585.0,
+      "end": 3589.0,
+      "text": "to the levels we were at, say in 2015, 2014, 2013."
+    },
+    {
+      "start": 3589.0,
+      "end": 3592.0,
+      "text": "I worry that increased anti-Jewish hate"
+    },
+    {
+      "start": 3592.0,
+      "end": 3594.0,
+      "text": "is now part of the norm."
+    },
+    {
+      "start": 3594.0,
+      "end": 3595.0,
+      "text": "I worry about that."
+    },
+    {
+      "start": 3595.0,
+      "end": 3596.0,
+      "text": "I just do."
+    },
+    {
+      "start": 3596.0,
+      "end": 3599.0,
+      "text": "And so we're going to have to cope with that reality"
+    },
+    {
+      "start": 3599.0,
+      "end": 3600.0,
+      "text": "like it or not."
+    },
+    {
+      "start": 3600.0,
+      "end": 3603.0,
+      "text": "I worry about communal ties that have been frayed"
+    },
+    {
+      "start": 3603.0,
+      "end": 3606.0,
+      "text": "between the Jewish and Muslim communities"
+    },
+    {
+      "start": 3606.0,
+      "end": 3608.0,
+      "text": "for sure in particular."
+    },
+    {
+      "start": 3608.0,
+      "end": 3610.0,
+      "text": "I mean, so many Muslim people,"
+    },
+    {
+      "start": 3610.0,
+      "end": 3613.0,
+      "text": "like Jewish people, are outraged by what's happened"
+    },
+    {
+      "start": 3613.0,
+      "end": 3616.0,
+      "text": "in the war, like they were outraged"
+    },
+    {
+      "start": 3616.0,
+      "end": 3618.0,
+      "text": "by what happened on October the 7th."
+    },
+    {
+      "start": 3618.0,
+      "end": 3620.0,
+      "text": "And how they come together"
+    },
+    {
+      "start": 3620.0,
+      "end": 3623.0,
+      "text": "and forge bonds, I think, is really important."
+    },
+    {
+      "start": 3623.0,
+      "end": 3626.0,
+      "text": "And I just worry on a day-to-day basis,"
+    },
+    {
+      "start": 3626.0,
+      "end": 3629.0,
+      "text": "again, about these Jewish people"
+    },
+    {
+      "start": 3629.0,
+      "end": 3632.0,
+      "text": "having a sense of insecurity."
+    },
+    {
+      "start": 3632.0,
+      "end": 3634.0,
+      "text": "You know, I was just talking with a family."
+    },
+    {
+      "start": 3634.0,
+      "end": 3637.0,
+      "text": "You know, their Jewish child is at summer camp."
+    },
+    {
+      "start": 3637.0,
+      "end": 3640.0,
+      "text": "They had security drills at the summer camp."
+    },
+    {
+      "start": 3640.0,
+      "end": 3643.0,
+      "text": "Like, that's crazy."
+    },
+    {
+      "start": 3643.0,
+      "end": 3646.0,
+      "text": "I had a Jewish summer camp having security drills."
+    },
+    {
+      "start": 3646.0,
+      "end": 3649.0,
+      "text": "But they have a whole new protocol"
+    },
+    {
+      "start": 3649.0,
+      "end": 3652.0,
+      "text": "because of the very real fear of threats."
+    },
+    {
+      "start": 3652.0,
+      "end": 3655.0,
+      "text": "And I worry that that's the new norm, Lulu,"
+    },
+    {
+      "start": 3655.0,
+      "end": 3657.0,
+      "text": "that that's not going to recede,"
+    },
+    {
+      "start": 3657.0,
+      "end": 3659.0,
+      "text": "that that will become institutionalized."
+    },
+    {
+      "start": 3659.0,
+      "end": 3661.0,
+      "text": "So I do think on the other side,"
+    },
+    {
+      "start": 3661.0,
+      "end": 3664.0,
+      "text": "not just of the war, but of this last decade."
+    },
+    {
+      "start": 3664.0,
+      "end": 3666.0,
+      "text": "When we've seen such a rise of hate,"
+    },
+    {
+      "start": 3666.0,
+      "end": 3670.0,
+      "text": "when we've seen hate from podcasters on the right"
+    },
+    {
+      "start": 3670.0,
+      "end": 3671.0,
+      "text": "and on the left,"
+    },
+    {
+      "start": 3671.0,
+      "end": 3673.0,
+      "text": "when we've seen explicit acts of violence,"
+    },
+    {
+      "start": 3674.0,
+      "end": 3676.0,
+      "text": "you know, from Pittsburgh to Boulder,"
+    },
+    {
+      "start": 3676.0,
+      "end": 3678.0,
+      "text": "coming from all sides,"
+    },
+    {
+      "start": 3678.0,
+      "end": 3680.0,
+      "text": "I worry that American Jews are now living"
+    },
+    {
+      "start": 3680.0,
+      "end": 3684.0,
+      "text": "with a kind of anxiety that's well-founded."
+    },
+    {
+      "start": 3684.0,
+      "end": 3687.0,
+      "text": "And the work to turn that around,"
+    },
+    {
+      "start": 3687.0,
+      "end": 3690.0,
+      "text": "the work to get back to a meme"
+    },
+    {
+      "start": 3690.0,
+      "end": 3692.0,
+      "text": "where Jewish people, like all people,"
+    },
+    {
+      "start": 3692.0,
+      "end": 3695.0,
+      "text": "can feel safe in the places where they worship,"
+    },
+    {
+      "start": 3695.0,
+      "end": 3697.0,
+      "text": "in the places where they work and live."
+    },
+    {
+      "start": 3697.0,
+      "end": 3699.0,
+      "text": "That's what I want to see us get back to."
+    },
+    {
+      "start": 3699.0,
+      "end": 3700.0,
+      "text": "And that's going to be really hard."
+    },
+    {
+      "start": 3700.0,
+      "end": 3702.0,
+      "text": "And I think it's going to take a long time."
+    },
+    {
+      "start": 3703.0,
+      "end": 3706.0,
+      "text": "Jonathan Greenblatt, thank you very much for your time."
+    },
+    {
+      "start": 3706.0,
+      "end": 3708.0,
+      "text": "Thank you. I appreciate you."
+    },
+    {
+      "start": 3708.0,
+      "end": 3710.0,
+      "text": "And look, I know sometimes,"
+    },
+    {
+      "start": 3710.0,
+      "end": 3713.0,
+      "text": "again, the conversation can be hard and get heated,"
+    },
+    {
+      "start": 3713.0,
+      "end": 3715.0,
+      "text": "but I don't take any of this personally."
+    },
+    {
+      "start": 3715.0,
+      "end": 3716.0,
+      "text": "I hope you don't."
+    },
+    {
+      "start": 3716.0,
+      "end": 3717.0,
+      "text": "I think this is all professional."
+    },
+    {
+      "start": 3717.0,
+      "end": 3718.0,
+      "text": "Of course."
+    },
+    {
+      "start": 3718.0,
+      "end": 3720.0,
+      "text": "And I have nothing but gratitude."
+    },
+    {
+      "start": 3720.0,
+      "end": 3722.0,
+      "text": "Honestly, nothing but gratitude."
+    },
+    {
+      "start": 3722.0,
+      "end": 3724.0,
+      "text": "Give me the opportunity to talk with you"
+    },
+    {
+      "start": 3724.0,
+      "end": 3726.0,
+      "text": "and to share my point of view."
+    },
+    {
+      "start": 3726.0,
+      "end": 3727.0,
+      "text": "So thank you for that, Lulu."
+    },
+    {
+      "start": 3727.0,
+      "end": 3728.0,
+      "text": "Really, really, thank you."
+    },
+    {
+      "start": 3728.0,
+      "end": 3729.0,
+      "text": "Thank you for coming on."
+    },
+    {
+      "start": 3729.0,
+      "end": 3731.0,
+      "text": "I deeply appreciate it."
+    },
+    {
+      "start": 3733.0,
+      "end": 3738.0,
+      "text": "That's Jonathan Greenblatt."
+    },
+    {
+      "start": 3738.0,
+      "end": 3741.0,
+      "text": "We reached out to National Students for Justice in Palestine"
+    },
+    {
+      "start": 3741.0,
+      "end": 3744.0,
+      "text": "and Columbia University, a part-time divest."
+    },
+    {
+      "start": 3744.0,
+      "end": 3747.0,
+      "text": "Neither group responded to request a comment on"
+    },
+    {
+      "start": 3747.0,
+      "end": 3750.0,
+      "text": "Greenblatt's claims about their organizations in this interview."
+    },
+    {
+      "start": 3750.0,
+      "end": 3753.0,
+      "text": "But SJP has previously denied the adials claims"
+    },
+    {
+      "start": 3753.0,
+      "end": 3757.0,
+      "text": "that they have provided material support for terrorism."
+    },
+    {
+      "start": 3757.0,
+      "end": 3759.0,
+      "text": "To watch this interview and many others,"
+    },
+    {
+      "start": 3759.0,
+      "end": 3761.0,
+      "text": "you can subscribe to our YouTube channel"
+    },
+    {
+      "start": 3761.0,
+      "end": 3766.0,
+      "text": "at youtube.com-slash-at-symbol-the-interview-podcast."
+    },
+    {
+      "start": 3766.0,
+      "end": 3768.0,
+      "text": "This conversation was produced by Seth Kelly."
+    },
+    {
+      "start": 3768.0,
+      "end": 3770.0,
+      "text": "It was edited by Annabelle Bacon,"
+    },
+    {
+      "start": 3770.0,
+      "end": 3772.0,
+      "text": "mixing by Sonia Iredo,"
+    },
+    {
+      "start": 3772.0,
+      "end": 3776.0,
+      "text": "original music by Dan Powell and Marion Luzano."
+    },
+    {
+      "start": 3776.0,
+      "end": 3778.0,
+      "text": "Video of this interview was produced by Brook Mentors"
+    },
+    {
+      "start": 3778.0,
+      "end": 3780.0,
+      "text": "and Powell the New Dorf,"
+    },
+    {
+      "start": 3780.0,
+      "end": 3783.0,
+      "text": "cinematography by Zebediah Smith and Zach Caldwell,"
+    },
+    {
+      "start": 3783.0,
+      "end": 3786.0,
+      "text": "additional camera work by Andrew Smith."
+    },
+    {
+      "start": 3786.0,
+      "end": 3789.0,
+      "text": "It was edited by Eddie Costas."
+    },
+    {
+      "start": 3789.0,
+      "end": 3791.0,
+      "text": "Photography by Philip Montgomery."
+    },
+    {
+      "start": 3791.0,
+      "end": 3793.0,
+      "text": "Our senior booker is Priya Matthew"
+    },
+    {
+      "start": 3793.0,
+      "end": 3795.0,
+      "text": "and White Warm is our producer."
+    },
+    {
+      "start": 3795.0,
+      "end": 3798.0,
+      "text": "Our executive producer is Alison Benedict."
+    },
+    {
+      "start": 3798.0,
+      "end": 3800.0,
+      "text": "Special thanks to Rory Walsh,"
+    },
+    {
+      "start": 3800.0,
+      "end": 3802.0,
+      "text": "Ronan Barelli, Jeffrey Miranda,"
+    },
+    {
+      "start": 3802.0,
+      "end": 3805.0,
+      "text": "Nick Pittman, Maddie Masiello, Jake Silverstein,"
+    },
+    {
+      "start": 3805.0,
+      "end": 3807.0,
+      "text": "Paula Schumman, and Sam Dolnick."
+    },
+    {
+      "start": 3807.0,
+      "end": 3812.0,
+      "text": "Next week, David talks with former FBI hostage negotiator Chris Voss"
+    },
+    {
+      "start": 3812.0,
+      "end": 3815.0,
+      "text": "about applying his skills to everyday life"
+    },
+    {
+      "start": 3815.0,
+      "end": 3818.0,
+      "text": "and what he thinks of President Trump's deal making."
+    },
+    {
+      "start": 3818.0,
+      "end": 3823.0,
+      "text": "So he appears very publicly to be a blunt object."
+    },
+    {
+      "start": 3823.0,
+      "end": 3826.0,
+      "text": "And then in person, he seems to make deals."
+    },
+    {
+      "start": 3826.0,
+      "end": 3828.0,
+      "text": "So what's going on when he meets in person?"
+    },
+    {
+      "start": 3828.0,
+      "end": 3830.0,
+      "text": "Is he charming?"
+    },
+    {
+      "start": 3830.0,
+      "end": 3832.0,
+      "text": "So that I think there's emotional intelligence skills"
+    },
+    {
+      "start": 3832.0,
+      "end": 3835.0,
+      "text": "that don't translate through the media."
+    },
+    {
+      "start": 3835.0,
+      "end": 3836.0,
+      "text": "I'm Luzi Garcia Navarro"
+    },
+    {
+      "start": 3836.0,
+      "end": 3839.0,
+      "text": "and this is the interview from The New York Times."
+    },
+    {
+      "start": 3849.0,
+      "end": 3852.0,
+      "text": "This week on The Wirecutter Show,"
+    },
+    {
+      "start": 3852.0,
+      "end": 3856.0,
+      "text": "we're going to have a new noise cancelling earbud pick."
+    },
+    {
+      "start": 3856.0,
+      "end": 3862.0,
+      "text": "It has a fantastic noise cancelling microphone, like magical."
+    },
+    {
+      "start": 3862.0,
+      "end": 3865.0,
+      "text": "We're taking your questions about headphones,"
+    },
+    {
+      "start": 3865.0,
+      "end": 3868.0,
+      "text": "ear buds, over ear, Bluetooth, bone conduction."
+    },
+    {
+      "start": 3868.0,
+      "end": 3871.0,
+      "text": "Lauren Dragon, long time headphones writer for Wirecutter"
+    },
+    {
+      "start": 3871.0,
+      "end": 3875.0,
+      "text": "answers it all with her expert recommendations."
+    },
+    {
+      "start": 3875.0,
+      "end": 3878.0,
+      "text": "Find it wherever you like to listen."
+    }
+  ],
+  "full_text": "Hi, I'm Neera Scrum, Madison, Wisconsin. I would like to share my subscription for NY Times with my family members. I should be able to share recipes from NYT cooking and wire culture articles for athletic articles. We are a family of four. I would like them to have access to the subscription, too. Thank you. Neeraj, we heard you. It's why we created the New York Times Family subscription. One subscription up to four separate logins for anyone in your life. Find out more at NYtimes.com slash family. From the New York Times, this is the interview. I'm Lulugar, Cienovaro. Hamas is attacked in Israel on October 7th. And Israel's nearly two-year war in Gaza have convulsed not only the region, but America itself. Here in the US, arise in anti-Semitism and questions around how criticism of Israel relates to anti-Semitism, have become central to debates around free speech, immigration, national security, and fundamentally what it means to feel safe and welcome in this country. Navigating all those debates is Jonathan Greenblatt. He's the head of the Anti-Defamation League or ADL. Founded more than a hundred years ago, the ADL's stated mission is to, quote, stop the defamation of the Jewish people and to secure justice and fair treatment to all. Under Greenblatt's decade-long tenure, the ADL has tracked a precipitous rise in anti-Semitic incidents across the country. At the same time, pro-Palestinian advocates and others, within and outside the Jewish community say, the organization has entered the political fray in ways that put it intention with its founding civil rights mission. I also wanted to ask Greenblatt about the war and how critics of the Israeli government, including some Jews, talk about it. Here's my conversation with the ADL's Jonathan Greenblatt. Thank you so much for joining the interview. I'm so glad you're here today. Thank you so much for having me, Lulu. I want to start with a big question that I know you think about a lot, which is, what is the situation in your estimation for Jews in America right now? I think this is a time of great concern for Jews all over the United States. You know, at ADL, we track anti-Semitism, we measure attitudes, and we also track incidents. And we've never really seen a time like this, at least not in recent memory. So on the one hand, elevated our intense anti-Semitic attitudes as a percent of the population have more than doubled in the last five years. And we also track incidents. What I can tell you is, last year, 2024 was the worst year we had ever recorded in terms of acts of harassment, vandalism, and violence directed at Jewish people or Jewish institutions. That was the fifth time in the last six years that we've broken a new record. And if I look back over the 10 years since I became ADL CEO, the numbers up 10X where it was when I started on the job. That's why I wanted to have you here today because you have been in charge of the ADL since 2015. And this is a moment in America where anti-Semitism is up. It's an increasing problem. It's at the center of our politics. It's at the center of debates about hate, free speech, and, of course, Israel and the war and Gaza. I'd like to understand, though, first, a little bit about you and how you came to this work. Sure. You grew up in Connecticut. It's true. A little town in Connecticut. Can you just tell me a little bit about your experience as a young Jewish person there? Yeah, I was born in New Haven and raised in Trumble, Connecticut, which is a nice but somewhat non-descript place. There was a Jewish population not too big. And, you know, anti-Semitism, I mean, I experienced some of it where I had pennies thrown at me in middle school. And I'd comments made to me in high school by people who I didn't like and sometimes even friends might say something like, oh, you really jude me down. So I had comments like that in moments like that, but it was not the foremost thing in my life. However, I'm the grandson of a Holocaust survivor from Germany and all my grandparents were from Europe. All came to the United States fleeing persecution, seeking opportunity, you know, wanting refuge. So for me, anti-Semitism wasn't in the foreground. It was always in the background, I would say. Did you grow up with a strong sense of your Jewish identity? Oh, yes. I grew up in a home that wasn't overly religious, but we were very sort of Jewishly identified. I went to synagogue. I was bar mitzvah. I grew up in a very Zionist home, right, very supportive of the state of Israel. But for me being Jewish was always something I did sort of behind the scenes at home. It was never part of my public life until I took this job. Yeah, to do a little bit of your bio. After college, you worked in both the public and private sectors. You started a bottled water company. You worked in tech and then you went to the Obama administration. And in 2015, as we mentioned, you were hired to lead the ADL. And you took over from Abe Foxman who had led that organization for a long time. He was there for 50 years. For listeners who don't know what the ADL is, how would you describe it? So the ADL is the oldest anti-hate organization in America. It was founded in 1913 in the wake of the Leo Frank trial. And at the time the United States, Jews suffered from what we might characterize today in our vernacular as systemic discrimination. Couldn't work in any professions. Couldn't go to university. Couldn't go to many universities or their numbers were artificially kept down. Couldn't get medical treatment at many institutions. Couldn't buy homes in many places, went on and on. And in that moment, this man Leo Frank, who came from New York, went down to Atlanta to manage a family business, was falsely accused of a crime. The death of a girl that was found strangled to death in the building that he managed. falsely accused, wrongly convicted, and then ultimately lynched. He was hung from a tree by a mob. And so in that moment, ADL was founded. And what's interesting about the organization is when we were created, again, a hundred some ideas ago, they wrote a mission statement that we still used today. That ADL was created to quote stop the defamation of the Jewish people and secure justice in virtue even to all. So long before theories of intersectionality or notions of social justice were prevalent, the founders of ADL at a time when Jews in this country were a small minority still are, but were, you know, didn't have much cultural influence, didn't have much of political standing. These people thought we will fight for ourselves and we will fight for others. Jews can only be safe if everyone is safe. Before we get to this moment, I do want to understand how the organization has changed over time or not during your tenure. I looked at the ADL's annual audit of anti-Semitic incidents for 2016, which, as you mentioned, is one of the core functions you track what anti-Semitic incidents are happening and how many. And topping the list at that time was the rise of the alt-right. Looking from that period onwards, you start to see the focus of the audit's shift. And one of the things that becomes part of what you start highlighting in these audits is anti-Israel sentiment on the left. Can you explain why that was? Sure. So first of all, I don't think the audit has sort of altogether changed by any stretch of the imagination. Like, I don't agree with that characterization. The audit may evolve relative to the times and circumstances dictate that we respond to them, but we have a very rigorous methodological process. I mean, we are very exacting what we count. So someone says something happened, we don't report that. An anti-Israel rally on its own, we don't count that. We only count where we can determine with sufficient conviction that there was actual anti-Semitism. So this is very important. I mean, I think last year we tracked over 5,000 anti-Israel rallies, the majority of which are not in the audit because we didn't see evidence of anti-Semitism at them. So marching down the street and saying free Palestine is not anti-Semitic. There is this fiction that ADL or other groups look at every instance where Israel is criticized and call that anti-Semitism. That is not the case. I want to absolutely dig into how you determine this. I guess I just meant what was happening in the culture at that moment that brought these incidents to the forefront. Well, I think one thing that we started to see. Because there is a difference from what we saw earlier. And I think there's a difference in the intensity and the pervasiveness of this sort of hate where people feel, and again, it's sort of a trend of the last decade, the last 10 years. I think anti-Semitism has been normalized in the culture. And I think people are now saying things and doing things in public spaces that just weren't the case. So I would look back at a pivotal point as 2021. So there wasn't Israeli action in Gaza. And suddenly here you had Jewish people being attacked in broad daylight in response to that. So I'm not talking about somebody vandalizing a synagogue in the middle of the night, although that's also reprehensible. I'm not talking about breaking the window of a kosher restaurant against reprehensible. But like right up the road from where we are in Times Square, a Jewish man was savagely beaten in broad daylight in public. The only thing he was doing was walking. And so that got our attention. It seemed like something had changed. Now, to be clear, like war is bad, you've covered it. You know it better than I do. All war is bad. But it triggered something here kind of open season on Jews that we hadn't seen before. What do you think the reason for that was? So I think number one, polarization and sort of cynicism, creating an environment where scapegoating happens. And Jews play this perennial role as the scapegoat. It's lasted throughout the ages. I think secondly, Lulu, extremists feel emboldened. Extremists have increasingly feel emboldened, like they can move into the culture and they don't get called out. And we see it particularly on the right where we've seen people with extreme right wing views, literally in positions of authority. We've seen it on the left, where people with radical left wing views are sort of moving into, again, the sort of commentary it as well. I think it's a very problematic. And I think number three, social media has sort of whipped all of this up into a frenzy. So those things together created very combustible conditions. And I think that continues to create a very fragile, dangerous environment today. I mean, what you're describing, of course, only got more intense after the events of October 7th, the atrocities committed in Israel. Israel's response in Gaza, what we've seen there. It's turbocharged the debate about what anti-Semitism is and has turbocharged anti-Semitism itself. When that happened on October 7th, understanding all this lead up that you had seen and been a part of. Did you think at that point that what the ADL was going to be called on to do would be different or change in some way? Well, let me explain. I'll tell you what happened. October 7th, of course, was a Saturday and there are six, seven hours ahead in the Middle East. So it's the middle of the night in my phone rings, very unusual. And I answer the phone. It's the woman who heads up my office in Jerusalem. And she says, Jonathan, I'm in our bomb shelter in Modine. There's thousands of missiles being fired at the country. There are missiles and we put on CNN. And it wasn't even being reported on CNN yet. So we were confused. It's really going on. But it became very clear because my phone was then buzzing and buzzing and buzzing. That something really big was going on. So I ended up going into the office. We halted it. And we were fairly sort of overwhelmed and stunned. I mean, it was terrifying. But then what happened, Lulu was then in the afternoon. We were getting different kind of reports. I remember getting a call or text. It was somewhere here in the city by NYU of like a rally, like a pro Hamas rally that was taking place, where people were cheering what had happened. And then we started getting reports of similar things. And then we started seeing all the tweets, all the posts, the hang glider emojis, the people celebrating. And this was really astonishing. Meaning what I had not seen up until that time was this like public outpouring of hate. And that was really. I think a lot of us in the Jewish community ask like what's going on? You know, what's the mood? I think people are still reeling from that today. I know I am. Did you feel like because of the severity of the reaction that you had to focus more on? Israel and did it change your perception of how you had to look at what was happening here in America? I wouldn't say that. No. So I wouldn't say that because what was happening there meant we had to change our approach here. No. But we did have to start to think about. We hadn't seen things before like people graffitiing you know synagogues with free Gaza. We hadn't seen things before like people painting red triangles on people's homes for the audience. The red triangles the symbol that Hamas uses to target their victims. We hadn't seen that before. So to answer your question, it wasn't like oh, there's a war over there. Therefore we must change. But what it was was something is now happening over here. And we've got to be paying attention to this and trying to understand how did we get to the place where college students think it's normal to surround someone who is wearing a kippah and call them a baby killer. Someone who is simply identifiably Jewish, suddenly being targeted and victimized by people claiming you're committing genocide. I mean, obviously holding Jewish people or any group of people collectively responsible is anti-Semitic or again racist or xenophobic. The prevalence with which that is happening here totally astonished me. I wouldn't have guessed it. I mean, we've seen indisputable acts of anti-Semitic violence. I mean, we have the fatal shooting of two Israeli embassy employees in D.C., the fire bombing in Colorado and June against peaceful protesters, calling for the release of the hostages, arson at Pennsylvania Governor Josh Shapiro's home. So there have been many high profile cases of violence against Jews in this country and that is terrible. There is a debate that I want to understand a little bit more your perspective on about what constitutes anti-Semitism in this country. Because we have pro-Palestinian speech, we have criticism of the Israeli government, we have anti-Zionism and we have anti-Semitism. How do you distinguish between those? Look, criticism of Israel is not anti-Semitic. It's a different organization which criticizes Israeli government, Israeli politicians, Israeli policies. I point you to ADL.org because we do it. There is a robust debate in the Jewish community. And I think you see heated criticism in the Jewish community of policies of the Israeli government. When it crosses the line is when it's not a criticism of Israeli policy per se. But we see things like, for example, number one, the demonization of all Israeli people. Demonizing an entire group of people for a positive government you don't like, I would say that's anti-Semitism. Secondly, delegitimizing the state itself, it's right to exist. And then number three, double standards. When you use double standards, when you talk about Israel versus other countries. So when I see demonization or delegitimization double standards, that's where I think about, is this really criticism of Israel or is this something else? Now, let's talk about anti-Zionism. And by the way, to talk about anti-Zionism, we talk about Zionism. Please define it. We'll talk about it. So Zionism is simply put the right of the Jewish people to self-determination in their ancient homeland. That's what it is. Zionism is essential to the Jewish tradition. The idea of Jews returning to Israel, we've been talking about it since Moses, literally. Political Zionism is new or 125 years, but that notion of self-determination in the homeland doesn't exclude Palestinians, doesn't exclude any other group. It's saying Jews have the right, this sort of liberation movement to go back to where they're from. Anti-Zionism is the belief that Jews do not have that right. It is an ideology which is committed to saying we will do what we can to prevent Jewish self-determination in their homeland. Anti-Zionism is an ideology of nihilism, Lulu, which would literally seek to not just delegitimize but eliminate the Jewish state. And that's a very problematic. So you have equated anti-Zionism with anti-Semitism. It is. And I will say that in preparation for this conversation, I talk to a lot of different people. And one of the things I heard is that anti-Zionism for them is a desire to have the rights of Palestinians be equal to the rights of Jews in Israel and the Palestinian territories, which would ultimately mean that the country is not majority Jewish, the idea of sort of, I guess, the one state solution, if you will. Is that definition of anti-Zionism to you anti-Semitic? Well, look, if you believe that only Jewish people don't have the right to self-determination, that's anti-Semitic because it's holding out Jews to a double standard you don't accord to other people. So if you believe my definition of Zionism, which is really not my definition, it's widely accepted. It's peculiar to me how anti-Zionism isn't the opposite of that. How people choose to interpret it, to embellish it, just sort of dress it up as something other than what it is. But the reality is, if you believe how I laid out Zionism, then anti-Zionism is pretty simple. I think the challenge is, if someone defines their view of anti-Zionism in a way that allows for Jews to exist in a state of Israel but that grants Palestinians rights, but you're seeing that as anti-Semitic, people don't feel like they have the space to have a different view without being tagged with something that, as we have already established, is pretty serious. Well, let's look in fairness. I can appreciate that for some people. This idea is an abstraction. Oh, anti-Zionism. It means such and such to me. I get that. But let me tell you what anti-Zionism doesn't mean to me, but what it results in. It's a lunatic trying to burn down the governor's mansion with his family sleeping in it because of his, quote, position on Palestine. It is, again, fire bombing elderly people because you want to quote end all Zionists. I think in talking to people who are self-described anti-Zionists, starting with the idea that that is the way that they feel that everyone should have rights in Israel and Palestine and Palestinian territories, to then extrapolate that they are somehow connected to murder, arson, seems... I am not connecting those people really. That's kind of a slide of hand. No, but I'm really not trying to do a slide of hand. I'm just trying to understand. You say that anti-Zionism leads to, that is the inevitable end to this kind of belief. And so I think what people would say who might hold those beliefs is that is a sort of exaggeration and slide of hand because they don't want the annihilation of Jews. They might not want that. They might not understand what it means. They might not be steeped in the context. They might not be familiar with all of the history. But all I know is what I see every day. All I know is the thousands and thousands of people who contact us because they have been, as I've described already, targeted and victimized. Not because of what they believe, but because of who they are. And again, when you normalize language, like from the river to the sea, when you normalize language, like globalizing to Fada, when you normalize language, like Israel is a Nazi state, this create the conditions in which people feel not just compelled, but almost obligated Lulu to do horrible things. So I think ideas have consequences and it starts with words. And what I am saying to you is, again, Zionism is one thing. The opposite of that is not some, well look, let's have an ideal one state where everyone is, I'm not talking about that. I'm focused here in America on the felt experience of Jewish people. I'm sure you saw my colleague as reclines recent peace on divisions within the Jewish community because this is not just an active debate outside of the Jewish community. These definitions and how they're interpreted are also very vigorously debated within the Jewish community. And in that piece he argues that the war in Gaza and Israel's actions over the past year there have broken the consensus around the central place Israel has for American Jews. And there was this one line in the piece that really struck me about how we think about the idea of self-determination. And he writes, and I'm quoting here, the question is not whether Israel has the right to exist, it is whether Israel has the right to dominate. Israel does exist, right? But the question is does Israel have the right to dominate, which is what has caused so much consternation about how Israel exercises its right to exist? So it's, it's just important that I come back to my focus really every single day is the lived experience of Jewish people here. So I am not someone who is opining on the politics and the geostrategic issues. That's important. Israel has the luxury of doing that as a columnist. I don't. The reason I delve into this is because you brought it up when we are discussing words like anti-zionism at the crux of that debate, of course, is this idea that you believe anti-zionism means the destruction of the Jewish state and other people interpret it. As the current incarnation of how Israel expresses its right to exist over the domination of the Palestinians. Like again, I just disagree with this, I disagree with characterizing something with this phenomenon, something that it isn't. So again, so I come back to that and I won't concede that point because I don't think it's correct. And then secondly, as it relates to Israel, look, the reality is is the country inside the state of Israel has equal rights for its Arab citizens. Whether they are of the Druze faith or the Christian faith or the Muslim faith, whether they self-identify as Palestinians or Bedouins or Arab Israelis. You've spent a lot of time there. And I would say at a minimum, you know, there are many examples of treatment that is not equitable. And I think that's what's so hard for many people about the clear distinction that you're sort of making. It's a democracy unlike all the other countries in the region. It's imperfect like all democracies on the planet, including the one we're living in today. And we hold it to a very high standard because it's a democracy. But we may object to certain things practices that that state is doing. And yet somehow people use that to rationalize and justify actions against American Jews here. I don't know that any rational person is supporting Jews being treated badly in America. What I'm trying to understand is this definition here, right? About what are these different buckets? How are they defined? And then how does that actually play out in real life in the United States? So for example, I want to talk a little bit about the situation on US college campuses. Because shortly after October 7th, the ADL and the Brandeis Center wrote a letter to nearly 200 universities. You said that the group students for justice in Palestine, which is a group that the ADL has focused on, should be investigated for materially supporting a foreign terrorist organization, which can carry a penalty of up to 20 years in prison. Critics of that letter and that position have said that the ADL is trying to suppress pro-Palestinian speech because the definition of material support for terrorism is actually vague in the statues. Let's talk about it. Yeah, can you explain why that letter and what that means? Let's talk about the letter. And so just to sort of set the stage, I believe in a two-state solution. I believe that Israelis will never truly have safety and security unless Palestinians also have a degree of dignity and equality in a state of their own. Let's just establish that. Let's make sure that's clear. But let's talk about SJP. So as I mentioned earlier, October 7th was this extraordinary moment. We all went to the office when we were there on the 8th and all the day since. And on the 8th, the person who runs our center on extremism, the group at ADL, which monitors and disrupts extremist threats, he reached out to me and said, you need to see this. And one of our people was in an SJP national chat on October the 8th. And in the chat, they released or published for people to use who were in the SJP chat. An organizing toolkit, discussion guides in plural, and talking points about what had happened on the 7th. Now mind you, we were lit really, still trying to figure out what was going on on the 8th. I'm sure you remember you were covering the story. They were still fighting going on. We didn't know exactly what had happened, who had perpetrated it, and yet SJP on the 8th already had their narrative very well developed. One of the things that caught our attention on the 8th is Lulu. They went from referring to the state of Israel as Israel in their materials to only referring to it as the Zionist entity. Now, you know this for your audience. Zionist entity is how the Islamic Republic of Iran and Hamas and Khazbullah refer to Israel. On the 8th, they used terms like genocide to describe what was happening in Gaza. And they also talked about they were sort of phrasing what had happened on the 7th, who was really still happening, the kind of direct conflict with the Zionist entity. So, when we saw this, this definitely got our attention. This is not what you see from other groups on campus. There was a level of language here that seemed wholesale-adopted from Hamas, and then what we proceeded to see was SJP continued to amplify and spread narratives through their social media, through their on-the-ground protests and use tactics that were way beyond anything we'd ever seen before from groups criticizing Israel on college campuses. Well, let me ask you this, because this Supreme Court held in 2010 that that law that you asked them to be looked into over, only applies to actions performed in coordination with, and I'm quoting here, at the direction of a terrorist organization and not to independent advocacy. So, are you saying that you believe those materials came from Hamas? Well, I can tell you that directly, I don't know where it was coming from. We felt like this was a group with a pattern of behavior that already had our attention, that was clearly signaling, not signaling, expressing a desire to escalate right here, and we thought it merited attention. I absolutely stand by that. Does that mean that they're in direct question, but I don't know what it meant was we identified again. But 200 schools, students being looked into for material support for terrorism, I mean, that is a very serious allegation that the Supreme Court already looked at and said, basically, you have to be in direct coordination with the terrorist entity. I mean, again, I'm just wondering, did you believe that that's what was happening? The language they were using, the tactics they were expressing support for were in direct alignment with a terrorist organization. That is a different thing, though, than actually being directed by and in communication with a terrorist organization. You know, we track extremists, and we've been doing it for decades and decades and decades. This gives us the ability to degree of pattern recognition, and we clearly saw extraordinarily concerning behavior that led us to think this needs to be looked at. Guess what? All of our concerns have borne out to be correct about what was going to happen on those campuses. Since those days, Jewish students have been targeted, victimized and vilified in large part by campaigns organized and executed by SJP. Like, that's literally happened on our campuses, and I can go line by line and tell you the stories for all the individuals who have experienced this. I don't want to belabor the point. I just think it's slightly different what you're talking about, what actually happened on campuses, and the accusation of material support for terrorism. Those are those slightly different things. So look, on March 5th at the takeover of the Barnard Library right here in New York City, Quad which is the SJP, they banned the SJP chapter at Columbia for its behavior, and the students immediately reconstituted it as Quad, that's what they call it, and those students literally handed out Hamas literature. How do I know that? Because I went to the campus the following morning, and the students who were there in the library as it was taken over by the Quad students said, here Jonathan, look at what they were handing out, pamphlets that said Hamas media office on it. I'll bring one to the next time we meet so you can see it for yourself. So look, did Hamas send that to them? Did they download it? I don't really know what the process was of coordinating, but you can't hand out ISIS literature in front of low library at Columbia. I guess you could, and you may be detained for doing that. Is that speech or is that conduct? In the same vein, I'd like to understand your position on Macmoud Khalil, the Columbia University graduate, who was initially detained under a different law, that says his actions were a foreign policy threat, and that he can be deported because of that. He is, of course, married to an American. He has a green card. The ADL supported his arrest when it happened, posting on X. We appreciate the Trump administration's broad, bold set of efforts to counter campus anti-Semitism. Again, I'm quoting, and this action further illustrates that resolved by holding alleged perpetrators responsible for their actions. Are you comfortable with the way this administration has been using the threat of deportation against protesters? Okay, so a few things. First of all, like we deeply profoundly believe as an organization that, again, we've been doing civil rights for over a hundred years, in freedom of speech, freedom of expression, the ability to protest, without fear of political or reprisal. This is fundamental to our belief system, and so for me, it's not about speech, it's about conduct. There's lots of ways you can protest the actions of what's happening, of the Israeli government, things in the Middle East, without using violent rhetoric or justifying violence. So, again, there's lots of groups who do this, Lulu, who don't use this kind of language or these tactics. I mean, I will say on CNN, Julio said publicly, anti-Semitism in any form of racism has no place on campus and in this movement. And when asked if he wouldn't condemn Hamas at the same time in that same interview. I would ask you though about, again, the legal repercussions for some of these issues over speech. That's what I'm asking. If you read the full sort of post, what I said when Mr. Khalil was detained was that he needed due process. And I continue to believe he and every other person who is detained or arrested or all of that. Like due process is also fundamental to our legal system, fundamental to- That law though had been very rarely used at that point. I mean, and this is where language becomes so important because at the trial, which is about his deportations and others, a senior State Department official testified. Student visa holders are having their social media screened for criticism of Israel, including the current one Gaza. And this State Department official said that that is the practice at the moment. And in his testimony, this official said, and I'm quoting, in my understanding, anti-Semites will sometimes try to hide their views and say that they're not against Jews. They're just against Israel, which is a farcical argument. He added, it's just a dodge. And so I'm just wondering how you think this is all being implemented. I mean, should students not get visas if they've criticized Israel? Look, of course, that's absurd. So, what I'm focused on is not what people think but what they do. This is why these conversations about anti-sionism as if or some abstraction are kind of problematic for me, because I deal in the reality, again, the lip-experienced Jewish students. But I'm saying. But this is a reality of how this is now being implemented by policy in this government. I got to be frank. I don't know who that State Department official was, but I don't agree that you can keep people out of the United States because they are anti-Semitic or racist or sexist or express any other prejudices. I don't believe in this concept of thought police. That's not what we do at ADL. And I certainly wouldn't want to see that codified into the criminal code. I mean, one concern that I've heard is that, and again, referring to what the State Department official said and the actions of this administration, is that this government might be using anti-Semitism, selectively to screen people with whom it might be ideologically opposed. Well, obviously that would be a problem. Like I don't think anti-Semitism should be used as a political football by elected officials from either side. And so to the extent that the Trump administration or any administration would use it as a pretext to go after people who they don't like or with whom they don't agree on a broader set of issues, today, I wouldn't agree with that. All right, we're going to leave it here because we're actually at time. Oh, wow. Although we have lots... This went fast. This went fast. We've been in it, but we're going to talk again and there's plenty more to talk about. Super good. I really appreciate your time. Look, I appreciate your questions. After the break, I talked to Greenblad again. And we get into criticisms that the ADL has gotten too close to the Trump administration. I just don't even agree with the premise that we are somehow aligning with the right or aligning with the administration. We are an institution at ADL. And one of the features about being an institution is you work with the other institutions. I'm opening up Crossplay. I've been playing against Dan. My colleague gets a New York Times. I'm going to play stoop STUPE across the Trick Ward multiplier square. Kat's played another move. Oh, and she did have an S. She played stoop for 36 points. I've got a Z, which is 10 points. If I can put my X over there, I can make box. I have two A's in some T's. I'm guessing Tanga is not a word. Let's see. Tanga is a word. Oh. Don't know what Tanga means. So I'm going to press down on the word. And oh, the definition popped up. Former monetary unit of Tajikistan. And something every time I play this game. Even though I'm about 50 points ahead. One thing I've learned in Crossplay is that the game is never over. I just got a notification and Dan played his last turn. Let's see who won. It's so close. But I did win. New York Times game subscribers get full access to Crossplay. Our first two-player word game. Subscribe now for a special offer on all of our games. Hi. Nice to see you again. Nice to see you again. Since we last spoke, a lot has happened in the war in Gaza. And, you know, there is mounting outrage in Israel over terrible images of one of the hostages having to dig his own grave looking incredibly gaunt. I think starved is the word. I think starved is the word. And we've seen a mounting international outcry that has also been voiced in Israel over the mass starvation in Gaza. The beloved and prominent Israeli author David Grossman has now called what's happening to Gaza a genocide. And he said that with immense pain and a broken heart, that the occupation has corrupted us. That's a quote from him. And I did wonder what you feel about that characterization. Coming from someone who's often seen as a moral compass in Israel. Well, look, I think David is an extraordinary author. And in many ways, one of the muses of the Jewish state who sacrificed so much. I don't begrudge him at all of his heartfelt opinions. Look, the situation in Gaza is a tragedy of immense proportions. The suffering, the starvation, it is heart wrenching. Like it pains me every day. I would never report to be a moral compass like David Grossman. But I do feel that my job requires me to have a kind of moral clarity. And on the use of words, I mean, this is what we've been discussing in different ways. Yeah. And so I guess having heard that the word genocide is viewed when used against Israeli state as basically an attack on Israel's existence itself. I just wonder if you view it that way or if you don't. Well, again, like I don't begrudge David. I do think what's happening in Gaza is a terrible catastrophic situation. I don't think it's a genocide. Because that's a legal definition, which means an intentional effort. And I don't have the dictionary in front of me. What does it say? I mean, it's a UN, right? We should say it's a legal definition. And it says any of the following acts committed with intent to destroy a part, a national, ethical, racial, or religious group, such as killing members of the group, causing serious bodily or mental harm to members of the group deliberately, inflicting on the group conditions of life calculated to bring about its physical destruction in whole or part, imposing measures intended to prevent births within the group, forcibly transferring children of the group to another group. So in fairness, I don't have that definition in front of me, right? And I haven't read it like you have before this. But what I'll simply say is that I don't believe the Israeli government is committing genocide. I don't think they're intentionally trying to destroy or annihilate a group of people. I do think this is a war that was started by Hamas. I do think Hamas has made the decision to black market and whore the aid that comes in. The Hamas government has chosen to build tunnels below not to create protective structures above. So we could ask ourselves questions about who is really bringing the catastrophe to the gods and people. But look, at the end of the day, for me, it's not about how we define these things. Again, we talked about this last time. Antiseinism is an interpretation. It's a fact. And the pain and hunger and tragedy in Gaza is a fact. And the deaths of civilians are a fact. And the status of the hostages is a fact. So the facts can tell me to say, without any hesitation, this war needs to end. The hostages need to come home. The aid needs to flow in. And we need people on both sides to be able to live in some degree, some motor come of peace. That's what I want. The reason I bring up the use of the word genocide. And we should also say that the former Prime Minister of Israel is now calling Israel's actions war crimes. So again, use of these words. Is that these questions on the words that one uses are at the heart of what I hear many people asking about this war, including Jews, which is, how can they support Zionism if this is the current manifestation of Zionism? Look, it's like how can you support Islam if Ayatollah Khomeini is the progenitor of it? How can you support Christianity if the Crusades happen? How can you support America if you disagree with President Trump's policies or even in the face of larger scale disasters like slavery? So again, Zionism is the right of a people to self-determination. You can be upset with the policies of a government. But again, if you didn't say in the wake of enslavement of Africans, America should be destroyed. If you didn't say in the wake of the Crusades, Christianity has no legitimacy. Don't say in the wake of the oppression of women for centuries, Islam has no right. Then why would you feel differently about this? I think what people have been struggling with. And I'm just trying to clarify for you why I find the presentation so problematic. What people are trying to understand is how far that right to self-determination extends. If self-determination means having a nation that is majority Jewish, does the right to self-determination permit Israel to deny others? There's civil and human rights to maintain it. Well look, I think that's fair. It's a reasonable question to ask, and the reality is that people inside the state of Israel have civil and human rights. So at the end of the day, if you're looking for a country anywhere in the world that treats everyone perfectly, I don't think you'll find one. If you're looking for a country in the Middle East, a democracy with corrective capacity, that's the state of Israel. And the rights that are enjoyed by minorities there, if you just compare it to other countries in the region. Muslims and Jews and religious minorities and ethnic minorities have more rights in Israel than in any other country in the region. I do want to bring the conversation back to the US and the work that the ADL is doing. The ADL just came out with a report rating states on how they're doing on combating anti-semitism. Can you talk me through briefly why you wanted to look at states? What was the sort of purpose of breaking it down in that way? Because I think it's the first time you've done it, right? First time we've done it. So we call it the Jewish policy index. And indeed, it takes a state by state view about policies and practices to evaluate how they are doing in the work of fighting anti-semitism and hate. It's data driven, it's grounded in evidence. You can see that we basically tear the states into three different categories. Let's say, okay, better and best. And we lay out why we think they are doing as such. Again, what are their laws? What are their practices? What are their policies? So that a state that is okay can see the path forward to do better. And it's a work in progress. My hope would be is that over the next year in the ensuing years, we'll work with all of the states, again, Republicans or Democrats, whoever might be in office to try to demonstrate how they can pursue a path forward that will keep their Jewish citizens as safe and secure as possible and allow them to enjoy the same rights, the same privileges as do all other people in that state. You know, on this idea of working with both parties, the forward, which is a progressive Jewish outlet, reported a few months ago that in a speech to Republican attorneys general this summer, you know, you said that student activists were frothing at the mouth, looking like they just came out of Mosul, you said that there is a convergence of what I call the radical left and Islamist groups here in the US, and you praised the Trump administration's punishing of universities like Harvard and others saying, God bless Secretary McMahon, referring to the Secretary of Education. I know you made those comments in what you considered to be a closed or meeting where there were Republican attorneys general, but is there anything you'd like to clarify about that? Absolutely. So number one, I certainly was talking about activists, but only those who are completely masked, who don't show their identity, who are dressed like other people we've seen, unfortunately, on the field of battle, those student activists who are screaming and harassing and threatening other students. So that's number one. So when I say frothing at the mouth, I was referring to that very small percentage of these activists. Number two, I also talked about, as you said, the administration's approach to dealing with the anti-Semitism of the campuses and I praised Secretary McMahon. And I should say right here front, I have worked with the prior Education Secretary and I've worked with this Education Secretary. And I credit the Biden administration for their national strategy to counter anti-Semitism, a really important document. No one had done what the Biden administration had done before in elevating anti-Semitism to a federal priority and ADL and full disclosure worked with them on that, and they get a lot of credit for adopting the plan. And then I give credit to the Trump administration for actually implementing aspects of the plan and taking a strong view again in the face of real, not imagined real acts of hate, real acts of discrimination. Now that being said, I praised Secretary McMahon in that meeting. Maybe I went a little overboard saying, God bless. And at the same time, when I met with Secretary McMahon, I met with her in her office and told her, yes, I appreciate what you're doing on these universities leaning in. And I'm worried about overreach because going too far could not only, you know, harm the universities, it harms our whole country. And the fact of the matter is pulling back funding for research can have lots of deleterious impacts. So I said to her into the anti-Semitism task force, yes, lean in, but don't go too far. What would be a sign that this administration has over corrected in your view? That's a good question. Well, I think to the extent that research stopped happening, PhDs stopped being granted, breakthrough innovation was halted. Those would be things that would be evidence to me of it going too far. On the other hand, like we've just saw the settlement with Columbia, there was another recent settlement. Those are encouraging because it shows me that schools demonstrate they're going to take this seriously and the administration shows that they're going to work with them and reinstate the funding. That's a good outcome for everybody, I think. I've heard the concern and the criticism that the ADL is sort of increasingly aligning itself with the administration, with Israel, with the right and it's sacrificing its longstanding commitment to broader civil rights. I mean, in between our two conversations, there was a New York magazine article that came out sort of reflecting some of those criticisms which you have roundly rejected, we should say. But I'm wondering, do you see how the intensity of the language you used in that meeting could lead someone to that conclusion? I mean, first of all, the piece that you're referring to relied almost entirely on vague anonymous sources. I'm surprised that you're even asking me about it. To be honest, that said, again, we helped to write the national strategy to counter anti-Semitism, released by the Biden administration. We were deeply involved in that. We are working as well with the Trump administration. This is what we do. I just don't even agree with the premise that we are somehow aligning with the right or aligning with the administration. We are an institution at ADL. And one of the features about being an institution is you work with the other institutions. So I get and I take the feedback and I hear the criticism and I simply would say that we've worked with presidential administrations over generations. Right and left, we don't agree with them on everything but where we can find common ground we try and where we have a point of disagreement. We make that known. Last few questions. I want to keep going. Like, I appreciate it. No, I appreciate it. You know, you're engaging with what are thorny and challenging questions that are part of our national debate. Yep. So I know you've looked at a lot of the polling as I have that Israel has lost a lot of support, even among Jews, especially among young Jews. Do you ever worry that you might have positioned the ADL in such a way that the younger generation of Jews won't see you as defending them and the things that they believe in? Well, it's interesting. 90% of Jews in the polling that I've seen and the Conservatives that I've seen believe in the right of the state of Israel to exist. IE, they are Zionists. And so to young Jewish people, the vast majority of them identify with and feel positively about their Jewish identity and have a strong association with the state of Israel. All the data shows this. And so I think the majority of them, from whom I've heard, appreciate the work that ADL does for them in their communities. So I don't really think about this question. How have you positioned ADL? ADL has had a core position. So you think young Jews who might self-describe as anti-Zionist or have problems with the state of Israel at the moment, you think that they should... No, but... Well, come on, wait. But I have problems with policies of the state of Israel. But when you talk about the young Jews that define as anti-Zionist Lulu, there are young Hispanic people who support President Trump's policies at the border. Okay? There are young Hispanic people who voted for President Trump. But the vast majority and the mainstream organizations, fighting for the rights of immigrants, don't agree with that. But there are some who do. There are some who do. Look, there's blacks for Trump and there's a whole movement among a portion of African Americans who deeply believe in the President. But like, would you say to the NAACP CEO, why don't you represent them? No, it's less than... Why don't you represent them? It's more a question of as an organization that helps define anti-Semitism and has defined it as anti-Zionism. At a moment when these things were being debated, I mean, I hate to come back to this, but we've seen express that a lot of... And I've heard it from them. A lot of young Jews and I've heard it from... What? Members of the Jewish community that there is... Like, I understand anecdotally you may have heard it from some people. I believe there may be a bit of a selection bias there. Like, let me ask, have you gone to any of the mainstream synagogues like in New York City? Like the ones with the largest membership and ask them? Like, I would encourage you. Go to 92 Why. Go to the West Side JCC. Go to Central Park Avenue. Road of Sholam. Go to KJ. Like go to all these large Jewish synagogues and ask where their young people are. Like, again, you can go to Brooklyn and find three synagogues or by the way. And I appreciate you answering the question. I am simply from the things that I've seen. But you're giving the audience a very narrow bias view, as if that's where all Jewish young people are. I'm asking a question and you're responding and saying, that's not where you think it is and you're not worried about it. Well, I'm responding to the question and saying, I don't think on a day-to-day basis how my position in ADL I'm focused on defending the Jewish people. And those who want to pontificate like, it must be nice... This is not you. This is not you. But it must be nice for those people in the commentary to have these views. And so, yeah, I do think it is fair to say many Jewish people are upset about the war, aspects of its prosecution, the human toll, et cetera. That doesn't mean they think we should eliminate the Jewish state. And I think that's the, that's sort of the logic behind your question. That's why I don't agree with the logic, Lulu. There's so much you get right. And I think on this, you're just wrong. You know, we started this conversation talking about how this is a terrible time for American Jews. No matter how they feel about the war. Yeah. And, you know, you've spent the last 10 years of your life focused on protecting Jews in this country. What do you want your audience to understand about how they can help fight anti-Semitism? Like, to the ordinary person. Yeah, to the ordinary person. That's a good question. I deal with so many people who are dealing with pain. But usually it's ADL coming in to try to help them. You know, but on a person-to-person human level. Look, I really believe in this idea of sort of radical empathy in being there for others. Not because it's a quid pro quo, but because it's the right thing to do and opening your heart. So I guess what I would say to the non-Jewish person at the individual level is to, number one, when you see something say something, like, speak up, and try to have that radical empathy for your Jewish peer or colleague or friend or family member and go to them and try to, when something happens, I could say something. Number two, I think we can all educate ourselves and get the facts. And I think for me, in an environment where young people aren't getting their news from the times or from TikTok, I think it behooves all of us to try to be, if you will digitally litter it, right? And so to take sources, take information from a variety of sources, we better understand the issues, rather than taking one source and thinking, now I know it all. And then I think number three, like I think showing up matters, you know? One of the most powerful things that I did in my job, that I did in my job was when Reverend Al Sharpton and I went down to Florida for a memorial service after a young black woman was shot and killed in an act of senseless violence. And being there in that black church, kind of environment I hadn't been in before. And just being present, just showing up really mattered. And I got lots of positive feedback from the pushers, we probably did expect to see the head of the ADL, like sitting in the pews for this service. Showing up, we can all show up in lots of ways, but showing up for another community, maybe in a way that's unexpected, a small gesture can be incredibly meaningful. So I guess those are the things I would say. Speak up, learn the issues, and show up when you can. Finally, Gaza has frayed a lot of relationships. I've seen it, you've seen it, institutions, governments. And I'm wondering how you look at that at the ADL because you have been in the crux of many of these debates. And they are controversial and they are difficult as we have seen. So how do you think an organization like yours comes out the other side of it? Oh. So let me break this into different parts. So number one, we deal with anti-Semitism. And I'm afraid that the anti-Semitism we've seen to rise to such high levels. I hope and believe it will come down. I don't know if it's going to get back to the levels we were at, say in 2015, 2014, 2013. I worry that increased anti-Jewish hate is now part of the norm. I worry about that. I just do. And so we're going to have to cope with that reality like it or not. I worry about communal ties that have been frayed between the Jewish and Muslim communities for sure in particular. I mean, so many Muslim people, like Jewish people, are outraged by what's happened in the war, like they were outraged by what happened on October the 7th. And how they come together and forge bonds, I think, is really important. And I just worry on a day-to-day basis, again, about these Jewish people having a sense of insecurity. You know, I was just talking with a family. You know, their Jewish child is at summer camp. They had security drills at the summer camp. Like, that's crazy. I had a Jewish summer camp having security drills. But they have a whole new protocol because of the very real fear of threats. And I worry that that's the new norm, Lulu, that that's not going to recede, that that will become institutionalized. So I do think on the other side, not just of the war, but of this last decade. When we've seen such a rise of hate, when we've seen hate from podcasters on the right and on the left, when we've seen explicit acts of violence, you know, from Pittsburgh to Boulder, coming from all sides, I worry that American Jews are now living with a kind of anxiety that's well-founded. And the work to turn that around, the work to get back to a meme where Jewish people, like all people, can feel safe in the places where they worship, in the places where they work and live. That's what I want to see us get back to. And that's going to be really hard. And I think it's going to take a long time. Jonathan Greenblatt, thank you very much for your time. Thank you. I appreciate you. And look, I know sometimes, again, the conversation can be hard and get heated, but I don't take any of this personally. I hope you don't. I think this is all professional. Of course. And I have nothing but gratitude. Honestly, nothing but gratitude. Give me the opportunity to talk with you and to share my point of view. So thank you for that, Lulu. Really, really, thank you. Thank you for coming on. I deeply appreciate it. That's Jonathan Greenblatt. We reached out to National Students for Justice in Palestine and Columbia University, a part-time divest. Neither group responded to request a comment on Greenblatt's claims about their organizations in this interview. But SJP has previously denied the adials claims that they have provided material support for terrorism. To watch this interview and many others, you can subscribe to our YouTube channel at youtube.com-slash-at-symbol-the-interview-podcast. This conversation was produced by Seth Kelly. It was edited by Annabelle Bacon, mixing by Sonia Iredo, original music by Dan Powell and Marion Luzano. Video of this interview was produced by Brook Mentors and Powell the New Dorf, cinematography by Zebediah Smith and Zach Caldwell, additional camera work by Andrew Smith. It was edited by Eddie Costas. Photography by Philip Montgomery. Our senior booker is Priya Matthew and White Warm is our producer. Our executive producer is Alison Benedict. Special thanks to Rory Walsh, Ronan Barelli, Jeffrey Miranda, Nick Pittman, Maddie Masiello, Jake Silverstein, Paula Schumman, and Sam Dolnick. Next week, David talks with former FBI hostage negotiator Chris Voss about applying his skills to everyday life and what he thinks of President Trump's deal making. So he appears very publicly to be a blunt object. And then in person, he seems to make deals. So what's going on when he meets in person? Is he charming? So that I think there's emotional intelligence skills that don't translate through the media. I'm Luzi Garcia Navarro and this is the interview from The New York Times. This week on The Wirecutter Show, we're going to have a new noise cancelling earbud pick. It has a fantastic noise cancelling microphone, like magical. We're taking your questions about headphones, ear buds, over ear, Bluetooth, bone conduction. Lauren Dragon, long time headphones writer for Wirecutter answers it all with her expert recommendations. Find it wherever you like to listen."
+}

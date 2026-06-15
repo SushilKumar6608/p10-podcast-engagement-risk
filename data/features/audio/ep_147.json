@@ -1,0 +1,80 @@
+{
+  "gating_window_min": 8.0,
+  "n_steps": 8,
+  "per_step": [
+    {
+      "step_index": 0,
+      "start_min": 0.0,
+      "end_min": 1.0,
+      "rms_energy": 0.138671,
+      "pitch_mean": 95.74,
+      "pitch_variance": 1127.7,
+      "silence_ratio": 0.0693
+    },
+    {
+      "step_index": 1,
+      "start_min": 1.0,
+      "end_min": 2.0,
+      "rms_energy": 0.10341,
+      "pitch_mean": 144.56,
+      "pitch_variance": 4193.14,
+      "silence_ratio": 0.0907
+    },
+    {
+      "step_index": 2,
+      "start_min": 2.0,
+      "end_min": 3.0,
+      "rms_energy": 0.105082,
+      "pitch_mean": 136.2,
+      "pitch_variance": 1512.37,
+      "silence_ratio": 0.1051
+    },
+    {
+      "step_index": 3,
+      "start_min": 3.0,
+      "end_min": 4.0,
+      "rms_energy": 0.095566,
+      "pitch_mean": 126.42,
+      "pitch_variance": 1380.75,
+      "silence_ratio": 0.0789
+    },
+    {
+      "step_index": 4,
+      "start_min": 4.0,
+      "end_min": 5.0,
+      "rms_energy": 0.105042,
+      "pitch_mean": 130.56,
+      "pitch_variance": 1223.99,
+      "silence_ratio": 0.0565
+    },
+    {
+      "step_index": 5,
+      "start_min": 5.0,
+      "end_min": 6.0,
+      "rms_energy": 0.103168,
+      "pitch_mean": 134.74,
+      "pitch_variance": 1369.5,
+      "silence_ratio": 0.0693
+    },
+    {
+      "step_index": 6,
+      "start_min": 6.0,
+      "end_min": 7.0,
+      "rms_energy": 0.110484,
+      "pitch_mean": 144.8,
+      "pitch_variance": 2204.69,
+      "silence_ratio": 0.0384
+    },
+    {
+      "step_index": 7,
+      "start_min": 7.0,
+      "end_min": 8.0,
+      "rms_energy": 0.102135,
+      "pitch_mean": 125.36,
+      "pitch_variance": 870.53,
+      "silence_ratio": 0.072
+    }
+  ],
+  "overall_silence_ratio": 0.0725,
+  "episode_id": "ep_147"
+}

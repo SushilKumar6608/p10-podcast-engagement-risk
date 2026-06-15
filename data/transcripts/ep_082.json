@@ -1,0 +1,2128 @@
+{
+  "language": "en",
+  "language_probability": 0.999,
+  "duration_sec": 1336.08,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.0,
+      "text": "It's the 10% happier podcast, I'm Dan Harris."
+    },
+    {
+      "start": 10.0,
+      "end": 19.84,
+      "text": "Hello, everybody."
+    },
+    {
+      "start": 19.84,
+      "end": 25.04,
+      "text": "To state the blazingly obvious, we're in a bumpy period in American public life."
+    },
+    {
+      "start": 25.04,
+      "end": 28.36,
+      "text": "This is true in many parts of the world, in fact."
+    },
+    {
+      "start": 28.36,
+      "end": 30.68,
+      "text": "So here's a provocative question for you."
+    },
+    {
+      "start": 30.68,
+      "end": 35.08,
+      "text": "You're going to hear this question posed by my guest today, and here it is."
+    },
+    {
+      "start": 35.08,
+      "end": 39.88,
+      "text": "Are you going to let these times make you bitter or better?"
+    },
+    {
+      "start": 39.88,
+      "end": 44.44,
+      "text": "Said guest is Van Jones, the CNN political analyst, who also happens to be a dedicated"
+    },
+    {
+      "start": 44.44,
+      "end": 45.44,
+      "text": "meditator."
+    },
+    {
+      "start": 45.44,
+      "end": 48.44,
+      "text": "The format for this episode is a little bit experimental."
+    },
+    {
+      "start": 48.44,
+      "end": 55.6,
+      "text": "This is an interview I did with Van live on Substack the day after Trump's inauguration."
+    },
+    {
+      "start": 55.6,
+      "end": 60.36,
+      "text": "So a couple of things to note here before we dive in first, at the time we recorded"
+    },
+    {
+      "start": 60.36,
+      "end": 66.0,
+      "text": "this interview, we were talking about theoretical things that might subsequently happen."
+    },
+    {
+      "start": 66.0,
+      "end": 71.52,
+      "text": "At this point, though many of those things have actually happened, that said Van's overall"
+    },
+    {
+      "start": 71.52,
+      "end": 76.28,
+      "text": "advice and the major thrust of this interview, which is about how to maintain your sanity"
+    },
+    {
+      "start": 76.28,
+      "end": 77.96,
+      "text": "and turbulent times."
+    },
+    {
+      "start": 77.96,
+      "end": 80.32,
+      "text": "All of that is evergreen."
+    },
+    {
+      "start": 80.32,
+      "end": 84.44,
+      "text": "The second thing to say here is because we recorded on Substack, which at the time was"
+    },
+    {
+      "start": 84.44,
+      "end": 89.76,
+      "text": "a new to us platform, the sound quality here is not the greatest, we will improve that"
+    },
+    {
+      "start": 89.76,
+      "end": 90.76,
+      "text": "next time."
+    },
+    {
+      "start": 90.76,
+      "end": 95.96,
+      "text": "I promise third and final caveat is you're going to hear me reading a couple of questions"
+    },
+    {
+      "start": 95.96,
+      "end": 101.12,
+      "text": "and comments from the live audience during the course of my interview with Van, which is"
+    },
+    {
+      "start": 101.12,
+      "end": 106.04,
+      "text": "all pretty cool and is a reminder for me to remind you that you should sign up over"
+    },
+    {
+      "start": 106.04,
+      "end": 107.36,
+      "text": "at Dan Harris.com."
+    },
+    {
+      "start": 107.36,
+      "end": 112.44,
+      "text": "I do live sessions twice a month at Dan Harris.com, which again is powered by Substack in those"
+    },
+    {
+      "start": 112.44,
+      "end": 113.44,
+      "text": "sessions."
+    },
+    {
+      "start": 113.44,
+      "end": 117.96,
+      "text": "I guide a meditation and then take your questions, sometimes I have guests, and it's all very"
+    },
+    {
+      "start": 117.96,
+      "end": 118.96,
+      "text": "cool."
+    },
+    {
+      "start": 118.96,
+      "end": 123.24,
+      "text": "Again, you can sign up at Dan Harris.com, subscribers also get ad-free versions of this"
+    },
+    {
+      "start": 123.24,
+      "end": 124.24,
+      "text": "podcast."
+    },
+    {
+      "start": 124.24,
+      "end": 125.24,
+      "text": "All right."
+    },
+    {
+      "start": 125.24,
+      "end": 126.24,
+      "text": "Enough yammering for me."
+    },
+    {
+      "start": 126.24,
+      "end": 128.56,
+      "text": "Here we go now with Van Jones."
+    },
+    {
+      "start": 128.56,
+      "end": 129.56,
+      "text": "Hey, it's Dan."
+    },
+    {
+      "start": 129.56,
+      "end": 133.76,
+      "text": "I just want to tell you about something I'm really proud of, the new community we are building"
+    },
+    {
+      "start": 133.76,
+      "end": 138.4,
+      "text": "over on my new app, which is called 10% with Dan Harris."
+    },
+    {
+      "start": 138.4,
+      "end": 141.64,
+      "text": "Here's something I believe with no reservation."
+    },
+    {
+      "start": 141.64,
+      "end": 144.92,
+      "text": "Taking care of your own mind is not selfish."
+    },
+    {
+      "start": 144.92,
+      "end": 149.04,
+      "text": "It's actually essential if you want to show up for the world, if you want to deal with"
+    },
+    {
+      "start": 149.04,
+      "end": 151.4,
+      "text": "the various emergencies on the planet right now."
+    },
+    {
+      "start": 151.4,
+      "end": 155.68,
+      "text": "There is, in fact, a geopolitical case for you to get your shit together."
+    },
+    {
+      "start": 155.68,
+      "end": 158.72,
+      "text": "In other words, taking care of your own mind is good citizenship."
+    },
+    {
+      "start": 158.72,
+      "end": 161.04,
+      "text": "I think about it like an upward spiral."
+    },
+    {
+      "start": 161.04,
+      "end": 165.56,
+      "text": "You train your mind that makes you happier and less reactive because you're steadier."
+    },
+    {
+      "start": 165.56,
+      "end": 168.96,
+      "text": "That improves your relationships with everybody around you."
+    },
+    {
+      "start": 169.28,
+      "end": 172.12,
+      "text": "Relationships are crucial to human happiness."
+    },
+    {
+      "start": 172.12,
+      "end": 175.48,
+      "text": "You get even happier than your relationships get even better and up you go."
+    },
+    {
+      "start": 175.48,
+      "end": 180.04,
+      "text": "Our mission over at this new app is to guide you through this process with a growing library"
+    },
+    {
+      "start": 180.04,
+      "end": 184.84,
+      "text": "of meditations from world-class teachers like Seven A. Slasie and Joseph Goldstein and"
+    },
+    {
+      "start": 184.84,
+      "end": 185.84,
+      "text": "on and on."
+    },
+    {
+      "start": 185.84,
+      "end": 191.88,
+      "text": "Also, ad-free access to our full podcast archive exclusive live stream events where we guide"
+    },
+    {
+      "start": 191.88,
+      "end": 193.64,
+      "text": "meditations and take your questions."
+    },
+    {
+      "start": 193.64,
+      "end": 195.92,
+      "text": "We do those every week and much more."
+    },
+    {
+      "start": 195.92,
+      "end": 197.52,
+      "text": "Head on over to DanHarris.com."
+    },
+    {
+      "start": 197.52,
+      "end": 201.72,
+      "text": "You can try it for two weeks free and if you cannot afford a subscription, we'll give"
+    },
+    {
+      "start": 201.72,
+      "end": 204.6,
+      "text": "you one no questions asked."
+    },
+    {
+      "start": 204.6,
+      "end": 208.68,
+      "text": "So then, I'm really curious, I've been watching you for years, but just specifically over"
+    },
+    {
+      "start": 208.68,
+      "end": 214.4,
+      "text": "the last couple of days on social media and on CNN, you're right in the thick of it."
+    },
+    {
+      "start": 214.4,
+      "end": 216.68,
+      "text": "I used to be there as an anchor man myself."
+    },
+    {
+      "start": 216.68,
+      "end": 222.72,
+      "text": "And I'm curious on the receiving end of this fire hose of news and given how engaged"
+    },
+    {
+      "start": 222.72,
+      "end": 227.4,
+      "text": "you have to be, what are your techniques for keeping yourself"
+    },
+    {
+      "start": 227.4,
+      "end": 229.44,
+      "text": "even and calm and sane?"
+    },
+    {
+      "start": 229.44,
+      "end": 236.84,
+      "text": "Well, part of it is I'm a 12-year veteran at CNN, so I've been in that chair when my"
+    },
+    {
+      "start": 236.84,
+      "end": 241.6,
+      "text": "party won, when my party lost, when my candidate had good nights, bad nights."
+    },
+    {
+      "start": 241.6,
+      "end": 244.6,
+      "text": "And so, you know, it is familiar."
+    },
+    {
+      "start": 244.6,
+      "end": 252.52,
+      "text": "So the first thing I want to remember is if somebody were to cut off my hand, my hand"
+    },
+    {
+      "start": 252.52,
+      "end": 253.84,
+      "text": "is not me."
+    },
+    {
+      "start": 253.84,
+      "end": 257.36,
+      "text": "If they were to cut off my arm, my arm is not me."
+    },
+    {
+      "start": 257.36,
+      "end": 264.76,
+      "text": "I'm a soul, I've incarnated, I am here to have an experience where hopefully I can learn"
+    },
+    {
+      "start": 264.76,
+      "end": 268.32,
+      "text": "and be of good use, and then I'll go on to some other thing."
+    },
+    {
+      "start": 268.32,
+      "end": 273.2,
+      "text": "And I think part of why people get so anxious, especially when they're on live television,"
+    },
+    {
+      "start": 273.2,
+      "end": 274.96,
+      "text": "because they think something bad is going to happen to them."
+    },
+    {
+      "start": 274.96,
+      "end": 278.0,
+      "text": "They're going to say something bad, they're going to do something wrong, they're going"
+    },
+    {
+      "start": 278.0,
+      "end": 280.92,
+      "text": "to get a fact wrong, they're going to get beat up, they're going to get canceled."
+    },
+    {
+      "start": 280.92,
+      "end": 283.88,
+      "text": "So I've had to reprogram my mind."
+    },
+    {
+      "start": 283.88,
+      "end": 289.12,
+      "text": "I can't be canceled, I can be criticized, and that's okay, if I say something wrong,"
+    },
+    {
+      "start": 289.12,
+      "end": 290.12,
+      "text": "I should be criticized."
+    },
+    {
+      "start": 290.12,
+      "end": 293.4,
+      "text": "If I say something that someone disagrees with, they should be able to disagree."
+    },
+    {
+      "start": 293.4,
+      "end": 297.4,
+      "text": "That's called having a democracy, okay, everybody disagrees with each other."
+    },
+    {
+      "start": 297.4,
+      "end": 299.56,
+      "text": "If you can't disagree, it's called dictatorship."
+    },
+    {
+      "start": 299.56,
+      "end": 305.24,
+      "text": "So disagreement is fine, criticism is fine, this holds culture down, cancellation, cancellation,"
+    },
+    {
+      "start": 305.24,
+      "end": 308.28,
+      "text": "all that just adds to anxiety."
+    },
+    {
+      "start": 308.28,
+      "end": 312.24,
+      "text": "And so there's a lot of spiritual beliefs that I hold that I kind of dial up, and then"
+    },
+    {
+      "start": 312.24,
+      "end": 318.36,
+      "text": "I have a little exercise that I take myself through that I learned from a teacher of mine."
+    },
+    {
+      "start": 318.36,
+      "end": 323.76,
+      "text": "And I asked myself the question, how does a situation occur for me?"
+    },
+    {
+      "start": 323.76,
+      "end": 328.2,
+      "text": "I'm going to be talking to millions of people, it occurs to me that they gave me another"
+    },
+    {
+      "start": 328.2,
+      "end": 332.44,
+      "text": "uncomfortable chair, it occurs to me as I like to mix the answer to people, but they"
+    },
+    {
+      "start": 332.44,
+      "end": 335.36,
+      "text": "quit me three seats away from the night, which makes me feel like they don't love me as"
+    },
+    {
+      "start": 335.36,
+      "end": 336.36,
+      "text": "much, they used to love me."
+    },
+    {
+      "start": 336.36,
+      "end": 340.52,
+      "text": "So then after I get through saying all that stuff to myself, I then just imagine putting"
+    },
+    {
+      "start": 340.52,
+      "end": 344.44,
+      "text": "all those thoughts in a box and moving the box to one side."
+    },
+    {
+      "start": 344.44,
+      "end": 349.44,
+      "text": "Then I asked myself the question, how do I occur for myself?"
+    },
+    {
+      "start": 349.44,
+      "end": 354.48,
+      "text": "Geez, I occur for myself as I didn't eat the right food today, too much caffeine, too"
+    },
+    {
+      "start": 354.48,
+      "end": 358.4,
+      "text": "much sugar, I occur for myself as not really as well prepared as I thought I was going"
+    },
+    {
+      "start": 358.4,
+      "end": 362.72,
+      "text": "to be, I didn't read everything I was supposed to read, and I just get all those thoughts,"
+    },
+    {
+      "start": 362.72,
+      "end": 367.64,
+      "text": "I imagine myself putting that in a box, and I put that to one side."
+    },
+    {
+      "start": 367.64,
+      "end": 373.0,
+      "text": "And then I ask myself the question, this is the key, what is my mission?"
+    },
+    {
+      "start": 373.0,
+      "end": 375.16,
+      "text": "What is my mission in life?"
+    },
+    {
+      "start": 375.16,
+      "end": 381.48,
+      "text": "And my mission in life is to help create a human civilization that works."
+    },
+    {
+      "start": 381.48,
+      "end": 382.48,
+      "text": "That's my mission."
+    },
+    {
+      "start": 382.48,
+      "end": 388.28,
+      "text": "I want to create and cause a human civilization more at peace with itself, more at peace"
+    },
+    {
+      "start": 388.28,
+      "end": 391.2,
+      "text": "with the earth, that is my mission."
+    },
+    {
+      "start": 391.2,
+      "end": 395.84,
+      "text": "Now knowing that's my mission, how do I choose to be?"
+    },
+    {
+      "start": 395.84,
+      "end": 402.44,
+      "text": "Not what am I going to do, what am I going to say, what am I going to achieve, just how"
+    },
+    {
+      "start": 402.44,
+      "end": 404.56,
+      "text": "do I choose to be tonight?"
+    },
+    {
+      "start": 404.56,
+      "end": 409.2,
+      "text": "And so sometimes I just choose to be curious, sometimes I choose to be clear, so I choose"
+    },
+    {
+      "start": 409.2,
+      "end": 411.84,
+      "text": "some way of being to anchor me."
+    },
+    {
+      "start": 411.84,
+      "end": 417.88,
+      "text": "And by the time I remember that I'm just a soul, I can't be harmed, I'm at least at"
+    },
+    {
+      "start": 417.88,
+      "end": 423.52,
+      "text": "a being level, a good platform for any of the thinking or any of the talking, I have"
+    },
+    {
+      "start": 423.52,
+      "end": 430.0,
+      "text": "an amazing mentor named Randy, who was one of the main traders for the landmark forum."
+    },
+    {
+      "start": 430.0,
+      "end": 435.12,
+      "text": "And he's taking me under his wing and giving me a lot of these mental techniques so that"
+    },
+    {
+      "start": 435.12,
+      "end": 442.24,
+      "text": "I can show up clear and I can show up helpful and useful and not just ego involved and crazy,"
+    },
+    {
+      "start": 442.24,
+      "end": 446.24,
+      "text": "which as you know on television is the default setting."
+    },
+    {
+      "start": 446.24,
+      "end": 451.96,
+      "text": "I mean, I had my head in my hands when you talked about the seating chart having spent"
+    },
+    {
+      "start": 451.96,
+      "end": 454.76,
+      "text": "21 years in network news."
+    },
+    {
+      "start": 454.76,
+      "end": 460.4,
+      "text": "That shit like drove me crazy, like I would really to the viewer, this must seem insane."
+    },
+    {
+      "start": 460.4,
+      "end": 464.76,
+      "text": "And yet this is the type of shit that we are trained to obsess about."
+    },
+    {
+      "start": 464.76,
+      "end": 465.76,
+      "text": "Where am I seating?"
+    },
+    {
+      "start": 465.76,
+      "end": 466.76,
+      "text": "What does that say about me?"
+    },
+    {
+      "start": 466.76,
+      "end": 468.52,
+      "text": "How much airtime did I get?"
+    },
+    {
+      "start": 468.52,
+      "end": 473.88,
+      "text": "And if you let that override your mission, you're fucked."
+    },
+    {
+      "start": 473.88,
+      "end": 475.76,
+      "text": "You're not helping anybody."
+    },
+    {
+      "start": 475.76,
+      "end": 481.24,
+      "text": "And what I just heard from you makes a lot of sense and it reminds me of one of the phrases"
+    },
+    {
+      "start": 481.24,
+      "end": 487.32,
+      "text": "I go back to all the time, which is my understanding of the Tibetan phrase for enlightenment."
+    },
+    {
+      "start": 487.32,
+      "end": 493.8,
+      "text": "It roughly translates into this, a clearing away and a bringing forth."
+    },
+    {
+      "start": 493.8,
+      "end": 499.44,
+      "text": "And so what I heard you describe there is clearing away all of the ego crap and bringing"
+    },
+    {
+      "start": 499.44,
+      "end": 501.6,
+      "text": "forth like, how can I be helpful?"
+    },
+    {
+      "start": 501.6,
+      "end": 503.48,
+      "text": "What's my job here on the planet?"
+    },
+    {
+      "start": 503.48,
+      "end": 504.48,
+      "text": "Yeah."
+    },
+    {
+      "start": 504.48,
+      "end": 506.44,
+      "text": "Look, it took me a while."
+    },
+    {
+      "start": 506.44,
+      "end": 511.12,
+      "text": "I used to over prepare at the mental level."
+    },
+    {
+      "start": 511.12,
+      "end": 514.88,
+      "text": "If I were going to be on air for four minutes, I would prepare for four hours."
+    },
+    {
+      "start": 514.88,
+      "end": 519.16,
+      "text": "And I would stammer, I would stutter, I would be so frustrated."
+    },
+    {
+      "start": 519.16,
+      "end": 523.12,
+      "text": "And ultimately what I learned is television is a conversational medium, a watch television"
+    },
+    {
+      "start": 523.12,
+      "end": 525.52,
+      "text": "is just trying to get my brain in the right space."
+    },
+    {
+      "start": 525.52,
+      "end": 531.32,
+      "text": "Number one, number two, I recognize that it's not all about me."
+    },
+    {
+      "start": 531.32,
+      "end": 533.88,
+      "text": "I'm not usually in the host chair."
+    },
+    {
+      "start": 533.88,
+      "end": 536.16,
+      "text": "I'm in the contributor chair."
+    },
+    {
+      "start": 536.16,
+      "end": 538.44,
+      "text": "There are other people on that set."
+    },
+    {
+      "start": 538.44,
+      "end": 542.12,
+      "text": "Some are conservative, some are liberal, some are older, some are younger."
+    },
+    {
+      "start": 542.12,
+      "end": 544.12,
+      "text": "They all have something to contribute."
+    },
+    {
+      "start": 544.12,
+      "end": 548.28,
+      "text": "But I can focus on what is my note that I want to sound."
+    },
+    {
+      "start": 548.28,
+      "end": 550.52,
+      "text": "What is the thing that I can contribute?"
+    },
+    {
+      "start": 550.52,
+      "end": 555.2,
+      "text": "Then when it's my turn, even if, as you say, they didn't build me next to Anderson, like,"
+    },
+    {
+      "start": 555.2,
+      "end": 556.2,
+      "text": "what do they try to do, Jimmy?"
+    },
+    {
+      "start": 556.2,
+      "end": 557.2,
+      "text": "Anderson doesn't love me."
+    },
+    {
+      "start": 557.2,
+      "end": 558.2,
+      "text": "I'm going to get fired."
+    },
+    {
+      "start": 558.2,
+      "end": 560.16,
+      "text": "You just go through all this crazy stuff."
+    },
+    {
+      "start": 560.16,
+      "end": 563.72,
+      "text": "But when you get rid of all that stuff, then you can be more useful."
+    },
+    {
+      "start": 563.72,
+      "end": 566.96,
+      "text": "Also, lastly, I'll say about it is."
+    },
+    {
+      "start": 566.96,
+      "end": 573.92,
+      "text": "I really deeply believe that we need each other."
+    },
+    {
+      "start": 573.92,
+      "end": 576.44,
+      "text": "I'm a left-winger proud of it."
+    },
+    {
+      "start": 576.44,
+      "end": 579.0,
+      "text": "But I need my right-wing friends."
+    },
+    {
+      "start": 579.0,
+      "end": 582.24,
+      "text": "I've never seen a bird fly with only a left-wing."
+    },
+    {
+      "start": 582.24,
+      "end": 585.4,
+      "text": "I've never seen a bird fly with only a right-wing."
+    },
+    {
+      "start": 585.4,
+      "end": 586.84,
+      "text": "We need each other."
+    },
+    {
+      "start": 586.84,
+      "end": 592.2,
+      "text": "So when I'm there, after I say what I have to say, I really try to listen to really"
+    },
+    {
+      "start": 592.2,
+      "end": 596.28,
+      "text": "be present to what my conservative counterparts are saying."
+    },
+    {
+      "start": 596.28,
+      "end": 601.6,
+      "text": "I don't want to listen with an already-knowing mind, just listening to try to bat them down."
+    },
+    {
+      "start": 601.6,
+      "end": 604.52,
+      "text": "I feel capable of doing that, so I'm not going to have to do that."
+    },
+    {
+      "start": 604.52,
+      "end": 607.4,
+      "text": "But I'm really trying to listen to what are they saying?"
+    },
+    {
+      "start": 607.4,
+      "end": 608.4,
+      "text": "What are they feeling?"
+    },
+    {
+      "start": 608.4,
+      "end": 610.04,
+      "text": "What are they not saying?"
+    },
+    {
+      "start": 610.04,
+      "end": 612.2,
+      "text": "So then when I respond, I'm responding."
+    },
+    {
+      "start": 612.2,
+      "end": 618.56,
+      "text": "I'm not reacting to try to stop them from spreading their lies, stop them from attacking"
+    },
+    {
+      "start": 618.56,
+      "end": 620.32,
+      "text": "our party, stop them."
+    },
+    {
+      "start": 620.32,
+      "end": 622.96,
+      "text": "Like, look, the viewer is very intelligent."
+    },
+    {
+      "start": 622.96,
+      "end": 626.44,
+      "text": "The viewer is going to have lots of opportunities to get a lot of information."
+    },
+    {
+      "start": 626.44,
+      "end": 631.68,
+      "text": "But in this exchange, if I can show some humanity, and if I can show some vulnerability, and if"
+    },
+    {
+      "start": 631.68,
+      "end": 636.32,
+      "text": "I can actually learn something, if I can be caught in the act of learning, I think that"
+    },
+    {
+      "start": 636.32,
+      "end": 643.04,
+      "text": "is the healthiest way for me to use my platform to demonstrate that you don't shrink by learning."
+    },
+    {
+      "start": 643.04,
+      "end": 644.32,
+      "text": "You grow by learning."
+    },
+    {
+      "start": 644.32,
+      "end": 647.92,
+      "text": "This is a delight, and I'm reading the comments, and you're getting nothing but love in"
+    },
+    {
+      "start": 647.92,
+      "end": 648.92,
+      "text": "the comments."
+    },
+    {
+      "start": 648.92,
+      "end": 653.72,
+      "text": "One question that Kay McDevitt asked in the comments that I think is really interesting."
+    },
+    {
+      "start": 653.72,
+      "end": 657.88,
+      "text": "I'm getting this, too, because I've been talking a lot publicly about the fact that it's"
+    },
+    {
+      "start": 657.88,
+      "end": 663.12,
+      "text": "good and thrilling and needed for us to keep an open mind, the Buddha who's been a big"
+    },
+    {
+      "start": 663.12,
+      "end": 667.96,
+      "text": "influence on me, talked about being an analyst, not a dogmatist."
+    },
+    {
+      "start": 667.96,
+      "end": 672.84,
+      "text": "People do push back on that, and Kay McDevitt wrote in the comments here, are they, though,"
+    },
+    {
+      "start": 672.84,
+      "end": 677.4,
+      "text": "meaning like whatever side you're on is the other side listening, and if you are open-minded"
+    },
+    {
+      "start": 677.48,
+      "end": 679.88,
+      "text": "or you somehow weaker because the other side isn't?"
+    },
+    {
+      "start": 679.88,
+      "end": 686.36,
+      "text": "Kay, I appreciate you so much, because this is a key question, and depending on where"
+    },
+    {
+      "start": 686.36,
+      "end": 690.6,
+      "text": "you come down on this question, it takes your whole life in a different direction."
+    },
+    {
+      "start": 691.24,
+      "end": 692.52,
+      "text": "So I want to be very, very clear."
+    },
+    {
+      "start": 693.56,
+      "end": 697.64,
+      "text": "I'm not empathetic because I'm trying to change anyone else."
+    },
+    {
+      "start": 699.32,
+      "end": 704.2,
+      "text": "I'm not kind or open-hearted or open-minded."
+    },
+    {
+      "start": 704.28,
+      "end": 709.88,
+      "text": "I'm not doing that because I think I can, therefore, get the other person to change."
+    },
+    {
+      "start": 709.88,
+      "end": 711.88,
+      "text": "I can somehow fix the other person."
+    },
+    {
+      "start": 712.44,
+      "end": 714.68,
+      "text": "No, that is not it at all."
+    },
+    {
+      "start": 715.56,
+      "end": 718.76,
+      "text": "I'm not being kind and good when I am."
+    },
+    {
+      "start": 719.88,
+      "end": 723.48,
+      "text": "To change someone else, I'm trying to make sure that other people don't change me."
+    },
+    {
+      "start": 724.84,
+      "end": 730.84,
+      "text": "I don't want this acrimony and hatred and society to change me."
+    },
+    {
+      "start": 730.84,
+      "end": 733.8,
+      "text": "I don't know if I can change it or not. That's not my business."
+    },
+    {
+      "start": 734.36,
+      "end": 737.0,
+      "text": "I'm not God. I can't control other people."
+    },
+    {
+      "start": 737.0,
+      "end": 741.24,
+      "text": "I can't make them do things, but I don't want to become what I'm fighting."
+    },
+    {
+      "start": 742.12,
+      "end": 746.12,
+      "text": "I'm fighting intolerance. I don't, therefore, want to be intolerant."
+    },
+    {
+      "start": 746.12,
+      "end": 749.72,
+      "text": "I'm fighting a sense of I'm better than you."
+    },
+    {
+      "start": 750.36,
+      "end": 752.2,
+      "text": "I, therefore, don't want to be condescending."
+    },
+    {
+      "start": 753.16,
+      "end": 756.04,
+      "text": "And so, you say, well, fan, what good is that?"
+    },
+    {
+      "start": 756.04,
+      "end": 759.4,
+      "text": "Here you are trying to be all good, and other people try to be all bad."
+    },
+    {
+      "start": 759.4,
+      "end": 761.72,
+      "text": "Well, in their mind, nobody's trying to be all bad."
+    },
+    {
+      "start": 762.44,
+      "end": 763.56,
+      "text": "That's not what they're doing."
+    },
+    {
+      "start": 764.2,
+      "end": 767.48,
+      "text": "Nobody is a villain in their own movie, okay?"
+    },
+    {
+      "start": 767.48,
+      "end": 770.12,
+      "text": "In their mind, they have something they're trying to protect,"
+    },
+    {
+      "start": 770.12,
+      "end": 773.4,
+      "text": "something they're trying to preserve, or some demon that they're running from,"
+    },
+    {
+      "start": 773.4,
+      "end": 774.76,
+      "text": "or something they're projecting on me."
+    },
+    {
+      "start": 775.24,
+      "end": 781.64,
+      "text": "So, grace and gratitude are always the practice, absolutely."
+    },
+    {
+      "start": 782.6,
+      "end": 784.12,
+      "text": "We're getting a lot of questions about"
+    },
+    {
+      "start": 785.72,
+      "end": 787.88,
+      "text": "projecting into the future fretfully."
+    },
+    {
+      "start": 787.88,
+      "end": 792.6,
+      "text": "And thinking about, you know, on the left is all this talk about the end of democracy,"
+    },
+    {
+      "start": 792.6,
+      "end": 796.28,
+      "text": "on the right, there's all of this talk about really the same kind of fear"
+    },
+    {
+      "start": 796.28,
+      "end": 800.84,
+      "text": "that the left is restricting freedom of speech and all sorts of freedoms."
+    },
+    {
+      "start": 800.84,
+      "end": 805.88,
+      "text": "So, everybody has their projections into the future that can get quite dark."
+    },
+    {
+      "start": 805.88,
+      "end": 809.72,
+      "text": "And Sharon McMahon, who's going to come on this live stream tomorrow, has said this too,"
+    },
+    {
+      "start": 809.72,
+      "end": 812.2,
+      "text": "you know, just do the next right thing."
+    },
+    {
+      "start": 812.2,
+      "end": 815.0,
+      "text": "And I've gotten some pushback to that because people are like, well,"
+    },
+    {
+      "start": 815.0,
+      "end": 817.96,
+      "text": "you're a privileged guy, and you don't have to worry, you know,"
+    },
+    {
+      "start": 817.96,
+      "end": 823.48,
+      "text": "maybe this administration is an acute threat to your home and safety and the way it is to mine."
+    },
+    {
+      "start": 823.48,
+      "end": 826.52,
+      "text": "And so, like, how do you balance looking forward into the future"
+    },
+    {
+      "start": 826.52,
+      "end": 829.88,
+      "text": "with not getting so swamp with anxiety that you can't do anything?"
+    },
+    {
+      "start": 831.4,
+      "end": 835.08,
+      "text": "Well, I have two responses that don't go together."
+    },
+    {
+      "start": 838.12,
+      "end": 842.68,
+      "text": "So, on the one hand, I do think we should actually think more about the future than we do,"
+    },
+    {
+      "start": 843.64,
+      "end": 849.72,
+      "text": "because I do think that there's a lot of fixation with the past, certainly the black community."
+    },
+    {
+      "start": 849.72,
+      "end": 852.52,
+      "text": "You know, there's a lot of talk about the past, black history."
+    },
+    {
+      "start": 852.52,
+      "end": 854.44,
+      "text": "Don't forget our ancestors, don't forget our struggles."
+    },
+    {
+      "start": 854.44,
+      "end": 855.96,
+      "text": "Don't forget all the bad things that happened."
+    },
+    {
+      "start": 855.96,
+      "end": 857.4,
+      "text": "Don't forget some of our rights."
+    },
+    {
+      "start": 857.4,
+      "end": 858.36,
+      "text": "Don't forget slavery."
+    },
+    {
+      "start": 858.36,
+      "end": 859.56,
+      "text": "Don't forget the middle passage."
+    },
+    {
+      "start": 860.2,
+      "end": 864.68,
+      "text": "And I think that's very important that I never deny the pain of the past."
+    },
+    {
+      "start": 865.24,
+      "end": 867.24,
+      "text": "But don't let the pain have the last word either."
+    },
+    {
+      "start": 867.96,
+      "end": 870.44,
+      "text": "Because tomorrow is more important than yesterday."
+    },
+    {
+      "start": 870.44,
+      "end": 873.56,
+      "text": "And our ancestors didn't suffer the way that they did so that we could be miserable"
+    },
+    {
+      "start": 873.56,
+      "end": 874.52,
+      "text": "about their situation."
+    },
+    {
+      "start": 874.52,
+      "end": 876.04,
+      "text": "They suffered so that we could be free of it."
+    },
+    {
+      "start": 876.76,
+      "end": 880.6,
+      "text": "And so, I think that the future is something we should think about more."
+    },
+    {
+      "start": 882.36,
+      "end": 883.4,
+      "text": "But how do you think about it?"
+    },
+    {
+      "start": 884.44,
+      "end": 886.76,
+      "text": "See, the future has not been created yet."
+    },
+    {
+      "start": 886.76,
+      "end": 888.2,
+      "text": "And you'll never live in the future anyway."
+    },
+    {
+      "start": 888.2,
+      "end": 889.08,
+      "text": "You only live in the now."
+    },
+    {
+      "start": 889.88,
+      "end": 896.12,
+      "text": "And so, to me, the way we think about the future is to get very clear about the future we want to create."
+    },
+    {
+      "start": 896.6,
+      "end": 903.56,
+      "text": "When some outside's external force says it's going to give you a bad future that you don't want."
+    },
+    {
+      "start": 904.12,
+      "end": 905.08,
+      "text": "There's a mammal."
+    },
+    {
+      "start": 905.08,
+      "end": 907.24,
+      "text": "You get very focused on that."
+    },
+    {
+      "start": 907.24,
+      "end": 908.2,
+      "text": "That is a threat."
+    },
+    {
+      "start": 908.76,
+      "end": 912.04,
+      "text": "And then your brain starts functioning very, very differently."
+    },
+    {
+      "start": 913.16,
+      "end": 915.08,
+      "text": "In fact, your brain stops being creative."
+    },
+    {
+      "start": 915.96,
+      "end": 917.48,
+      "text": "It stops being as a last."
+    },
+    {
+      "start": 917.48,
+      "end": 922.76,
+      "text": "You start digging in, fight, flight, freeze, appease, all the lower level forms."
+    },
+    {
+      "start": 922.76,
+      "end": 924.84,
+      "text": "And you're no different than that point that is scared rabbit."
+    },
+    {
+      "start": 925.8,
+      "end": 928.2,
+      "text": "You do not want to think about the future from that place."
+    },
+    {
+      "start": 928.2,
+      "end": 929.56,
+      "text": "Because then you'll be anxious."
+    },
+    {
+      "start": 929.56,
+      "end": 931.48,
+      "text": "And you'll come up with bad decisions."
+    },
+    {
+      "start": 931.48,
+      "end": 933.24,
+      "text": "And it'll be worse and worse and worse."
+    },
+    {
+      "start": 934.12,
+      "end": 937.8,
+      "text": "You have to give yourself that permission to imagine Dr. King."
+    },
+    {
+      "start": 938.68,
+      "end": 940.2,
+      "text": "Imagine Fannie Lou Hamer."
+    },
+    {
+      "start": 940.84,
+      "end": 942.76,
+      "text": "Imagine Ella Jo Baker."
+    },
+    {
+      "start": 942.76,
+      "end": 944.44,
+      "text": "Imagine the young John Lewis."
+    },
+    {
+      "start": 945.4,
+      "end": 947.24,
+      "text": "Think about the threats they were facing."
+    },
+    {
+      "start": 947.8,
+      "end": 951.8,
+      "text": "That wasn't some abstract threat that maybe Donald Trump was signing exactly a border that then"
+    },
+    {
+      "start": 951.8,
+      "end": 954.44,
+      "text": "somebody at FBI might think, blah, blah, blah, blah, blah."
+    },
+    {
+      "start": 954.44,
+      "end": 956.68,
+      "text": "It was that sheriff might shoot me right now."
+    },
+    {
+      "start": 957.8,
+      "end": 959.64,
+      "text": "That dog might bite me right now."
+    },
+    {
+      "start": 960.44,
+      "end": 963.4,
+      "text": "That fire hose might blow my child down the street right now."
+    },
+    {
+      "start": 963.4,
+      "end": 965.32,
+      "text": "It was a real and present danger."
+    },
+    {
+      "start": 966.2,
+      "end": 968.92,
+      "text": "And how did they face that real and present danger"
+    },
+    {
+      "start": 970.84,
+      "end": 972.28,
+      "text": "with a future?"
+    },
+    {
+      "start": 973.88,
+      "end": 976.36,
+      "text": "Dr. King didn't say I have a complaint."
+    },
+    {
+      "start": 977.08,
+      "end": 979.24,
+      "text": "She didn't say I have a critique."
+    },
+    {
+      "start": 980.2,
+      "end": 983.24,
+      "text": "She didn't say I have somebody to criticize or cancel."
+    },
+    {
+      "start": 983.24,
+      "end": 984.6,
+      "text": "He said I have a dream."
+    },
+    {
+      "start": 985.8,
+      "end": 986.84,
+      "text": "I have a dream."
+    },
+    {
+      "start": 986.84,
+      "end": 988.92,
+      "text": "I have a positive future state."
+    },
+    {
+      "start": 989.48,
+      "end": 993.96,
+      "text": "That frankly is better for me and my children and that sheriff and his children."
+    },
+    {
+      "start": 993.96,
+      "end": 997.16,
+      "text": "I have a dream worth fighting for."
+    },
+    {
+      "start": 997.16,
+      "end": 998.44,
+      "text": "But much more importantly,"
+    },
+    {
+      "start": 998.44,
+      "end": 1002.36,
+      "text": "I can in the present moment be a stand for that future state."
+    },
+    {
+      "start": 1003.0,
+      "end": 1007.4,
+      "text": "And by so doing, I can summon resources in myself"
+    },
+    {
+      "start": 1008.04,
+      "end": 1010.76,
+      "text": "that were not available to me a second ago when I was afraid."
+    },
+    {
+      "start": 1011.8,
+      "end": 1013.64,
+      "text": "I can change the chemistry in my brain."
+    },
+    {
+      "start": 1014.52,
+      "end": 1016.44,
+      "text": "I can change the length of my breath."
+    },
+    {
+      "start": 1017.0,
+      "end": 1019.56,
+      "text": "I can change the posture of my shoulders."
+    },
+    {
+      "start": 1019.56,
+      "end": 1022.92,
+      "text": "And so doing, I can inspire other people to do the same."
+    },
+    {
+      "start": 1022.92,
+      "end": 1025.88,
+      "text": "And suddenly, there's resources flooding into this space."
+    },
+    {
+      "start": 1026.84,
+      "end": 1029.08,
+      "text": "And it's in that unlikely moment"
+    },
+    {
+      "start": 1029.72,
+      "end": 1031.96,
+      "text": "where the resources flood in that miracles happen."
+    },
+    {
+      "start": 1032.76,
+      "end": 1034.84,
+      "text": "Now, not always, not all circumstances."
+    },
+    {
+      "start": 1035.4,
+      "end": 1036.92,
+      "text": "But it's a possibility."
+    },
+    {
+      "start": 1037.56,
+      "end": 1040.44,
+      "text": "And that's what I think we have to get back to."
+    },
+    {
+      "start": 1041.08,
+      "end": 1046.6,
+      "text": "We have abstract threats from abstract people we've never met"
+    },
+    {
+      "start": 1046.6,
+      "end": 1050.68,
+      "text": "over abstract devices driving us nuts."
+    },
+    {
+      "start": 1051.32,
+      "end": 1053.72,
+      "text": "And we are more afraid and less effective than people"
+    },
+    {
+      "start": 1053.72,
+      "end": 1055.96,
+      "text": "who are facing firehoses half a century ago."
+    },
+    {
+      "start": 1057.16,
+      "end": 1063.8,
+      "text": "To let the fear and let the pain make you better or better."
+    },
+    {
+      "start": 1064.84,
+      "end": 1065.8,
+      "text": "That's the question."
+    },
+    {
+      "start": 1066.28,
+      "end": 1067.24,
+      "text": "I'm a Democrat."
+    },
+    {
+      "start": 1067.24,
+      "end": 1068.36,
+      "text": "We lost an election."
+    },
+    {
+      "start": 1069.32,
+      "end": 1069.88,
+      "text": "Bad way."
+    },
+    {
+      "start": 1070.68,
+      "end": 1071.48,
+      "text": "Lost the house."
+    },
+    {
+      "start": 1071.48,
+      "end": 1072.2,
+      "text": "Lost the Senate."
+    },
+    {
+      "start": 1072.2,
+      "end": 1073.24,
+      "text": "Lost the White House."
+    },
+    {
+      "start": 1073.24,
+      "end": 1074.52,
+      "text": "Lost the Supreme Court."
+    },
+    {
+      "start": 1074.52,
+      "end": 1075.64,
+      "text": "Lost Silicon Valley."
+    },
+    {
+      "start": 1076.68,
+      "end": 1077.96,
+      "text": "Lost a bunch of the media."
+    },
+    {
+      "start": 1079.32,
+      "end": 1081.08,
+      "text": "It's easy to be afraid."
+    },
+    {
+      "start": 1081.08,
+      "end": 1082.04,
+      "text": "But the question is,"
+    },
+    {
+      "start": 1083.16,
+      "end": 1085.24,
+      "text": "in the face of that breakdown,"
+    },
+    {
+      "start": 1085.24,
+      "end": 1086.68,
+      "text": "how do you get to a breakthrough?"
+    },
+    {
+      "start": 1086.92,
+      "end": 1089.32,
+      "text": "How do you take something that could make you bitter"
+    },
+    {
+      "start": 1089.32,
+      "end": 1090.28,
+      "text": "and make you better?"
+    },
+    {
+      "start": 1090.92,
+      "end": 1092.36,
+      "text": "No pressure, no diamonds."
+    },
+    {
+      "start": 1093.16,
+      "end": 1095.16,
+      "text": "No pressure, no diamonds."
+    },
+    {
+      "start": 1095.96,
+      "end": 1098.2,
+      "text": "It's a very long issue to a very short question."
+    },
+    {
+      "start": 1098.2,
+      "end": 1099.56,
+      "text": "I hope I'm not talking too long."
+    },
+    {
+      "start": 1099.56,
+      "end": 1099.96,
+      "text": "That's great."
+    },
+    {
+      "start": 1100.68,
+      "end": 1103.88,
+      "text": "But it's never the external condition"
+    },
+    {
+      "start": 1104.92,
+      "end": 1107.64,
+      "text": "that gives you your internal state."
+    },
+    {
+      "start": 1108.28,
+      "end": 1112.04,
+      "text": "The same hot water that makes the potatoes soft,"
+    },
+    {
+      "start": 1112.04,
+      "end": 1112.92,
+      "text": "makes an egg hard."
+    },
+    {
+      "start": 1113.72,
+      "end": 1114.6,
+      "text": "It's the same hot water."
+    },
+    {
+      "start": 1115.48,
+      "end": 1119.16,
+      "text": "It's the internal condition that gives you the outcome."
+    },
+    {
+      "start": 1119.72,
+      "end": 1121.8,
+      "text": "And so we have tremendous power"
+    },
+    {
+      "start": 1122.44,
+      "end": 1124.44,
+      "text": "because we have the power to choose"
+    },
+    {
+      "start": 1124.52,
+      "end": 1126.04,
+      "text": "how long our breath is."
+    },
+    {
+      "start": 1126.04,
+      "end": 1127.96,
+      "text": "How far do we drop our diaphragm down"
+    },
+    {
+      "start": 1128.52,
+      "end": 1130.04,
+      "text": "when we take our next breath?"
+    },
+    {
+      "start": 1130.04,
+      "end": 1131.32,
+      "text": "We have the power to choose"
+    },
+    {
+      "start": 1131.32,
+      "end": 1132.2,
+      "text": "our own posture."
+    },
+    {
+      "start": 1132.2,
+      "end": 1134.28,
+      "text": "When you put your shoulders back and stand up straight,"
+    },
+    {
+      "start": 1134.28,
+      "end": 1135.72,
+      "text": "it's since particularly your mind"
+    },
+    {
+      "start": 1135.72,
+      "end": 1137.08,
+      "text": "that I'm strong"
+    },
+    {
+      "start": 1137.32,
+      "end": 1139.24,
+      "text": "and that begins to change your perception."
+    },
+    {
+      "start": 1139.24,
+      "end": 1142.44,
+      "text": "And so I don't mind the bad times now."
+    },
+    {
+      "start": 1142.44,
+      "end": 1143.32,
+      "text": "The way I used to."
+    },
+    {
+      "start": 1143.32,
+      "end": 1145.0,
+      "text": "I used to hate the bad times."
+    },
+    {
+      "start": 1145.0,
+      "end": 1146.04,
+      "text": "I don't mind them as much."
+    },
+    {
+      "start": 1146.04,
+      "end": 1148.2,
+      "text": "Because for me,"
+    },
+    {
+      "start": 1148.2,
+      "end": 1150.6,
+      "text": "I know that no matter how much it hurts now,"
+    },
+    {
+      "start": 1150.6,
+      "end": 1152.12,
+      "text": "I'm going to look back on this moment."
+    },
+    {
+      "start": 1152.12,
+      "end": 1153.48,
+      "text": "And if I am better,"
+    },
+    {
+      "start": 1153.56,
+      "end": 1155.64,
+      "text": "it will be because of how I dealt with the pain."
+    },
+    {
+      "start": 1156.44,
+      "end": 1156.68,
+      "text": "Yeah."
+    },
+    {
+      "start": 1157.24,
+      "end": 1160.12,
+      "text": "And I really appreciate you grounding in the historical analysis"
+    },
+    {
+      "start": 1160.12,
+      "end": 1161.16,
+      "text": "of the civil rights movement"
+    },
+    {
+      "start": 1161.16,
+      "end": 1163.88,
+      "text": "and the phrase that came to mind when you were speaking,"
+    },
+    {
+      "start": 1163.88,
+      "end": 1165.24,
+      "text": "which comes out of that era."
+    },
+    {
+      "start": 1165.24,
+      "end": 1167.56,
+      "text": "And there's a great documentary by this name too."
+    },
+    {
+      "start": 1167.56,
+      "end": 1168.44,
+      "text": "Eyes on the prize."
+    },
+    {
+      "start": 1168.92,
+      "end": 1170.52,
+      "text": "And based in love,"
+    },
+    {
+      "start": 1171.8,
+      "end": 1172.84,
+      "text": "broadly understood."
+    },
+    {
+      "start": 1172.84,
+      "end": 1174.6,
+      "text": "Not as weak sentimentality,"
+    },
+    {
+      "start": 1174.6,
+      "end": 1175.64,
+      "text": "but as fierce,"
+    },
+    {
+      "start": 1175.64,
+      "end": 1176.36,
+      "text": "gritty,"
+    },
+    {
+      "start": 1176.36,
+      "end": 1179.24,
+      "text": "steely persistence that's also come"
+    },
+    {
+      "start": 1179.24,
+      "end": 1181.72,
+      "text": "and fed by giving a shit about yourself"
+    },
+    {
+      "start": 1181.8,
+      "end": 1183.72,
+      "text": "and your community in the country"
+    },
+    {
+      "start": 1183.72,
+      "end": 1186.04,
+      "text": "rather than fear and anger."
+    },
+    {
+      "start": 1186.04,
+      "end": 1187.88,
+      "text": "That's what can pull you forward,"
+    },
+    {
+      "start": 1187.88,
+      "end": 1189.48,
+      "text": "I think more effectively."
+    },
+    {
+      "start": 1189.48,
+      "end": 1193.08,
+      "text": "Even if the fear is truly real,"
+    },
+    {
+      "start": 1193.08,
+      "end": 1194.52,
+      "text": "which in many cases it absolutely is."
+    },
+    {
+      "start": 1194.52,
+      "end": 1195.48,
+      "text": "It's absolutely when it is."
+    },
+    {
+      "start": 1195.48,
+      "end": 1196.68,
+      "text": "Especially when it is."
+    },
+    {
+      "start": 1196.68,
+      "end": 1198.76,
+      "text": "What I'm saying is that if you're going to go out,"
+    },
+    {
+      "start": 1198.76,
+      "end": 1200.12,
+      "text": "the way that Dr. King did"
+    },
+    {
+      "start": 1200.12,
+      "end": 1201.72,
+      "text": "and face dogs and fire hoses"
+    },
+    {
+      "start": 1201.72,
+      "end": 1203.48,
+      "text": "that Sheriff's or the equivalent thereof,"
+    },
+    {
+      "start": 1204.28,
+      "end": 1208.12,
+      "text": "there's an interstate that is more correlated with success."
+    },
+    {
+      "start": 1208.76,
+      "end": 1211.16,
+      "text": "There's an interstate that's more correlated with failure."
+    },
+    {
+      "start": 1211.88,
+      "end": 1215.4,
+      "text": "The opposite of fear is love."
+    },
+    {
+      "start": 1215.4,
+      "end": 1218.12,
+      "text": "It can sound very high-minded and that type of stuff."
+    },
+    {
+      "start": 1218.12,
+      "end": 1220.6,
+      "text": "And by the way, a lot of days I don't live up to these values."
+    },
+    {
+      "start": 1220.6,
+      "end": 1222.44,
+      "text": "A lot of days I'm miserable,"
+    },
+    {
+      "start": 1222.44,
+      "end": 1224.44,
+      "text": "I'm depressed, I'm sad, I'm mad,"
+    },
+    {
+      "start": 1224.44,
+      "end": 1226.04,
+      "text": "a lot of days I'm having personal problems,"
+    },
+    {
+      "start": 1226.04,
+      "end": 1228.28,
+      "text": "a lot of days things don't go well for me."
+    },
+    {
+      "start": 1228.84,
+      "end": 1232.52,
+      "text": "But at least I know what the values are"
+    },
+    {
+      "start": 1232.52,
+      "end": 1233.8,
+      "text": "that I'm falling short of."
+    },
+    {
+      "start": 1236.2,
+      "end": 1239.24,
+      "text": "If you don't hear what the values are, it's harder."
+    },
+    {
+      "start": 1239.8,
+      "end": 1242.6,
+      "text": "Well said, I really appreciate you."
+    },
+    {
+      "start": 1242.6,
+      "end": 1244.52,
+      "text": "And so to so many people in the comments,"
+    },
+    {
+      "start": 1244.52,
+      "end": 1246.76,
+      "text": "one person L asked if you would marry her."
+    },
+    {
+      "start": 1246.76,
+      "end": 1249.16,
+      "text": "So there's a lot of positive responses."
+    },
+    {
+      "start": 1249.16,
+      "end": 1251.0,
+      "text": "And so then just in closing here,"
+    },
+    {
+      "start": 1251.0,
+      "end": 1252.28,
+      "text": "I really want to thank you."
+    },
+    {
+      "start": 1252.28,
+      "end": 1253.72,
+      "text": "It's such a pleasure to talk to you."
+    },
+    {
+      "start": 1253.72,
+      "end": 1254.6,
+      "text": "Really appreciate it."
+    },
+    {
+      "start": 1254.6,
+      "end": 1255.88,
+      "text": "Well, it's a big honor."
+    },
+    {
+      "start": 1255.88,
+      "end": 1256.68,
+      "text": "It's a dream come true."
+    },
+    {
+      "start": 1256.68,
+      "end": 1258.6,
+      "text": "You have to talk with the OBICANCEE."
+    },
+    {
+      "start": 1258.6,
+      "end": 1261.8,
+      "text": "Some of your influence on how I'm living and talking"
+    },
+    {
+      "start": 1261.8,
+      "end": 1262.52,
+      "text": "and that type of stuff."
+    },
+    {
+      "start": 1262.52,
+      "end": 1264.04,
+      "text": "I hope we can talk again soon."
+    },
+    {
+      "start": 1264.04,
+      "end": 1264.92,
+      "text": "Thank you very much."
+    },
+    {
+      "start": 1264.92,
+      "end": 1265.96,
+      "text": "Really appreciate it."
+    },
+    {
+      "start": 1265.96,
+      "end": 1266.92,
+      "text": "Have a great day."
+    },
+    {
+      "start": 1266.92,
+      "end": 1267.48,
+      "text": "All right, peace."
+    },
+    {
+      "start": 1270.12,
+      "end": 1273.32,
+      "text": "Thanks again to Van Jones."
+    },
+    {
+      "start": 1273.32,
+      "end": 1274.28,
+      "text": "It was great to meet him."
+    },
+    {
+      "start": 1274.84,
+      "end": 1277.72,
+      "text": "Don't forget to sign up over at DanHarris.com"
+    },
+    {
+      "start": 1277.72,
+      "end": 1280.36,
+      "text": "so you can be part of the future conversations"
+    },
+    {
+      "start": 1280.36,
+      "end": 1282.68,
+      "text": "like the one you just heard with Van."
+    },
+    {
+      "start": 1282.68,
+      "end": 1285.16,
+      "text": "Again, twice monthly, at least,"
+    },
+    {
+      "start": 1285.16,
+      "end": 1287.48,
+      "text": "I do sessions where I guide a meditation"
+    },
+    {
+      "start": 1287.48,
+      "end": 1288.44,
+      "text": "and take your questions."
+    },
+    {
+      "start": 1289.08,
+      "end": 1290.68,
+      "text": "You also, if you're a subscriber,"
+    },
+    {
+      "start": 1290.68,
+      "end": 1293.08,
+      "text": "get to add free versions of this podcast."
+    },
+    {
+      "start": 1293.08,
+      "end": 1294.76,
+      "text": "You get a cheat sheet with every episode"
+    },
+    {
+      "start": 1294.76,
+      "end": 1298.92,
+      "text": "that includes a transcript and a summary of the key learnings."
+    },
+    {
+      "start": 1299.0,
+      "end": 1300.68,
+      "text": "You also get to comment on my posts."
+    },
+    {
+      "start": 1300.68,
+      "end": 1303.72,
+      "text": "And most importantly, you get to join a really cool community"
+    },
+    {
+      "start": 1303.72,
+      "end": 1305.96,
+      "text": "filled with people who take this stuff seriously."
+    },
+    {
+      "start": 1305.96,
+      "end": 1308.12,
+      "text": "Before I go, I just want to thank everybody who worked so hard"
+    },
+    {
+      "start": 1308.12,
+      "end": 1308.84,
+      "text": "to make this show."
+    },
+    {
+      "start": 1308.84,
+      "end": 1311.4,
+      "text": "Our producers are Tara Anderson, Caroline Keenan"
+    },
+    {
+      "start": 1311.4,
+      "end": 1312.76,
+      "text": "and Eleanor Vasili."
+    },
+    {
+      "start": 1312.76,
+      "end": 1315.32,
+      "text": "Our recording and engineering is handled by the great folks"
+    },
+    {
+      "start": 1315.32,
+      "end": 1316.84,
+      "text": "over at Pod People."
+    },
+    {
+      "start": 1316.84,
+      "end": 1319.0,
+      "text": "Lauren Smith is our production manager,"
+    },
+    {
+      "start": 1319.0,
+      "end": 1321.16,
+      "text": "Marissa Schneiderman is our senior producer,"
+    },
+    {
+      "start": 1321.16,
+      "end": 1323.64,
+      "text": "DJ Kashmir is our executive producer"
+    },
+    {
+      "start": 1323.64,
+      "end": 1325.16,
+      "text": "and Nick Thorburn of the band,"
+    },
+    {
+      "start": 1325.16,
+      "end": 1326.92,
+      "text": "Islands Wrote Our Theme."
+    },
+    {
+      "start": 1326.92,
+      "end": 1332.92,
+      "text": "Music"
+    }
+  ],
+  "full_text": "It's the 10% happier podcast, I'm Dan Harris. Hello, everybody. To state the blazingly obvious, we're in a bumpy period in American public life. This is true in many parts of the world, in fact. So here's a provocative question for you. You're going to hear this question posed by my guest today, and here it is. Are you going to let these times make you bitter or better? Said guest is Van Jones, the CNN political analyst, who also happens to be a dedicated meditator. The format for this episode is a little bit experimental. This is an interview I did with Van live on Substack the day after Trump's inauguration. So a couple of things to note here before we dive in first, at the time we recorded this interview, we were talking about theoretical things that might subsequently happen. At this point, though many of those things have actually happened, that said Van's overall advice and the major thrust of this interview, which is about how to maintain your sanity and turbulent times. All of that is evergreen. The second thing to say here is because we recorded on Substack, which at the time was a new to us platform, the sound quality here is not the greatest, we will improve that next time. I promise third and final caveat is you're going to hear me reading a couple of questions and comments from the live audience during the course of my interview with Van, which is all pretty cool and is a reminder for me to remind you that you should sign up over at Dan Harris.com. I do live sessions twice a month at Dan Harris.com, which again is powered by Substack in those sessions. I guide a meditation and then take your questions, sometimes I have guests, and it's all very cool. Again, you can sign up at Dan Harris.com, subscribers also get ad-free versions of this podcast. All right. Enough yammering for me. Here we go now with Van Jones. Hey, it's Dan. I just want to tell you about something I'm really proud of, the new community we are building over on my new app, which is called 10% with Dan Harris. Here's something I believe with no reservation. Taking care of your own mind is not selfish. It's actually essential if you want to show up for the world, if you want to deal with the various emergencies on the planet right now. There is, in fact, a geopolitical case for you to get your shit together. In other words, taking care of your own mind is good citizenship. I think about it like an upward spiral. You train your mind that makes you happier and less reactive because you're steadier. That improves your relationships with everybody around you. Relationships are crucial to human happiness. You get even happier than your relationships get even better and up you go. Our mission over at this new app is to guide you through this process with a growing library of meditations from world-class teachers like Seven A. Slasie and Joseph Goldstein and on and on. Also, ad-free access to our full podcast archive exclusive live stream events where we guide meditations and take your questions. We do those every week and much more. Head on over to DanHarris.com. You can try it for two weeks free and if you cannot afford a subscription, we'll give you one no questions asked. So then, I'm really curious, I've been watching you for years, but just specifically over the last couple of days on social media and on CNN, you're right in the thick of it. I used to be there as an anchor man myself. And I'm curious on the receiving end of this fire hose of news and given how engaged you have to be, what are your techniques for keeping yourself even and calm and sane? Well, part of it is I'm a 12-year veteran at CNN, so I've been in that chair when my party won, when my party lost, when my candidate had good nights, bad nights. And so, you know, it is familiar. So the first thing I want to remember is if somebody were to cut off my hand, my hand is not me. If they were to cut off my arm, my arm is not me. I'm a soul, I've incarnated, I am here to have an experience where hopefully I can learn and be of good use, and then I'll go on to some other thing. And I think part of why people get so anxious, especially when they're on live television, because they think something bad is going to happen to them. They're going to say something bad, they're going to do something wrong, they're going to get a fact wrong, they're going to get beat up, they're going to get canceled. So I've had to reprogram my mind. I can't be canceled, I can be criticized, and that's okay, if I say something wrong, I should be criticized. If I say something that someone disagrees with, they should be able to disagree. That's called having a democracy, okay, everybody disagrees with each other. If you can't disagree, it's called dictatorship. So disagreement is fine, criticism is fine, this holds culture down, cancellation, cancellation, all that just adds to anxiety. And so there's a lot of spiritual beliefs that I hold that I kind of dial up, and then I have a little exercise that I take myself through that I learned from a teacher of mine. And I asked myself the question, how does a situation occur for me? I'm going to be talking to millions of people, it occurs to me that they gave me another uncomfortable chair, it occurs to me as I like to mix the answer to people, but they quit me three seats away from the night, which makes me feel like they don't love me as much, they used to love me. So then after I get through saying all that stuff to myself, I then just imagine putting all those thoughts in a box and moving the box to one side. Then I asked myself the question, how do I occur for myself? Geez, I occur for myself as I didn't eat the right food today, too much caffeine, too much sugar, I occur for myself as not really as well prepared as I thought I was going to be, I didn't read everything I was supposed to read, and I just get all those thoughts, I imagine myself putting that in a box, and I put that to one side. And then I ask myself the question, this is the key, what is my mission? What is my mission in life? And my mission in life is to help create a human civilization that works. That's my mission. I want to create and cause a human civilization more at peace with itself, more at peace with the earth, that is my mission. Now knowing that's my mission, how do I choose to be? Not what am I going to do, what am I going to say, what am I going to achieve, just how do I choose to be tonight? And so sometimes I just choose to be curious, sometimes I choose to be clear, so I choose some way of being to anchor me. And by the time I remember that I'm just a soul, I can't be harmed, I'm at least at a being level, a good platform for any of the thinking or any of the talking, I have an amazing mentor named Randy, who was one of the main traders for the landmark forum. And he's taking me under his wing and giving me a lot of these mental techniques so that I can show up clear and I can show up helpful and useful and not just ego involved and crazy, which as you know on television is the default setting. I mean, I had my head in my hands when you talked about the seating chart having spent 21 years in network news. That shit like drove me crazy, like I would really to the viewer, this must seem insane. And yet this is the type of shit that we are trained to obsess about. Where am I seating? What does that say about me? How much airtime did I get? And if you let that override your mission, you're fucked. You're not helping anybody. And what I just heard from you makes a lot of sense and it reminds me of one of the phrases I go back to all the time, which is my understanding of the Tibetan phrase for enlightenment. It roughly translates into this, a clearing away and a bringing forth. And so what I heard you describe there is clearing away all of the ego crap and bringing forth like, how can I be helpful? What's my job here on the planet? Yeah. Look, it took me a while. I used to over prepare at the mental level. If I were going to be on air for four minutes, I would prepare for four hours. And I would stammer, I would stutter, I would be so frustrated. And ultimately what I learned is television is a conversational medium, a watch television is just trying to get my brain in the right space. Number one, number two, I recognize that it's not all about me. I'm not usually in the host chair. I'm in the contributor chair. There are other people on that set. Some are conservative, some are liberal, some are older, some are younger. They all have something to contribute. But I can focus on what is my note that I want to sound. What is the thing that I can contribute? Then when it's my turn, even if, as you say, they didn't build me next to Anderson, like, what do they try to do, Jimmy? Anderson doesn't love me. I'm going to get fired. You just go through all this crazy stuff. But when you get rid of all that stuff, then you can be more useful. Also, lastly, I'll say about it is. I really deeply believe that we need each other. I'm a left-winger proud of it. But I need my right-wing friends. I've never seen a bird fly with only a left-wing. I've never seen a bird fly with only a right-wing. We need each other. So when I'm there, after I say what I have to say, I really try to listen to really be present to what my conservative counterparts are saying. I don't want to listen with an already-knowing mind, just listening to try to bat them down. I feel capable of doing that, so I'm not going to have to do that. But I'm really trying to listen to what are they saying? What are they feeling? What are they not saying? So then when I respond, I'm responding. I'm not reacting to try to stop them from spreading their lies, stop them from attacking our party, stop them. Like, look, the viewer is very intelligent. The viewer is going to have lots of opportunities to get a lot of information. But in this exchange, if I can show some humanity, and if I can show some vulnerability, and if I can actually learn something, if I can be caught in the act of learning, I think that is the healthiest way for me to use my platform to demonstrate that you don't shrink by learning. You grow by learning. This is a delight, and I'm reading the comments, and you're getting nothing but love in the comments. One question that Kay McDevitt asked in the comments that I think is really interesting. I'm getting this, too, because I've been talking a lot publicly about the fact that it's good and thrilling and needed for us to keep an open mind, the Buddha who's been a big influence on me, talked about being an analyst, not a dogmatist. People do push back on that, and Kay McDevitt wrote in the comments here, are they, though, meaning like whatever side you're on is the other side listening, and if you are open-minded or you somehow weaker because the other side isn't? Kay, I appreciate you so much, because this is a key question, and depending on where you come down on this question, it takes your whole life in a different direction. So I want to be very, very clear. I'm not empathetic because I'm trying to change anyone else. I'm not kind or open-hearted or open-minded. I'm not doing that because I think I can, therefore, get the other person to change. I can somehow fix the other person. No, that is not it at all. I'm not being kind and good when I am. To change someone else, I'm trying to make sure that other people don't change me. I don't want this acrimony and hatred and society to change me. I don't know if I can change it or not. That's not my business. I'm not God. I can't control other people. I can't make them do things, but I don't want to become what I'm fighting. I'm fighting intolerance. I don't, therefore, want to be intolerant. I'm fighting a sense of I'm better than you. I, therefore, don't want to be condescending. And so, you say, well, fan, what good is that? Here you are trying to be all good, and other people try to be all bad. Well, in their mind, nobody's trying to be all bad. That's not what they're doing. Nobody is a villain in their own movie, okay? In their mind, they have something they're trying to protect, something they're trying to preserve, or some demon that they're running from, or something they're projecting on me. So, grace and gratitude are always the practice, absolutely. We're getting a lot of questions about projecting into the future fretfully. And thinking about, you know, on the left is all this talk about the end of democracy, on the right, there's all of this talk about really the same kind of fear that the left is restricting freedom of speech and all sorts of freedoms. So, everybody has their projections into the future that can get quite dark. And Sharon McMahon, who's going to come on this live stream tomorrow, has said this too, you know, just do the next right thing. And I've gotten some pushback to that because people are like, well, you're a privileged guy, and you don't have to worry, you know, maybe this administration is an acute threat to your home and safety and the way it is to mine. And so, like, how do you balance looking forward into the future with not getting so swamp with anxiety that you can't do anything? Well, I have two responses that don't go together. So, on the one hand, I do think we should actually think more about the future than we do, because I do think that there's a lot of fixation with the past, certainly the black community. You know, there's a lot of talk about the past, black history. Don't forget our ancestors, don't forget our struggles. Don't forget all the bad things that happened. Don't forget some of our rights. Don't forget slavery. Don't forget the middle passage. And I think that's very important that I never deny the pain of the past. But don't let the pain have the last word either. Because tomorrow is more important than yesterday. And our ancestors didn't suffer the way that they did so that we could be miserable about their situation. They suffered so that we could be free of it. And so, I think that the future is something we should think about more. But how do you think about it? See, the future has not been created yet. And you'll never live in the future anyway. You only live in the now. And so, to me, the way we think about the future is to get very clear about the future we want to create. When some outside's external force says it's going to give you a bad future that you don't want. There's a mammal. You get very focused on that. That is a threat. And then your brain starts functioning very, very differently. In fact, your brain stops being creative. It stops being as a last. You start digging in, fight, flight, freeze, appease, all the lower level forms. And you're no different than that point that is scared rabbit. You do not want to think about the future from that place. Because then you'll be anxious. And you'll come up with bad decisions. And it'll be worse and worse and worse. You have to give yourself that permission to imagine Dr. King. Imagine Fannie Lou Hamer. Imagine Ella Jo Baker. Imagine the young John Lewis. Think about the threats they were facing. That wasn't some abstract threat that maybe Donald Trump was signing exactly a border that then somebody at FBI might think, blah, blah, blah, blah, blah. It was that sheriff might shoot me right now. That dog might bite me right now. That fire hose might blow my child down the street right now. It was a real and present danger. And how did they face that real and present danger with a future? Dr. King didn't say I have a complaint. She didn't say I have a critique. She didn't say I have somebody to criticize or cancel. He said I have a dream. I have a dream. I have a positive future state. That frankly is better for me and my children and that sheriff and his children. I have a dream worth fighting for. But much more importantly, I can in the present moment be a stand for that future state. And by so doing, I can summon resources in myself that were not available to me a second ago when I was afraid. I can change the chemistry in my brain. I can change the length of my breath. I can change the posture of my shoulders. And so doing, I can inspire other people to do the same. And suddenly, there's resources flooding into this space. And it's in that unlikely moment where the resources flood in that miracles happen. Now, not always, not all circumstances. But it's a possibility. And that's what I think we have to get back to. We have abstract threats from abstract people we've never met over abstract devices driving us nuts. And we are more afraid and less effective than people who are facing firehoses half a century ago. To let the fear and let the pain make you better or better. That's the question. I'm a Democrat. We lost an election. Bad way. Lost the house. Lost the Senate. Lost the White House. Lost the Supreme Court. Lost Silicon Valley. Lost a bunch of the media. It's easy to be afraid. But the question is, in the face of that breakdown, how do you get to a breakthrough? How do you take something that could make you bitter and make you better? No pressure, no diamonds. No pressure, no diamonds. It's a very long issue to a very short question. I hope I'm not talking too long. That's great. But it's never the external condition that gives you your internal state. The same hot water that makes the potatoes soft, makes an egg hard. It's the same hot water. It's the internal condition that gives you the outcome. And so we have tremendous power because we have the power to choose how long our breath is. How far do we drop our diaphragm down when we take our next breath? We have the power to choose our own posture. When you put your shoulders back and stand up straight, it's since particularly your mind that I'm strong and that begins to change your perception. And so I don't mind the bad times now. The way I used to. I used to hate the bad times. I don't mind them as much. Because for me, I know that no matter how much it hurts now, I'm going to look back on this moment. And if I am better, it will be because of how I dealt with the pain. Yeah. And I really appreciate you grounding in the historical analysis of the civil rights movement and the phrase that came to mind when you were speaking, which comes out of that era. And there's a great documentary by this name too. Eyes on the prize. And based in love, broadly understood. Not as weak sentimentality, but as fierce, gritty, steely persistence that's also come and fed by giving a shit about yourself and your community in the country rather than fear and anger. That's what can pull you forward, I think more effectively. Even if the fear is truly real, which in many cases it absolutely is. It's absolutely when it is. Especially when it is. What I'm saying is that if you're going to go out, the way that Dr. King did and face dogs and fire hoses that Sheriff's or the equivalent thereof, there's an interstate that is more correlated with success. There's an interstate that's more correlated with failure. The opposite of fear is love. It can sound very high-minded and that type of stuff. And by the way, a lot of days I don't live up to these values. A lot of days I'm miserable, I'm depressed, I'm sad, I'm mad, a lot of days I'm having personal problems, a lot of days things don't go well for me. But at least I know what the values are that I'm falling short of. If you don't hear what the values are, it's harder. Well said, I really appreciate you. And so to so many people in the comments, one person L asked if you would marry her. So there's a lot of positive responses. And so then just in closing here, I really want to thank you. It's such a pleasure to talk to you. Really appreciate it. Well, it's a big honor. It's a dream come true. You have to talk with the OBICANCEE. Some of your influence on how I'm living and talking and that type of stuff. I hope we can talk again soon. Thank you very much. Really appreciate it. Have a great day. All right, peace. Thanks again to Van Jones. It was great to meet him. Don't forget to sign up over at DanHarris.com so you can be part of the future conversations like the one you just heard with Van. Again, twice monthly, at least, I do sessions where I guide a meditation and take your questions. You also, if you're a subscriber, get to add free versions of this podcast. You get a cheat sheet with every episode that includes a transcript and a summary of the key learnings. You also get to comment on my posts. And most importantly, you get to join a really cool community filled with people who take this stuff seriously. Before I go, I just want to thank everybody who worked so hard to make this show. Our producers are Tara Anderson, Caroline Keenan and Eleanor Vasili. Our recording and engineering is handled by the great folks over at Pod People. Lauren Smith is our production manager, Marissa Schneiderman is our senior producer, DJ Kashmir is our executive producer and Nick Thorburn of the band, Islands Wrote Our Theme. Music"
+}

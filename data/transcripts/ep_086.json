@@ -1,0 +1,983 @@
+{
+  "language": "en",
+  "language_probability": 0.997,
+  "duration_sec": 1057.69,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.88,
+      "text": "Hey, it's Jack, host of the show, and it's holiday season."
+    },
+    {
+      "start": 2.88,
+      "end": 6.8,
+      "text": "So let's have some fun and celebrate the year with a bonus holiday episode."
+    },
+    {
+      "start": 6.8,
+      "end": 9.76,
+      "text": "I hope there's much cheer and joy in your holiday season,"
+    },
+    {
+      "start": 9.76,
+      "end": 13.36,
+      "text": "but for some of us security professionals, there's no break right now."
+    },
+    {
+      "start": 13.36,
+      "end": 16.24,
+      "text": "Huckers like to strike when people are on vacation,"
+    },
+    {
+      "start": 16.24,
+      "end": 18.48,
+      "text": "or there's a skeleton crew running things."
+    },
+    {
+      "start": 18.48,
+      "end": 22.8,
+      "text": "So to all the security professionals who are staying vigilant through the holiday season"
+    },
+    {
+      "start": 22.8,
+      "end": 24.88,
+      "text": "and keeping an eye on things, thanks."
+    },
+    {
+      "start": 26.24,
+      "end": 29.28,
+      "text": "This is a story from an old friend of ours, Tinker Secure."
+    },
+    {
+      "start": 29.28,
+      "end": 33.68,
+      "text": "He's a penetration tester, paid to hack into places to test their security."
+    },
+    {
+      "start": 33.68,
+      "end": 37.04,
+      "text": "You might remember him from an earlier episode called Jeremy from Marketing."
+    },
+    {
+      "start": 37.04,
+      "end": 38.64,
+      "text": "He's got another story for us."
+    },
+    {
+      "start": 38.64,
+      "end": 42.16,
+      "text": "He says a few cuss words in this one, but never in a mean or angry way."
+    },
+    {
+      "start": 42.16,
+      "end": 42.56,
+      "text": "Enjoy."
+    },
+    {
+      "start": 47.04,
+      "end": 50.0,
+      "text": "These are true stories from the dark side of the internet."
+    },
+    {
+      "start": 53.36,
+      "end": 54.8,
+      "text": "I'm Jack Recyder."
+    },
+    {
+      "start": 55.76,
+      "end": 58.4,
+      "text": "This is Noir Net Diaries."
+    },
+    {
+      "start": 89.6,
+      "end": 92.8,
+      "text": "It was Sunday night and I was boarding a red eye to Los Angeles."
+    },
+    {
+      "start": 94.4,
+      "end": 98.16,
+      "text": "I'd managed to get my carry-on filled to the brim with lock picks under the door"
+    },
+    {
+      "start": 98.16,
+      "end": 100.88,
+      "text": "tools and badge clenters past the gate agents."
+    },
+    {
+      "start": 100.88,
+      "end": 102.72,
+      "text": "They seemed only concerned about my laptop."
+    },
+    {
+      "start": 103.44,
+      "end": 105.44,
+      "text": "After X-raying it, they let it pass."
+    },
+    {
+      "start": 105.44,
+      "end": 107.12,
+      "text": "Never minding the hacking tools on it."
+    },
+    {
+      "start": 109.44,
+      "end": 112.96,
+      "text": "It was a week before Christmas and I should have been home with my boys,"
+    },
+    {
+      "start": 112.96,
+      "end": 116.96,
+      "text": "decorating the tree and planning on what exact cookies they were to leave out for me."
+    },
+    {
+      "start": 117.92,
+      "end": 118.32,
+      "text": "Santa."
+    },
+    {
+      "start": 119.52,
+      "end": 124.8,
+      "text": "But here I was boarding another flight to another godforsaken place to break into another building."
+    },
+    {
+      "start": 125.92,
+      "end": 128.16,
+      "text": "At least my five-year-old hadn't cried this time."
+    },
+    {
+      "start": 128.96,
+      "end": 131.6,
+      "text": "Had it thought that this was my leaving him permanently,"
+    },
+    {
+      "start": 131.6,
+      "end": 135.2,
+      "text": "leaving to start a new life with a new family in another state."
+    },
+    {
+      "start": 136.4,
+      "end": 139.92,
+      "text": "But my ex was in town, their mother, in from out of state."
+    },
+    {
+      "start": 140.72,
+      "end": 143.84,
+      "text": "Brought her fiance with her, the man she left me for."
+    },
+    {
+      "start": 144.8,
+      "end": 147.84,
+      "text": "Seems he was trying to be a good male role model for my boys."
+    },
+    {
+      "start": 148.48,
+      "end": 150.08,
+      "text": "Had bought them an Nintendo Switch."
+    },
+    {
+      "start": 150.72,
+      "end": 153.68,
+      "text": "Gave it to him today as a surprise before Christmas."
+    },
+    {
+      "start": 154.8,
+      "end": 159.12,
+      "text": "I had bought them a Switch with a game for each boy that we would play together."
+    },
+    {
+      "start": 159.76,
+      "end": 161.44,
+      "text": "It was going to be a gift from Santa."
+    },
+    {
+      "start": 162.32,
+      "end": 164.16,
+      "text": "I'd have to find a new gift from Santa."
+    },
+    {
+      "start": 166.32,
+      "end": 168.32,
+      "text": "But I couldn't think about that now."
+    },
+    {
+      "start": 168.32,
+      "end": 170.56,
+      "text": "Had to sort out exactly what I was going to do,"
+    },
+    {
+      "start": 170.64,
+      "end": 174.16,
+      "text": "what I was going to try to do to break into my target."
+    },
+    {
+      "start": 174.96,
+      "end": 177.04,
+      "text": "I needed a clear head for what lay before me."
+    },
+    {
+      "start": 177.52,
+      "end": 179.68,
+      "text": "When my head was swarming the thoughts of family,"
+    },
+    {
+      "start": 180.32,
+      "end": 183.04,
+      "text": "of love's lost, new love's found."
+    },
+    {
+      "start": 184.0,
+      "end": 186.96,
+      "text": "But plans and mechanations could wait until I arrived on site."
+    },
+    {
+      "start": 186.96,
+      "end": 188.96,
+      "text": "Could wait until I actually got a look at the target."
+    },
+    {
+      "start": 189.76,
+      "end": 196.0,
+      "text": "For now, I settled into my seat, bored myself a jack-and-cog from a tiny single serving bottle."
+    },
+    {
+      "start": 196.56,
+      "end": 199.28,
+      "text": "Try to get some sleep in that cramped flying tin can."
+    },
+    {
+      "start": 201.52,
+      "end": 203.52,
+      "text": "Los Angeles never ceases to amaze me."
+    },
+    {
+      "start": 203.52,
+      "end": 211.12,
+      "text": "No matter how often I find myself here, I'm always taken aback by the sheer magnitude of the sprawl."
+    },
+    {
+      "start": 211.84,
+      "end": 215.92,
+      "text": "Folks stacked one on top of the other, trees jutting out of the concrete,"
+    },
+    {
+      "start": 215.92,
+      "end": 217.76,
+      "text": "lanes upon lanes of roadway."
+    },
+    {
+      "start": 218.48,
+      "end": 220.16,
+      "text": "Every inch of horizon taken up."
+    },
+    {
+      "start": 222.16,
+      "end": 225.12,
+      "text": "I hailed a ride chair and was hustled into a worn-down hybrid."
+    },
+    {
+      "start": 225.76,
+      "end": 229.36,
+      "text": "My driver was a Korean man, earnest and awake at that unnatural hour."
+    },
+    {
+      "start": 229.84,
+      "end": 234.16,
+      "text": "He took great pains to ensure that I was comfortable and took off to my destination."
+    },
+    {
+      "start": 236.0,
+      "end": 240.64,
+      "text": "The man takes on a certain amount of fatalism with weaving in between traffic at 2 a.m."
+    },
+    {
+      "start": 240.64,
+      "end": 242.32,
+      "text": "going 75 miles an hour."
+    },
+    {
+      "start": 243.76,
+      "end": 246.16,
+      "text": "My driver laughed and asked me what brought me into town."
+    },
+    {
+      "start": 247.04,
+      "end": 248.72,
+      "text": "Business, I replied."
+    },
+    {
+      "start": 250.0,
+      "end": 250.64,
+      "text": "What do you do?"
+    },
+    {
+      "start": 252.0,
+      "end": 253.12,
+      "text": "A break into buildings."
+    },
+    {
+      "start": 255.2,
+      "end": 257.04,
+      "text": "Ever the conversationalist he continued,"
+    },
+    {
+      "start": 257.76,
+      "end": 260.56,
+      "text": "Oh, what sort of methods do you use to break into buildings?"
+    },
+    {
+      "start": 261.2,
+      "end": 262.64,
+      "text": "I replied, sincerely."
+    },
+    {
+      "start": 263.2,
+      "end": 265.52,
+      "text": "Oh, lockpicking is a classic method."
+    },
+    {
+      "start": 266.16,
+      "end": 268.16,
+      "text": "Nowadays, we clone access badges."
+    },
+    {
+      "start": 269.12,
+      "end": 271.84,
+      "text": "Often, if you smile, folks will open the door for you."
+    },
+    {
+      "start": 273.92,
+      "end": 277.52,
+      "text": "We went on for a bit longer, making acquaintances in the customary small talk."
+    },
+    {
+      "start": 278.56,
+      "end": 283.04,
+      "text": "After a short bit, he put on some classical music and settled into a long and harrowing drive."
+    },
+    {
+      "start": 283.12,
+      "end": 288.0,
+      "text": "My driver pulled off the freeway and drove me right up to my hotel."
+    },
+    {
+      "start": 288.72,
+      "end": 292.96,
+      "text": "He hurried out of his car, popped his trunk, pulled my bags out and prop them in front of me."
+    },
+    {
+      "start": 293.68,
+      "end": 298.48,
+      "text": "I was assured that if I left him a five-star review, he would return to favor, and I assured him I would."
+    },
+    {
+      "start": 300.48,
+      "end": 302.8,
+      "text": "The hotel was nothing to speak about."
+    },
+    {
+      "start": 303.76,
+      "end": 306.88,
+      "text": "I placed my bags to the side of the bed, didn't bother to impact."
+    },
+    {
+      "start": 307.52,
+      "end": 311.04,
+      "text": "I made my way casually to the restroom and dry heaved up an empty stomach."
+    },
+    {
+      "start": 313.28,
+      "end": 315.6,
+      "text": "The nerves before a gig never seemed to ease."
+    },
+    {
+      "start": 316.56,
+      "end": 318.96,
+      "text": "I just accepted it by this point and went through the motions."
+    },
+    {
+      "start": 321.44,
+      "end": 323.28,
+      "text": "My colleague was already in town."
+    },
+    {
+      "start": 323.28,
+      "end": 326.24,
+      "text": "I already checked into the hotel, already asleep."
+    },
+    {
+      "start": 326.88,
+      "end": 329.12,
+      "text": "I was to meet him ready in seven hours."
+    },
+    {
+      "start": 329.68,
+      "end": 331.44,
+      "text": "I had been up 20 hours as it was."
+    },
+    {
+      "start": 332.08,
+      "end": 336.88,
+      "text": "Two jazz to sleep easy and too late, too early, to take a sleeping pill."
+    },
+    {
+      "start": 337.84,
+      "end": 340.24,
+      "text": "I'd have to just lie there and wait."
+    },
+    {
+      "start": 344.0,
+      "end": 349.44,
+      "text": "Sleep was rough, the sounds of LA flooded my room, but morning came as it always does."
+    },
+    {
+      "start": 350.64,
+      "end": 355.52,
+      "text": "Down in the lobby of the hotel, I slammed down a continental breakfast and community coffee"
+    },
+    {
+      "start": 355.52,
+      "end": 358.32,
+      "text": "headed back up to my room for a shit shower and shave."
+    },
+    {
+      "start": 359.28,
+      "end": 361.52,
+      "text": "My colleague was late waking up."
+    },
+    {
+      "start": 364.72,
+      "end": 366.8,
+      "text": "After a bit, I heard a knock at the door."
+    },
+    {
+      "start": 366.8,
+      "end": 370.24,
+      "text": "A peep through the eyelid and I opened it showing my colleague into my room."
+    },
+    {
+      "start": 370.96,
+      "end": 373.84,
+      "text": "Yageek's had a five o'clock beard and hair combo."
+    },
+    {
+      "start": 373.84,
+      "end": 377.36,
+      "text": "His day old unshaven beard met up with the spare top"
+    },
+    {
+      "start": 377.36,
+      "end": 379.2,
+      "text": "to create an even appearance all around."
+    },
+    {
+      "start": 380.08,
+      "end": 381.92,
+      "text": "He smiled at me, he gave me a hug."
+    },
+    {
+      "start": 384.16,
+      "end": 387.28,
+      "text": "Yageek's was an RFID and wireless guru."
+    },
+    {
+      "start": 387.28,
+      "end": 390.88,
+      "text": "You got shit that fly through the air, eat snagger right out and throw it in your face."
+    },
+    {
+      "start": 391.6,
+      "end": 396.32,
+      "text": "He figured he might be able to gain access to the target's Wi-Fi network and hack it."
+    },
+    {
+      "start": 397.12,
+      "end": 400.16,
+      "text": "If he was successful, I wouldn't need to break in and we'd call it a day."
+    },
+    {
+      "start": 402.16,
+      "end": 406.16,
+      "text": "He had identified a tall public building about a mile from our target site."
+    },
+    {
+      "start": 406.16,
+      "end": 409.92,
+      "text": "I went with him and we purchased in a common area next to a window face in the site."
+    },
+    {
+      "start": 410.8,
+      "end": 412.56,
+      "text": "Oh, the view was spectacular."
+    },
+    {
+      "start": 414.24,
+      "end": 418.56,
+      "text": "He had a bag that contained a long Yageek antenna that was plugged into his laptop."
+    },
+    {
+      "start": 418.56,
+      "end": 423.04,
+      "text": "He set the bag by the window and angled it so that the Yageek pointed out."
+    },
+    {
+      "start": 423.04,
+      "end": 426.72,
+      "text": "He then shifted the bag an inch to the left, looked at his screen,"
+    },
+    {
+      "start": 426.72,
+      "end": 428.56,
+      "text": "and muttered something about channels."
+    },
+    {
+      "start": 430.32,
+      "end": 434.32,
+      "text": "He typed something into his laptop and shifted the bag to the left another inch."
+    },
+    {
+      "start": 435.44,
+      "end": 437.12,
+      "text": "Oh, Yageek's was doing his thing."
+    },
+    {
+      "start": 437.12,
+      "end": 439.6,
+      "text": "I sat across from sipping on a coffee."
+    },
+    {
+      "start": 439.6,
+      "end": 443.76,
+      "text": "I casually scanned our immediate area and the folks coming and going to see if they noticed us"
+    },
+    {
+      "start": 443.76,
+      "end": 447.2,
+      "text": "or suspected anything. No one paid us any mind."
+    },
+    {
+      "start": 447.44,
+      "end": 453.12,
+      "text": "After a bit, he said, I can't get to it."
+    },
+    {
+      "start": 453.12,
+      "end": 457.28,
+      "text": "I can see the building from here and he pointed, but there's too much between us and them."
+    },
+    {
+      "start": 458.32,
+      "end": 460.24,
+      "text": "I need to be closer. He continued."
+    },
+    {
+      "start": 460.24,
+      "end": 461.92,
+      "text": "I need to get right outside the building."
+    },
+    {
+      "start": 463.12,
+      "end": 465.76,
+      "text": "I nodded and finished my coffee."
+    },
+    {
+      "start": 468.64,
+      "end": 473.36,
+      "text": "Well, if he needed to go on site, I might as well conduct some active reconnaissance to scope out"
+    },
+    {
+      "start": 473.36,
+      "end": 478.0,
+      "text": "the place. I went back to the hotel and grabbed my gear bag. I got a small messenger bag."
+    },
+    {
+      "start": 478.72,
+      "end": 480.72,
+      "text": "I waited in the lobby for my associate."
+    },
+    {
+      "start": 482.24,
+      "end": 487.36,
+      "text": "Check my bag. Badge cleaner set the record at about a half a foot of range,"
+    },
+    {
+      "start": 488.16,
+      "end": 493.28,
+      "text": "lock picks, laptop, under the door tool, long piece of cardboard."
+    },
+    {
+      "start": 495.12,
+      "end": 497.36,
+      "text": "My colleague showed up. We headed out."
+    },
+    {
+      "start": 497.52,
+      "end": 508.08,
+      "text": "I came up to the site, normal office building, normal office complex, three stories, multiple entrances,"
+    },
+    {
+      "start": 508.08,
+      "end": 513.44,
+      "text": "front, rear and side. We sat in an outdoor picnic area and watched folks as they started to leave"
+    },
+    {
+      "start": 513.44,
+      "end": 519.44,
+      "text": "lunch and pulled a dress up here, casual jeans, long sleeve or light coat for the weather."
+    },
+    {
+      "start": 519.44,
+      "end": 523.76,
+      "text": "The sun was out, hot for Christmas, but I guess this was L.A."
+    },
+    {
+      "start": 523.84,
+      "end": 530.48,
+      "text": "I saw some badges here and there, not worn consistently, some around the neck, some on the belt."
+    },
+    {
+      "start": 531.36,
+      "end": 535.92,
+      "text": "I pulled out a fake white badge and clipped it on my belt. It didn't look like the front of"
+    },
+    {
+      "start": 535.92,
+      "end": 540.96,
+      "text": "their badge, but it did look like the rear of their badge. Guess my badge was always flipped."
+    },
+    {
+      "start": 544.64,
+      "end": 549.6,
+      "text": "So, folks leaving more now from the rear entrance. I glanced at my colleague and gave him a look."
+    },
+    {
+      "start": 550.24,
+      "end": 553.68,
+      "text": "He was surprised. Not yet. I can still hike in, just give me a moment."
+    },
+    {
+      "start": 554.48,
+      "end": 559.52,
+      "text": "Don't stop. I responded. I may get caught and I got up and made for the rear door."
+    },
+    {
+      "start": 560.56,
+      "end": 564.88,
+      "text": "A gentleman was just leaving. I called out, hey, one sec, and sped walked up to the"
+    },
+    {
+      "start": 564.88,
+      "end": 569.12,
+      "text": "whole door. He smiled, held the door, then looked at my belt concerned."
+    },
+    {
+      "start": 571.2,
+      "end": 577.76,
+      "text": "So my white badge and looked relieved. I held the door for him as he left. I walked into my site."
+    },
+    {
+      "start": 579.84,
+      "end": 584.8,
+      "text": "Only to be met by another door with a pin pad access panel in the set of stairs."
+    },
+    {
+      "start": 584.8,
+      "end": 587.6,
+      "text": "I glanced up and saw a camera. So I took the stairs."
+    },
+    {
+      "start": 588.24,
+      "end": 593.28,
+      "text": "Second floor was the same. Third floor was the same. I had nothing."
+    },
+    {
+      "start": 595.68,
+      "end": 599.44,
+      "text": "I walked back downstairs intending to leave and try again. I didn't want the cameras"
+    },
+    {
+      "start": 599.44,
+      "end": 605.76,
+      "text": "catching me loitering. As I approached the door to exit, saw folks returning in from an early lunch."
+    },
+    {
+      "start": 606.48,
+      "end": 610.64,
+      "text": "I stayed inside and pulled out my phone, pretending to be on a call. Three folks."
+    },
+    {
+      "start": 611.2,
+      "end": 616.56,
+      "text": "Two men and one woman entered the little area. I said a bit loudly into my phone. Look,"
+    },
+    {
+      "start": 616.56,
+      "end": 620.8,
+      "text": "I have to get back. I'll call you later and walk behind the small crowd as they approach the inner"
+    },
+    {
+      "start": 620.8,
+      "end": 629.36,
+      "text": "locked door. The lead gentleman bagged in and held the door open for the moment. The woman"
+    },
+    {
+      "start": 629.36,
+      "end": 633.44,
+      "text": "held the door open for her friend and her friend held the door open for me."
+    },
+    {
+      "start": 634.24,
+      "end": 638.16,
+      "text": "I smiled and said thank you and walked into the secured area of my target site."
+    },
+    {
+      "start": 638.96,
+      "end": 640.96,
+      "text": "With that, I was in."
+    },
+    {
+      "start": 644.16,
+      "end": 648.72,
+      "text": "Now what? The first thing I did was find the restroom."
+    },
+    {
+      "start": 648.72,
+      "end": 654.08,
+      "text": "Lilo for a bit called my nerves. I needed to find an open desk, a conference room somewhere to"
+    },
+    {
+      "start": 654.08,
+      "end": 660.72,
+      "text": "plug in my rogue device. I left a stall and washed my hands, smiled the person next to me"
+    },
+    {
+      "start": 661.44,
+      "end": 665.92,
+      "text": "and dried my hands and left. Here's hope and I can walk around and not look suspicious."
+    },
+    {
+      "start": 668.8,
+      "end": 673.76,
+      "text": "I left the restroom and began walking the corridors. The wage slaves were huddling clusters of"
+    },
+    {
+      "start": 673.76,
+      "end": 680.24,
+      "text": "open office half cubicles. Different sections had different colors. Finance was green. Operations"
+    },
+    {
+      "start": 680.24,
+      "end": 685.84,
+      "text": "was red. IT was blue. I stopped by a break room and helped myself to coffee."
+    },
+    {
+      "start": 685.84,
+      "end": 690.64,
+      "text": "Struck up a conversation with two employees. We discussed ways to maintain here and now that"
+    },
+    {
+      "start": 690.64,
+      "end": 695.04,
+      "text": "our hair was standing due to old age. One of my compatriots lamented about the time when she was"
+    },
+    {
+      "start": 695.04,
+      "end": 701.36,
+      "text": "pregnant and had luscious thick hair. I left the break room with my coffee, walked around and"
+    },
+    {
+      "start": 701.36,
+      "end": 707.12,
+      "text": "noticed what appeared to be a larger conference room, floor to ceiling glass, a fishbowl."
+    },
+    {
+      "start": 708.32,
+      "end": 713.6,
+      "text": "Everyone faced away from me looking at displays on the wall. The placard said,"
+    },
+    {
+      "start": 713.6,
+      "end": 721.68,
+      "text": "security operations center. This was their sock. I stared at the back of the heads of the blue"
+    },
+    {
+      "start": 721.68,
+      "end": 728.48,
+      "text": "team. They sat not three feet away from me as I looked through the glass. A steve is grand"
+    },
+    {
+      "start": 728.48,
+      "end": 735.04,
+      "text": "appeared on my face. Their displays held readings on security events and tickets. I saw one for"
+    },
+    {
+      "start": 735.04,
+      "end": 743.84,
+      "text": "antivirus, one for firewall, one for intrusion detection systems and on and on. I now knew what I"
+    },
+    {
+      "start": 743.84,
+      "end": 750.0,
+      "text": "stood against. These were the people that could stop me and those were the tools that I had to get"
+    },
+    {
+      "start": 750.0,
+      "end": 756.24,
+      "text": "around. I tried to wipe the grin off my face as I left them to their task, walked on."
+    },
+    {
+      "start": 756.4,
+      "end": 768.0,
+      "text": "I came up to a cluster of mostly empty cubes monitors and keyboards waiting to be used."
+    },
+    {
+      "start": 768.64,
+      "end": 772.88,
+      "text": "I approached a gentleman sitting alone and waved at him. He glanced up at me and removed his"
+    },
+    {
+      "start": 772.88,
+      "end": 778.8,
+      "text": "headphones. I'm sorry to bother you. You mind if I hotel here? I need a prep real quick for"
+    },
+    {
+      "start": 778.8,
+      "end": 784.24,
+      "text": "a conference presentation. I asked. No, go ahead. He sat in motion to an empty desk."
+    },
+    {
+      "start": 786.48,
+      "end": 791.76,
+      "text": "I pulled out my laptop and pulled out a smaller device behind it. The Raspberry Pi was a size of"
+    },
+    {
+      "start": 791.76,
+      "end": 796.8,
+      "text": "a credit card that held a full arsenal of hacking tools. Pretending to plug my laptop and I"
+    },
+    {
+      "start": 796.8,
+      "end": 802.24,
+      "text": "instead situated the R Pi up under the desk and plugged it in. With my laptop I confirmed"
+    },
+    {
+      "start": 802.24,
+      "end": 806.96,
+      "text": "connectivity to my Raspberry Pi and did some light initial scanning to get a feel for the subnet"
+    },
+    {
+      "start": 806.96,
+      "end": 814.0,
+      "text": "that my rogue device was on. I unplugged and shut down my laptop knowing that anything else"
+    },
+    {
+      "start": 814.0,
+      "end": 817.92,
+      "text": "I needed to do. I can now do remotely from my hotel through that Raspberry Pi."
+    },
+    {
+      "start": 821.2,
+      "end": 826.48,
+      "text": "On my way out I saw the office of the Chief Information Security Officer. I approached to the door."
+    },
+    {
+      "start": 827.28,
+      "end": 836.48,
+      "text": "I hesitated. Should I? The door opened. I froze. The CISA walked out and passed me"
+    },
+    {
+      "start": 836.48,
+      "end": 842.32,
+      "text": "brushed up against my messenger bag. I said, excuse me, turned my head away and down, walked"
+    },
+    {
+      "start": 842.32,
+      "end": 850.24,
+      "text": "on down the hallway and out of the office building. I let the office door close behind me, heard it"
+    },
+    {
+      "start": 850.24,
+      "end": 857.68,
+      "text": "click, locked. I tried to open it up again but couldn't. I reached into my bag and pressed the"
+    },
+    {
+      "start": 857.68,
+      "end": 866.16,
+      "text": "button. The proxmart changed from sniffing to replaying. I waved my bag by the bad reader by the door."
+    },
+    {
+      "start": 866.96,
+      "end": 868.24,
+      "text": "And heard it click open."
+    },
+    {
+      "start": 873.76,
+      "end": 879.6,
+      "text": "From here on out I could go back to my hotel and pack in as far as I needed to. I had my remote"
+    },
+    {
+      "start": 879.6,
+      "end": 886.56,
+      "text": "way in. But if needed I could always come back here. Always bad gin. Always be the CISA."
+    },
+    {
+      "start": 887.52,
+      "end": 897.04,
+      "text": "Oh, and I just touched base with the Ageeks. He snagged domain creds from their WPA2 enterprise"
+    },
+    {
+      "start": 897.04,
+      "end": 904.24,
+      "text": "wireless network by using ePammer. He was in as well. Looks like I didn't need to break in after all."
+    },
+    {
+      "start": 906.64,
+      "end": 911.76,
+      "text": "I hailed another ride share. The driver was quiet this time. Lift me time to think."
+    },
+    {
+      "start": 911.76,
+      "end": 921.76,
+      "text": "All the computer protections, the firewalls, the locks, the badges, none of it mattered when a"
+    },
+    {
+      "start": 921.76,
+      "end": 928.72,
+      "text": "simple smile opened a door. But I liked the smiles, the holiday cheer, the Christmas season."
+    },
+    {
+      "start": 929.04,
+      "end": 942.88,
+      "text": "Come to think of it. I look forward to buying my son's a new Christmas gift."
+    },
+    {
+      "start": 947.76,
+      "end": 954.8,
+      "text": "Thank you to TinkerZack for this holiday hacking story. You can catch another story of his"
+    },
+    {
+      "start": 954.8,
+      "end": 962.88,
+      "text": "on this hot cast. Look for episode 36 Jeremy from Marketing. And you can follow him on Twitter"
+    },
+    {
+      "start": 962.88,
+      "end": 969.68,
+      "text": "where his name is at TinkerZack. No, no. You might see him live to eat more stories like this."
+    },
+    {
+      "start": 970.48,
+      "end": 978.56,
+      "text": "This show is made by me. The Maltese Raven, Jack Recyder, theme music is by the hard boiled"
+    },
+    {
+      "start": 978.64,
+      "end": 985.92,
+      "text": "break master cylinder. And even though my way of learning is to heave a wild and unpredictable"
+    },
+    {
+      "start": 985.92,
+      "end": 992.72,
+      "text": "monkey wrench into the machinery, this is not net diaries."
+    }
+  ],
+  "full_text": "Hey, it's Jack, host of the show, and it's holiday season. So let's have some fun and celebrate the year with a bonus holiday episode. I hope there's much cheer and joy in your holiday season, but for some of us security professionals, there's no break right now. Huckers like to strike when people are on vacation, or there's a skeleton crew running things. So to all the security professionals who are staying vigilant through the holiday season and keeping an eye on things, thanks. This is a story from an old friend of ours, Tinker Secure. He's a penetration tester, paid to hack into places to test their security. You might remember him from an earlier episode called Jeremy from Marketing. He's got another story for us. He says a few cuss words in this one, but never in a mean or angry way. Enjoy. These are true stories from the dark side of the internet. I'm Jack Recyder. This is Noir Net Diaries. It was Sunday night and I was boarding a red eye to Los Angeles. I'd managed to get my carry-on filled to the brim with lock picks under the door tools and badge clenters past the gate agents. They seemed only concerned about my laptop. After X-raying it, they let it pass. Never minding the hacking tools on it. It was a week before Christmas and I should have been home with my boys, decorating the tree and planning on what exact cookies they were to leave out for me. Santa. But here I was boarding another flight to another godforsaken place to break into another building. At least my five-year-old hadn't cried this time. Had it thought that this was my leaving him permanently, leaving to start a new life with a new family in another state. But my ex was in town, their mother, in from out of state. Brought her fiance with her, the man she left me for. Seems he was trying to be a good male role model for my boys. Had bought them an Nintendo Switch. Gave it to him today as a surprise before Christmas. I had bought them a Switch with a game for each boy that we would play together. It was going to be a gift from Santa. I'd have to find a new gift from Santa. But I couldn't think about that now. Had to sort out exactly what I was going to do, what I was going to try to do to break into my target. I needed a clear head for what lay before me. When my head was swarming the thoughts of family, of love's lost, new love's found. But plans and mechanations could wait until I arrived on site. Could wait until I actually got a look at the target. For now, I settled into my seat, bored myself a jack-and-cog from a tiny single serving bottle. Try to get some sleep in that cramped flying tin can. Los Angeles never ceases to amaze me. No matter how often I find myself here, I'm always taken aback by the sheer magnitude of the sprawl. Folks stacked one on top of the other, trees jutting out of the concrete, lanes upon lanes of roadway. Every inch of horizon taken up. I hailed a ride chair and was hustled into a worn-down hybrid. My driver was a Korean man, earnest and awake at that unnatural hour. He took great pains to ensure that I was comfortable and took off to my destination. The man takes on a certain amount of fatalism with weaving in between traffic at 2 a.m. going 75 miles an hour. My driver laughed and asked me what brought me into town. Business, I replied. What do you do? A break into buildings. Ever the conversationalist he continued, Oh, what sort of methods do you use to break into buildings? I replied, sincerely. Oh, lockpicking is a classic method. Nowadays, we clone access badges. Often, if you smile, folks will open the door for you. We went on for a bit longer, making acquaintances in the customary small talk. After a short bit, he put on some classical music and settled into a long and harrowing drive. My driver pulled off the freeway and drove me right up to my hotel. He hurried out of his car, popped his trunk, pulled my bags out and prop them in front of me. I was assured that if I left him a five-star review, he would return to favor, and I assured him I would. The hotel was nothing to speak about. I placed my bags to the side of the bed, didn't bother to impact. I made my way casually to the restroom and dry heaved up an empty stomach. The nerves before a gig never seemed to ease. I just accepted it by this point and went through the motions. My colleague was already in town. I already checked into the hotel, already asleep. I was to meet him ready in seven hours. I had been up 20 hours as it was. Two jazz to sleep easy and too late, too early, to take a sleeping pill. I'd have to just lie there and wait. Sleep was rough, the sounds of LA flooded my room, but morning came as it always does. Down in the lobby of the hotel, I slammed down a continental breakfast and community coffee headed back up to my room for a shit shower and shave. My colleague was late waking up. After a bit, I heard a knock at the door. A peep through the eyelid and I opened it showing my colleague into my room. Yageek's had a five o'clock beard and hair combo. His day old unshaven beard met up with the spare top to create an even appearance all around. He smiled at me, he gave me a hug. Yageek's was an RFID and wireless guru. You got shit that fly through the air, eat snagger right out and throw it in your face. He figured he might be able to gain access to the target's Wi-Fi network and hack it. If he was successful, I wouldn't need to break in and we'd call it a day. He had identified a tall public building about a mile from our target site. I went with him and we purchased in a common area next to a window face in the site. Oh, the view was spectacular. He had a bag that contained a long Yageek antenna that was plugged into his laptop. He set the bag by the window and angled it so that the Yageek pointed out. He then shifted the bag an inch to the left, looked at his screen, and muttered something about channels. He typed something into his laptop and shifted the bag to the left another inch. Oh, Yageek's was doing his thing. I sat across from sipping on a coffee. I casually scanned our immediate area and the folks coming and going to see if they noticed us or suspected anything. No one paid us any mind. After a bit, he said, I can't get to it. I can see the building from here and he pointed, but there's too much between us and them. I need to be closer. He continued. I need to get right outside the building. I nodded and finished my coffee. Well, if he needed to go on site, I might as well conduct some active reconnaissance to scope out the place. I went back to the hotel and grabbed my gear bag. I got a small messenger bag. I waited in the lobby for my associate. Check my bag. Badge cleaner set the record at about a half a foot of range, lock picks, laptop, under the door tool, long piece of cardboard. My colleague showed up. We headed out. I came up to the site, normal office building, normal office complex, three stories, multiple entrances, front, rear and side. We sat in an outdoor picnic area and watched folks as they started to leave lunch and pulled a dress up here, casual jeans, long sleeve or light coat for the weather. The sun was out, hot for Christmas, but I guess this was L.A. I saw some badges here and there, not worn consistently, some around the neck, some on the belt. I pulled out a fake white badge and clipped it on my belt. It didn't look like the front of their badge, but it did look like the rear of their badge. Guess my badge was always flipped. So, folks leaving more now from the rear entrance. I glanced at my colleague and gave him a look. He was surprised. Not yet. I can still hike in, just give me a moment. Don't stop. I responded. I may get caught and I got up and made for the rear door. A gentleman was just leaving. I called out, hey, one sec, and sped walked up to the whole door. He smiled, held the door, then looked at my belt concerned. So my white badge and looked relieved. I held the door for him as he left. I walked into my site. Only to be met by another door with a pin pad access panel in the set of stairs. I glanced up and saw a camera. So I took the stairs. Second floor was the same. Third floor was the same. I had nothing. I walked back downstairs intending to leave and try again. I didn't want the cameras catching me loitering. As I approached the door to exit, saw folks returning in from an early lunch. I stayed inside and pulled out my phone, pretending to be on a call. Three folks. Two men and one woman entered the little area. I said a bit loudly into my phone. Look, I have to get back. I'll call you later and walk behind the small crowd as they approach the inner locked door. The lead gentleman bagged in and held the door open for the moment. The woman held the door open for her friend and her friend held the door open for me. I smiled and said thank you and walked into the secured area of my target site. With that, I was in. Now what? The first thing I did was find the restroom. Lilo for a bit called my nerves. I needed to find an open desk, a conference room somewhere to plug in my rogue device. I left a stall and washed my hands, smiled the person next to me and dried my hands and left. Here's hope and I can walk around and not look suspicious. I left the restroom and began walking the corridors. The wage slaves were huddling clusters of open office half cubicles. Different sections had different colors. Finance was green. Operations was red. IT was blue. I stopped by a break room and helped myself to coffee. Struck up a conversation with two employees. We discussed ways to maintain here and now that our hair was standing due to old age. One of my compatriots lamented about the time when she was pregnant and had luscious thick hair. I left the break room with my coffee, walked around and noticed what appeared to be a larger conference room, floor to ceiling glass, a fishbowl. Everyone faced away from me looking at displays on the wall. The placard said, security operations center. This was their sock. I stared at the back of the heads of the blue team. They sat not three feet away from me as I looked through the glass. A steve is grand appeared on my face. Their displays held readings on security events and tickets. I saw one for antivirus, one for firewall, one for intrusion detection systems and on and on. I now knew what I stood against. These were the people that could stop me and those were the tools that I had to get around. I tried to wipe the grin off my face as I left them to their task, walked on. I came up to a cluster of mostly empty cubes monitors and keyboards waiting to be used. I approached a gentleman sitting alone and waved at him. He glanced up at me and removed his headphones. I'm sorry to bother you. You mind if I hotel here? I need a prep real quick for a conference presentation. I asked. No, go ahead. He sat in motion to an empty desk. I pulled out my laptop and pulled out a smaller device behind it. The Raspberry Pi was a size of a credit card that held a full arsenal of hacking tools. Pretending to plug my laptop and I instead situated the R Pi up under the desk and plugged it in. With my laptop I confirmed connectivity to my Raspberry Pi and did some light initial scanning to get a feel for the subnet that my rogue device was on. I unplugged and shut down my laptop knowing that anything else I needed to do. I can now do remotely from my hotel through that Raspberry Pi. On my way out I saw the office of the Chief Information Security Officer. I approached to the door. I hesitated. Should I? The door opened. I froze. The CISA walked out and passed me brushed up against my messenger bag. I said, excuse me, turned my head away and down, walked on down the hallway and out of the office building. I let the office door close behind me, heard it click, locked. I tried to open it up again but couldn't. I reached into my bag and pressed the button. The proxmart changed from sniffing to replaying. I waved my bag by the bad reader by the door. And heard it click open. From here on out I could go back to my hotel and pack in as far as I needed to. I had my remote way in. But if needed I could always come back here. Always bad gin. Always be the CISA. Oh, and I just touched base with the Ageeks. He snagged domain creds from their WPA2 enterprise wireless network by using ePammer. He was in as well. Looks like I didn't need to break in after all. I hailed another ride share. The driver was quiet this time. Lift me time to think. All the computer protections, the firewalls, the locks, the badges, none of it mattered when a simple smile opened a door. But I liked the smiles, the holiday cheer, the Christmas season. Come to think of it. I look forward to buying my son's a new Christmas gift. Thank you to TinkerZack for this holiday hacking story. You can catch another story of his on this hot cast. Look for episode 36 Jeremy from Marketing. And you can follow him on Twitter where his name is at TinkerZack. No, no. You might see him live to eat more stories like this. This show is made by me. The Maltese Raven, Jack Recyder, theme music is by the hard boiled break master cylinder. And even though my way of learning is to heave a wild and unpredictable monkey wrench into the machinery, this is not net diaries."
+}

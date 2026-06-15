@@ -1,0 +1,2603 @@
+{
+  "language": "en",
+  "language_probability": 0.999,
+  "duration_sec": 2305.5,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.84,
+      "text": "Ransomware is a special type of malware."
+    },
+    {
+      "start": 5.84,
+      "end": 9.0,
+      "text": "It's kind of new and different compared to other malware."
+    },
+    {
+      "start": 9.0,
+      "end": 13.28,
+      "text": "While most malware is quiet, downloading silently in the background, hiding itself from"
+    },
+    {
+      "start": 13.28,
+      "end": 16.24,
+      "text": "the victim, Ransomware is the opposite."
+    },
+    {
+      "start": 16.24,
+      "end": 20.68,
+      "text": "The moment it installs on your system, it announces it's there in the loudest and boldest"
+    },
+    {
+      "start": 20.68,
+      "end": 22.84,
+      "text": "way possible."
+    },
+    {
+      "start": 22.84,
+      "end": 27.48,
+      "text": "Ransomware locks down your computer completely, rendering it unusable."
+    },
+    {
+      "start": 27.48,
+      "end": 32.24,
+      "text": "The purpose is to shout out that it has taken over your machine and until you pay a fee,"
+    },
+    {
+      "start": 32.24,
+      "end": 34.04,
+      "text": "you're not getting it back."
+    },
+    {
+      "start": 34.04,
+      "end": 37.72,
+      "text": "There are so many stories right now about businesses and government departments that are"
+    },
+    {
+      "start": 37.72,
+      "end": 42.2,
+      "text": "getting hit with Ransomware, and it costs them hundreds of thousands of dollars to fix."
+    },
+    {
+      "start": 42.2,
+      "end": 47.28,
+      "text": "Russian Railways got hit, banks, hospitals, governments, towns, and the mobile phone operators"
+    },
+    {
+      "start": 47.28,
+      "end": 48.28,
+      "text": "got hit."
+    },
+    {
+      "start": 48.28,
+      "end": 53.28,
+      "text": "Universities in China were hit, FedEx got hit in the US, Telefonica in Spain, and Renalt"
+    },
+    {
+      "start": 53.28,
+      "end": 54.28,
+      "text": "in France."
+    },
+    {
+      "start": 54.28,
+      "end": 57.88,
+      "text": "They're all infected and their data was held ransom."
+    },
+    {
+      "start": 57.88,
+      "end": 59.84,
+      "text": "But what about the everyday person?"
+    },
+    {
+      "start": 59.84,
+      "end": 64.72,
+      "text": "The person who has a laptop and uses it in evenings and after work, and goes on the internet"
+    },
+    {
+      "start": 64.72,
+      "end": 67.6,
+      "text": "to do shopping and other stuff."
+    },
+    {
+      "start": 67.6,
+      "end": 71.2,
+      "text": "What happens when we are targeted by an internet thug?"
+    },
+    {
+      "start": 71.2,
+      "end": 72.84,
+      "text": "The story is about exactly that."
+    },
+    {
+      "start": 72.84,
+      "end": 77.24,
+      "text": "It's a story about individual users being hit with Ransomware on their own computers and"
+    },
+    {
+      "start": 77.24,
+      "end": 81.28,
+      "text": "the criminal behind it was a teenage boy in his bedroom."
+    },
+    {
+      "start": 81.28,
+      "end": 85.72,
+      "text": "There's a twist to this story, one that gave this criminal a hook to threaten and frighten"
+    },
+    {
+      "start": 85.72,
+      "end": 88.48,
+      "text": "his victims into paying ransom fees."
+    },
+    {
+      "start": 88.48,
+      "end": 97.4,
+      "text": "It's an example of social engineering at its best, or maybe it's worst."
+    },
+    {
+      "start": 97.4,
+      "end": 103.92,
+      "text": "These are true stories from the dark side of the internet."
+    },
+    {
+      "start": 103.92,
+      "end": 106.68,
+      "text": "I'm Jack Recyder."
+    },
+    {
+      "start": 106.68,
+      "end": 124.72,
+      "text": "This is Dark Net Diaries."
+    },
+    {
+      "start": 124.72,
+      "end": 127.04,
+      "text": "This episode is sponsored by Draughta."
+    },
+    {
+      "start": 127.04,
+      "end": 131.24,
+      "text": "Let's face it, if you're leading GRC at your organization, chances are you're drowning"
+    },
+    {
+      "start": 131.24,
+      "end": 136.6,
+      "text": "in a sea of spreadsheets every day, balancing security, risk, and compliance in an ever-changing"
+    },
+    {
+      "start": 136.6,
+      "end": 141.88,
+      "text": "landscape of threats and regulatory frameworks can feel like running a never-ending marathon."
+    },
+    {
+      "start": 141.88,
+      "end": 146.84,
+      "text": "Enter Draughta's agentic trust management platform designed for leaders like you."
+    },
+    {
+      "start": 146.84,
+      "end": 151.44,
+      "text": "Draughta automates the tedious tasks, security questionnaires, responses, continuous evidence"
+    },
+    {
+      "start": 151.44,
+      "end": 155.6,
+      "text": "collection, and much more, saving you hundreds of hours each year."
+    },
+    {
+      "start": 155.6,
+      "end": 159.56,
+      "text": "With Draughta, you can spend less time chasing documents and more time solving real security"
+    },
+    {
+      "start": 159.56,
+      "end": 160.56,
+      "text": "problems."
+    },
+    {
+      "start": 160.56,
+      "end": 165.04,
+      "text": "With Draughta, you also get access to a powerful trust center, a live customizable product"
+    },
+    {
+      "start": 165.04,
+      "end": 170.28,
+      "text": "that supports you in expediting your never-ending security review requests in the deal process."
+    },
+    {
+      "start": 170.28,
+      "end": 174.4,
+      "text": "It's perfect for sharing your security posture with stakeholders or potential customers"
+    },
+    {
+      "start": 174.4,
+      "end": 178.72,
+      "text": "cutting down on the back and forth questions and building trust at every interaction."
+    },
+    {
+      "start": 178.72,
+      "end": 182.72,
+      "text": "Ready to modernize your GRC program and take back your time?"
+    },
+    {
+      "start": 182.72,
+      "end": 186.28,
+      "text": "Visit Draughta.com slash Dark Net Diaries to learn more."
+    },
+    {
+      "start": 186.28,
+      "end": 189.68,
+      "text": "That's Draughta spelled D-R-A-T-A."
+    },
+    {
+      "start": 189.68,
+      "end": 192.48,
+      "text": "Draughta.com slash Dark Net Diaries."
+    },
+    {
+      "start": 195.6,
+      "end": 199.84,
+      "text": "This episode is sponsored by Vanta."
+    },
+    {
+      "start": 199.84,
+      "end": 203.64,
+      "text": "What's the one thing in business that's spreading as fast as AI?"
+    },
+    {
+      "start": 203.64,
+      "end": 205.36,
+      "text": "AI risk."
+    },
+    {
+      "start": 205.36,
+      "end": 210.04,
+      "text": "Every new tool your team signs up for, every vendor that turns on AI features, every new"
+    },
+    {
+      "start": 210.04,
+      "end": 215.32,
+      "text": "integration, each one is an opportunity for something to go wrong, and most security programs"
+    },
+    {
+      "start": 215.32,
+      "end": 218.12,
+      "text": "weren't built for AI's pace of growth."
+    },
+    {
+      "start": 218.12,
+      "end": 219.12,
+      "text": "Enter Vanta."
+    },
+    {
+      "start": 219.12,
+      "end": 224.88,
+      "text": "Vanta is the number one agentic trust platform used by over 16,000 fast moving companies"
+    },
+    {
+      "start": 224.88,
+      "end": 229.24,
+      "text": "like Ramp, Cursor, and Harvey to ensure they're always audit ready."
+    },
+    {
+      "start": 229.24,
+      "end": 233.68,
+      "text": "And now Vanta is helping companies like yours watch for the risks that show up between"
+    },
+    {
+      "start": 233.68,
+      "end": 234.68,
+      "text": "audits."
+    },
+    {
+      "start": 234.68,
+      "end": 238.0,
+      "text": "Across your vendors, your AI tools, your whole environment."
+    },
+    {
+      "start": 238.0,
+      "end": 239.0,
+      "text": "How?"
+    },
+    {
+      "start": 239.0,
+      "end": 244.18,
+      "text": "The Vanta agent works like a 24-7 GRC engineer in the background, finding issues, drafting"
+    },
+    {
+      "start": 244.18,
+      "end": 249.0,
+      "text": "fixes for you, and cutting vendor assessment time by up to 50%."
+    },
+    {
+      "start": 249.0,
+      "end": 252.76,
+      "text": "Whether you're a fast growing startup or a global enterprise, Vanta is here to help you"
+    },
+    {
+      "start": 252.76,
+      "end": 256.4,
+      "text": "automate your security and compliance and earn and prove trust."
+    },
+    {
+      "start": 256.4,
+      "end": 259.24,
+      "text": "Get started today at Vanta.com slash Dark Net."
+    },
+    {
+      "start": 259.24,
+      "end": 262.24,
+      "text": "That's spelled V-A-N-T-A."
+    },
+    {
+      "start": 262.24,
+      "end": 268.44,
+      "text": "Vanta.com slash Dark Net."
+    },
+    {
+      "start": 268.44,
+      "end": 271.48,
+      "text": "This is a story about a guy named Zane Kaiser."
+    },
+    {
+      "start": 271.48,
+      "end": 276.68,
+      "text": "The year was 2011, Zane was 17 years old, living at home with his parents in Barking,"
+    },
+    {
+      "start": 276.68,
+      "end": 279.0,
+      "text": "which is an East London UK."
+    },
+    {
+      "start": 279.0,
+      "end": 282.68,
+      "text": "At the time he was studying computer science at City University, which is right in the"
+    },
+    {
+      "start": 282.68,
+      "end": 286.52,
+      "text": "middle of London, and he spent most of his time on his MacBook Pro."
+    },
+    {
+      "start": 286.52,
+      "end": 291.04,
+      "text": "City University was one of the first in the UK to offer degree courses in computer science."
+    },
+    {
+      "start": 291.04,
+      "end": 294.36,
+      "text": "More than that, they have one of the highest rates of graduate employment."
+    },
+    {
+      "start": 294.36,
+      "end": 298.08,
+      "text": "Those who complete their courses are getting good jobs and infosec, and going off to have"
+    },
+    {
+      "start": 298.08,
+      "end": 299.08,
+      "text": "great careers."
+    },
+    {
+      "start": 299.08,
+      "end": 304.56,
+      "text": "But Zane would not complete his courses or graduate or go off to have a great career."
+    },
+    {
+      "start": 307.68,
+      "end": 313.24,
+      "text": "There's a whole secret malware economy that exists in the dark parts of the internet."
+    },
+    {
+      "start": 313.24,
+      "end": 317.88,
+      "text": "You can hire a hacker or buy exploits, and you can pay for a botnet usage, or you can"
+    },
+    {
+      "start": 317.88,
+      "end": 320.48,
+      "text": "buy and sell stolen data from people."
+    },
+    {
+      "start": 320.48,
+      "end": 324.68,
+      "text": "So online criminals today will often only be one part of this supply chain."
+    },
+    {
+      "start": 324.68,
+      "end": 330.96,
+      "text": "And one exploit kit found for sale on the dark web is called Angler."
+    },
+    {
+      "start": 330.96,
+      "end": 332.4,
+      "text": "Some really clever hackers made it."
+    },
+    {
+      "start": 332.4,
+      "end": 334.2,
+      "text": "We think it was probably Russian made."
+    },
+    {
+      "start": 334.2,
+      "end": 335.2,
+      "text": "Here's how it works."
+    },
+    {
+      "start": 335.2,
+      "end": 338.24,
+      "text": "It starts by somehow getting you to visit a malicious website."
+    },
+    {
+      "start": 338.24,
+      "end": 341.2,
+      "text": "Now websites you can visit can tell a lot about your computer."
+    },
+    {
+      "start": 341.2,
+      "end": 344.2,
+      "text": "They can check what version of flash you're running or Java."
+    },
+    {
+      "start": 344.2,
+      "end": 348.04,
+      "text": "And if you go to a website that has the Angler exploit kit running on it, it'll do just"
+    },
+    {
+      "start": 348.04,
+      "end": 349.04,
+      "text": "that."
+    },
+    {
+      "start": 349.04,
+      "end": 350.84,
+      "text": "It'll check what software versions you're running."
+    },
+    {
+      "start": 350.84,
+      "end": 354.6,
+      "text": "It'll basically scan your computer for out of date software."
+    },
+    {
+      "start": 354.6,
+      "end": 359.36,
+      "text": "It'll check your Adobe PDF reader version, then your silver light version, then your"
+    },
+    {
+      "start": 359.36,
+      "end": 361.84,
+      "text": "Java version, then your flash version."
+    },
+    {
+      "start": 361.84,
+      "end": 365.92,
+      "text": "If it sees that any of these are out of date and have a known vulnerability, it moves on"
+    },
+    {
+      "start": 365.92,
+      "end": 372.56,
+      "text": "to step two, we'll try to exploit that vulnerability and gain access to your computer."
+    },
+    {
+      "start": 372.56,
+      "end": 374.44,
+      "text": "Let's dive into this for a second here."
+    },
+    {
+      "start": 374.44,
+      "end": 378.84,
+      "text": "One of the vulnerabilities Angler exploit kit will use is what's called a use after free"
+    },
+    {
+      "start": 378.84,
+      "end": 380.16,
+      "text": "vulnerability."
+    },
+    {
+      "start": 380.16,
+      "end": 383.88,
+      "text": "This is where the program had some data in its memory, but it's done with it and freed"
+    },
+    {
+      "start": 383.88,
+      "end": 384.88,
+      "text": "it."
+    },
+    {
+      "start": 384.88,
+      "end": 388.84,
+      "text": "But somewhere in the program is still a reference to that part of the memory."
+    },
+    {
+      "start": 388.84,
+      "end": 393.04,
+      "text": "Okay, suppose you were eating popcorn with a friend watching a movie and you've got"
+    },
+    {
+      "start": 393.04,
+      "end": 396.52,
+      "text": "a bowl of popcorn on your lap and you're sharing it with them."
+    },
+    {
+      "start": 396.52,
+      "end": 402.24,
+      "text": "They take a handful, then you take a handful, then they take a handful, then you take the"
+    },
+    {
+      "start": 402.24,
+      "end": 403.96,
+      "text": "last handful."
+    },
+    {
+      "start": 403.96,
+      "end": 408.68,
+      "text": "The popcorn is gone, the bowl is empty, but your friend doesn't know it."
+    },
+    {
+      "start": 408.68,
+      "end": 410.68,
+      "text": "They still think there's popcorn in the bowl."
+    },
+    {
+      "start": 410.68,
+      "end": 414.76,
+      "text": "So you play a little trick on them and put a bowl of spaghetti on your lap instead."
+    },
+    {
+      "start": 414.76,
+      "end": 418.74,
+      "text": "And when they go to reach into the popcorn bowl, they stick their hand in the bowl of"
+    },
+    {
+      "start": 418.74,
+      "end": 420.1,
+      "text": "spaghetti."
+    },
+    {
+      "start": 420.1,
+      "end": 425.06,
+      "text": "This is kind of what use after free vulnerabilities are like, sort of."
+    },
+    {
+      "start": 425.06,
+      "end": 428.46,
+      "text": "Your friend was programmed to reach into the popcorn bowl, thinking there was something"
+    },
+    {
+      "start": 428.46,
+      "end": 430.3,
+      "text": "there, but there was nothing there."
+    },
+    {
+      "start": 430.3,
+      "end": 433.14,
+      "text": "In software world, you can put some commands in that bowl."
+    },
+    {
+      "start": 433.14,
+      "end": 438.46,
+      "text": "So when the software reaches for it, it executes those commands you told it to, kind of brilliant"
+    },
+    {
+      "start": 438.46,
+      "end": 439.46,
+      "text": "huh?"
+    },
+    {
+      "start": 439.46,
+      "end": 441.94,
+      "text": "Okay, enough with the bad analogies."
+    },
+    {
+      "start": 441.94,
+      "end": 446.3,
+      "text": "Angler is an exploit kit, meaning it doesn't just contain one exploit, but instead it looks"
+    },
+    {
+      "start": 446.3,
+      "end": 449.18,
+      "text": "all over your computer for any exploit it can use."
+    },
+    {
+      "start": 449.18,
+      "end": 451.74,
+      "text": "And by have dozens of possible exploits to try."
+    },
+    {
+      "start": 451.74,
+      "end": 455.64,
+      "text": "And if it finds one, it then runs commands on your computer that it shouldn't be able"
+    },
+    {
+      "start": 455.64,
+      "end": 456.64,
+      "text": "to run."
+    },
+    {
+      "start": 456.64,
+      "end": 458.94,
+      "text": "Now this is where Angler sort of stops."
+    },
+    {
+      "start": 458.94,
+      "end": 462.3,
+      "text": "Its job is really just to get in and execute the payload."
+    },
+    {
+      "start": 462.3,
+      "end": 466.58,
+      "text": "And a payload could be anything though, it could be to steal user data or passwords, it"
+    },
+    {
+      "start": 466.58,
+      "end": 470.74,
+      "text": "could be to tie your computer into a botnet, or it could be just to delete everything on"
+    },
+    {
+      "start": 470.74,
+      "end": 471.74,
+      "text": "the computer."
+    },
+    {
+      "start": 471.74,
+      "end": 475.86,
+      "text": "So in short, if you have outdated software on your computer and visit a website running"
+    },
+    {
+      "start": 475.86,
+      "end": 480.86,
+      "text": "the Angler exploit kit set to destroy your computer, your computer will then be infected"
+    },
+    {
+      "start": 480.86,
+      "end": 483.46,
+      "text": "in seconds and begin deleting files."
+    },
+    {
+      "start": 483.46,
+      "end": 485.66,
+      "text": "Scary stuff."
+    },
+    {
+      "start": 485.66,
+      "end": 488.94,
+      "text": "Seventeen year old Zane Kaser thought this was cool though."
+    },
+    {
+      "start": 488.94,
+      "end": 491.82,
+      "text": "And thought this had potential to make him some money."
+    },
+    {
+      "start": 491.82,
+      "end": 496.54,
+      "text": "The problem was, the Angler software was sort of hard to get at the time."
+    },
+    {
+      "start": 496.54,
+      "end": 502.02,
+      "text": "In early 2012, Zane was very active in chat rooms and forums using his username King,"
+    },
+    {
+      "start": 502.02,
+      "end": 504.02,
+      "text": "but with an exclamation point for the eye."
+    },
+    {
+      "start": 504.02,
+      "end": 508.98,
+      "text": "He had an idea and he wants to put his plan in action."
+    },
+    {
+      "start": 508.98,
+      "end": 513.06,
+      "text": "Zane makes contact with the Russian creators of Angler and tells them he has the skills"
+    },
+    {
+      "start": 513.06,
+      "end": 516.06,
+      "text": "and experience to make them a lot of money."
+    },
+    {
+      "start": 516.06,
+      "end": 521.02,
+      "text": "You provide the malware, he said, and I'll get it infected on a lot of computers."
+    },
+    {
+      "start": 521.02,
+      "end": 524.9,
+      "text": "Zane tells them that he's experienced in social engineering and that he's good at manipulating"
+    },
+    {
+      "start": 524.9,
+      "end": 528.62,
+      "text": "people to get what he wants and he's got no problem doing it."
+    },
+    {
+      "start": 528.62,
+      "end": 533.5,
+      "text": "And he's a native English speaker and knows how the online advertising industry works."
+    },
+    {
+      "start": 533.5,
+      "end": 536.1,
+      "text": "Zane suggested a split of the profits."
+    },
+    {
+      "start": 536.1,
+      "end": 541.78,
+      "text": "It was a partnership pitch and one of the Russians were open to hearing this pitch."
+    },
+    {
+      "start": 541.78,
+      "end": 543.94,
+      "text": "And so an agreement was made."
+    },
+    {
+      "start": 543.94,
+      "end": 545.54,
+      "text": "Zane got started on his plan."
+    },
+    {
+      "start": 545.54,
+      "end": 549.5,
+      "text": "He got the Angler exploit kit which is good at getting into the victim's computer but"
+    },
+    {
+      "start": 549.5,
+      "end": 551.02,
+      "text": "that's all it's good for."
+    },
+    {
+      "start": 551.02,
+      "end": 555.18,
+      "text": "You still need a payload or an action once the machine is exploited."
+    },
+    {
+      "start": 555.18,
+      "end": 559.1,
+      "text": "So Zane decided to weaponize Angler with Reviton."
+    },
+    {
+      "start": 559.1,
+      "end": 562.82,
+      "text": "Reviton is a powerful ransomware that will encrypt an entire user's hard drive with"
+    },
+    {
+      "start": 562.82,
+      "end": 566.7,
+      "text": "a password and then you have to pay money to get that password to decrypt it."
+    },
+    {
+      "start": 566.7,
+      "end": 568.34,
+      "text": "This worked perfect for Zane."
+    },
+    {
+      "start": 568.34,
+      "end": 573.18,
+      "text": "Now he has a weaponized exploit kit all set up on a website waiting for anyone to visit"
+    },
+    {
+      "start": 573.18,
+      "end": 575.18,
+      "text": "it to get infected."
+    },
+    {
+      "start": 575.18,
+      "end": 579.42,
+      "text": "But how do you trick someone to go to your website to get infected?"
+    },
+    {
+      "start": 579.42,
+      "end": 584.38,
+      "text": "His idea was to buy online ads that point people to his malicious website and where would"
+    },
+    {
+      "start": 584.38,
+      "end": 587.78,
+      "text": "he buy those ads on porn websites."
+    },
+    {
+      "start": 587.78,
+      "end": 591.18,
+      "text": "The Russians provided him with some fake identities, documents, and credentials so"
+    },
+    {
+      "start": 591.18,
+      "end": 596.42,
+      "text": "he could convince legitimate advertising agencies that he was just an everyday advertiser."
+    },
+    {
+      "start": 596.42,
+      "end": 599.22,
+      "text": "And this is a typical example of malvertising."
+    },
+    {
+      "start": 599.22,
+      "end": 603.18,
+      "text": "Once people click on this link they get redirected to a malicious website and the computer"
+    },
+    {
+      "start": 603.18,
+      "end": 607.94,
+      "text": "would be infected with that Reviton ransomware that Zane equipped into Angler."
+    },
+    {
+      "start": 607.94,
+      "end": 611.82,
+      "text": "Now if you're going to demand a ransom payment you need to have something your victim is"
+    },
+    {
+      "start": 611.82,
+      "end": 613.14,
+      "text": "willing to pay for."
+    },
+    {
+      "start": 613.14,
+      "end": 617.74,
+      "text": "And sure if you locked up someone's computer and say pay me to unlock it that may work."
+    },
+    {
+      "start": 617.74,
+      "end": 620.62,
+      "text": "But Zane's plan was a little more diabolical."
+    },
+    {
+      "start": 620.62,
+      "end": 624.3,
+      "text": "The Reviton ransomware is sometimes known as the police virus."
+    },
+    {
+      "start": 624.3,
+      "end": 628.1,
+      "text": "And that's because when you get infected with it it shows you a police logo and tells"
+    },
+    {
+      "start": 628.1,
+      "end": 631.82,
+      "text": "you the victim has broken the law by visiting this porn site."
+    },
+    {
+      "start": 631.82,
+      "end": 634.98,
+      "text": "So not only does the computer get frozen but all of a sudden there are words on the"
+    },
+    {
+      "start": 634.98,
+      "end": 640.34,
+      "text": "screen that say porn and child porn and FBI and criminal charges and you get the idea."
+    },
+    {
+      "start": 640.34,
+      "end": 643.82,
+      "text": "So for Zane to target people going to porn sites to try to get them to click on this"
+    },
+    {
+      "start": 643.82,
+      "end": 649.06,
+      "text": "ad so that they could be infected with the malware was a perfect match for this ransomware."
+    },
+    {
+      "start": 649.06,
+      "end": 652.86,
+      "text": "It's sort of a brilliant combination of social engineering and hacking."
+    },
+    {
+      "start": 652.86,
+      "end": 657.86,
+      "text": "Victims of this would not only be mad but they'd be embarrassed and ashamed and scared"
+    },
+    {
+      "start": 657.86,
+      "end": 658.86,
+      "text": "even."
+    },
+    {
+      "start": 658.86,
+      "end": 664.38,
+      "text": "And if you infect your family's computer or work computer what a mess it would be to explain"
+    },
+    {
+      "start": 664.38,
+      "end": 667.18,
+      "text": "that you're on a porn site when you got infected."
+    },
+    {
+      "start": 667.18,
+      "end": 671.42,
+      "text": "Zane was ruthless at targeting these people and soon with his paid ads hard drives began"
+    },
+    {
+      "start": 671.42,
+      "end": 673.98,
+      "text": "getting infected with this malware."
+    },
+    {
+      "start": 673.98,
+      "end": 678.26,
+      "text": "Zane's ransom screen would even say that the victim's IP was reported to the police."
+    },
+    {
+      "start": 678.26,
+      "end": 683.98,
+      "text": "But to make it all go away all you have to do is pay $200 and everything is dropped and"
+    },
+    {
+      "start": 683.98,
+      "end": 686.5,
+      "text": "people started paying up."
+    },
+    {
+      "start": 686.5,
+      "end": 693.86,
+      "text": "In the summer of 2012 with his agreement with the Russian crime group in place Zane began"
+    },
+    {
+      "start": 693.86,
+      "end": 698.66,
+      "text": "his first stage which would become a colossal ransomware scam."
+    },
+    {
+      "start": 698.66,
+      "end": 702.38,
+      "text": "There's almost no website on the internet that doesn't display some sort of advertising."
+    },
+    {
+      "start": 702.38,
+      "end": 706.78,
+      "text": "An advertising space on popular websites with large traffic is in demand and advertisers"
+    },
+    {
+      "start": 706.78,
+      "end": 710.14,
+      "text": "will pay good money to secure that advert slot."
+    },
+    {
+      "start": 710.14,
+      "end": 714.78,
+      "text": "The problem comes in when the advert placed is just in front of malware, secretly embedded"
+    },
+    {
+      "start": 714.78,
+      "end": 716.26,
+      "text": "in its code."
+    },
+    {
+      "start": 716.26,
+      "end": 720.58,
+      "text": "Some big name websites have been hit with malvertising like the New York Times and the Atlantic."
+    },
+    {
+      "start": 720.58,
+      "end": 723.66,
+      "text": "These websites have high traffic numbers and they didn't know anything about these"
+    },
+    {
+      "start": 723.66,
+      "end": 725.7,
+      "text": "scams that were going on."
+    },
+    {
+      "start": 725.7,
+      "end": 730.9,
+      "text": "Zane was fully aware of malicious advertising, malvertising and he understood how to implement"
+    },
+    {
+      "start": 730.9,
+      "end": 731.9,
+      "text": "it."
+    },
+    {
+      "start": 731.9,
+      "end": 735.5,
+      "text": "He acted as a legitimate advertiser looking to purchase advertising space on some of"
+    },
+    {
+      "start": 735.58,
+      "end": 738.1,
+      "text": "the biggest pornography sites in the world."
+    },
+    {
+      "start": 738.1,
+      "end": 742.9,
+      "text": "He took part in real-time bidding of premium ad spaces, a constant changing market and"
+    },
+    {
+      "start": 742.9,
+      "end": 745.34,
+      "text": "the bidding process is competitive."
+    },
+    {
+      "start": 745.34,
+      "end": 749.5,
+      "text": "Basically by paying for ads he was buying traffic to his site and paid traffic got fast"
+    },
+    {
+      "start": 749.5,
+      "end": 751.3,
+      "text": "results."
+    },
+    {
+      "start": 751.3,
+      "end": 754.78,
+      "text": "Set it up and straight away you can see more visitors and more clicks."
+    },
+    {
+      "start": 754.78,
+      "end": 758.74,
+      "text": "All Zane needed is a click on that advert and the ball straight rolling."
+    },
+    {
+      "start": 758.74,
+      "end": 762.78,
+      "text": "This knowledge was partly why Zane was of interest to the Russian crime group, with their"
+    },
+    {
+      "start": 762.78,
+      "end": 769.22,
+      "text": "coding skills and his understanding of the ad market they were on to a sure thing."
+    },
+    {
+      "start": 769.22,
+      "end": 773.78,
+      "text": "The advertising company Zane was working with knew nothing about his real intentions."
+    },
+    {
+      "start": 773.78,
+      "end": 778.02,
+      "text": "Zane laced his adverts with redirects to websites infected with malware, the Angler"
+    },
+    {
+      "start": 778.02,
+      "end": 779.62,
+      "text": "exploit kit."
+    },
+    {
+      "start": 779.62,
+      "end": 783.42,
+      "text": "Users didn't know it but as soon as their browser hit that website, Angler was scanning"
+    },
+    {
+      "start": 783.42,
+      "end": 786.14,
+      "text": "their system looking for a way to infect it."
+    },
+    {
+      "start": 786.14,
+      "end": 791.5,
+      "text": "The Angler exploit kit is like a sniffer dog trying to find its target."
+    },
+    {
+      "start": 791.5,
+      "end": 794.22,
+      "text": "Now why does an antivirus stop this?"
+    },
+    {
+      "start": 794.22,
+      "end": 798.5,
+      "text": "First of all, a lot of people don't use antivirus so they're like sitting ducks, especially"
+    },
+    {
+      "start": 798.5,
+      "end": 802.02,
+      "text": "if they don't update their software and this is why I'm telling you, always update your"
+    },
+    {
+      "start": 802.02,
+      "end": 803.02,
+      "text": "software."
+    },
+    {
+      "start": 803.02,
+      "end": 807.5,
+      "text": "But second of all, the creators of Angler were really clever to avoid its detection."
+    },
+    {
+      "start": 807.5,
+      "end": 811.82,
+      "text": "It would constantly change domains and IPs to avoid any blacklist."
+    },
+    {
+      "start": 811.82,
+      "end": 816.66,
+      "text": "It would encrypt all traffic to avoid antivirus seeing malicious commands coming over."
+    },
+    {
+      "start": 816.66,
+      "end": 820.78,
+      "text": "It would change the way it looks to avoid any matching string detection that antivirus"
+    },
+    {
+      "start": 820.78,
+      "end": 821.78,
+      "text": "might be looking for."
+    },
+    {
+      "start": 821.78,
+      "end": 824.98,
+      "text": "It's a rascal of a malware."
+    },
+    {
+      "start": 824.98,
+      "end": 827.78,
+      "text": "Angler didn't even need its own files to launch an attack."
+    },
+    {
+      "start": 827.78,
+      "end": 830.82,
+      "text": "It didn't even need time on the machine before it could operate."
+    },
+    {
+      "start": 830.82,
+      "end": 835.28,
+      "text": "It can spot a vulnerability, send commands to exploit it, and then conduct whatever it needs"
+    },
+    {
+      "start": 835.28,
+      "end": 836.28,
+      "text": "to do on that."
+    },
+    {
+      "start": 836.28,
+      "end": 840.98,
+      "text": "On top of that, the Russian coders who made it had a zero-day vulnerability in it too,"
+    },
+    {
+      "start": 840.98,
+      "end": 844.54,
+      "text": "a vulnerability in Adobe Flash that Adobe didn't even know about."
+    },
+    {
+      "start": 844.54,
+      "end": 847.9,
+      "text": "It was stealthy, cunning, and very effective."
+    },
+    {
+      "start": 851.78,
+      "end": 856.5,
+      "text": "The ransomware favored by Zane in this Russian group was called Revitant."
+    },
+    {
+      "start": 856.5,
+      "end": 860.66,
+      "text": "It's been called the police virus, or even the FBI virus, as it pretends to be an official"
+    },
+    {
+      "start": 860.66,
+      "end": 862.16,
+      "text": "police notice."
+    },
+    {
+      "start": 862.16,
+      "end": 867.82,
+      "text": "Target 11, with a warning now to everyone who has a computer, a new virus is not only"
+    },
+    {
+      "start": 867.82,
+      "end": 872.78,
+      "text": "infecting your computer, but the crooks behind it are also extorting money."
+    },
+    {
+      "start": 872.78,
+      "end": 877.34,
+      "text": "It's called the FBI virus, but it has nothing to do with the agency."
+    },
+    {
+      "start": 877.34,
+      "end": 879.9,
+      "text": "This is ransomware with a twist of social engineering."
+    },
+    {
+      "start": 880.3,
+      "end": 883.14,
+      "text": "It's a psychological trick, a scare tactic."
+    },
+    {
+      "start": 883.14,
+      "end": 888.14,
+      "text": "The computer was frozen and displayed in FBI logo, and it just said, you have broken"
+    },
+    {
+      "start": 888.14,
+      "end": 889.14,
+      "text": "the law."
+    },
+    {
+      "start": 889.14,
+      "end": 890.74,
+      "text": "You are facing imprisonment."
+    },
+    {
+      "start": 890.74,
+      "end": 894.54,
+      "text": "We have captured images on this adult site via your webcam."
+    },
+    {
+      "start": 894.54,
+      "end": 899.34,
+      "text": "This notice has locked and frozen your computer when you are viewing a pornography website."
+    },
+    {
+      "start": 899.34,
+      "end": 902.74,
+      "text": "Bearism in shame, fear of exposure."
+    },
+    {
+      "start": 902.74,
+      "end": 906.58,
+      "text": "All emotions, this malware banked on to push its users into following its instructions"
+    },
+    {
+      "start": 906.58,
+      "end": 910.34,
+      "text": "and paying the money to just make it all go away."
+    },
+    {
+      "start": 910.34,
+      "end": 914.02,
+      "text": "In the ransomware, it even said the victim's internet service provider had been notified"
+    },
+    {
+      "start": 914.02,
+      "end": 916.02,
+      "text": "by the cybercrimes unit."
+    },
+    {
+      "start": 916.02,
+      "end": 919.9,
+      "text": "It even gives their IP address and hostname, and it says that illegally downloaded material"
+    },
+    {
+      "start": 919.9,
+      "end": 923.54,
+      "text": "has been located on your computer, which has broken some copyright laws."
+    },
+    {
+      "start": 923.54,
+      "end": 927.02,
+      "text": "It all sounds and looks official."
+    },
+    {
+      "start": 927.02,
+      "end": 931.66,
+      "text": "And then says the user is subject to a fine of $200,000 or face imprisonment for up to"
+    },
+    {
+      "start": 931.66,
+      "end": 933.06,
+      "text": "three years?"
+    },
+    {
+      "start": 933.06,
+      "end": 936.54,
+      "text": "Of course, if you want to avoid that, all you have to pay is this $200."
+    },
+    {
+      "start": 936.54,
+      "end": 940.5,
+      "text": "dollar fee, and your computer will be unlocked, and all criminal proceedings against you will"
+    },
+    {
+      "start": 940.5,
+      "end": 943.06,
+      "text": "be stopped."
+    },
+    {
+      "start": 943.06,
+      "end": 945.78,
+      "text": "It doesn't demand too much money as a ransom fee."
+    },
+    {
+      "start": 945.78,
+      "end": 949.86,
+      "text": "Just enough to be worth doing, but not too much that people wouldn't or couldn't pay for"
+    },
+    {
+      "start": 949.86,
+      "end": 950.86,
+      "text": "it."
+    },
+    {
+      "start": 950.86,
+      "end": 955.5,
+      "text": "Bitcoin was around then, the cryptocurrency, but it was only 2012, so it was only like a"
+    },
+    {
+      "start": 955.5,
+      "end": 958.22,
+      "text": "few years since Bitcoin was created."
+    },
+    {
+      "start": 958.22,
+      "end": 964.14,
+      "text": "And while Bitcoin wasn't quite popular yet, and the prices were fluctuating a lot, people"
+    },
+    {
+      "start": 964.14,
+      "end": 968.5,
+      "text": "just weren't tech savvy enough to figure out how to buy Bitcoin and send it."
+    },
+    {
+      "start": 968.5,
+      "end": 973.94,
+      "text": "So the solution was green dot money pack prepaid cards."
+    },
+    {
+      "start": 973.94,
+      "end": 978.3,
+      "text": "These aren't linked to a bank account, and each card comes with a unique 14-digit number."
+    },
+    {
+      "start": 978.3,
+      "end": 982.14,
+      "text": "Once a card has been loaded with cash, you can give that number to anyone, and they'll"
+    },
+    {
+      "start": 982.14,
+      "end": 984.66,
+      "text": "have immediate access to those funds."
+    },
+    {
+      "start": 984.66,
+      "end": 986.9,
+      "text": "The US is the world's biggest user of these cards."
+    },
+    {
+      "start": 986.9,
+      "end": 991.62,
+      "text": "You can buy them at Walmart, CVS, Walgreens, all sorts of big retailers, and cash onto"
+    },
+    {
+      "start": 991.7,
+      "end": 992.62,
+      "text": "it."
+    },
+    {
+      "start": 992.62,
+      "end": 996.46,
+      "text": "It costs $6, and you can deposit up to $500 on this card."
+    },
+    {
+      "start": 996.46,
+      "end": 1000.98,
+      "text": "At the time, it was the ideal method for anonymous internet criminals to accept money from"
+    },
+    {
+      "start": 1000.98,
+      "end": 1002.62,
+      "text": "their victims."
+    },
+    {
+      "start": 1002.62,
+      "end": 1006.86,
+      "text": "The Reviton ransom screen gave the user details and instructions on how to pay their fee."
+    },
+    {
+      "start": 1006.86,
+      "end": 1009.7,
+      "text": "Step one, take cash to one of these retail locations."
+    },
+    {
+      "start": 1009.7,
+      "end": 1013.1,
+      "text": "Step two, pick up a money pack, and buy it with cash at the register."
+    },
+    {
+      "start": 1013.1,
+      "end": 1017.06,
+      "text": "Step three, come back and enter the money pack code into the code section on this message"
+    },
+    {
+      "start": 1017.06,
+      "end": 1019.34,
+      "text": "screen, and then click submit."
+    },
+    {
+      "start": 1019.34,
+      "end": 1020.74,
+      "text": "That's simple."
+    },
+    {
+      "start": 1020.74,
+      "end": 1024.14,
+      "text": "Rippling's paid ads to get traffic to a site was working."
+    },
+    {
+      "start": 1024.14,
+      "end": 1028.22,
+      "text": "People were getting their computers locked, and they were paying to have it unlocked."
+    },
+    {
+      "start": 1028.22,
+      "end": 1035.34,
+      "text": "Money started to come in for Zane."
+    },
+    {
+      "start": 1035.34,
+      "end": 1037.66,
+      "text": "This episode is sponsored by Rippling."
+    },
+    {
+      "start": 1037.66,
+      "end": 1042.22,
+      "text": "Let's face it, any AI can give you business insights, but Rippling gives you AI that takes"
+    },
+    {
+      "start": 1042.22,
+      "end": 1044.7,
+      "text": "action across your global workforce."
+    },
+    {
+      "start": 1044.7,
+      "end": 1046.7,
+      "text": "So what makes them different?"
+    },
+    {
+      "start": 1046.7,
+      "end": 1050.46,
+      "text": "Rippling AI is built on your live global workforce data."
+    },
+    {
+      "start": 1050.46,
+      "end": 1055.9,
+      "text": "It's one platform giving you one unified source of truth, with HR, IT, and finance connected"
+    },
+    {
+      "start": 1055.9,
+      "end": 1057.38,
+      "text": "from day one."
+    },
+    {
+      "start": 1057.38,
+      "end": 1062.14,
+      "text": "This means they can operate with the full context of your live business, surfacing insights"
+    },
+    {
+      "start": 1062.14,
+      "end": 1067.58,
+      "text": "and taking action using your org chart and comp history and device inventory even tenure"
+    },
+    {
+      "start": 1067.58,
+      "end": 1068.86,
+      "text": "and so much more."
+    },
+    {
+      "start": 1068.86,
+      "end": 1072.98,
+      "text": "This means you can ask Rippling AI something like, who are my top performers this year?"
+    },
+    {
+      "start": 1072.98,
+      "end": 1076.5,
+      "text": "And instantly receive a report supported by your data."
+    },
+    {
+      "start": 1076.5,
+      "end": 1081.3,
+      "text": "You can take this report and suggest a retention strategy turning insight into action."
+    },
+    {
+      "start": 1081.3,
+      "end": 1083.62,
+      "text": "Don't settle for AI that's all talk."
+    },
+    {
+      "start": 1083.62,
+      "end": 1089.3,
+      "text": "Head to rippling.ai-slash-darknet and get the only AI built to give you full visibility"
+    },
+    {
+      "start": 1089.3,
+      "end": 1094.1,
+      "text": "across your business and take complex actions across your entire organization."
+    },
+    {
+      "start": 1094.1,
+      "end": 1098.26,
+      "text": "That's Rippling, spelled R-I-P-P-L-I-N-G."
+    },
+    {
+      "start": 1098.26,
+      "end": 1101.62,
+      "text": "Rippling.ai-slash-darknet."
+    },
+    {
+      "start": 1101.62,
+      "end": 1103.46,
+      "text": "Sign up for exclusive access today."
+    },
+    {
+      "start": 1107.46,
+      "end": 1113.06,
+      "text": "But the next challenge was to get the cash and to make sure his Russian associates got their share."
+    },
+    {
+      "start": 1113.06,
+      "end": 1118.82,
+      "text": "And it's not so easy to move a lot of money around as a criminal and not be caught by the police."
+    },
+    {
+      "start": 1118.82,
+      "end": 1123.94,
+      "text": "Zayn would collect the money and then use Liberty Reserve to transfer it to his Russian associates."
+    },
+    {
+      "start": 1123.94,
+      "end": 1125.94,
+      "text": "But he needed some help to do this."
+    },
+    {
+      "start": 1127.38,
+      "end": 1130.82,
+      "text": "Liberty Reserve was the kind of like the shady cousin of PayPal."
+    },
+    {
+      "start": 1130.82,
+      "end": 1135.38,
+      "text": "It's the black sheep of digital currency family and one that was favored by a lot of cyber"
+    },
+    {
+      "start": 1135.38,
+      "end": 1140.1,
+      "text": "criminals. An account at Liberty Reserve didn't ask you for your real credentials or proof or"
+    },
+    {
+      "start": 1140.1,
+      "end": 1145.7,
+      "text": "identity or anything in order to transfer money. In fact, it didn't even have a full license to"
+    },
+    {
+      "start": 1145.7,
+      "end": 1150.9,
+      "text": "be operating as a funds transfer business. Something which would later catch up with its founder."
+    },
+    {
+      "start": 1150.9,
+      "end": 1156.02,
+      "text": "Someone who wanted to loan your money quickly and privately and online knew this was a perfect setup."
+    },
+    {
+      "start": 1157.3,
+      "end": 1160.66,
+      "text": "Zayn was the distributor of the malware and this ran some scam."
+    },
+    {
+      "start": 1160.66,
+      "end": 1164.58,
+      "text": "But to launder the funds and get access to the money, he needed a middleman."
+    },
+    {
+      "start": 1165.38,
+      "end": 1171.46,
+      "text": "That's where Raymond came in. His from Maple Valley in Washington is 35 years old in 2012."
+    },
+    {
+      "start": 1171.46,
+      "end": 1177.06,
+      "text": "He was a student at Florida International University and his role was to cash the ransomware payments"
+    },
+    {
+      "start": 1177.06,
+      "end": 1182.34,
+      "text": "from the money pack cards and then he'd convert the cash to Liberty Reserve, transfer the money to Zayn"
+    },
+    {
+      "start": 1182.34,
+      "end": 1186.66,
+      "text": "and keep a little bit for himself. The two got their routine polished pretty quickly."
+    },
+    {
+      "start": 1186.66,
+      "end": 1191.22,
+      "text": "Zayn opens multiple accounts and prepaid cards using more fake identifications provided by"
+    },
+    {
+      "start": 1191.22,
+      "end": 1196.26,
+      "text": "his Russian contacts and he gives these accounts to Raymond. Raymond uses the money pack"
+    },
+    {
+      "start": 1196.26,
+      "end": 1201.06,
+      "text": "codes for each ransom payment. He logs into his money pack account, uses the codes to transfer the"
+    },
+    {
+      "start": 1201.06,
+      "end": 1206.42,
+      "text": "ransom to a fraudulent account. Now, there are limits to the number of transactions and amounts of"
+    },
+    {
+      "start": 1206.42,
+      "end": 1212.18,
+      "text": "money that can be deposited through money pack. Deposits of up to $1,000 within a 24-hour period seems"
+    },
+    {
+      "start": 1212.18,
+      "end": 1217.86,
+      "text": "to have been the standard allowance. Raymond most likely had multiple money pack accounts, all in fake"
+    },
+    {
+      "start": 1217.94,
+      "end": 1222.66,
+      "text": "names, so that he could avoid hitting these limits. Once he transferred the money into the accounts"
+    },
+    {
+      "start": 1222.66,
+      "end": 1227.94,
+      "text": "that Zayn gave him, he could go and withdraw the money from multiple ATMs in different locations."
+    },
+    {
+      "start": 1227.94,
+      "end": 1233.14,
+      "text": "Then he'd send it to Zayn through Liberty Reserve. To open an account at Liberty Reserve, it was"
+    },
+    {
+      "start": 1233.14,
+      "end": 1238.26,
+      "text": "simple as name and email address and you need to convert your criminally obtained cash so you buy"
+    },
+    {
+      "start": 1238.26,
+      "end": 1243.54,
+      "text": "what they call Liberty Reserve dollars with cash and that transforms your ransom cash into digital"
+    },
+    {
+      "start": 1243.54,
+      "end": 1249.3,
+      "text": "currency for a fee of about 5%. And to buy Liberty dollars, Raymond would have to go through an"
+    },
+    {
+      "start": 1249.3,
+      "end": 1254.18,
+      "text": "exchanger, someone located in a completely different country who could purchase Liberty dollars"
+    },
+    {
+      "start": 1254.18,
+      "end": 1259.78,
+      "text": "in bulk. Liberty Reserve itself had no identification details for the people who held accounts there."
+    },
+    {
+      "start": 1259.78,
+      "end": 1265.06,
+      "text": "They only had that name and email address that used to open the account. All the transfers from cash"
+    },
+    {
+      "start": 1265.06,
+      "end": 1269.54,
+      "text": "to Liberty Reserve and Liberty dollars back to cash were done through these middleman exchanges"
+    },
+    {
+      "start": 1269.54,
+      "end": 1275.54,
+      "text": "and technically entirely outside of Liberty Reserve itself. All this is a complicated and"
+    },
+    {
+      "start": 1275.54,
+      "end": 1282.02,
+      "text": "technical way just to get clean cash that doesn't have a criminal trail, but it was working for Zayn"
+    },
+    {
+      "start": 1282.02,
+      "end": 1288.82,
+      "text": "and Raymond and the Russian coders. Zayn, back in London, received about 70% of the ransom"
+    },
+    {
+      "start": 1288.82,
+      "end": 1293.46,
+      "text": "payments that was his cut from this operation. Pretty good. Money was rolling in nicely at this"
+    },
+    {
+      "start": 1293.46,
+      "end": 1297.62,
+      "text": "point and the more ads he bought on those porn sites, the more traffic he'd get to his websites,"
+    },
+    {
+      "start": 1297.62,
+      "end": 1301.86,
+      "text": "which resulted in more people being hit with ransomware, which meant more people paying to"
+    },
+    {
+      "start": 1301.86,
+      "end": 1306.74,
+      "text": "remove it. He was basically trading nickels for dimes. The plan was working."
+    },
+    {
+      "start": 1309.86,
+      "end": 1314.58,
+      "text": "He was still a student at City University living at home with his parents. He didn't have any"
+    },
+    {
+      "start": 1314.58,
+      "end": 1319.78,
+      "text": "paid employment. He didn't have any legitimate income, but he was spending a lot of money that he"
+    },
+    {
+      "start": 1319.94,
+      "end": 1327.7,
+      "text": "was making through these scams. He bought a 5,000 British pound watch. He stayed in posh hotels and"
+    },
+    {
+      "start": 1327.7,
+      "end": 1332.98,
+      "text": "he partied with prostitutes. He was using drugs and gambling a lot. He was reported to have spent"
+    },
+    {
+      "start": 1332.98,
+      "end": 1339.22,
+      "text": "70,000 pounds in one London casino within a ten-month time frame. I wonder what he was telling his"
+    },
+    {
+      "start": 1339.22,
+      "end": 1344.26,
+      "text": "friends and family and where he was getting all this money from? But the whole malware as a"
+    },
+    {
+      "start": 1344.26,
+      "end": 1349.22,
+      "text": "business supply chain is fascinating to me. You've got one team working to create the"
+    },
+    {
+      "start": 1349.22,
+      "end": 1353.62,
+      "text": "Angler exploit and they're arming it with the Reviton ransomware, which was made by a completely"
+    },
+    {
+      "start": 1353.62,
+      "end": 1358.02,
+      "text": "different group of people. And then Zayn is there deploying it to the world to infect as many"
+    },
+    {
+      "start": 1358.02,
+      "end": 1362.82,
+      "text": "people as he could. And though when the money comes in, Raymond over in Florida is laundering it"
+    },
+    {
+      "start": 1362.82,
+      "end": 1367.46,
+      "text": "and sending it back to Zayn. It's impressive how many things have to go on here for this operation"
+    },
+    {
+      "start": 1367.46,
+      "end": 1373.3,
+      "text": "to work. Around this time, police in Spain began receiving hundreds of complaints of ransomware"
+    },
+    {
+      "start": 1373.3,
+      "end": 1380.74,
+      "text": "viruses. And a bunch of other people were investigating this too. The Trend Micro-E Crimes Unit,"
+    },
+    {
+      "start": 1380.74,
+      "end": 1386.26,
+      "text": "the European Cybercrime Center at Europool, the Spanish Police, and Interpol all coordinated"
+    },
+    {
+      "start": 1386.26,
+      "end": 1390.82,
+      "text": "to help each other try to figure out who was behind this. This information sharing allowed them"
+    },
+    {
+      "start": 1390.82,
+      "end": 1394.9,
+      "text": "to build up a pretty good picture of how the gang network was structured, including how they"
+    },
+    {
+      "start": 1394.9,
+      "end": 1400.26,
+      "text": "did traffic redirection and set up their command and control servers. Under code name, Operation"
+    },
+    {
+      "start": 1400.34,
+      "end": 1406.66,
+      "text": "Ransom, a 27-year-old Russian man was arrested in December 2012 while he was on holiday apparently"
+    },
+    {
+      "start": 1406.66,
+      "end": 1411.86,
+      "text": "in Dubai. But it was discovered that he was the head of a Spanish gang. A few months later,"
+    },
+    {
+      "start": 1411.86,
+      "end": 1418.58,
+      "text": "10 other people were arrested during six raids in Malaga, Spain. But this group wasn't the one"
+    },
+    {
+      "start": 1418.58,
+      "end": 1423.22,
+      "text": "Zayn was connected to. This was the group responsible for making the Reviton ransomware."
+    },
+    {
+      "start": 1423.22,
+      "end": 1427.38,
+      "text": "And the police tracked them down brought their whole operation to a crumble. Seven Russians,"
+    },
+    {
+      "start": 1427.38,
+      "end": 1432.1,
+      "text": "two Georgians and two Ukrainians were arrested. Police were able to seize a lot of"
+    },
+    {
+      "start": 1432.1,
+      "end": 1436.02,
+      "text": "computers and equipment and credit cards that were used in all these ransomware attacks"
+    },
+    {
+      "start": 1436.02,
+      "end": 1440.98,
+      "text": "and for laundering the money. The police believed this gang was collecting more than 1 million"
+    },
+    {
+      "start": 1440.98,
+      "end": 1447.78,
+      "text": "euros a year. And there were more than 1200 reported cases of ransomware scams just in Spain since"
+    },
+    {
+      "start": 1447.78,
+      "end": 1454.66,
+      "text": "May 2011. But while the group who created Reviton was arrested, Reviton Software itself was in"
+    },
+    {
+      "start": 1454.66,
+      "end": 1460.1,
+      "text": "the hands of criminals like Zayn to keep infecting people with it and use it. So while this was a"
+    },
+    {
+      "start": 1460.1,
+      "end": 1465.7,
+      "text": "big success for the Spanish police to cut down on a lot of it, it didn't affect Zayn at all."
+    },
+    {
+      "start": 1470.98,
+      "end": 1475.78,
+      "text": "Three months later in May 2013, US government shut down Liberty Reserve."
+    },
+    {
+      "start": 1476.82,
+      "end": 1481.86,
+      "text": "Suspected of laundering more than six billion dollars in criminal proceeds had been under investigation"
+    },
+    {
+      "start": 1481.86,
+      "end": 1487.14,
+      "text": "for a while. Its owner Arthur Budovsky was a shady character who'd been dodging the law for years."
+    },
+    {
+      "start": 1487.14,
+      "end": 1491.62,
+      "text": "And in 2011, he was told he needed the appropriate license to be running a money transmitting"
+    },
+    {
+      "start": 1491.62,
+      "end": 1496.74,
+      "text": "business. But when his application failed, he simply moved his business to Costa Rica. For two years,"
+    },
+    {
+      "start": 1496.74,
+      "end": 1501.38,
+      "text": "his operations were under police investigations with his funds being seized multiple times."
+    },
+    {
+      "start": 1501.38,
+      "end": 1506.82,
+      "text": "But by the end of 2013, Arthur was in custody, along with seven of his employees and Liberty Reserve"
+    },
+    {
+      "start": 1506.82,
+      "end": 1512.9,
+      "text": "had been officially seized and shut down. Today, we announced charges in what may be the largest"
+    },
+    {
+      "start": 1512.9,
+      "end": 1519.22,
+      "text": "international money laundering case ever brought by the United States. Specifically, we unsealed charges"
+    },
+    {
+      "start": 1519.22,
+      "end": 1524.98,
+      "text": "against Liberty Reserve and seven of its principals and employees, who for years have operated"
+    },
+    {
+      "start": 1524.98,
+      "end": 1530.58,
+      "text": "one of the world's most widely used digital currencies. That's Preet Bharara, the US attorney for New"
+    },
+    {
+      "start": 1530.58,
+      "end": 1535.54,
+      "text": "York. Liberty Reserve was a key part of the chain for Zayn and Raymond and the Russian crime group"
+    },
+    {
+      "start": 1535.54,
+      "end": 1540.02,
+      "text": "behind them. Without the ability to convert the ransom payments through Liberty Reserve,"
+    },
+    {
+      "start": 1540.02,
+      "end": 1545.3,
+      "text": "they were going to have a problem. Liberty Reserve was intentionally created and structured"
+    },
+    {
+      "start": 1545.3,
+      "end": 1551.94,
+      "text": "to facilitate criminal activity. It was essentially a black market bank. When Liberty Reserve was taken"
+    },
+    {
+      "start": 1551.94,
+      "end": 1556.98,
+      "text": "down, everyone who had Liberty dollars in their accounts just vanished and lost it immediately."
+    },
+    {
+      "start": 1556.98,
+      "end": 1561.62,
+      "text": "Those Liberty dollars were gone, no longer available. Whatever value they represented in cash had"
+    },
+    {
+      "start": 1561.7,
+      "end": 1566.9,
+      "text": "now been lost overnight. But now that the website was in the hands of the authorities,"
+    },
+    {
+      "start": 1566.9,
+      "end": 1569.94,
+      "text": "investigators started looking into who the users were for the site."
+    },
+    {
+      "start": 1573.78,
+      "end": 1578.1,
+      "text": "Zayn kept doing this, but it looks like this is where Raymond's involvement came to an end."
+    },
+    {
+      "start": 1578.66,
+      "end": 1583.54,
+      "text": "Raymond actually went on to secure a job as a network engineer at Microsoft."
+    },
+    {
+      "start": 1583.54,
+      "end": 1587.38,
+      "text": "And Microsoft had no knowledge of what Raymond was up to in the previous years."
+    },
+    {
+      "start": 1588.1,
+      "end": 1592.26,
+      "text": "To continue, Zayn simply switched to a different cryptocurrency platform."
+    },
+    {
+      "start": 1592.26,
+      "end": 1596.42,
+      "text": "But the fall of Liberty Reserve highlighted his name to the investigating authorities,"
+    },
+    {
+      "start": 1596.42,
+      "end": 1601.14,
+      "text": "and much of the profit side of his scam was uncovered in the following years from Liberty data."
+    },
+    {
+      "start": 1601.78,
+      "end": 1606.1,
+      "text": "The authorities had followed the strings and were piecing together exactly what Zayn had been"
+    },
+    {
+      "start": 1606.1,
+      "end": 1614.18,
+      "text": "up to. Zayn continued to buy adverts based. Some advertising companies began getting suspicious of him."
+    },
+    {
+      "start": 1614.66,
+      "end": 1619.7,
+      "text": "They would challenge him and question him. And what Zayn would do in response? He tried to"
+    },
+    {
+      "start": 1619.7,
+      "end": 1625.38,
+      "text": "manipulate and even threaten the ad agencies. He told the director of one of the companies"
+    },
+    {
+      "start": 1625.38,
+      "end": 1629.86,
+      "text": "based in Canada, quote, really, it's better if we work together. We can make some serious money"
+    },
+    {
+      "start": 1629.86,
+      "end": 1635.86,
+      "text": "together. It's my way or no way. The king is back. End quote. When you didn't get the response"
+    },
+    {
+      "start": 1635.86,
+      "end": 1640.74,
+      "text": "he wanted, he followed up with another threat. Quote, I'll first kill your server and then I'll send"
+    },
+    {
+      "start": 1640.98,
+      "end": 1647.38,
+      "text": "child porn spam abuses to you. End quote. Zayn then launched a revenge, distributed denial of service"
+    },
+    {
+      "start": 1647.38,
+      "end": 1652.66,
+      "text": "attack on these advertising sites that would host his ads. The purpose of the DDoS attack was to"
+    },
+    {
+      "start": 1652.66,
+      "end": 1657.62,
+      "text": "make the target's website unavailable, essentially take it down. It overwhelmed that website and made"
+    },
+    {
+      "start": 1657.62,
+      "end": 1663.3,
+      "text": "a crash, making it unavailable for website users and therefore customers of the company. Zayn used"
+    },
+    {
+      "start": 1663.3,
+      "end": 1668.74,
+      "text": "his methods of attack as revenge, with simple retaliation. You question me, you don't want to come on"
+    },
+    {
+      "start": 1668.74,
+      "end": 1673.22,
+      "text": "board with me? How dare you? I'll make you pay. Zayn was to disrupt the business of those"
+    },
+    {
+      "start": 1673.22,
+      "end": 1677.78,
+      "text": "agencies and if he crashes the website, paying customers can't go to them and use their website to"
+    },
+    {
+      "start": 1677.78,
+      "end": 1682.26,
+      "text": "purchase ad space. It's the core of their business. The company was losing tons of money for every"
+    },
+    {
+      "start": 1682.26,
+      "end": 1687.14,
+      "text": "second that ads weren't being served. Zayn then launched more denial of service attacks against"
+    },
+    {
+      "start": 1687.14,
+      "end": 1691.22,
+      "text": "the websites that were questioning him. Again, these were against the advertising companies who tried"
+    },
+    {
+      "start": 1691.22,
+      "end": 1696.98,
+      "text": "to stop what he was doing. The DDoS attacks cost these businesses at least 500,000 pounds in"
+    },
+    {
+      "start": 1696.98,
+      "end": 1702.98,
+      "text": "lost ads and incident response costs. One of the ad agencies getting hit with this attack reported"
+    },
+    {
+      "start": 1702.98,
+      "end": 1708.82,
+      "text": "Zayn to the police. The police were dispatched to Zayn's home and arrested him in July 2014."
+    },
+    {
+      "start": 1710.74,
+      "end": 1718.34,
+      "text": "But he was released a few days later with no charges because of lack of evidence. Zayn thought"
+    },
+    {
+      "start": 1718.34,
+      "end": 1723.86,
+      "text": "he outsmarted the police, but little did he know the National Crime Agency Cybercrime Unit were"
+    },
+    {
+      "start": 1723.86,
+      "end": 1730.02,
+      "text": "now investigating him fully. The fall of Liberty Reserve wasn't the only events across Zayn's"
+    },
+    {
+      "start": 1730.02,
+      "end": 1736.82,
+      "text": "active ransomware period that interfered with his operations. In 2016, 86 raids in Russia arrested"
+    },
+    {
+      "start": 1736.82,
+      "end": 1743.14,
+      "text": "more than 50 individuals involved in the Lurk cyber attack and Russian banks. Lurk was malware that"
+    },
+    {
+      "start": 1743.14,
+      "end": 1747.62,
+      "text": "mimicked the online banking app for Russian's biggest bank, Spurbank. It's estimated the gang"
+    },
+    {
+      "start": 1747.62,
+      "end": 1753.22,
+      "text": "behind Lurk stole 45 million dollars from Russian financial institutions in just under two years."
+    },
+    {
+      "start": 1753.78,
+      "end": 1760.34,
+      "text": "In mid 2016, Angler was at its peak use, estimated to be behind 40% of all exploit-kid infections."
+    },
+    {
+      "start": 1760.34,
+      "end": 1764.66,
+      "text": "By this time, Angler was being rented out by the crime group who owned it. Anyone willing to pay"
+    },
+    {
+      "start": 1764.66,
+      "end": 1768.98,
+      "text": "could get a version of it and use it however they wished. And there were quite a few people using"
+    },
+    {
+      "start": 1768.98,
+      "end": 1774.02,
+      "text": "this Angler kit to conduct these ransomware attacks. Zayn wasn't the only one. This spread the kit"
+    },
+    {
+      "start": 1774.02,
+      "end": 1778.98,
+      "text": "around the globe and was being operated by hundreds of different hackers. In the money generated,"
+    },
+    {
+      "start": 1778.98,
+      "end": 1784.58,
+      "text": "researchers at Cisco Talos believed the Angler ransomware was making around $60 million a year"
+    },
+    {
+      "start": 1784.58,
+      "end": 1789.3,
+      "text": "for hackers. And Cisco Talos Research Group looked into this a little further and found links"
+    },
+    {
+      "start": 1789.3,
+      "end": 1795.06,
+      "text": "between Angler and Lurk. And it's possible that in the crackdown of Lurk, they also caught some"
+    },
+    {
+      "start": 1795.06,
+      "end": 1799.94,
+      "text": "of the Angler hackers too. Something that would have had an impact on the ransomware scam,"
+    },
+    {
+      "start": 1799.94,
+      "end": 1808.58,
+      "text": "Zayn was spearheading from the UK. In early 2017, the National Crime Agency in the UK had collected"
+    },
+    {
+      "start": 1808.58,
+      "end": 1813.38,
+      "text": "enough evidence from the Liberty Reserve servers to build a case against Zayn. The police once"
+    },
+    {
+      "start": 1813.38,
+      "end": 1818.66,
+      "text": "again went to Zayn's house and arrested him. Police seized Zayn's MacBook Pro and found logs,"
+    },
+    {
+      "start": 1818.66,
+      "end": 1823.06,
+      "text": "records, and data. And this tied him to the scam and that he was working with the Russian"
+    },
+    {
+      "start": 1823.54,
+      "end": 1830.02,
+      "text": "creators of Angler. Over 3,000 chat locks and almost 1 million images were stored. The computer"
+    },
+    {
+      "start": 1830.02,
+      "end": 1835.22,
+      "text": "was encrypted and was running both Windows and Mac OS. Zayn had created partitions with encrypted"
+    },
+    {
+      "start": 1835.22,
+      "end": 1841.14,
+      "text": "virtual machines, remote servers, and remote dust tops. He hid things pretty well, but this was"
+    },
+    {
+      "start": 1841.14,
+      "end": 1847.38,
+      "text": "the NCA and it's 2017. They have a whole digital forensic team who can comb through everything to"
+    },
+    {
+      "start": 1847.38,
+      "end": 1852.74,
+      "text": "gather evidence. Part of Zayn's downfall was copies of the control dashboard that he was using."
+    },
+    {
+      "start": 1852.74,
+      "end": 1856.74,
+      "text": "One of the cool things about Angler and Reviton was that it had these really cool dashboards that"
+    },
+    {
+      "start": 1856.74,
+      "end": 1860.58,
+      "text": "showed you how many infections there were and where the infections were and who paid and all"
+    },
+    {
+      "start": 1860.58,
+      "end": 1866.26,
+      "text": "that stuff. And this was present on his laptop and he was able to log in to it. One screenshot"
+    },
+    {
+      "start": 1866.26,
+      "end": 1872.1,
+      "text": "showed that Zayn had received $14,000 in ransom payments for just July of 2014."
+    },
+    {
+      "start": 1873.54,
+      "end": 1878.42,
+      "text": "Multiple financial accounts were found that linked Zayn to using different cryptocurrencies overseas."
+    },
+    {
+      "start": 1878.42,
+      "end": 1883.38,
+      "text": "In February 2017, he was charged with blackmail, fraud, and computer misuse."
+    },
+    {
+      "start": 1885.22,
+      "end": 1889.22,
+      "text": "When he was questioned by the police, Zayn told them that he was not involved with the scam and"
+    },
+    {
+      "start": 1889.22,
+      "end": 1894.9,
+      "text": "he had been hacked, but the digital friend's 16 was able to disprove this by collecting data on his"
+    },
+    {
+      "start": 1894.9,
+      "end": 1901.94,
+      "text": "computer. The NCA have provided some example calculations to demonstrate just how big this"
+    },
+    {
+      "start": 1901.94,
+      "end": 1907.54,
+      "text": "operation was. They estimate that one malware infection advert showed on 21 million web browsers"
+    },
+    {
+      "start": 1907.62,
+      "end": 1912.66,
+      "text": "each month with Angler being downloaded on approximately 16,000 computers. Remember this is"
+    },
+    {
+      "start": 1912.66,
+      "end": 1919.22,
+      "text": "one advert in one month. From that, they estimated that 5%, so about 800 of these computers didn't have"
+    },
+    {
+      "start": 1919.22,
+      "end": 1924.5,
+      "text": "up to date antivirus and Angler could exploit the holes in their systems and deploy the ransomware."
+    },
+    {
+      "start": 1924.5,
+      "end": 1929.46,
+      "text": "How many individuals paid up? It's almost impossible to know, but a few research security reports"
+    },
+    {
+      "start": 1929.46,
+      "end": 1935.54,
+      "text": "suggest that the average is 40% of business ransomware victims do pay the ransom. So let's do some"
+    },
+    {
+      "start": 1935.54,
+      "end": 1940.1,
+      "text": "math here. The individual people who were hit by the ransomware didn't have IT departments to turn"
+    },
+    {
+      "start": 1940.1,
+      "end": 1945.38,
+      "text": "to. They didn't have people on hand to advise them if this was a scam or real. I doubt most people"
+    },
+    {
+      "start": 1945.38,
+      "end": 1949.7,
+      "text": "told anyone. And if they did, they'd have to say they were on a porn site when this came up,"
+    },
+    {
+      "start": 1949.7,
+      "end": 1953.78,
+      "text": "which is embarrassing. Not something that many are going to want to admit to. So I think the"
+    },
+    {
+      "start": 1953.78,
+      "end": 1958.98,
+      "text": "percentage of individuals who paid up in this scam is way higher than 40%. But let's go low. Let's"
+    },
+    {
+      "start": 1958.98,
+      "end": 1964.26,
+      "text": "say only 10% of the 800 users that were hit with the Reviton ransomware screen actually paid the"
+    },
+    {
+      "start": 1964.26,
+      "end": 1972.18,
+      "text": "ransom. So that's 80 victims paying up at $200 each. That makes Zane $16,000 a month. And with"
+    },
+    {
+      "start": 1972.18,
+      "end": 1977.7,
+      "text": "multiple adverts running per month, you can multiply these figures considerably. There were costs"
+    },
+    {
+      "start": 1977.7,
+      "end": 1981.78,
+      "text": "involved with this scam, though. It wasn't all profit making. Zane had to purchase the web traffic"
+    },
+    {
+      "start": 1981.78,
+      "end": 1986.9,
+      "text": "and bid for advert slots. And Raymond had to be paid to launder the money and he had to pay"
+    },
+    {
+      "start": 1986.9,
+      "end": 1991.46,
+      "text": "exchange fees and transfer fees. And of course, not all the profits went to Zane. The Russians"
+    },
+    {
+      "start": 1991.46,
+      "end": 1995.86,
+      "text": "would take some of the cut to you. The NCA had said across the five-year span of the"
+    },
+    {
+      "start": 1995.86,
+      "end": 2002.18,
+      "text": "operation, Zane moved at least $5 million using multiple cryptocurrency platforms and online accounts."
+    },
+    {
+      "start": 2002.74,
+      "end": 2008.74,
+      "text": "His personal profits, they say, were almost $900,000 by the time of his arrest in 2017."
+    },
+    {
+      "start": 2014.9,
+      "end": 2019.86,
+      "text": "Meanwhile, in the southern district courts of Florida, in March 2018, Raymond was indicted and"
+    },
+    {
+      "start": 2019.86,
+      "end": 2024.74,
+      "text": "charged with conspiracy to commit money laundering. Raymond had been linked to the money-packed"
+    },
+    {
+      "start": 2024.74,
+      "end": 2029.7,
+      "text": "ransom payments and transfers through Liberty Reserve and his online username was Mike Roland."
+    },
+    {
+      "start": 2029.7,
+      "end": 2034.58,
+      "text": "He was charged that between October 2012 and March 2013, he was involved in laundering"
+    },
+    {
+      "start": 2034.58,
+      "end": 2040.58,
+      "text": "the money obtained by the Reviton ransom scam. And it was actually a failed transfer of $840"
+    },
+    {
+      "start": 2040.58,
+      "end": 2046.18,
+      "text": "between two Liberty Reserve accounts that gave him away. Prosecutors estimated that in the span"
+    },
+    {
+      "start": 2046.18,
+      "end": 2051.06,
+      "text": "of one year, Raymond moved about $93,000 collected from these ransomware payments."
+    },
+    {
+      "start": 2051.06,
+      "end": 2056.58,
+      "text": "Raymond went to court and was found guilty. And the judge sentenced him to 18 months in jail"
+    },
+    {
+      "start": 2056.58,
+      "end": 2062.74,
+      "text": "with three years' supervised release. And he accepted a plea deal to have one of these charges"
+    },
+    {
+      "start": 2062.74,
+      "end": 2067.7,
+      "text": "dropped, and Microsoft somehow unwittingly found themselves dragged into this case after they"
+    },
+    {
+      "start": 2067.7,
+      "end": 2072.1,
+      "text": "employed Raymond. But unsurprisingly, they didn't make any official comments on this."
+    },
+    {
+      "start": 2072.58,
+      "end": 2079.06,
+      "text": "Zane's trial in the UK was scheduled for February 2018, but it was cancelled when Zane was"
+    },
+    {
+      "start": 2079.06,
+      "end": 2084.74,
+      "text": "sectioned under the Mental Health Act. The details are unclear here, something like Zane had been"
+    },
+    {
+      "start": 2084.74,
+      "end": 2091.38,
+      "text": "put in a hospital and London for treatment. But while there, in hospital, digital forensic showed"
+    },
+    {
+      "start": 2091.38,
+      "end": 2096.26,
+      "text": "he was still conducting ransomware scams and laundering money using the hospital's Wi-Fi."
+    },
+    {
+      "start": 2096.82,
+      "end": 2102.5,
+      "text": "So he was re-arrested again and put back in jail. And these further charges prompted a change in"
+    },
+    {
+      "start": 2102.5,
+      "end": 2109.14,
+      "text": "plea from Zane. He now pled guilty to 11 charges in total. Acquisition used her possession of"
+    },
+    {
+      "start": 2109.14,
+      "end": 2114.1,
+      "text": "criminal property, three counts of blackmail, three counts of fraud by false representation and"
+    },
+    {
+      "start": 2114.1,
+      "end": 2119.22,
+      "text": "four counts of unauthorized acts with intent to impair the operations of a computer or creating"
+    },
+    {
+      "start": 2119.38,
+      "end": 2128.34,
+      "text": "risk of serious damage. On April 9, 2019, Zane Kesar was sentenced to six years and five months"
+    },
+    {
+      "start": 2128.34,
+      "end": 2134.82,
+      "text": "at the Kingston County Court. The judge told him that his case and his cyber attacks were so"
+    },
+    {
+      "start": 2134.82,
+      "end": 2142.5,
+      "text": "extensive, there had not been a comparable case found. What Zane did could be classified as a"
+    },
+    {
+      "start": 2142.5,
+      "end": 2147.78,
+      "text": "common scam going around now, called sex extortion. And these are growing in popularity,"
+    },
+    {
+      "start": 2147.78,
+      "end": 2152.26,
+      "text": "they're so successful that criminals don't even need to put ransomware on your computer."
+    },
+    {
+      "start": 2152.26,
+      "end": 2156.74,
+      "text": "Sometimes an email is good enough. I mean, imagine if you got an email that said,"
+    },
+    {
+      "start": 2156.74,
+      "end": 2162.02,
+      "text": "hey, I know you've been going to porn sites and I'm a hacker and I secretly recorded you masturbating"
+    },
+    {
+      "start": 2162.02,
+      "end": 2168.26,
+      "text": "over the webcam, send me Bitcoin or I'm gonna tell your family and boss. Emails like this are becoming"
+    },
+    {
+      "start": 2168.26,
+      "end": 2173.3,
+      "text": "common. I got one the other day and I traced it back to a guest blog post I wrote on a website a"
+    },
+    {
+      "start": 2173.3,
+      "end": 2178.58,
+      "text": "while back and it had my email address posted there and these scammers scraped my email off that"
+    },
+    {
+      "start": 2178.58,
+      "end": 2184.9,
+      "text": "website and sent me this email expecting me to pay money. These emails are scary and it's hard to"
+    },
+    {
+      "start": 2184.9,
+      "end": 2190.82,
+      "text": "ask for help or know what to do. I'm pretty sure most of them are scams though and some will try to"
+    },
+    {
+      "start": 2190.82,
+      "end": 2196.98,
+      "text": "show you proof by showing you your password, but my darknet buyers listeners are savvy enough to know"
+    },
+    {
+      "start": 2196.98,
+      "end": 2201.38,
+      "text": "that there are tons of breaches going on all over the world and your password is probably out there"
+    },
+    {
+      "start": 2201.46,
+      "end": 2208.1,
+      "text": "on the darknet along with your email. So just having that really isn't proof of anything and without"
+    },
+    {
+      "start": 2208.1,
+      "end": 2213.3,
+      "text": "proof of anything that's actually embarrassing or any evidence, what are they really holding ransom?"
+    },
+    {
+      "start": 2214.58,
+      "end": 2218.66,
+      "text": "Zing could have used his skills for good. He could have been a white hat hacker."
+    },
+    {
+      "start": 2218.66,
+      "end": 2223.3,
+      "text": "He was obviously very technically skilled and good at advertising. He could have defended companies"
+    },
+    {
+      "start": 2223.3,
+      "end": 2228.42,
+      "text": "against threats and hacks like this. He could have had a respectable career but instead he chose"
+    },
+    {
+      "start": 2228.42,
+      "end": 2233.46,
+      "text": "this route. He allowed his greed and ego to grow with him which led him straight to the arms"
+    },
+    {
+      "start": 2233.46,
+      "end": 2239.62,
+      "text": "of the NCA and FBI. Although he'll most likely get out of jail in three years, he will probably"
+    },
+    {
+      "start": 2239.62,
+      "end": 2245.14,
+      "text": "have a hard time lending a good job after that. If Zing is released in prison in three years time,"
+    },
+    {
+      "start": 2245.14,
+      "end": 2251.46,
+      "text": "he'll be 27 years old then. I'll have blackmail, fraud, money laundering, distribution of ransomware"
+    },
+    {
+      "start": 2251.46,
+      "end": 2257.3,
+      "text": "and hacker as labels that will follow him from now on. All for a few years of free money"
+    },
+    {
+      "start": 2257.94,
+      "end": 2261.38,
+      "text": "was it worth it? Only Zing can answer that."
+    },
+    {
+      "start": 2268.02,
+      "end": 2271.14,
+      "text": "You've been listening to Darknet Diaries. Hey, if you didn't notice by now,"
+    },
+    {
+      "start": 2271.14,
+      "end": 2276.5,
+      "text": "this show has a whole new logo, new artwork, new website, everything. Check it out at darknetdiaries.com"
+    },
+    {
+      "start": 2276.5,
+      "end": 2280.5,
+      "text": "and if you head over there you can also buy shirts and stickers if that's your sort of thing"
+    },
+    {
+      "start": 2280.5,
+      "end": 2285.7,
+      "text": "and I hope that is your sort of thing. This episode was created by me, the Zedabyte man,"
+    },
+    {
+      "start": 2285.7,
+      "end": 2290.02,
+      "text": "Jack Recyder. Research and writing helped this episode was by Fiona Guy,"
+    },
+    {
+      "start": 2290.02,
+      "end": 2294.82,
+      "text": "editing by the dark-haired Damien and the theme music was created by the Trebley talented"
+    },
+    {
+      "start": 2294.82,
+      "end": 2305.14,
+      "text": "breakmaster cylinder. See you."
+    }
+  ],
+  "full_text": "Ransomware is a special type of malware. It's kind of new and different compared to other malware. While most malware is quiet, downloading silently in the background, hiding itself from the victim, Ransomware is the opposite. The moment it installs on your system, it announces it's there in the loudest and boldest way possible. Ransomware locks down your computer completely, rendering it unusable. The purpose is to shout out that it has taken over your machine and until you pay a fee, you're not getting it back. There are so many stories right now about businesses and government departments that are getting hit with Ransomware, and it costs them hundreds of thousands of dollars to fix. Russian Railways got hit, banks, hospitals, governments, towns, and the mobile phone operators got hit. Universities in China were hit, FedEx got hit in the US, Telefonica in Spain, and Renalt in France. They're all infected and their data was held ransom. But what about the everyday person? The person who has a laptop and uses it in evenings and after work, and goes on the internet to do shopping and other stuff. What happens when we are targeted by an internet thug? The story is about exactly that. It's a story about individual users being hit with Ransomware on their own computers and the criminal behind it was a teenage boy in his bedroom. There's a twist to this story, one that gave this criminal a hook to threaten and frighten his victims into paying ransom fees. It's an example of social engineering at its best, or maybe it's worst. These are true stories from the dark side of the internet. I'm Jack Recyder. This is Dark Net Diaries. This episode is sponsored by Draughta. Let's face it, if you're leading GRC at your organization, chances are you're drowning in a sea of spreadsheets every day, balancing security, risk, and compliance in an ever-changing landscape of threats and regulatory frameworks can feel like running a never-ending marathon. Enter Draughta's agentic trust management platform designed for leaders like you. Draughta automates the tedious tasks, security questionnaires, responses, continuous evidence collection, and much more, saving you hundreds of hours each year. With Draughta, you can spend less time chasing documents and more time solving real security problems. With Draughta, you also get access to a powerful trust center, a live customizable product that supports you in expediting your never-ending security review requests in the deal process. It's perfect for sharing your security posture with stakeholders or potential customers cutting down on the back and forth questions and building trust at every interaction. Ready to modernize your GRC program and take back your time? Visit Draughta.com slash Dark Net Diaries to learn more. That's Draughta spelled D-R-A-T-A. Draughta.com slash Dark Net Diaries. This episode is sponsored by Vanta. What's the one thing in business that's spreading as fast as AI? AI risk. Every new tool your team signs up for, every vendor that turns on AI features, every new integration, each one is an opportunity for something to go wrong, and most security programs weren't built for AI's pace of growth. Enter Vanta. Vanta is the number one agentic trust platform used by over 16,000 fast moving companies like Ramp, Cursor, and Harvey to ensure they're always audit ready. And now Vanta is helping companies like yours watch for the risks that show up between audits. Across your vendors, your AI tools, your whole environment. How? The Vanta agent works like a 24-7 GRC engineer in the background, finding issues, drafting fixes for you, and cutting vendor assessment time by up to 50%. Whether you're a fast growing startup or a global enterprise, Vanta is here to help you automate your security and compliance and earn and prove trust. Get started today at Vanta.com slash Dark Net. That's spelled V-A-N-T-A. Vanta.com slash Dark Net. This is a story about a guy named Zane Kaiser. The year was 2011, Zane was 17 years old, living at home with his parents in Barking, which is an East London UK. At the time he was studying computer science at City University, which is right in the middle of London, and he spent most of his time on his MacBook Pro. City University was one of the first in the UK to offer degree courses in computer science. More than that, they have one of the highest rates of graduate employment. Those who complete their courses are getting good jobs and infosec, and going off to have great careers. But Zane would not complete his courses or graduate or go off to have a great career. There's a whole secret malware economy that exists in the dark parts of the internet. You can hire a hacker or buy exploits, and you can pay for a botnet usage, or you can buy and sell stolen data from people. So online criminals today will often only be one part of this supply chain. And one exploit kit found for sale on the dark web is called Angler. Some really clever hackers made it. We think it was probably Russian made. Here's how it works. It starts by somehow getting you to visit a malicious website. Now websites you can visit can tell a lot about your computer. They can check what version of flash you're running or Java. And if you go to a website that has the Angler exploit kit running on it, it'll do just that. It'll check what software versions you're running. It'll basically scan your computer for out of date software. It'll check your Adobe PDF reader version, then your silver light version, then your Java version, then your flash version. If it sees that any of these are out of date and have a known vulnerability, it moves on to step two, we'll try to exploit that vulnerability and gain access to your computer. Let's dive into this for a second here. One of the vulnerabilities Angler exploit kit will use is what's called a use after free vulnerability. This is where the program had some data in its memory, but it's done with it and freed it. But somewhere in the program is still a reference to that part of the memory. Okay, suppose you were eating popcorn with a friend watching a movie and you've got a bowl of popcorn on your lap and you're sharing it with them. They take a handful, then you take a handful, then they take a handful, then you take the last handful. The popcorn is gone, the bowl is empty, but your friend doesn't know it. They still think there's popcorn in the bowl. So you play a little trick on them and put a bowl of spaghetti on your lap instead. And when they go to reach into the popcorn bowl, they stick their hand in the bowl of spaghetti. This is kind of what use after free vulnerabilities are like, sort of. Your friend was programmed to reach into the popcorn bowl, thinking there was something there, but there was nothing there. In software world, you can put some commands in that bowl. So when the software reaches for it, it executes those commands you told it to, kind of brilliant huh? Okay, enough with the bad analogies. Angler is an exploit kit, meaning it doesn't just contain one exploit, but instead it looks all over your computer for any exploit it can use. And by have dozens of possible exploits to try. And if it finds one, it then runs commands on your computer that it shouldn't be able to run. Now this is where Angler sort of stops. Its job is really just to get in and execute the payload. And a payload could be anything though, it could be to steal user data or passwords, it could be to tie your computer into a botnet, or it could be just to delete everything on the computer. So in short, if you have outdated software on your computer and visit a website running the Angler exploit kit set to destroy your computer, your computer will then be infected in seconds and begin deleting files. Scary stuff. Seventeen year old Zane Kaser thought this was cool though. And thought this had potential to make him some money. The problem was, the Angler software was sort of hard to get at the time. In early 2012, Zane was very active in chat rooms and forums using his username King, but with an exclamation point for the eye. He had an idea and he wants to put his plan in action. Zane makes contact with the Russian creators of Angler and tells them he has the skills and experience to make them a lot of money. You provide the malware, he said, and I'll get it infected on a lot of computers. Zane tells them that he's experienced in social engineering and that he's good at manipulating people to get what he wants and he's got no problem doing it. And he's a native English speaker and knows how the online advertising industry works. Zane suggested a split of the profits. It was a partnership pitch and one of the Russians were open to hearing this pitch. And so an agreement was made. Zane got started on his plan. He got the Angler exploit kit which is good at getting into the victim's computer but that's all it's good for. You still need a payload or an action once the machine is exploited. So Zane decided to weaponize Angler with Reviton. Reviton is a powerful ransomware that will encrypt an entire user's hard drive with a password and then you have to pay money to get that password to decrypt it. This worked perfect for Zane. Now he has a weaponized exploit kit all set up on a website waiting for anyone to visit it to get infected. But how do you trick someone to go to your website to get infected? His idea was to buy online ads that point people to his malicious website and where would he buy those ads on porn websites. The Russians provided him with some fake identities, documents, and credentials so he could convince legitimate advertising agencies that he was just an everyday advertiser. And this is a typical example of malvertising. Once people click on this link they get redirected to a malicious website and the computer would be infected with that Reviton ransomware that Zane equipped into Angler. Now if you're going to demand a ransom payment you need to have something your victim is willing to pay for. And sure if you locked up someone's computer and say pay me to unlock it that may work. But Zane's plan was a little more diabolical. The Reviton ransomware is sometimes known as the police virus. And that's because when you get infected with it it shows you a police logo and tells you the victim has broken the law by visiting this porn site. So not only does the computer get frozen but all of a sudden there are words on the screen that say porn and child porn and FBI and criminal charges and you get the idea. So for Zane to target people going to porn sites to try to get them to click on this ad so that they could be infected with the malware was a perfect match for this ransomware. It's sort of a brilliant combination of social engineering and hacking. Victims of this would not only be mad but they'd be embarrassed and ashamed and scared even. And if you infect your family's computer or work computer what a mess it would be to explain that you're on a porn site when you got infected. Zane was ruthless at targeting these people and soon with his paid ads hard drives began getting infected with this malware. Zane's ransom screen would even say that the victim's IP was reported to the police. But to make it all go away all you have to do is pay $200 and everything is dropped and people started paying up. In the summer of 2012 with his agreement with the Russian crime group in place Zane began his first stage which would become a colossal ransomware scam. There's almost no website on the internet that doesn't display some sort of advertising. An advertising space on popular websites with large traffic is in demand and advertisers will pay good money to secure that advert slot. The problem comes in when the advert placed is just in front of malware, secretly embedded in its code. Some big name websites have been hit with malvertising like the New York Times and the Atlantic. These websites have high traffic numbers and they didn't know anything about these scams that were going on. Zane was fully aware of malicious advertising, malvertising and he understood how to implement it. He acted as a legitimate advertiser looking to purchase advertising space on some of the biggest pornography sites in the world. He took part in real-time bidding of premium ad spaces, a constant changing market and the bidding process is competitive. Basically by paying for ads he was buying traffic to his site and paid traffic got fast results. Set it up and straight away you can see more visitors and more clicks. All Zane needed is a click on that advert and the ball straight rolling. This knowledge was partly why Zane was of interest to the Russian crime group, with their coding skills and his understanding of the ad market they were on to a sure thing. The advertising company Zane was working with knew nothing about his real intentions. Zane laced his adverts with redirects to websites infected with malware, the Angler exploit kit. Users didn't know it but as soon as their browser hit that website, Angler was scanning their system looking for a way to infect it. The Angler exploit kit is like a sniffer dog trying to find its target. Now why does an antivirus stop this? First of all, a lot of people don't use antivirus so they're like sitting ducks, especially if they don't update their software and this is why I'm telling you, always update your software. But second of all, the creators of Angler were really clever to avoid its detection. It would constantly change domains and IPs to avoid any blacklist. It would encrypt all traffic to avoid antivirus seeing malicious commands coming over. It would change the way it looks to avoid any matching string detection that antivirus might be looking for. It's a rascal of a malware. Angler didn't even need its own files to launch an attack. It didn't even need time on the machine before it could operate. It can spot a vulnerability, send commands to exploit it, and then conduct whatever it needs to do on that. On top of that, the Russian coders who made it had a zero-day vulnerability in it too, a vulnerability in Adobe Flash that Adobe didn't even know about. It was stealthy, cunning, and very effective. The ransomware favored by Zane in this Russian group was called Revitant. It's been called the police virus, or even the FBI virus, as it pretends to be an official police notice. Target 11, with a warning now to everyone who has a computer, a new virus is not only infecting your computer, but the crooks behind it are also extorting money. It's called the FBI virus, but it has nothing to do with the agency. This is ransomware with a twist of social engineering. It's a psychological trick, a scare tactic. The computer was frozen and displayed in FBI logo, and it just said, you have broken the law. You are facing imprisonment. We have captured images on this adult site via your webcam. This notice has locked and frozen your computer when you are viewing a pornography website. Bearism in shame, fear of exposure. All emotions, this malware banked on to push its users into following its instructions and paying the money to just make it all go away. In the ransomware, it even said the victim's internet service provider had been notified by the cybercrimes unit. It even gives their IP address and hostname, and it says that illegally downloaded material has been located on your computer, which has broken some copyright laws. It all sounds and looks official. And then says the user is subject to a fine of $200,000 or face imprisonment for up to three years? Of course, if you want to avoid that, all you have to pay is this $200. dollar fee, and your computer will be unlocked, and all criminal proceedings against you will be stopped. It doesn't demand too much money as a ransom fee. Just enough to be worth doing, but not too much that people wouldn't or couldn't pay for it. Bitcoin was around then, the cryptocurrency, but it was only 2012, so it was only like a few years since Bitcoin was created. And while Bitcoin wasn't quite popular yet, and the prices were fluctuating a lot, people just weren't tech savvy enough to figure out how to buy Bitcoin and send it. So the solution was green dot money pack prepaid cards. These aren't linked to a bank account, and each card comes with a unique 14-digit number. Once a card has been loaded with cash, you can give that number to anyone, and they'll have immediate access to those funds. The US is the world's biggest user of these cards. You can buy them at Walmart, CVS, Walgreens, all sorts of big retailers, and cash onto it. It costs $6, and you can deposit up to $500 on this card. At the time, it was the ideal method for anonymous internet criminals to accept money from their victims. The Reviton ransom screen gave the user details and instructions on how to pay their fee. Step one, take cash to one of these retail locations. Step two, pick up a money pack, and buy it with cash at the register. Step three, come back and enter the money pack code into the code section on this message screen, and then click submit. That's simple. Rippling's paid ads to get traffic to a site was working. People were getting their computers locked, and they were paying to have it unlocked. Money started to come in for Zane. This episode is sponsored by Rippling. Let's face it, any AI can give you business insights, but Rippling gives you AI that takes action across your global workforce. So what makes them different? Rippling AI is built on your live global workforce data. It's one platform giving you one unified source of truth, with HR, IT, and finance connected from day one. This means they can operate with the full context of your live business, surfacing insights and taking action using your org chart and comp history and device inventory even tenure and so much more. This means you can ask Rippling AI something like, who are my top performers this year? And instantly receive a report supported by your data. You can take this report and suggest a retention strategy turning insight into action. Don't settle for AI that's all talk. Head to rippling.ai-slash-darknet and get the only AI built to give you full visibility across your business and take complex actions across your entire organization. That's Rippling, spelled R-I-P-P-L-I-N-G. Rippling.ai-slash-darknet. Sign up for exclusive access today. But the next challenge was to get the cash and to make sure his Russian associates got their share. And it's not so easy to move a lot of money around as a criminal and not be caught by the police. Zayn would collect the money and then use Liberty Reserve to transfer it to his Russian associates. But he needed some help to do this. Liberty Reserve was the kind of like the shady cousin of PayPal. It's the black sheep of digital currency family and one that was favored by a lot of cyber criminals. An account at Liberty Reserve didn't ask you for your real credentials or proof or identity or anything in order to transfer money. In fact, it didn't even have a full license to be operating as a funds transfer business. Something which would later catch up with its founder. Someone who wanted to loan your money quickly and privately and online knew this was a perfect setup. Zayn was the distributor of the malware and this ran some scam. But to launder the funds and get access to the money, he needed a middleman. That's where Raymond came in. His from Maple Valley in Washington is 35 years old in 2012. He was a student at Florida International University and his role was to cash the ransomware payments from the money pack cards and then he'd convert the cash to Liberty Reserve, transfer the money to Zayn and keep a little bit for himself. The two got their routine polished pretty quickly. Zayn opens multiple accounts and prepaid cards using more fake identifications provided by his Russian contacts and he gives these accounts to Raymond. Raymond uses the money pack codes for each ransom payment. He logs into his money pack account, uses the codes to transfer the ransom to a fraudulent account. Now, there are limits to the number of transactions and amounts of money that can be deposited through money pack. Deposits of up to $1,000 within a 24-hour period seems to have been the standard allowance. Raymond most likely had multiple money pack accounts, all in fake names, so that he could avoid hitting these limits. Once he transferred the money into the accounts that Zayn gave him, he could go and withdraw the money from multiple ATMs in different locations. Then he'd send it to Zayn through Liberty Reserve. To open an account at Liberty Reserve, it was simple as name and email address and you need to convert your criminally obtained cash so you buy what they call Liberty Reserve dollars with cash and that transforms your ransom cash into digital currency for a fee of about 5%. And to buy Liberty dollars, Raymond would have to go through an exchanger, someone located in a completely different country who could purchase Liberty dollars in bulk. Liberty Reserve itself had no identification details for the people who held accounts there. They only had that name and email address that used to open the account. All the transfers from cash to Liberty Reserve and Liberty dollars back to cash were done through these middleman exchanges and technically entirely outside of Liberty Reserve itself. All this is a complicated and technical way just to get clean cash that doesn't have a criminal trail, but it was working for Zayn and Raymond and the Russian coders. Zayn, back in London, received about 70% of the ransom payments that was his cut from this operation. Pretty good. Money was rolling in nicely at this point and the more ads he bought on those porn sites, the more traffic he'd get to his websites, which resulted in more people being hit with ransomware, which meant more people paying to remove it. He was basically trading nickels for dimes. The plan was working. He was still a student at City University living at home with his parents. He didn't have any paid employment. He didn't have any legitimate income, but he was spending a lot of money that he was making through these scams. He bought a 5,000 British pound watch. He stayed in posh hotels and he partied with prostitutes. He was using drugs and gambling a lot. He was reported to have spent 70,000 pounds in one London casino within a ten-month time frame. I wonder what he was telling his friends and family and where he was getting all this money from? But the whole malware as a business supply chain is fascinating to me. You've got one team working to create the Angler exploit and they're arming it with the Reviton ransomware, which was made by a completely different group of people. And then Zayn is there deploying it to the world to infect as many people as he could. And though when the money comes in, Raymond over in Florida is laundering it and sending it back to Zayn. It's impressive how many things have to go on here for this operation to work. Around this time, police in Spain began receiving hundreds of complaints of ransomware viruses. And a bunch of other people were investigating this too. The Trend Micro-E Crimes Unit, the European Cybercrime Center at Europool, the Spanish Police, and Interpol all coordinated to help each other try to figure out who was behind this. This information sharing allowed them to build up a pretty good picture of how the gang network was structured, including how they did traffic redirection and set up their command and control servers. Under code name, Operation Ransom, a 27-year-old Russian man was arrested in December 2012 while he was on holiday apparently in Dubai. But it was discovered that he was the head of a Spanish gang. A few months later, 10 other people were arrested during six raids in Malaga, Spain. But this group wasn't the one Zayn was connected to. This was the group responsible for making the Reviton ransomware. And the police tracked them down brought their whole operation to a crumble. Seven Russians, two Georgians and two Ukrainians were arrested. Police were able to seize a lot of computers and equipment and credit cards that were used in all these ransomware attacks and for laundering the money. The police believed this gang was collecting more than 1 million euros a year. And there were more than 1200 reported cases of ransomware scams just in Spain since May 2011. But while the group who created Reviton was arrested, Reviton Software itself was in the hands of criminals like Zayn to keep infecting people with it and use it. So while this was a big success for the Spanish police to cut down on a lot of it, it didn't affect Zayn at all. Three months later in May 2013, US government shut down Liberty Reserve. Suspected of laundering more than six billion dollars in criminal proceeds had been under investigation for a while. Its owner Arthur Budovsky was a shady character who'd been dodging the law for years. And in 2011, he was told he needed the appropriate license to be running a money transmitting business. But when his application failed, he simply moved his business to Costa Rica. For two years, his operations were under police investigations with his funds being seized multiple times. But by the end of 2013, Arthur was in custody, along with seven of his employees and Liberty Reserve had been officially seized and shut down. Today, we announced charges in what may be the largest international money laundering case ever brought by the United States. Specifically, we unsealed charges against Liberty Reserve and seven of its principals and employees, who for years have operated one of the world's most widely used digital currencies. That's Preet Bharara, the US attorney for New York. Liberty Reserve was a key part of the chain for Zayn and Raymond and the Russian crime group behind them. Without the ability to convert the ransom payments through Liberty Reserve, they were going to have a problem. Liberty Reserve was intentionally created and structured to facilitate criminal activity. It was essentially a black market bank. When Liberty Reserve was taken down, everyone who had Liberty dollars in their accounts just vanished and lost it immediately. Those Liberty dollars were gone, no longer available. Whatever value they represented in cash had now been lost overnight. But now that the website was in the hands of the authorities, investigators started looking into who the users were for the site. Zayn kept doing this, but it looks like this is where Raymond's involvement came to an end. Raymond actually went on to secure a job as a network engineer at Microsoft. And Microsoft had no knowledge of what Raymond was up to in the previous years. To continue, Zayn simply switched to a different cryptocurrency platform. But the fall of Liberty Reserve highlighted his name to the investigating authorities, and much of the profit side of his scam was uncovered in the following years from Liberty data. The authorities had followed the strings and were piecing together exactly what Zayn had been up to. Zayn continued to buy adverts based. Some advertising companies began getting suspicious of him. They would challenge him and question him. And what Zayn would do in response? He tried to manipulate and even threaten the ad agencies. He told the director of one of the companies based in Canada, quote, really, it's better if we work together. We can make some serious money together. It's my way or no way. The king is back. End quote. When you didn't get the response he wanted, he followed up with another threat. Quote, I'll first kill your server and then I'll send child porn spam abuses to you. End quote. Zayn then launched a revenge, distributed denial of service attack on these advertising sites that would host his ads. The purpose of the DDoS attack was to make the target's website unavailable, essentially take it down. It overwhelmed that website and made a crash, making it unavailable for website users and therefore customers of the company. Zayn used his methods of attack as revenge, with simple retaliation. You question me, you don't want to come on board with me? How dare you? I'll make you pay. Zayn was to disrupt the business of those agencies and if he crashes the website, paying customers can't go to them and use their website to purchase ad space. It's the core of their business. The company was losing tons of money for every second that ads weren't being served. Zayn then launched more denial of service attacks against the websites that were questioning him. Again, these were against the advertising companies who tried to stop what he was doing. The DDoS attacks cost these businesses at least 500,000 pounds in lost ads and incident response costs. One of the ad agencies getting hit with this attack reported Zayn to the police. The police were dispatched to Zayn's home and arrested him in July 2014. But he was released a few days later with no charges because of lack of evidence. Zayn thought he outsmarted the police, but little did he know the National Crime Agency Cybercrime Unit were now investigating him fully. The fall of Liberty Reserve wasn't the only events across Zayn's active ransomware period that interfered with his operations. In 2016, 86 raids in Russia arrested more than 50 individuals involved in the Lurk cyber attack and Russian banks. Lurk was malware that mimicked the online banking app for Russian's biggest bank, Spurbank. It's estimated the gang behind Lurk stole 45 million dollars from Russian financial institutions in just under two years. In mid 2016, Angler was at its peak use, estimated to be behind 40% of all exploit-kid infections. By this time, Angler was being rented out by the crime group who owned it. Anyone willing to pay could get a version of it and use it however they wished. And there were quite a few people using this Angler kit to conduct these ransomware attacks. Zayn wasn't the only one. This spread the kit around the globe and was being operated by hundreds of different hackers. In the money generated, researchers at Cisco Talos believed the Angler ransomware was making around $60 million a year for hackers. And Cisco Talos Research Group looked into this a little further and found links between Angler and Lurk. And it's possible that in the crackdown of Lurk, they also caught some of the Angler hackers too. Something that would have had an impact on the ransomware scam, Zayn was spearheading from the UK. In early 2017, the National Crime Agency in the UK had collected enough evidence from the Liberty Reserve servers to build a case against Zayn. The police once again went to Zayn's house and arrested him. Police seized Zayn's MacBook Pro and found logs, records, and data. And this tied him to the scam and that he was working with the Russian creators of Angler. Over 3,000 chat locks and almost 1 million images were stored. The computer was encrypted and was running both Windows and Mac OS. Zayn had created partitions with encrypted virtual machines, remote servers, and remote dust tops. He hid things pretty well, but this was the NCA and it's 2017. They have a whole digital forensic team who can comb through everything to gather evidence. Part of Zayn's downfall was copies of the control dashboard that he was using. One of the cool things about Angler and Reviton was that it had these really cool dashboards that showed you how many infections there were and where the infections were and who paid and all that stuff. And this was present on his laptop and he was able to log in to it. One screenshot showed that Zayn had received $14,000 in ransom payments for just July of 2014. Multiple financial accounts were found that linked Zayn to using different cryptocurrencies overseas. In February 2017, he was charged with blackmail, fraud, and computer misuse. When he was questioned by the police, Zayn told them that he was not involved with the scam and he had been hacked, but the digital friend's 16 was able to disprove this by collecting data on his computer. The NCA have provided some example calculations to demonstrate just how big this operation was. They estimate that one malware infection advert showed on 21 million web browsers each month with Angler being downloaded on approximately 16,000 computers. Remember this is one advert in one month. From that, they estimated that 5%, so about 800 of these computers didn't have up to date antivirus and Angler could exploit the holes in their systems and deploy the ransomware. How many individuals paid up? It's almost impossible to know, but a few research security reports suggest that the average is 40% of business ransomware victims do pay the ransom. So let's do some math here. The individual people who were hit by the ransomware didn't have IT departments to turn to. They didn't have people on hand to advise them if this was a scam or real. I doubt most people told anyone. And if they did, they'd have to say they were on a porn site when this came up, which is embarrassing. Not something that many are going to want to admit to. So I think the percentage of individuals who paid up in this scam is way higher than 40%. But let's go low. Let's say only 10% of the 800 users that were hit with the Reviton ransomware screen actually paid the ransom. So that's 80 victims paying up at $200 each. That makes Zane $16,000 a month. And with multiple adverts running per month, you can multiply these figures considerably. There were costs involved with this scam, though. It wasn't all profit making. Zane had to purchase the web traffic and bid for advert slots. And Raymond had to be paid to launder the money and he had to pay exchange fees and transfer fees. And of course, not all the profits went to Zane. The Russians would take some of the cut to you. The NCA had said across the five-year span of the operation, Zane moved at least $5 million using multiple cryptocurrency platforms and online accounts. His personal profits, they say, were almost $900,000 by the time of his arrest in 2017. Meanwhile, in the southern district courts of Florida, in March 2018, Raymond was indicted and charged with conspiracy to commit money laundering. Raymond had been linked to the money-packed ransom payments and transfers through Liberty Reserve and his online username was Mike Roland. He was charged that between October 2012 and March 2013, he was involved in laundering the money obtained by the Reviton ransom scam. And it was actually a failed transfer of $840 between two Liberty Reserve accounts that gave him away. Prosecutors estimated that in the span of one year, Raymond moved about $93,000 collected from these ransomware payments. Raymond went to court and was found guilty. And the judge sentenced him to 18 months in jail with three years' supervised release. And he accepted a plea deal to have one of these charges dropped, and Microsoft somehow unwittingly found themselves dragged into this case after they employed Raymond. But unsurprisingly, they didn't make any official comments on this. Zane's trial in the UK was scheduled for February 2018, but it was cancelled when Zane was sectioned under the Mental Health Act. The details are unclear here, something like Zane had been put in a hospital and London for treatment. But while there, in hospital, digital forensic showed he was still conducting ransomware scams and laundering money using the hospital's Wi-Fi. So he was re-arrested again and put back in jail. And these further charges prompted a change in plea from Zane. He now pled guilty to 11 charges in total. Acquisition used her possession of criminal property, three counts of blackmail, three counts of fraud by false representation and four counts of unauthorized acts with intent to impair the operations of a computer or creating risk of serious damage. On April 9, 2019, Zane Kesar was sentenced to six years and five months at the Kingston County Court. The judge told him that his case and his cyber attacks were so extensive, there had not been a comparable case found. What Zane did could be classified as a common scam going around now, called sex extortion. And these are growing in popularity, they're so successful that criminals don't even need to put ransomware on your computer. Sometimes an email is good enough. I mean, imagine if you got an email that said, hey, I know you've been going to porn sites and I'm a hacker and I secretly recorded you masturbating over the webcam, send me Bitcoin or I'm gonna tell your family and boss. Emails like this are becoming common. I got one the other day and I traced it back to a guest blog post I wrote on a website a while back and it had my email address posted there and these scammers scraped my email off that website and sent me this email expecting me to pay money. These emails are scary and it's hard to ask for help or know what to do. I'm pretty sure most of them are scams though and some will try to show you proof by showing you your password, but my darknet buyers listeners are savvy enough to know that there are tons of breaches going on all over the world and your password is probably out there on the darknet along with your email. So just having that really isn't proof of anything and without proof of anything that's actually embarrassing or any evidence, what are they really holding ransom? Zing could have used his skills for good. He could have been a white hat hacker. He was obviously very technically skilled and good at advertising. He could have defended companies against threats and hacks like this. He could have had a respectable career but instead he chose this route. He allowed his greed and ego to grow with him which led him straight to the arms of the NCA and FBI. Although he'll most likely get out of jail in three years, he will probably have a hard time lending a good job after that. If Zing is released in prison in three years time, he'll be 27 years old then. I'll have blackmail, fraud, money laundering, distribution of ransomware and hacker as labels that will follow him from now on. All for a few years of free money was it worth it? Only Zing can answer that. You've been listening to Darknet Diaries. Hey, if you didn't notice by now, this show has a whole new logo, new artwork, new website, everything. Check it out at darknetdiaries.com and if you head over there you can also buy shirts and stickers if that's your sort of thing and I hope that is your sort of thing. This episode was created by me, the Zedabyte man, Jack Recyder. Research and writing helped this episode was by Fiona Guy, editing by the dark-haired Damien and the theme music was created by the Trebley talented breakmaster cylinder. See you."
+}

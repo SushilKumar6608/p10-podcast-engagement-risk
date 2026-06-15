@@ -1,0 +1,1288 @@
+{
+  "language": "en",
+  "language_probability": 0.951,
+  "duration_sec": 1698.87,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.88,
+      "text": "Hi, I'm Neera Scrum, Madison Wisconsin. I would like to share my subscription for NY Times"
+    },
+    {
+      "start": 6.88,
+      "end": 12.48,
+      "text": "with my family members. I should be able to share recipes from NYT cooking and wire cultural"
+    },
+    {
+      "start": 12.48,
+      "end": 17.6,
+      "text": "articles for athletic articles. We are a family of four. I would like them to have access to"
+    },
+    {
+      "start": 17.6,
+      "end": 23.76,
+      "text": "the subscription too. Thank you. Neeraj, we heard you. It's why we created the New York Times family"
+    },
+    {
+      "start": 23.76,
+      "end": 29.04,
+      "text": "subscription. One subscription up to four separate logins for anyone in your life. Find out more"
+    },
+    {
+      "start": 29.04,
+      "end": 37.04,
+      "text": "at nytimes.com slash family. Hey there, it's Rachel. I want to take a quick second to tell you"
+    },
+    {
+      "start": 37.04,
+      "end": 41.2,
+      "text": "about a fun little project that we're working on here at the daily. It's something that we'll"
+    },
+    {
+      "start": 41.2,
+      "end": 46.08,
+      "text": "share later on as a bonus episode for New York Times subscribers, and the idea is really simple."
+    },
+    {
+      "start": 46.72,
+      "end": 52.0,
+      "text": "We want to talk to our fascinating, incredible colleagues here at the New York Times about who they"
+    },
+    {
+      "start": 52.0,
+      "end": 58.32,
+      "text": "are and how they do their jobs. And as part of that, we want to take questions from you, our listeners."
+    },
+    {
+      "start": 59.28,
+      "end": 64.88,
+      "text": "We're going to start with games, wordal connections, the crossword. The things so many of us do"
+    },
+    {
+      "start": 64.88,
+      "end": 70.96,
+      "text": "every single day. We're starting with the actual people who actually make those games. So what are your"
+    },
+    {
+      "start": 70.96,
+      "end": 75.36,
+      "text": "questions? Do you want to know what the wordal editor thinks of your starting word? Do you want to"
+    },
+    {
+      "start": 75.36,
+      "end": 79.76,
+      "text": "know how they come up with a new game? Do you want to know if they ever cheat? Whatever your"
+    },
+    {
+      "start": 79.76,
+      "end": 85.04,
+      "text": "question is, you can send it to us by recording a voice memo and emailing it to daily subscribers"
+    },
+    {
+      "start": 85.04,
+      "end": 94.24,
+      "text": "at nytimes.com. Okay, here's the show. From The New York Times, I'm Rachel Abrams, and this is The Daily."
+    },
+    {
+      "start": 102.4,
+      "end": 107.2,
+      "text": "The Supreme Court has cleared the way for President Trump to remake American government,"
+    },
+    {
+      "start": 107.28,
+      "end": 113.04,
+      "text": "citing with the President over and over again. But many of these rulings lack something fundamental."
+    },
+    {
+      "start": 113.68,
+      "end": 119.12,
+      "text": "An explanation for why the most important judges in the country came to their decision."
+    },
+    {
+      "start": 120.72,
+      "end": 126.32,
+      "text": "Today, my colleague Adam Lipteck explains why the rise of the so-called shadowdocket"
+    },
+    {
+      "start": 126.4,
+      "end": 131.12,
+      "text": "has sown confusion, and in some cases frustration in courts around the country."
+    },
+    {
+      "start": 136.8,
+      "end": 138.56,
+      "text": "It's Monday, September 15th."
+    },
+    {
+      "start": 143.6,
+      "end": 148.72,
+      "text": "Adam, I think that when most people think of the Supreme Court, they imagine oral arguments,"
+    },
+    {
+      "start": 148.72,
+      "end": 153.44,
+      "text": "and lawyers standing in front of justices making impassioned cases for their clients,"
+    },
+    {
+      "start": 153.52,
+      "end": 157.84,
+      "text": "and then the justices asking questions and writing these lengthy opinions into sense."
+    },
+    {
+      "start": 158.4,
+      "end": 163.68,
+      "text": "But you recently wrote about how there's been this flurry of cases recently that are kind of"
+    },
+    {
+      "start": 163.68,
+      "end": 168.4,
+      "text": "the exact opposite of everything I just described, which felt a little bit surprising."
+    },
+    {
+      "start": 168.4,
+      "end": 173.04,
+      "text": "And I wondered if you could just start off by telling us what has been going on at the Supreme Court lately."
+    },
+    {
+      "start": 174.0,
+      "end": 179.68,
+      "text": "So the Supreme Court is operating these days on two tracks. One of those tracks, the one you refer"
+    },
+    {
+      "start": 179.68,
+      "end": 185.76,
+      "text": "to Rachel, is the merit stocket. On the merit stocket, people ask the Supreme Court to hear a case."
+    },
+    {
+      "start": 185.76,
+      "end": 192.88,
+      "text": "If it does, it hears oral arguments, the justices meet, vote, deliberate, exchange drafts."
+    },
+    {
+      "start": 193.68,
+      "end": 201.04,
+      "text": "And about 60 times a year, they issue long, involved, considered decisions, majority opinions,"
+    },
+    {
+      "start": 201.04,
+      "end": 205.44,
+      "text": "dissenting opinions, often 100 pages or more. And that's what we're used to."
+    },
+    {
+      "start": 206.4,
+      "end": 215.2,
+      "text": "Now, at the same time, on a separate track, there's the so-called, and people use different names for this,"
+    },
+    {
+      "start": 215.2,
+      "end": 222.64,
+      "text": "there's the shadow docket, or the emergency docket, or lately some justices have been calling it the interim docket."
+    },
+    {
+      "start": 222.64,
+      "end": 228.48,
+      "text": "But the short of it is that this happens really fast. Parties race through the court."
+    },
+    {
+      "start": 228.48,
+      "end": 234.72,
+      "text": "They submit only very thin briefs. There's no oral argument. And in a matter of weeks, the court"
+    },
+    {
+      "start": 235.28,
+      "end": 242.48,
+      "text": "issues orders, deciding consequential matters in a way that will last a year or two"
+    },
+    {
+      "start": 243.36,
+      "end": 249.2,
+      "text": "in a very tourist opinion. And this different procedure has really accelerated in the second"
+    },
+    {
+      "start": 249.2,
+      "end": 255.92,
+      "text": "Trump administration, which has run to the court maybe 24 times already in its first seven or eight"
+    },
+    {
+      "start": 255.92,
+      "end": 262.96,
+      "text": "months in office. That's a larger number than the Biden administration did over four years."
+    },
+    {
+      "start": 263.76,
+      "end": 270.48,
+      "text": "It's a much larger number than the Obama and George W. Bush administrations combined."
+    },
+    {
+      "start": 270.48,
+      "end": 273.92,
+      "text": "So order of magnitude, we're in a different area. Wow."
+    },
+    {
+      "start": 276.24,
+      "end": 284.48,
+      "text": "And also the subject matter of these applications is really consequential. And the court has"
+    },
+    {
+      "start": 284.48,
+      "end": 292.88,
+      "text": "green-lighted immigration stops in LA, canceling NIH grants, firing thousands of federal workers,"
+    },
+    {
+      "start": 293.6,
+      "end": 298.96,
+      "text": "discharging transgender service members. It's essentially the entire Trump agenda."
+    },
+    {
+      "start": 299.68,
+      "end": 304.96,
+      "text": "Okay. That helps me understand why something that I don't think I've really heard about before"
+    },
+    {
+      "start": 304.96,
+      "end": 309.52,
+      "text": "this week. Suddenly, it feels as though I'm hearing about it everywhere. So can you just explain"
+    },
+    {
+      "start": 310.32,
+      "end": 317.52,
+      "text": "what is this? How does it work? So here's how these cases typically arise. A president say president"
+    },
+    {
+      "start": 317.52,
+      "end": 323.2,
+      "text": "Trump issues an executive order setting out some bold piece of his agenda, some program"
+    },
+    {
+      "start": 324.08,
+      "end": 330.72,
+      "text": "that gets challenged in court. And a federal district court judge says, I don't know yet,"
+    },
+    {
+      "start": 330.72,
+      "end": 334.32,
+      "text": "I haven't had a chance to look at all the evidence. I don't know yet whether it's lawful or not."
+    },
+    {
+      "start": 334.88,
+      "end": 341.44,
+      "text": "But I'm going to maintain the status quo. And the status quo is we didn't have this program yesterday."
+    },
+    {
+      "start": 341.44,
+      "end": 347.84,
+      "text": "Let's not have it today either. And I'm going to block this program for now while the case"
+    },
+    {
+      "start": 347.84,
+      "end": 353.2,
+      "text": "goes forward because I think it might not be lawful. The administration doesn't like that answer."
+    },
+    {
+      "start": 353.2,
+      "end": 359.6,
+      "text": "And they'll go to an appeal court and say, would you pause this ruling because we think this"
+    },
+    {
+      "start": 359.6,
+      "end": 365.76,
+      "text": "ruling is wrong? The appeal court might well say, no, it's okay with us. Then within days it"
+    },
+    {
+      "start": 365.76,
+      "end": 373.04,
+      "text": "goes to the Supreme Court. And the Supreme Court is asked to pause that ruling blocking the initiative,"
+    },
+    {
+      "start": 373.04,
+      "end": 377.84,
+      "text": "not to rule on its ultimate lawfulness, just to say whether it can be in place or not."
+    },
+    {
+      "start": 378.64,
+      "end": 384.88,
+      "text": "And the court does that very fast, generally without in-person deliberation among the"
+    },
+    {
+      "start": 384.88,
+      "end": 392.16,
+      "text": "justices kind of shooting from the hip. And importantly, issues orders that contain either very"
+    },
+    {
+      "start": 392.16,
+      "end": 398.08,
+      "text": "little reasoning, a paragraph or two. Or quite often, no reasoning at all. It just says yay or"
+    },
+    {
+      "start": 398.08,
+      "end": 403.68,
+      "text": "nay. And you don't know why. So it basically sounds like this is a process that allows decisions"
+    },
+    {
+      "start": 403.68,
+      "end": 410.08,
+      "text": "to both get expedited. And also does not provide a lot of transparency into why they're made."
+    },
+    {
+      "start": 410.8,
+      "end": 413.52,
+      "text": "Why has this procedure become more popular recently?"
+    },
+    {
+      "start": 414.32,
+      "end": 420.88,
+      "text": "I mean, the basic answer is that presidents of both parties have been increasingly aggressive"
+    },
+    {
+      "start": 420.88,
+      "end": 427.2,
+      "text": "in trying to do stuff by executive order. And that gives rise kind of his night follows day"
+    },
+    {
+      "start": 427.2,
+      "end": 433.6,
+      "text": "to court challenges, to court rulings, to initiatives being blocked. And the Supreme Court"
+    },
+    {
+      "start": 433.6,
+      "end": 439.28,
+      "text": "being asked to weigh in on really short notice. And I should say that this acceleration,"
+    },
+    {
+      "start": 439.28,
+      "end": 445.92,
+      "text": "this uptake is exploded in the second Trump administration. And the administration thought"
+    },
+    {
+      "start": 446.56,
+      "end": 452.88,
+      "text": "that the Supreme Court will generally be sympathetic to them, either because it's a six-three"
+    },
+    {
+      "start": 452.88,
+      "end": 458.88,
+      "text": "Republican appointee majority that might be inclined to be sympathetic to a Republican president"
+    },
+    {
+      "start": 458.88,
+      "end": 466.72,
+      "text": "or a court that in general differs to executive power of presidents of either party. But the Trump"
+    },
+    {
+      "start": 466.72,
+      "end": 473.6,
+      "text": "administration has gone to the Supreme Court over and over again in the knowledge that they are"
+    },
+    {
+      "start": 473.6,
+      "end": 478.56,
+      "text": "quite likely to succeed and they have been. So what it sounds like is that the Trump administration"
+    },
+    {
+      "start": 478.56,
+      "end": 484.08,
+      "text": "has basically figured out that this is an effective strategy to execute their agenda quickly."
+    },
+    {
+      "start": 484.08,
+      "end": 488.56,
+      "text": "And they have been proven right in the many decisions that we've seen handed down so far this year."
+    },
+    {
+      "start": 489.28,
+      "end": 493.68,
+      "text": "But I feel like a lot of people listening might be thinking like, wait a minute, don't the Supreme"
+    },
+    {
+      "start": 493.68,
+      "end": 498.24,
+      "text": "Court justices typically vote along party lines? There's a reason we call them conservatives or"
+    },
+    {
+      "start": 499.04,
+      "end": 505.84,
+      "text": "liberal justices, right? There is an element of politics in Supreme Court judging. But in argued"
+    },
+    {
+      "start": 505.84,
+      "end": 512.24,
+      "text": "cases on the so-called merit-stocked, they're unanimous like 40% of the time. The number of cases"
+    },
+    {
+      "start": 512.24,
+      "end": 519.44,
+      "text": "that break strictly along the six-three line is like a large handful. And unusual alliances and"
+    },
+    {
+      "start": 519.44,
+      "end": 524.64,
+      "text": "weird permutations and strange bedfellows are not uncommon on the merit-stocked. So like in the"
+    },
+    {
+      "start": 524.64,
+      "end": 530.48,
+      "text": "normal course of business, you do see more agreement among the conservative and the liberal justices."
+    },
+    {
+      "start": 531.12,
+      "end": 538.08,
+      "text": "Yes, but when we looked recently at just these emergency applications in the last two administrations,"
+    },
+    {
+      "start": 539.04,
+      "end": 545.52,
+      "text": "the picture is quite different. There's a lot more partisan voting. There are essentially no"
+    },
+    {
+      "start": 545.52,
+      "end": 553.2,
+      "text": "strange bedfellows. The Biden administration did win a slight majority of its emergency"
+    },
+    {
+      "start": 553.2,
+      "end": 561.52,
+      "text": "applications by 53%. The Trump administration far more successful at 84%. But I don't think those are"
+    },
+    {
+      "start": 561.52,
+      "end": 567.44,
+      "text": "the most interesting numbers. The most interesting numbers are when you look at the voting records of"
+    },
+    {
+      "start": 567.44,
+      "end": 574.56,
+      "text": "individual justices. And the right side of the court and the left side of the court are both"
+    },
+    {
+      "start": 575.2,
+      "end": 580.96,
+      "text": "completely playing the type. So Justice Alito may well be the most conservative member of the"
+    },
+    {
+      "start": 580.96,
+      "end": 590.56,
+      "text": "court voted for President Trump 95% of the time and President Biden 18% of the time. That is a"
+    },
+    {
+      "start": 590.56,
+      "end": 598.16,
+      "text": "77% point gap. I did that math because when you look at justices so-to-my-or and Fatangie Brown"
+    },
+    {
+      "start": 598.24,
+      "end": 605.44,
+      "text": "Jackson, probably the two most liberal members of the court, they also have a 77% point gap"
+    },
+    {
+      "start": 605.44,
+      "end": 611.52,
+      "text": "but going in the other direction. Now, this is not completely apples to apples. They're not"
+    },
+    {
+      "start": 611.52,
+      "end": 617.76,
+      "text": "the same cases. They're different legal issues. But in a sense, not. In a sense, it's the same"
+    },
+    {
+      "start": 617.76,
+      "end": 624.16,
+      "text": "fundamental legal issue. How much difference do you give the president? And how do you calculate"
+    },
+    {
+      "start": 624.16,
+      "end": 632.48,
+      "text": "whether leaving a program in place causes harm to one side or the other? That's the basic question"
+    },
+    {
+      "start": 632.48,
+      "end": 638.08,
+      "text": "in all of these emergency applications. And the justices I just mentioned come to very different"
+    },
+    {
+      "start": 638.08,
+      "end": 646.16,
+      "text": "conclusions. If not based on at least correlated to the president who they might be thought to like"
+    },
+    {
+      "start": 646.16,
+      "end": 651.6,
+      "text": "or dislike. Why do you think we see so much more partisanship in these emergency decisions?"
+    },
+    {
+      "start": 652.48,
+      "end": 657.52,
+      "text": "I think the justices themselves will say they don't do their best work on short notice"
+    },
+    {
+      "start": 658.24,
+      "end": 667.44,
+      "text": "that long consideration of briefs and arguments and deliberations helps them understand the issues"
+    },
+    {
+      "start": 667.44,
+      "end": 673.68,
+      "text": "find consensus. Find common ground. Find common ground. Find ways to rule maybe more narrowly"
+    },
+    {
+      "start": 674.48,
+      "end": 682.32,
+      "text": "but with a greater majority. When you're operating at this speed, things other than the law may take"
+    },
+    {
+      "start": 682.32,
+      "end": 688.4,
+      "text": "a greater role. Now, the justices will say, well, that's why we don't write anything because we"
+    },
+    {
+      "start": 688.4,
+      "end": 691.84,
+      "text": "don't want to be locked in because we haven't thought it through completely because we're being"
+    },
+    {
+      "start": 691.84,
+      "end": 698.88,
+      "text": "required to give a quick answer. And we will defer to another day the chance to give a more"
+    },
+    {
+      "start": 698.88,
+      "end": 705.2,
+      "text": "considered answer. And they say that if you were to write something now, you'd be locked in"
+    },
+    {
+      "start": 706.0,
+      "end": 709.92,
+      "text": "and it would be harder for you to come to a different conclusion later."
+    },
+    {
+      "start": 712.4,
+      "end": 721.36,
+      "text": "But the rise of this procedure, the rise of emergency orders, has real consequences for the work"
+    },
+    {
+      "start": 721.36,
+      "end": 729.84,
+      "text": "of the Supreme Court and is causing some real chaos in the legal system itself."
+    },
+    {
+      "start": 739.36,
+      "end": 748.08,
+      "text": "We'll be right back."
+    },
+    {
+      "start": 751.92,
+      "end": 755.76,
+      "text": "I'm opening up crossplay. I've been playing against Dan. My colleague gets a New York Times."
+    },
+    {
+      "start": 755.76,
+      "end": 761.6,
+      "text": "I'm going to play stoop STUPE across the trick board multiplier square. Cats played another move."
+    },
+    {
+      "start": 762.56,
+      "end": 769.76,
+      "text": "And she did have an S. She played stoop for 36 points. I've got a Z which is 10 points. If I can put"
+    },
+    {
+      "start": 769.76,
+      "end": 776.56,
+      "text": "my X over there, I can make box. I have two A's in some T's. I'm guessing Tenga is not a word,"
+    },
+    {
+      "start": 776.56,
+      "end": 782.8,
+      "text": "let's see. Tenga is a word. Oh, don't know what Tenga means. So I'm going to press down on the word."
+    },
+    {
+      "start": 782.8,
+      "end": 787.36,
+      "text": "And oh, definition popped up, former monetary unit of Tajikistan. I mean,"
+    },
+    {
+      "start": 787.36,
+      "end": 791.52,
+      "text": "something every time I play this game. Even though I'm about 50 points ahead,"
+    },
+    {
+      "start": 791.52,
+      "end": 794.4,
+      "text": "one thing I've learned in crossplay is that the game is never over."
+    },
+    {
+      "start": 794.4,
+      "end": 799.68,
+      "text": "I just got a notification and Dan played his last turn. Let's see who won. It's so close,"
+    },
+    {
+      "start": 799.68,
+      "end": 805.92,
+      "text": "but I did win. New York Times game subscribers get full access to crossplay. Our first two player"
+    },
+    {
+      "start": 805.92,
+      "end": 809.68,
+      "text": "word game. Subscribe now for a special offer on all of our games."
+    },
+    {
+      "start": 813.36,
+      "end": 818.88,
+      "text": "Adam, I can imagine why these kinds of decisions might be sort of confusing because these orders,"
+    },
+    {
+      "start": 818.88,
+      "end": 824.16,
+      "text": "as you explained, are issued really, really quickly. And the Supreme Court isn't explaining itself"
+    },
+    {
+      "start": 824.16,
+      "end": 830.32,
+      "text": "in great detail. So I wonder if you could give an example of a case that would allow us to see"
+    },
+    {
+      "start": 830.32,
+      "end": 834.24,
+      "text": "kind of how that lack of explanation leads to this confusion in real time."
+    },
+    {
+      "start": 835.92,
+      "end": 842.64,
+      "text": "Well, just recently there was a challenge to the immigration crackdown in the Los Angeles area,"
+    },
+    {
+      "start": 843.36,
+      "end": 851.76,
+      "text": "where as you know, ice agents were stopping detaining lots of people. And Challengers said that"
+    },
+    {
+      "start": 851.76,
+      "end": 857.84,
+      "text": "violated the Fourth Amendment. They said it was indiscriminate racial profiling. And they persuaded"
+    },
+    {
+      "start": 857.84,
+      "end": 863.84,
+      "text": "a federal trial judge to issue an injunction that says, we're not saying you can't enforce"
+    },
+    {
+      "start": 863.84,
+      "end": 870.72,
+      "text": "immigration laws, but saying you can't rely on certain factors alone or in combination."
+    },
+    {
+      "start": 871.36,
+      "end": 875.92,
+      "text": "And those factors were someone's apparent ethnicity. You can't stop somebody just for looking"
+    },
+    {
+      "start": 875.92,
+      "end": 882.48,
+      "text": "Hispanic, whether they speak Spanish or accent in English, whether they're at a work site that you"
+    },
+    {
+      "start": 882.48,
+      "end": 889.04,
+      "text": "might associate with unauthorized immigrants, or the type of work people do, say landscaping or"
+    },
+    {
+      "start": 889.04,
+      "end": 896.16,
+      "text": "construction. And the Trump administration didn't like those restrictions. They go to the appeals"
+    },
+    {
+      "start": 896.16,
+      "end": 901.2,
+      "text": "court, the ninth circuit, the ninth circuit will pause it. And they go to the Supreme Court."
+    },
+    {
+      "start": 901.84,
+      "end": 909.04,
+      "text": "And the Supreme Court rules for the administration in a decision that contains precisely zero"
+    },
+    {
+      "start": 909.04,
+      "end": 914.8,
+      "text": "reasoning. Like nothing, they didn't explain any part of the decision. Yeah, we don't know"
+    },
+    {
+      "start": 914.8,
+      "end": 923.36,
+      "text": "whether it was because the party's challenging the order didn't have standing or whether the lower"
+    },
+    {
+      "start": 923.36,
+      "end": 929.52,
+      "text": "courts had ruled too broadly on immigration enforcement tactics. The majority gave no reasons."
+    },
+    {
+      "start": 930.24,
+      "end": 938.08,
+      "text": "All we know is the Supreme Court orders that in Los Angeles, at least, ICE agents are free to use"
+    },
+    {
+      "start": 938.08,
+      "end": 945.12,
+      "text": "these tactics to pick people up, at least for now. Does it apply elsewhere? We just don't know."
+    },
+    {
+      "start": 946.48,
+      "end": 950.56,
+      "text": "So in other words, and I think this gets at the confusion that you were talking about earlier,"
+    },
+    {
+      "start": 950.56,
+      "end": 956.72,
+      "text": "if you are, for example, a judge in Chicago and you're dealing with this exact same type of issue,"
+    },
+    {
+      "start": 956.72,
+      "end": 962.72,
+      "text": "whether or not law enforcement can racially profile, you don't know how the Supreme Court made"
+    },
+    {
+      "start": 962.72,
+      "end": 967.28,
+      "text": "its decision. So therefore, you don't understand what the actual precedent is and you are just"
+    },
+    {
+      "start": 967.28,
+      "end": 973.76,
+      "text": "basically guessing about whether or not your decision is an appropriate application of the Supreme"
+    },
+    {
+      "start": 973.76,
+      "end": 980.32,
+      "text": "Court's precedent. Right. I mean, one thing in this case in particular, was that the"
+    },
+    {
+      "start": 980.32,
+      "end": 987.36,
+      "text": "trial judge's ruling looked at four factors and said that you can't alone or in combination"
+    },
+    {
+      "start": 987.36,
+      "end": 993.68,
+      "text": "relying on only those factors stop somebody. Well, that raises a ton of questions."
+    },
+    {
+      "start": 994.48,
+      "end": 1001.2,
+      "text": "And the next judge may wonder, well, what about two or three of those factors or what about"
+    },
+    {
+      "start": 1001.2,
+      "end": 1007.76,
+      "text": "apparent ethnicity by itself? An ordinary marriage decision would methodically work through these"
+    },
+    {
+      "start": 1007.76,
+      "end": 1016.88,
+      "text": "issues and give litigants and judges real guidance about what the law is. Now, we haven't yet seen"
+    },
+    {
+      "start": 1017.44,
+      "end": 1024.56,
+      "text": "real life examples of lower courts grappling with the quite recent decision on immigration stops in"
+    },
+    {
+      "start": 1024.56,
+      "end": 1032.8,
+      "text": "LA. But in other cases, involving federal grants and whether the president can fire the leaders of"
+    },
+    {
+      "start": 1032.8,
+      "end": 1038.72,
+      "text": "independent agencies, whether he can deport people to South Sudan, those cases have caused actual"
+    },
+    {
+      "start": 1038.8,
+      "end": 1049.44,
+      "text": "judges to be actually confused. Justice Neil Gorsuch, actually last month in a case involving NIH"
+    },
+    {
+      "start": 1049.44,
+      "end": 1057.84,
+      "text": "grants, said that a federal judge in Boston had ignored the reasoning of a four-paragraph"
+    },
+    {
+      "start": 1057.84,
+      "end": 1064.72,
+      "text": "order in April in a different case and that he should have understood that even though that"
+    },
+    {
+      "start": 1064.72,
+      "end": 1070.08,
+      "text": "wasn't a ruling on the merits and whether it's just as Gorsuch said, it was only probabilistic"
+    },
+    {
+      "start": 1070.72,
+      "end": 1075.76,
+      "text": "that it still had presidential force and that judge had done something gravely wrong."
+    },
+    {
+      "start": 1076.48,
+      "end": 1084.4,
+      "text": "And that gave the judge William Young of the Federal District Court in Boston a real, I don't know"
+    },
+    {
+      "start": 1084.4,
+      "end": 1090.08,
+      "text": "what to call it. He actually went into a court hearing and it length apologized and said he"
+    },
+    {
+      "start": 1090.08,
+      "end": 1096.56,
+      "text": "didn't realize he had not meant to defy the Supreme Court that he was a Reagan appointee,"
+    },
+    {
+      "start": 1096.56,
+      "end": 1103.12,
+      "text": "said in his 40-some years on the bench. He's never tried to defy a higher court ruling,"
+    },
+    {
+      "start": 1103.12,
+      "end": 1108.08,
+      "text": "he is committed to president. He's like, I'm not a troublemaker. He just didn't know."
+    },
+    {
+      "start": 1110.0,
+      "end": 1116.72,
+      "text": "And this is not an isolated incident. Lots of judges are really struggling to figure out"
+    },
+    {
+      "start": 1117.68,
+      "end": 1121.6,
+      "text": "what kind of precedent a shadow-docket ruling represents."
+    },
+    {
+      "start": 1122.16,
+      "end": 1127.52,
+      "text": "The problem we have is the Supreme Court isn't given us opinions, it's given us signals."
+    },
+    {
+      "start": 1128.24,
+      "end": 1134.88,
+      "text": "Just last week, Federal Appeal Court judges in Virginia debated this in Open Court."
+    },
+    {
+      "start": 1134.88,
+      "end": 1143.28,
+      "text": "The Supreme Court's action must mean something, it doesn't do these things just for the kicks of it"
+    },
+    {
+      "start": 1143.44,
+      "end": 1149.28,
+      "text": "and we can't just blow past it. And you can hear them weighing on the one hand these orders"
+    },
+    {
+      "start": 1149.28,
+      "end": 1154.08,
+      "text": "are quite opaque. But I mean, I have to say, I kind of read the Supreme Court as telling us"
+    },
+    {
+      "start": 1154.96,
+      "end": 1160.56,
+      "text": "we are the ultimate deciders of the interim status of the case. How do we get around that here?"
+    },
+    {
+      "start": 1161.12,
+      "end": 1167.52,
+      "text": "On the other hand, they have an obligation to follow Supreme Court precedent if they can figure out"
+    },
+    {
+      "start": 1167.52,
+      "end": 1173.92,
+      "text": "what that precedent is. But they're telling us nothing. And so you had one judge really bristling"
+    },
+    {
+      "start": 1173.92,
+      "end": 1179.28,
+      "text": "at the Supreme Court for putting them in this position, for giving them so little details,"
+    },
+    {
+      "start": 1179.28,
+      "end": 1184.72,
+      "text": "so little guidance. We're out here flailing. We're just in the water thrown in the water."
+    },
+    {
+      "start": 1184.72,
+      "end": 1190.08,
+      "text": "Just giving some guidance. Yeah, I have no disagreement there. And I guess I think one of the previous"
+    },
+    {
+      "start": 1190.08,
+      "end": 1195.6,
+      "text": "recent times we've had you on the show was to discuss this growing tension between the lower courts"
+    },
+    {
+      "start": 1195.6,
+      "end": 1202.08,
+      "text": "and the Supreme courts. And this feels like a really clear example of how that tension is playing"
+    },
+    {
+      "start": 1202.08,
+      "end": 1209.04,
+      "text": "out in the open. Right. And in general, that is not the way the federal judicial system usually works."
+    },
+    {
+      "start": 1209.68,
+      "end": 1216.64,
+      "text": "There's great respect and admiration across the levels of the judicial system. And people know their"
+    },
+    {
+      "start": 1216.64,
+      "end": 1224.32,
+      "text": "roles. And this controversy disputes schism and out in the open is really unusual."
+    },
+    {
+      "start": 1225.52,
+      "end": 1231.12,
+      "text": "I guess one thing I'm wondering is it's clear why what you have outlined could be frustrating to"
+    },
+    {
+      "start": 1231.12,
+      "end": 1239.36,
+      "text": "a judge. But why should an average person care that this is going on? Well, if judges are confused,"
+    },
+    {
+      "start": 1239.36,
+      "end": 1244.8,
+      "text": "the people affected by these decisions are confused. And that's not a handful of people that"
+    },
+    {
+      "start": 1244.8,
+      "end": 1250.72,
+      "text": "thousands, maybe tens of thousands of federal workers. It's many hundreds of thousands of immigrants."
+    },
+    {
+      "start": 1251.44,
+      "end": 1258.48,
+      "text": "These are decisions that are not abstractions. They are real life, life altering decisions from the"
+    },
+    {
+      "start": 1258.48,
+      "end": 1264.16,
+      "text": "court. Given all of the confusion this is causing for people and for the lower courts,"
+    },
+    {
+      "start": 1264.16,
+      "end": 1270.32,
+      "text": "I just want to ask, is this the only mechanism by which these cases can be decided? Like, do they"
+    },
+    {
+      "start": 1270.32,
+      "end": 1276.0,
+      "text": "really have to be decided this quickly just because the government asks for them to be decided"
+    },
+    {
+      "start": 1276.0,
+      "end": 1280.16,
+      "text": "on this emergency basis? There is another way and the court has done this occasionally."
+    },
+    {
+      "start": 1281.04,
+      "end": 1286.24,
+      "text": "Instead of issuing an order based only on these thin stay application briefs,"
+    },
+    {
+      "start": 1287.04,
+      "end": 1292.48,
+      "text": "it could set the case down for argument. It could call for more briefs. If you do that pretty"
+    },
+    {
+      "start": 1292.48,
+      "end": 1299.6,
+      "text": "quickly. And maybe the answer is in these hard cases, rather than moving at lightning speed,"
+    },
+    {
+      "start": 1299.6,
+      "end": 1307.36,
+      "text": "slow it down a little bit and give a more conclusive answer after briefing argument deliberation."
+    },
+    {
+      "start": 1308.08,
+      "end": 1311.76,
+      "text": "The short answer is no. It does not have to be this way. There could actually be an in-between"
+    },
+    {
+      "start": 1311.76,
+      "end": 1320.96,
+      "text": "option. Yes, but what's more common is that these same cases in which the court has temporarily"
+    },
+    {
+      "start": 1320.96,
+      "end": 1328.48,
+      "text": "green-legged programs will come back to the court in due course in a year on the merits. And they'll"
+    },
+    {
+      "start": 1328.48,
+      "end": 1333.52,
+      "text": "set it down for real arguments. And they won't necessarily go the same way. In the Biden years,"
+    },
+    {
+      "start": 1333.52,
+      "end": 1341.6,
+      "text": "there were three instances where the court refused to lift injunctions blocking Biden programs,"
+    },
+    {
+      "start": 1341.6,
+      "end": 1348.16,
+      "text": "but ultimately ruled in favor of Biden. In the Trump scenario, it may be that when"
+    },
+    {
+      "start": 1348.16,
+      "end": 1353.92,
+      "text": "cases return to the court, Trump loses. But in the meantime, things will have happened."
+    },
+    {
+      "start": 1354.72,
+      "end": 1360.4,
+      "text": "If the court green lights lifting immigration protections for hundreds of thousands of people,"
+    },
+    {
+      "start": 1360.96,
+      "end": 1366.72,
+      "text": "some of those people will have been deported. If the court green lights firing thousands of"
+    },
+    {
+      "start": 1366.72,
+      "end": 1371.52,
+      "text": "federal workers, maybe someday they'll go, you know what? You shouldn't have fired them."
+    },
+    {
+      "start": 1371.52,
+      "end": 1374.64,
+      "text": "But they got fired nonetheless. They got deported nonetheless."
+    },
+    {
+      "start": 1374.64,
+      "end": 1379.44,
+      "text": "Right. So you can call these interim orders, provisional orders, temporary orders,"
+    },
+    {
+      "start": 1379.44,
+      "end": 1383.76,
+      "text": "but they have real-world immediate consequences that can't necessarily be undone."
+    },
+    {
+      "start": 1384.88,
+      "end": 1391.92,
+      "text": "I wonder how you think we should understand the moment that the court is now in in terms of whether"
+    },
+    {
+      "start": 1391.92,
+      "end": 1399.6,
+      "text": "what we are seeing represents a fundamentally different Supreme Court or a phase of the Supreme Court."
+    },
+    {
+      "start": 1401.36,
+      "end": 1408.48,
+      "text": "I think this could be a new normal with the court which has for centuries."
+    },
+    {
+      "start": 1409.52,
+      "end": 1416.88,
+      "text": "Operated in great deliberation. There are scattered around the Supreme Court grounds,"
+    },
+    {
+      "start": 1417.68,
+      "end": 1423.92,
+      "text": "little sculptures of tortoises. And that's a representation from the court that what they do"
+    },
+    {
+      "start": 1424.8,
+      "end": 1431.12,
+      "text": "is slow and deliberate and considered and not moving a lightning speed."
+    },
+    {
+      "start": 1432.08,
+      "end": 1439.12,
+      "text": "But these days seemingly half of the court's efforts are devoted to this kind of speedy"
+    },
+    {
+      "start": 1439.44,
+      "end": 1446.0,
+      "text": "unexplained work. And remember that we have three branches of government."
+    },
+    {
+      "start": 1447.04,
+      "end": 1453.04,
+      "text": "Two of them are elected. They claim legitimacy by dent of having been elected by the public."
+    },
+    {
+      "start": 1454.24,
+      "end": 1461.6,
+      "text": "The Supreme Court injustices are obviously unelected. And they claim legitimacy and authority"
+    },
+    {
+      "start": 1461.76,
+      "end": 1471.92,
+      "text": "by dent of reason, by dent of explaining themselves and persuading people that the issue before them"
+    },
+    {
+      "start": 1471.92,
+      "end": 1479.36,
+      "text": "has gotten their full attention and careful opinion that you may not agree with. But at least you"
+    },
+    {
+      "start": 1479.36,
+      "end": 1484.32,
+      "text": "can follow. At least you can engage with it. At least you can sort of test where it's right or wrong."
+    },
+    {
+      "start": 1484.48,
+      "end": 1494.0,
+      "text": "At a court that just says, like a parent would say to a child, why? Because I said so."
+    },
+    {
+      "start": 1495.04,
+      "end": 1502.88,
+      "text": "That is a different version of the American justice system than the one we've been used to."
+    },
+    {
+      "start": 1503.76,
+      "end": 1510.0,
+      "text": "And it has the potential to reshape not only the Supreme Court but American justice."
+    },
+    {
+      "start": 1515.2,
+      "end": 1521.2,
+      "text": "Atem, thank you so much."
+    },
+    {
+      "start": 1521.2,
+      "end": 1523.2,
+      "text": "Thank you, Rachel."
+    },
+    {
+      "start": 1532.88,
+      "end": 1534.88,
+      "text": "We'll be right back."
+    },
+    {
+      "start": 1544.48,
+      "end": 1545.92,
+      "text": "Here's what else you need to know today."
+    },
+    {
+      "start": 1547.2,
+      "end": 1551.84,
+      "text": "Governor Spencer Cox of Utah provided new information about the background and political"
+    },
+    {
+      "start": 1551.84,
+      "end": 1556.88,
+      "text": "leanings of the 22-year-old accused of killing Charlie Kirk, saying that the suspect had,"
+    },
+    {
+      "start": 1556.88,
+      "end": 1562.08,
+      "text": "quote, leftist ideology and that he had been in a romantic relationship with someone who is in"
+    },
+    {
+      "start": 1562.08,
+      "end": 1568.0,
+      "text": "the process of transitioning from male to female. I will say that that person has been very cooperative"
+    },
+    {
+      "start": 1568.0,
+      "end": 1572.64,
+      "text": "with authorities. What we have learned specifically is that this person that did not have any"
+    },
+    {
+      "start": 1572.64,
+      "end": 1578.88,
+      "text": "knowledge was shocked when they found out about it. Cox said on NBC's Meet the Press that the"
+    },
+    {
+      "start": 1578.88,
+      "end": 1583.84,
+      "text": "romantic partner, who lived with the suspect, had provided investigators with private messages"
+    },
+    {
+      "start": 1583.84,
+      "end": 1589.2,
+      "text": "that incriminated the alleged gunman. Cox also said that the suspect appeared to have been"
+    },
+    {
+      "start": 1589.2,
+      "end": 1594.0,
+      "text": "quote, radicalized sometime after dropping out of college and that the man had spent much of his"
+    },
+    {
+      "start": 1594.0,
+      "end": 1600.0,
+      "text": "time immersed in online gaming message boards and part of what Cox called the, quote, deep dark"
+    },
+    {
+      "start": 1600.08,
+      "end": 1606.56,
+      "text": "internet. And in a live stream from the set of Kirk's podcast, his wife Erica spoke for the"
+    },
+    {
+      "start": 1606.56,
+      "end": 1611.36,
+      "text": "first time publicly since the assassination, vowing that her husband's work would continue."
+    },
+    {
+      "start": 1612.08,
+      "end": 1620.24,
+      "text": "If you thought that my husband's mission was powerful before, you have no idea."
+    },
+    {
+      "start": 1621.36,
+      "end": 1625.28,
+      "text": "You have no idea what you just have unleashed across this entire country"
+    },
+    {
+      "start": 1626.24,
+      "end": 1628.0,
+      "text": "and this world. You have no idea."
+    },
+    {
+      "start": 1632.72,
+      "end": 1637.68,
+      "text": "Today's episode was produced by Mary Wilson, Ricky Novetsky, and Michael Simon Johnson."
+    },
+    {
+      "start": 1637.68,
+      "end": 1646.48,
+      "text": "It was edited by Rob Zipko, Lexi Dio, and Devon Taylor, and was engineered by Alyssa Moxley."
+    },
+    {
+      "start": 1655.6,
+      "end": 1663.84,
+      "text": "That's it for the Daily. I'm Rachel Abrams. See you tomorrow."
+    },
+    {
+      "start": 1671.52,
+      "end": 1676.88,
+      "text": "I'm Gilbert Cruz. This week on the Book Review Podcast, I talk to the author Ryan Holliday"
+    },
+    {
+      "start": 1676.88,
+      "end": 1682.64,
+      "text": "about why he nominated Quermek McCarthy's The Road as one of his top books of the 21st century."
+    },
+    {
+      "start": 1682.64,
+      "end": 1686.4,
+      "text": "I think what the great novels do is they grow with you."
+    },
+    {
+      "start": 1686.4,
+      "end": 1689.52,
+      "text": "Can I quote something else from the book? It's just right on what you're saying."
+    },
+    {
+      "start": 1689.52,
+      "end": 1693.6,
+      "text": "I love it. The road captures both the beauty and the horror of being a parent."
+    },
+    {
+      "start": 1693.6,
+      "end": 1698.56,
+      "text": "Do not get me started on that scene. Let's listen to the Book Review wherever you get your podcasts."
+    }
+  ],
+  "full_text": "Hi, I'm Neera Scrum, Madison Wisconsin. I would like to share my subscription for NY Times with my family members. I should be able to share recipes from NYT cooking and wire cultural articles for athletic articles. We are a family of four. I would like them to have access to the subscription too. Thank you. Neeraj, we heard you. It's why we created the New York Times family subscription. One subscription up to four separate logins for anyone in your life. Find out more at nytimes.com slash family. Hey there, it's Rachel. I want to take a quick second to tell you about a fun little project that we're working on here at the daily. It's something that we'll share later on as a bonus episode for New York Times subscribers, and the idea is really simple. We want to talk to our fascinating, incredible colleagues here at the New York Times about who they are and how they do their jobs. And as part of that, we want to take questions from you, our listeners. We're going to start with games, wordal connections, the crossword. The things so many of us do every single day. We're starting with the actual people who actually make those games. So what are your questions? Do you want to know what the wordal editor thinks of your starting word? Do you want to know how they come up with a new game? Do you want to know if they ever cheat? Whatever your question is, you can send it to us by recording a voice memo and emailing it to daily subscribers at nytimes.com. Okay, here's the show. From The New York Times, I'm Rachel Abrams, and this is The Daily. The Supreme Court has cleared the way for President Trump to remake American government, citing with the President over and over again. But many of these rulings lack something fundamental. An explanation for why the most important judges in the country came to their decision. Today, my colleague Adam Lipteck explains why the rise of the so-called shadowdocket has sown confusion, and in some cases frustration in courts around the country. It's Monday, September 15th. Adam, I think that when most people think of the Supreme Court, they imagine oral arguments, and lawyers standing in front of justices making impassioned cases for their clients, and then the justices asking questions and writing these lengthy opinions into sense. But you recently wrote about how there's been this flurry of cases recently that are kind of the exact opposite of everything I just described, which felt a little bit surprising. And I wondered if you could just start off by telling us what has been going on at the Supreme Court lately. So the Supreme Court is operating these days on two tracks. One of those tracks, the one you refer to Rachel, is the merit stocket. On the merit stocket, people ask the Supreme Court to hear a case. If it does, it hears oral arguments, the justices meet, vote, deliberate, exchange drafts. And about 60 times a year, they issue long, involved, considered decisions, majority opinions, dissenting opinions, often 100 pages or more. And that's what we're used to. Now, at the same time, on a separate track, there's the so-called, and people use different names for this, there's the shadow docket, or the emergency docket, or lately some justices have been calling it the interim docket. But the short of it is that this happens really fast. Parties race through the court. They submit only very thin briefs. There's no oral argument. And in a matter of weeks, the court issues orders, deciding consequential matters in a way that will last a year or two in a very tourist opinion. And this different procedure has really accelerated in the second Trump administration, which has run to the court maybe 24 times already in its first seven or eight months in office. That's a larger number than the Biden administration did over four years. It's a much larger number than the Obama and George W. Bush administrations combined. So order of magnitude, we're in a different area. Wow. And also the subject matter of these applications is really consequential. And the court has green-lighted immigration stops in LA, canceling NIH grants, firing thousands of federal workers, discharging transgender service members. It's essentially the entire Trump agenda. Okay. That helps me understand why something that I don't think I've really heard about before this week. Suddenly, it feels as though I'm hearing about it everywhere. So can you just explain what is this? How does it work? So here's how these cases typically arise. A president say president Trump issues an executive order setting out some bold piece of his agenda, some program that gets challenged in court. And a federal district court judge says, I don't know yet, I haven't had a chance to look at all the evidence. I don't know yet whether it's lawful or not. But I'm going to maintain the status quo. And the status quo is we didn't have this program yesterday. Let's not have it today either. And I'm going to block this program for now while the case goes forward because I think it might not be lawful. The administration doesn't like that answer. And they'll go to an appeal court and say, would you pause this ruling because we think this ruling is wrong? The appeal court might well say, no, it's okay with us. Then within days it goes to the Supreme Court. And the Supreme Court is asked to pause that ruling blocking the initiative, not to rule on its ultimate lawfulness, just to say whether it can be in place or not. And the court does that very fast, generally without in-person deliberation among the justices kind of shooting from the hip. And importantly, issues orders that contain either very little reasoning, a paragraph or two. Or quite often, no reasoning at all. It just says yay or nay. And you don't know why. So it basically sounds like this is a process that allows decisions to both get expedited. And also does not provide a lot of transparency into why they're made. Why has this procedure become more popular recently? I mean, the basic answer is that presidents of both parties have been increasingly aggressive in trying to do stuff by executive order. And that gives rise kind of his night follows day to court challenges, to court rulings, to initiatives being blocked. And the Supreme Court being asked to weigh in on really short notice. And I should say that this acceleration, this uptake is exploded in the second Trump administration. And the administration thought that the Supreme Court will generally be sympathetic to them, either because it's a six-three Republican appointee majority that might be inclined to be sympathetic to a Republican president or a court that in general differs to executive power of presidents of either party. But the Trump administration has gone to the Supreme Court over and over again in the knowledge that they are quite likely to succeed and they have been. So what it sounds like is that the Trump administration has basically figured out that this is an effective strategy to execute their agenda quickly. And they have been proven right in the many decisions that we've seen handed down so far this year. But I feel like a lot of people listening might be thinking like, wait a minute, don't the Supreme Court justices typically vote along party lines? There's a reason we call them conservatives or liberal justices, right? There is an element of politics in Supreme Court judging. But in argued cases on the so-called merit-stocked, they're unanimous like 40% of the time. The number of cases that break strictly along the six-three line is like a large handful. And unusual alliances and weird permutations and strange bedfellows are not uncommon on the merit-stocked. So like in the normal course of business, you do see more agreement among the conservative and the liberal justices. Yes, but when we looked recently at just these emergency applications in the last two administrations, the picture is quite different. There's a lot more partisan voting. There are essentially no strange bedfellows. The Biden administration did win a slight majority of its emergency applications by 53%. The Trump administration far more successful at 84%. But I don't think those are the most interesting numbers. The most interesting numbers are when you look at the voting records of individual justices. And the right side of the court and the left side of the court are both completely playing the type. So Justice Alito may well be the most conservative member of the court voted for President Trump 95% of the time and President Biden 18% of the time. That is a 77% point gap. I did that math because when you look at justices so-to-my-or and Fatangie Brown Jackson, probably the two most liberal members of the court, they also have a 77% point gap but going in the other direction. Now, this is not completely apples to apples. They're not the same cases. They're different legal issues. But in a sense, not. In a sense, it's the same fundamental legal issue. How much difference do you give the president? And how do you calculate whether leaving a program in place causes harm to one side or the other? That's the basic question in all of these emergency applications. And the justices I just mentioned come to very different conclusions. If not based on at least correlated to the president who they might be thought to like or dislike. Why do you think we see so much more partisanship in these emergency decisions? I think the justices themselves will say they don't do their best work on short notice that long consideration of briefs and arguments and deliberations helps them understand the issues find consensus. Find common ground. Find common ground. Find ways to rule maybe more narrowly but with a greater majority. When you're operating at this speed, things other than the law may take a greater role. Now, the justices will say, well, that's why we don't write anything because we don't want to be locked in because we haven't thought it through completely because we're being required to give a quick answer. And we will defer to another day the chance to give a more considered answer. And they say that if you were to write something now, you'd be locked in and it would be harder for you to come to a different conclusion later. But the rise of this procedure, the rise of emergency orders, has real consequences for the work of the Supreme Court and is causing some real chaos in the legal system itself. We'll be right back. I'm opening up crossplay. I've been playing against Dan. My colleague gets a New York Times. I'm going to play stoop STUPE across the trick board multiplier square. Cats played another move. And she did have an S. She played stoop for 36 points. I've got a Z which is 10 points. If I can put my X over there, I can make box. I have two A's in some T's. I'm guessing Tenga is not a word, let's see. Tenga is a word. Oh, don't know what Tenga means. So I'm going to press down on the word. And oh, definition popped up, former monetary unit of Tajikistan. I mean, something every time I play this game. Even though I'm about 50 points ahead, one thing I've learned in crossplay is that the game is never over. I just got a notification and Dan played his last turn. Let's see who won. It's so close, but I did win. New York Times game subscribers get full access to crossplay. Our first two player word game. Subscribe now for a special offer on all of our games. Adam, I can imagine why these kinds of decisions might be sort of confusing because these orders, as you explained, are issued really, really quickly. And the Supreme Court isn't explaining itself in great detail. So I wonder if you could give an example of a case that would allow us to see kind of how that lack of explanation leads to this confusion in real time. Well, just recently there was a challenge to the immigration crackdown in the Los Angeles area, where as you know, ice agents were stopping detaining lots of people. And Challengers said that violated the Fourth Amendment. They said it was indiscriminate racial profiling. And they persuaded a federal trial judge to issue an injunction that says, we're not saying you can't enforce immigration laws, but saying you can't rely on certain factors alone or in combination. And those factors were someone's apparent ethnicity. You can't stop somebody just for looking Hispanic, whether they speak Spanish or accent in English, whether they're at a work site that you might associate with unauthorized immigrants, or the type of work people do, say landscaping or construction. And the Trump administration didn't like those restrictions. They go to the appeals court, the ninth circuit, the ninth circuit will pause it. And they go to the Supreme Court. And the Supreme Court rules for the administration in a decision that contains precisely zero reasoning. Like nothing, they didn't explain any part of the decision. Yeah, we don't know whether it was because the party's challenging the order didn't have standing or whether the lower courts had ruled too broadly on immigration enforcement tactics. The majority gave no reasons. All we know is the Supreme Court orders that in Los Angeles, at least, ICE agents are free to use these tactics to pick people up, at least for now. Does it apply elsewhere? We just don't know. So in other words, and I think this gets at the confusion that you were talking about earlier, if you are, for example, a judge in Chicago and you're dealing with this exact same type of issue, whether or not law enforcement can racially profile, you don't know how the Supreme Court made its decision. So therefore, you don't understand what the actual precedent is and you are just basically guessing about whether or not your decision is an appropriate application of the Supreme Court's precedent. Right. I mean, one thing in this case in particular, was that the trial judge's ruling looked at four factors and said that you can't alone or in combination relying on only those factors stop somebody. Well, that raises a ton of questions. And the next judge may wonder, well, what about two or three of those factors or what about apparent ethnicity by itself? An ordinary marriage decision would methodically work through these issues and give litigants and judges real guidance about what the law is. Now, we haven't yet seen real life examples of lower courts grappling with the quite recent decision on immigration stops in LA. But in other cases, involving federal grants and whether the president can fire the leaders of independent agencies, whether he can deport people to South Sudan, those cases have caused actual judges to be actually confused. Justice Neil Gorsuch, actually last month in a case involving NIH grants, said that a federal judge in Boston had ignored the reasoning of a four-paragraph order in April in a different case and that he should have understood that even though that wasn't a ruling on the merits and whether it's just as Gorsuch said, it was only probabilistic that it still had presidential force and that judge had done something gravely wrong. And that gave the judge William Young of the Federal District Court in Boston a real, I don't know what to call it. He actually went into a court hearing and it length apologized and said he didn't realize he had not meant to defy the Supreme Court that he was a Reagan appointee, said in his 40-some years on the bench. He's never tried to defy a higher court ruling, he is committed to president. He's like, I'm not a troublemaker. He just didn't know. And this is not an isolated incident. Lots of judges are really struggling to figure out what kind of precedent a shadow-docket ruling represents. The problem we have is the Supreme Court isn't given us opinions, it's given us signals. Just last week, Federal Appeal Court judges in Virginia debated this in Open Court. The Supreme Court's action must mean something, it doesn't do these things just for the kicks of it and we can't just blow past it. And you can hear them weighing on the one hand these orders are quite opaque. But I mean, I have to say, I kind of read the Supreme Court as telling us we are the ultimate deciders of the interim status of the case. How do we get around that here? On the other hand, they have an obligation to follow Supreme Court precedent if they can figure out what that precedent is. But they're telling us nothing. And so you had one judge really bristling at the Supreme Court for putting them in this position, for giving them so little details, so little guidance. We're out here flailing. We're just in the water thrown in the water. Just giving some guidance. Yeah, I have no disagreement there. And I guess I think one of the previous recent times we've had you on the show was to discuss this growing tension between the lower courts and the Supreme courts. And this feels like a really clear example of how that tension is playing out in the open. Right. And in general, that is not the way the federal judicial system usually works. There's great respect and admiration across the levels of the judicial system. And people know their roles. And this controversy disputes schism and out in the open is really unusual. I guess one thing I'm wondering is it's clear why what you have outlined could be frustrating to a judge. But why should an average person care that this is going on? Well, if judges are confused, the people affected by these decisions are confused. And that's not a handful of people that thousands, maybe tens of thousands of federal workers. It's many hundreds of thousands of immigrants. These are decisions that are not abstractions. They are real life, life altering decisions from the court. Given all of the confusion this is causing for people and for the lower courts, I just want to ask, is this the only mechanism by which these cases can be decided? Like, do they really have to be decided this quickly just because the government asks for them to be decided on this emergency basis? There is another way and the court has done this occasionally. Instead of issuing an order based only on these thin stay application briefs, it could set the case down for argument. It could call for more briefs. If you do that pretty quickly. And maybe the answer is in these hard cases, rather than moving at lightning speed, slow it down a little bit and give a more conclusive answer after briefing argument deliberation. The short answer is no. It does not have to be this way. There could actually be an in-between option. Yes, but what's more common is that these same cases in which the court has temporarily green-legged programs will come back to the court in due course in a year on the merits. And they'll set it down for real arguments. And they won't necessarily go the same way. In the Biden years, there were three instances where the court refused to lift injunctions blocking Biden programs, but ultimately ruled in favor of Biden. In the Trump scenario, it may be that when cases return to the court, Trump loses. But in the meantime, things will have happened. If the court green lights lifting immigration protections for hundreds of thousands of people, some of those people will have been deported. If the court green lights firing thousands of federal workers, maybe someday they'll go, you know what? You shouldn't have fired them. But they got fired nonetheless. They got deported nonetheless. Right. So you can call these interim orders, provisional orders, temporary orders, but they have real-world immediate consequences that can't necessarily be undone. I wonder how you think we should understand the moment that the court is now in in terms of whether what we are seeing represents a fundamentally different Supreme Court or a phase of the Supreme Court. I think this could be a new normal with the court which has for centuries. Operated in great deliberation. There are scattered around the Supreme Court grounds, little sculptures of tortoises. And that's a representation from the court that what they do is slow and deliberate and considered and not moving a lightning speed. But these days seemingly half of the court's efforts are devoted to this kind of speedy unexplained work. And remember that we have three branches of government. Two of them are elected. They claim legitimacy by dent of having been elected by the public. The Supreme Court injustices are obviously unelected. And they claim legitimacy and authority by dent of reason, by dent of explaining themselves and persuading people that the issue before them has gotten their full attention and careful opinion that you may not agree with. But at least you can follow. At least you can engage with it. At least you can sort of test where it's right or wrong. At a court that just says, like a parent would say to a child, why? Because I said so. That is a different version of the American justice system than the one we've been used to. And it has the potential to reshape not only the Supreme Court but American justice. Atem, thank you so much. Thank you, Rachel. We'll be right back. Here's what else you need to know today. Governor Spencer Cox of Utah provided new information about the background and political leanings of the 22-year-old accused of killing Charlie Kirk, saying that the suspect had, quote, leftist ideology and that he had been in a romantic relationship with someone who is in the process of transitioning from male to female. I will say that that person has been very cooperative with authorities. What we have learned specifically is that this person that did not have any knowledge was shocked when they found out about it. Cox said on NBC's Meet the Press that the romantic partner, who lived with the suspect, had provided investigators with private messages that incriminated the alleged gunman. Cox also said that the suspect appeared to have been quote, radicalized sometime after dropping out of college and that the man had spent much of his time immersed in online gaming message boards and part of what Cox called the, quote, deep dark internet. And in a live stream from the set of Kirk's podcast, his wife Erica spoke for the first time publicly since the assassination, vowing that her husband's work would continue. If you thought that my husband's mission was powerful before, you have no idea. You have no idea what you just have unleashed across this entire country and this world. You have no idea. Today's episode was produced by Mary Wilson, Ricky Novetsky, and Michael Simon Johnson. It was edited by Rob Zipko, Lexi Dio, and Devon Taylor, and was engineered by Alyssa Moxley. That's it for the Daily. I'm Rachel Abrams. See you tomorrow. I'm Gilbert Cruz. This week on the Book Review Podcast, I talk to the author Ryan Holliday about why he nominated Quermek McCarthy's The Road as one of his top books of the 21st century. I think what the great novels do is they grow with you. Can I quote something else from the book? It's just right on what you're saying. I love it. The road captures both the beauty and the horror of being a parent. Do not get me started on that scene. Let's listen to the Book Review wherever you get your podcasts."
+}

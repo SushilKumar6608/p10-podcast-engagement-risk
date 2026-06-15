@@ -1,0 +1,738 @@
+{
+  "language": "en",
+  "language_probability": 0.995,
+  "duration_sec": 824.16,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.84,
+      "text": "This is our glass. On this American life, one thing we like, is a good mystery. Sometimes"
+    },
+    {
+      "start": 5.84,
+      "end": 10.6,
+      "text": "about really big things, but most times, the little mysteries are the best."
+    },
+    {
+      "start": 10.6,
+      "end": 15.8,
+      "text": "Our lost and found is currently filled with pants. I don't know, I've never seen this happen."
+    },
+    {
+      "start": 15.8,
+      "end": 18.0,
+      "text": "This is true."
+    },
+    {
+      "start": 18.0,
+      "end": 24.04,
+      "text": "Mysteries of every size, each week, this American life, wherever you get your podcasts."
+    },
+    {
+      "start": 24.04,
+      "end": 29.72,
+      "text": "Hey there, before we get started some news, the NPR politics podcast is launching a book club."
+    },
+    {
+      "start": 29.72,
+      "end": 33.32,
+      "text": "Every few weeks, I'll announce a new book that we'll discuss in our Facebook group and"
+    },
+    {
+      "start": 33.32,
+      "end": 38.88,
+      "text": "I'll interview the author for the podcast. Our first book is What Were We Thinking, a brief"
+    },
+    {
+      "start": 38.88,
+      "end": 42.44,
+      "text": "intellectual history of the Trump era by Carlos Lozata."
+    },
+    {
+      "start": 42.44,
+      "end": 46.84,
+      "text": "We are so excited and we hope you are too. If you'd like to read along with us, please"
+    },
+    {
+      "start": 46.84,
+      "end": 52.24,
+      "text": "request to join the group at n.pr slash politics group. You definitely should. It'll"
+    },
+    {
+      "start": 52.24,
+      "end": 55.52,
+      "text": "be lots of fun. Thanks, and here's the show."
+    },
+    {
+      "start": 55.52,
+      "end": 67.04,
+      "text": "Hello, this is Sam. I'm in Rochester, New York. I'm a music therapist in a nursing home. I work."
+    },
+    {
+      "start": 67.04,
+      "end": 77.52,
+      "text": "I am hoping very soon to get the COVID shot. But for now, may I present the routine podcast"
+    },
+    {
+      "start": 77.52,
+      "end": 88.16,
+      "text": "copy of this podcast was recorded at 2 10 p.m. on December 28th, 2020."
+    },
+    {
+      "start": 88.16,
+      "end": 96.44,
+      "text": "Things may have changed by the time you hear this. So keep up with all of the political"
+    },
+    {
+      "start": 96.44,
+      "end": 107.16,
+      "text": "weirdness on npr dot org or the npr one for your local NPR station. Don't fret. It's"
+    },
+    {
+      "start": 107.16,
+      "end": 118.16,
+      "text": "not a trap. I promise. One more thing before I go."
+    },
+    {
+      "start": 118.16,
+      "end": 133.72,
+      "text": "All right, here's the show. I'm speechless. Let's just not do the podcast. That was really"
+    },
+    {
+      "start": 133.72,
+      "end": 142.76,
+      "text": "impressive. I am sure. Okay, well, let's regather ourselves. Hey, there it is the npr politics"
+    },
+    {
+      "start": 142.76,
+      "end": 147.32,
+      "text": "podcast. I'm Danielle Kurtzleben. I cover politics. I'm Kelsey Snelli cover congress."
+    },
+    {
+      "start": 147.32,
+      "end": 151.16,
+      "text": "And I'm Frank Ordonia as I cover the White House. Let's ask our listeners to please send"
+    },
+    {
+      "start": 151.16,
+      "end": 157.48,
+      "text": "us all the comforting songs they possibly can in the meantime. Let's do a quick rewind for"
+    },
+    {
+      "start": 157.48,
+      "end": 162.36,
+      "text": "anybody who took the holiday week last week off from the news. So on Monday of last week,"
+    },
+    {
+      "start": 162.36,
+      "end": 166.68,
+      "text": "Congress passed a relief bill that would do a whole bunch of things, including give $600"
+    },
+    {
+      "start": 166.68,
+      "end": 172.36,
+      "text": "to every person who is eligible and crucially extend unemployment insurance benefits and also"
+    },
+    {
+      "start": 172.36,
+      "end": 178.28,
+      "text": "crucially avoid a partial government shutdown. But then on Tuesday, President Trump released"
+    },
+    {
+      "start": 178.28,
+      "end": 184.04,
+      "text": "a video calling the bill a quote, disgrace. In part, saying he wanted $2,000 checks instead"
+    },
+    {
+      "start": 184.04,
+      "end": 189.24,
+      "text": "of 600. That's after his own party. The Republicans had been against bigger stimulus checks."
+    },
+    {
+      "start": 189.24,
+      "end": 195.0,
+      "text": "So long story short, after five more days of waiting last night, Trump signed the relief"
+    },
+    {
+      "start": 195.0,
+      "end": 200.6,
+      "text": "bill. So after all of that, Franco, let's start with you. Do we have any inkling of why Trump"
+    },
+    {
+      "start": 200.6,
+      "end": 205.32,
+      "text": "changed his mind? Yeah, I mean, it's really interesting because as you know, he wanted"
+    },
+    {
+      "start": 205.32,
+      "end": 210.68,
+      "text": "these bigger checks and he wanted these cuts to federal spending and he didn't get those things."
+    },
+    {
+      "start": 210.68,
+      "end": 216.92,
+      "text": "You know, he gave this, you know, big, strong statement last night making kind of these"
+    },
+    {
+      "start": 216.92,
+      "end": 222.6,
+      "text": "vague assertions that Congress would take up both. But Democrats have made it clear that they're"
+    },
+    {
+      "start": 222.6,
+      "end": 228.2,
+      "text": "not going to agree to the cuts and most Republicans are unlikely to approve of higher checks."
+    },
+    {
+      "start": 228.2,
+      "end": 236.12,
+      "text": "The reality is he has been under a lot, a lot of pressure from lawmakers in both parties design"
+    },
+    {
+      "start": 236.12,
+      "end": 241.32,
+      "text": "and you know, unemployment programs expired over the weekend. But also government funding was"
+    },
+    {
+      "start": 241.32,
+      "end": 247.16,
+      "text": "set to expire tonight. So I mean, there was just a lot on the table and he was in a no-win situation."
+    },
+    {
+      "start": 247.16,
+      "end": 251.4,
+      "text": "Right. Yeah. And of course, we know that President Trump is no stranger to changing his mind."
+    },
+    {
+      "start": 252.12,
+      "end": 256.04,
+      "text": "Kelsey, what's turned to you? What was the reaction from lawmakers on the hill?"
+    },
+    {
+      "start": 256.04,
+      "end": 261.8,
+      "text": "Well, I feel like that the reaction came in a few waves. One, to start with was that President"
+    },
+    {
+      "start": 261.8,
+      "end": 266.44,
+      "text": "Trump empowered his Treasury Secretary Stephen Manuchin to cut this deal and that there was an"
+    },
+    {
+      "start": 266.44,
+      "end": 270.12,
+      "text": "expectation that, you know, having Manuchin cut the deal on behalf of the White House meant"
+    },
+    {
+      "start": 270.12,
+      "end": 275.0,
+      "text": "that the White House was on board. And there was this also opened up a lot of criticism of the"
+    },
+    {
+      "start": 275.0,
+      "end": 281.24,
+      "text": "president's complete kind of hands-off approach to all things coronavirus relief. He has not been"
+    },
+    {
+      "start": 281.24,
+      "end": 287.4,
+      "text": "personally involved in any stage of coronavirus relief, not since the very beginning of the pandemic."
+    },
+    {
+      "start": 287.4,
+      "end": 290.92,
+      "text": "And, you know, that was one of the things that made it really hard to get Republicans all on"
+    },
+    {
+      "start": 290.92,
+      "end": 295.16,
+      "text": "the same page for months was not knowing whether or not the president was going to support whatever"
+    },
+    {
+      "start": 295.16,
+      "end": 299.48,
+      "text": "they agreed to. And I guess it turns out that he kind of didn't. And this was kind of"
+    },
+    {
+      "start": 299.48,
+      "end": 304.84,
+      "text": "affirming a lot of the fears that Republicans I talked to said they had about making such huge"
+    },
+    {
+      "start": 304.84,
+      "end": 309.8,
+      "text": "spending agreements without the guidance of the president. And, you know, on for Democrats,"
+    },
+    {
+      "start": 310.36,
+      "end": 315.56,
+      "text": "they basically said you want $2,000 checks. Well, so do we. Your negotiators are the ones who"
+    },
+    {
+      "start": 315.56,
+      "end": 320.28,
+      "text": "said they didn't want $2,000 checks. Republicans are the ones who said they wanted to do something"
+    },
+    {
+      "start": 320.28,
+      "end": 325.24,
+      "text": "smaller. Many times they said they wanted smaller than the $600 checks that are in the bill."
+    },
+    {
+      "start": 325.24,
+      "end": 331.72,
+      "text": "So, Democrats are going to force a vote on this. And that is a pretty awkward situation for Republicans"
+    },
+    {
+      "start": 331.72,
+      "end": 337.24,
+      "text": "to be now asked to either completely disagree with the president on his interpretation of what the"
+    },
+    {
+      "start": 337.24,
+      "end": 342.6,
+      "text": "country needs or to decide that, you know, they're going to approve spending that they had been"
+    },
+    {
+      "start": 342.6,
+      "end": 347.4,
+      "text": "messaging against for months. Well, Kelsey, let's stick with that question because what do we expect"
+    },
+    {
+      "start": 347.4,
+      "end": 353.8,
+      "text": "to happen once House Democrats vote on those bigger checks, those $2,000 ones? Yeah, so we expect"
+    },
+    {
+      "start": 353.8,
+      "end": 358.76,
+      "text": "that Democrats will all vote for the larger checks. Maybe some Republicans will join them."
+    },
+    {
+      "start": 359.56,
+      "end": 363.88,
+      "text": "But then it'll go over to the Senate. And it's not early clear what's going to happen there."
+    },
+    {
+      "start": 363.88,
+      "end": 367.72,
+      "text": "Senate Majority Leader Mitch McConnell did not address the concept of voting on the checks,"
+    },
+    {
+      "start": 367.72,
+      "end": 372.6,
+      "text": "even though the president's statement said that the Senate will start the process for a vote to"
+    },
+    {
+      "start": 372.6,
+      "end": 377.08,
+      "text": "increase the checks. That's really vague language. And it doesn't actually really mean anything."
+    },
+    {
+      "start": 377.08,
+      "end": 381.88,
+      "text": "I see. So it's not guaranteed that the Senate will take it up. No. And, you know, I think it's"
+    },
+    {
+      "start": 381.88,
+      "end": 386.12,
+      "text": "actually pretty unlikely that the Senate will take it up because, you know, this is a tough vote"
+    },
+    {
+      "start": 386.12,
+      "end": 392.12,
+      "text": "for Republicans a couple of days before this special election in Georgia, which will determine"
+    },
+    {
+      "start": 392.2,
+      "end": 397.08,
+      "text": "control of the Senate, right? Well, let's get back to one more important thing, which is the timing"
+    },
+    {
+      "start": 397.08,
+      "end": 402.6,
+      "text": "of Trump signing this bill. In those six days between Congress passing it and Trump signing it,"
+    },
+    {
+      "start": 402.6,
+      "end": 407.08,
+      "text": "it meant Franco, as you mentioned earlier, that extended unemployment insurance would likely"
+    },
+    {
+      "start": 407.08,
+      "end": 413.96,
+      "text": "lapse. So what does that mean? Yeah, I mean, you know, not signing it for days. You know, he blew past"
+    },
+    {
+      "start": 413.96,
+      "end": 419.08,
+      "text": "a Saturday deadline to prevent, you know, what is, you know, an estimated about 14 million people"
+    },
+    {
+      "start": 419.8,
+      "end": 425.56,
+      "text": "getting these unemployment insurance, at least temporarily or likely temporarily. That measure"
+    },
+    {
+      "start": 425.56,
+      "end": 433.32,
+      "text": "would extend jobless benefits through March, but millions are now expected to lose those benefits,"
+    },
+    {
+      "start": 433.32,
+      "end": 438.92,
+      "text": "you know, possibly for a week, you know, and that's due to Trump not signing the bill and kind of"
+    },
+    {
+      "start": 438.92,
+      "end": 447.8,
+      "text": "playing these games and really did put so many people in a tough spot with really no idea of"
+    },
+    {
+      "start": 447.8,
+      "end": 453.32,
+      "text": "what really was he trying to gain and he didn't really gain anything. Right. I mean, beyond that,"
+    },
+    {
+      "start": 453.32,
+      "end": 459.32,
+      "text": "the $300 and expanded unemployment benefits, the federal payments that are supposed to be added on"
+    },
+    {
+      "start": 459.32,
+      "end": 466.2,
+      "text": "to weekly benefits from states, those have a set end date. So with the president not signing this bill"
+    },
+    {
+      "start": 466.2,
+      "end": 471.16,
+      "text": "on time, that means that's one week of $300 benefits that just isn't going to go out. So what was"
+    },
+    {
+      "start": 471.16,
+      "end": 476.2,
+      "text": "supposed to be 11 weeks of benefits is not 10. And when you're out of work every single week of"
+    },
+    {
+      "start": 476.2,
+      "end": 481.64,
+      "text": "unemployment payments matters. All right. Well, let's take a quick break. And when we come back,"
+    },
+    {
+      "start": 481.64,
+      "end": 487.24,
+      "text": "we're going to talk more about coronavirus relief. The World Cup is back in the US and the NPR"
+    },
+    {
+      "start": 487.24,
+      "end": 494.28,
+      "text": "network is covering the fans, the tensions. When two teams take the field, their nation's histories"
+    },
+    {
+      "start": 494.28,
+      "end": 499.96,
+      "text": "take the field alongside them. The local transformations. Just world class soccer right here."
+    },
+    {
+      "start": 500.68,
+      "end": 505.48,
+      "text": "And of course, the games follow along on and off the pitch with the NPR app."
+    },
+    {
+      "start": 508.84,
+      "end": 512.76,
+      "text": "At Planet Money, we are also grappling with what's going on in the world."
+    },
+    {
+      "start": 512.76,
+      "end": 515.8,
+      "text": "We just don't know and you're still going to have to decide."
+    },
+    {
+      "start": 515.8,
+      "end": 521.16,
+      "text": "So we call it economists like Emily Oster. It's like we're fighting the pandemic by having a bake sale"
+    },
+    {
+      "start": 521.16,
+      "end": 523.72,
+      "text": "or something. I mean, I'll do respect to bake sales."
+    },
+    {
+      "start": 524.68,
+      "end": 527.4,
+      "text": "Listen and subscribe to Planet Money from NPR."
+    },
+    {
+      "start": 529.16,
+      "end": 533.72,
+      "text": "And we are back. Now, before the break, we talked about the house voting on those $2,000"
+    },
+    {
+      "start": 533.72,
+      "end": 539.8,
+      "text": "direct relief payments. But they're also voting today to override a Trump veto on another bill."
+    },
+    {
+      "start": 539.8,
+      "end": 541.64,
+      "text": "Kelsey Phyllisson and what's going on?"
+    },
+    {
+      "start": 541.64,
+      "end": 545.32,
+      "text": "Yes. So the president vetoed the National Defense Authorization Act."
+    },
+    {
+      "start": 546.28,
+      "end": 551.56,
+      "text": "That is one of those bipartisan bills that just kind of always passes in Congress."
+    },
+    {
+      "start": 551.56,
+      "end": 555.96,
+      "text": "If this would have been the 60th year of them finding bipartisan agreement on it."
+    },
+    {
+      "start": 555.96,
+      "end": 562.44,
+      "text": "And the president objected largely to a completely unrelated portion of it that has to do with cracking"
+    },
+    {
+      "start": 562.44,
+      "end": 569.96,
+      "text": "down on social media companies. It's a strange fight to pick. And it sets up this moment"
+    },
+    {
+      "start": 569.96,
+      "end": 574.76,
+      "text": "where Republicans are going to have to vote to override his veto on the same day as they're"
+    },
+    {
+      "start": 574.76,
+      "end": 581.24,
+      "text": "going to be voting on these checks. And it is just Republicans spent the past four years"
+    },
+    {
+      "start": 581.56,
+      "end": 586.76,
+      "text": "trying so hard to avoid any conflict with this president. And now they're just keeping conflict"
+    },
+    {
+      "start": 586.76,
+      "end": 592.6,
+      "text": "on top of conflict here in the very last days of this Congress. And that kind of is related to"
+    },
+    {
+      "start": 592.6,
+      "end": 598.2,
+      "text": "Franco. Something that's really interesting about this relief bill is that this seems to be"
+    },
+    {
+      "start": 598.2,
+      "end": 602.44,
+      "text": "one of the last times, this is one of the last times that we'll see the whiplash of Trump's"
+    },
+    {
+      "start": 602.44,
+      "end": 607.72,
+      "text": "Washington, at least for a few years. A president not involved in negotiations, then loudly"
+    },
+    {
+      "start": 607.72,
+      "end": 611.48,
+      "text": "criticizing the bill once it's passed, then signing it anyway."
+    },
+    {
+      "start": 612.04,
+      "end": 616.6,
+      "text": "Yeah, I think it is going to be one of the last times. And it's like something that as a reporter"
+    },
+    {
+      "start": 616.6,
+      "end": 620.84,
+      "text": "who's covered this White House, I'm just very curious about how things are going to be different."
+    },
+    {
+      "start": 620.84,
+      "end": 628.6,
+      "text": "You know, I mean, I think back to 2016 and early 2017, pundits would say, they would talk about"
+    },
+    {
+      "start": 628.6,
+      "end": 634.2,
+      "text": "how they expected Trump to kind of be humbled and to recognize the magnitude of the office and"
+    },
+    {
+      "start": 634.2,
+      "end": 639.88,
+      "text": "eventually settle into into the job. But, you know, he, you know, he didn't, you know, the chaos"
+    },
+    {
+      "start": 639.88,
+      "end": 645.88,
+      "text": "continued. He's an outsider. The American people elected an outsider. And they definitely got one."
+    },
+    {
+      "start": 646.68,
+      "end": 652.68,
+      "text": "And even when Republicans were, you know, liking what president Trump was doing policy-wise,"
+    },
+    {
+      "start": 652.68,
+      "end": 660.68,
+      "text": "you know, so much of that was clouded by all the palace intrigue and chaos that kind of surrounded"
+    },
+    {
+      "start": 660.68,
+      "end": 666.76,
+      "text": "Trump. Kelsey, let me turn to you in terms of the Biden White House. What do we know about what"
+    },
+    {
+      "start": 666.76,
+      "end": 672.76,
+      "text": "kind of a role they will take in the deal-making process in terms of coronavirus relief,"
+    },
+    {
+      "start": 672.76,
+      "end": 676.68,
+      "text": "that kind of policy going forward? And to what degree do you think they'll be able to get it"
+    },
+    {
+      "start": 676.68,
+      "end": 683.0,
+      "text": "since you're on the hill all the time? Yeah. Well, I think it's important to kind of put this in"
+    },
+    {
+      "start": 683.0,
+      "end": 688.76,
+      "text": "the context of the fact that Joe Biden is a former senator who is building administration full of"
+    },
+    {
+      "start": 688.76,
+      "end": 693.72,
+      "text": "former members of Congress and congressional staff. This is an administration just that is shaping"
+    },
+    {
+      "start": 693.72,
+      "end": 698.44,
+      "text": "up to be just stacked with people who understand how Capitol Hill works. Now, whether or not that"
+    },
+    {
+      "start": 698.44,
+      "end": 702.84,
+      "text": "translates to actually getting things done is a completely different question. It certainly means"
+    },
+    {
+      "start": 702.84,
+      "end": 706.6,
+      "text": "that there will be people who know how to speak the language of Congress, which is not something"
+    },
+    {
+      "start": 706.6,
+      "end": 711.0,
+      "text": "that you could really say about the Trump administration. But, you know, when it comes to actually"
+    },
+    {
+      "start": 711.0,
+      "end": 716.52,
+      "text": "getting a deal done and when it comes to coronavirus relief in particular, one thing that I keep hearing"
+    },
+    {
+      "start": 716.52,
+      "end": 721.88,
+      "text": "from Republicans is that they hear Joe Biden saying that this bill that was just passed that"
+    },
+    {
+      "start": 721.88,
+      "end": 727.48,
+      "text": "the president just signed is a down payment. What they think is that it's a bridge to a time when"
+    },
+    {
+      "start": 727.48,
+      "end": 732.44,
+      "text": "people are vaccinated in the world who's going back to normal. And they think that, you know, the"
+    },
+    {
+      "start": 732.44,
+      "end": 736.6,
+      "text": "response that is needed will be completely different. And they don't necessarily think that that"
+    },
+    {
+      "start": 736.6,
+      "end": 741.96,
+      "text": "means there's got to be a whole lot more federal spending to prop up the economy if the economy"
+    },
+    {
+      "start": 741.96,
+      "end": 747.72,
+      "text": "is back and humming. There is a certain expectation among some Republicans that I talk to that they"
+    },
+    {
+      "start": 747.72,
+      "end": 752.68,
+      "text": "need to reign in the spending that has been done over this past year because it really is an"
+    },
+    {
+      "start": 752.68,
+      "end": 757.56,
+      "text": "eye-popping amount of money. You know, the difference is that Democrats say, yeah, it's an eye-popping"
+    },
+    {
+      "start": 757.56,
+      "end": 762.92,
+      "text": "amount of money because it was absolutely necessary and there will be more spending needed. And"
+    },
+    {
+      "start": 762.92,
+      "end": 767.4,
+      "text": "that is a pretty fundamental difference that doesn't just get resolved by putting a new president"
+    },
+    {
+      "start": 767.4,
+      "end": 773.16,
+      "text": "in the White House. Right, yeah. All right. Well, let's leave it there for now. But remember,"
+    },
+    {
+      "start": 773.16,
+      "end": 779.88,
+      "text": "you can join our brand new book club by joining our Facebook group. Again, that URL is n.pr slash"
+    },
+    {
+      "start": 779.88,
+      "end": 785.96,
+      "text": "politics group. So go there, request a join. Until then, I'm Danielle Kurtzleben. I cover politics."
+    },
+    {
+      "start": 785.96,
+      "end": 790.2,
+      "text": "I'm Kelsey Snell. I cover Congress. And I'm Franco Ardoniaz. I cover the White House."
+    },
+    {
+      "start": 790.2,
+      "end": 793.16,
+      "text": "And thank you for listening to the n.pr politics podcast."
+    },
+    {
+      "start": 801.4,
+      "end": 806.76,
+      "text": "Every episode of It's Been a Minute, NPR's What's Happening in Culture Podcast starts by asking"
+    },
+    {
+      "start": 806.76,
+      "end": 813.0,
+      "text": "three questions. Who? How? Why now? If the culture is asking it, we're talking about it. At NPR,"
+    },
+    {
+      "start": 813.0,
+      "end": 818.2,
+      "text": "we stand for your right to be curious and indulge your cultural curiosity. Follow it's been a minute"
+    },
+    {
+      "start": 818.2,
+      "end": 823.0,
+      "text": "wherever you get your podcasts. And we'll break down the zeitgeisty topics that are filling your feed."
+    }
+  ],
+  "full_text": "This is our glass. On this American life, one thing we like, is a good mystery. Sometimes about really big things, but most times, the little mysteries are the best. Our lost and found is currently filled with pants. I don't know, I've never seen this happen. This is true. Mysteries of every size, each week, this American life, wherever you get your podcasts. Hey there, before we get started some news, the NPR politics podcast is launching a book club. Every few weeks, I'll announce a new book that we'll discuss in our Facebook group and I'll interview the author for the podcast. Our first book is What Were We Thinking, a brief intellectual history of the Trump era by Carlos Lozata. We are so excited and we hope you are too. If you'd like to read along with us, please request to join the group at n.pr slash politics group. You definitely should. It'll be lots of fun. Thanks, and here's the show. Hello, this is Sam. I'm in Rochester, New York. I'm a music therapist in a nursing home. I work. I am hoping very soon to get the COVID shot. But for now, may I present the routine podcast copy of this podcast was recorded at 2 10 p.m. on December 28th, 2020. Things may have changed by the time you hear this. So keep up with all of the political weirdness on npr dot org or the npr one for your local NPR station. Don't fret. It's not a trap. I promise. One more thing before I go. All right, here's the show. I'm speechless. Let's just not do the podcast. That was really impressive. I am sure. Okay, well, let's regather ourselves. Hey, there it is the npr politics podcast. I'm Danielle Kurtzleben. I cover politics. I'm Kelsey Snelli cover congress. And I'm Frank Ordonia as I cover the White House. Let's ask our listeners to please send us all the comforting songs they possibly can in the meantime. Let's do a quick rewind for anybody who took the holiday week last week off from the news. So on Monday of last week, Congress passed a relief bill that would do a whole bunch of things, including give $600 to every person who is eligible and crucially extend unemployment insurance benefits and also crucially avoid a partial government shutdown. But then on Tuesday, President Trump released a video calling the bill a quote, disgrace. In part, saying he wanted $2,000 checks instead of 600. That's after his own party. The Republicans had been against bigger stimulus checks. So long story short, after five more days of waiting last night, Trump signed the relief bill. So after all of that, Franco, let's start with you. Do we have any inkling of why Trump changed his mind? Yeah, I mean, it's really interesting because as you know, he wanted these bigger checks and he wanted these cuts to federal spending and he didn't get those things. You know, he gave this, you know, big, strong statement last night making kind of these vague assertions that Congress would take up both. But Democrats have made it clear that they're not going to agree to the cuts and most Republicans are unlikely to approve of higher checks. The reality is he has been under a lot, a lot of pressure from lawmakers in both parties design and you know, unemployment programs expired over the weekend. But also government funding was set to expire tonight. So I mean, there was just a lot on the table and he was in a no-win situation. Right. Yeah. And of course, we know that President Trump is no stranger to changing his mind. Kelsey, what's turned to you? What was the reaction from lawmakers on the hill? Well, I feel like that the reaction came in a few waves. One, to start with was that President Trump empowered his Treasury Secretary Stephen Manuchin to cut this deal and that there was an expectation that, you know, having Manuchin cut the deal on behalf of the White House meant that the White House was on board. And there was this also opened up a lot of criticism of the president's complete kind of hands-off approach to all things coronavirus relief. He has not been personally involved in any stage of coronavirus relief, not since the very beginning of the pandemic. And, you know, that was one of the things that made it really hard to get Republicans all on the same page for months was not knowing whether or not the president was going to support whatever they agreed to. And I guess it turns out that he kind of didn't. And this was kind of affirming a lot of the fears that Republicans I talked to said they had about making such huge spending agreements without the guidance of the president. And, you know, on for Democrats, they basically said you want $2,000 checks. Well, so do we. Your negotiators are the ones who said they didn't want $2,000 checks. Republicans are the ones who said they wanted to do something smaller. Many times they said they wanted smaller than the $600 checks that are in the bill. So, Democrats are going to force a vote on this. And that is a pretty awkward situation for Republicans to be now asked to either completely disagree with the president on his interpretation of what the country needs or to decide that, you know, they're going to approve spending that they had been messaging against for months. Well, Kelsey, let's stick with that question because what do we expect to happen once House Democrats vote on those bigger checks, those $2,000 ones? Yeah, so we expect that Democrats will all vote for the larger checks. Maybe some Republicans will join them. But then it'll go over to the Senate. And it's not early clear what's going to happen there. Senate Majority Leader Mitch McConnell did not address the concept of voting on the checks, even though the president's statement said that the Senate will start the process for a vote to increase the checks. That's really vague language. And it doesn't actually really mean anything. I see. So it's not guaranteed that the Senate will take it up. No. And, you know, I think it's actually pretty unlikely that the Senate will take it up because, you know, this is a tough vote for Republicans a couple of days before this special election in Georgia, which will determine control of the Senate, right? Well, let's get back to one more important thing, which is the timing of Trump signing this bill. In those six days between Congress passing it and Trump signing it, it meant Franco, as you mentioned earlier, that extended unemployment insurance would likely lapse. So what does that mean? Yeah, I mean, you know, not signing it for days. You know, he blew past a Saturday deadline to prevent, you know, what is, you know, an estimated about 14 million people getting these unemployment insurance, at least temporarily or likely temporarily. That measure would extend jobless benefits through March, but millions are now expected to lose those benefits, you know, possibly for a week, you know, and that's due to Trump not signing the bill and kind of playing these games and really did put so many people in a tough spot with really no idea of what really was he trying to gain and he didn't really gain anything. Right. I mean, beyond that, the $300 and expanded unemployment benefits, the federal payments that are supposed to be added on to weekly benefits from states, those have a set end date. So with the president not signing this bill on time, that means that's one week of $300 benefits that just isn't going to go out. So what was supposed to be 11 weeks of benefits is not 10. And when you're out of work every single week of unemployment payments matters. All right. Well, let's take a quick break. And when we come back, we're going to talk more about coronavirus relief. The World Cup is back in the US and the NPR network is covering the fans, the tensions. When two teams take the field, their nation's histories take the field alongside them. The local transformations. Just world class soccer right here. And of course, the games follow along on and off the pitch with the NPR app. At Planet Money, we are also grappling with what's going on in the world. We just don't know and you're still going to have to decide. So we call it economists like Emily Oster. It's like we're fighting the pandemic by having a bake sale or something. I mean, I'll do respect to bake sales. Listen and subscribe to Planet Money from NPR. And we are back. Now, before the break, we talked about the house voting on those $2,000 direct relief payments. But they're also voting today to override a Trump veto on another bill. Kelsey Phyllisson and what's going on? Yes. So the president vetoed the National Defense Authorization Act. That is one of those bipartisan bills that just kind of always passes in Congress. If this would have been the 60th year of them finding bipartisan agreement on it. And the president objected largely to a completely unrelated portion of it that has to do with cracking down on social media companies. It's a strange fight to pick. And it sets up this moment where Republicans are going to have to vote to override his veto on the same day as they're going to be voting on these checks. And it is just Republicans spent the past four years trying so hard to avoid any conflict with this president. And now they're just keeping conflict on top of conflict here in the very last days of this Congress. And that kind of is related to Franco. Something that's really interesting about this relief bill is that this seems to be one of the last times, this is one of the last times that we'll see the whiplash of Trump's Washington, at least for a few years. A president not involved in negotiations, then loudly criticizing the bill once it's passed, then signing it anyway. Yeah, I think it is going to be one of the last times. And it's like something that as a reporter who's covered this White House, I'm just very curious about how things are going to be different. You know, I mean, I think back to 2016 and early 2017, pundits would say, they would talk about how they expected Trump to kind of be humbled and to recognize the magnitude of the office and eventually settle into into the job. But, you know, he, you know, he didn't, you know, the chaos continued. He's an outsider. The American people elected an outsider. And they definitely got one. And even when Republicans were, you know, liking what president Trump was doing policy-wise, you know, so much of that was clouded by all the palace intrigue and chaos that kind of surrounded Trump. Kelsey, let me turn to you in terms of the Biden White House. What do we know about what kind of a role they will take in the deal-making process in terms of coronavirus relief, that kind of policy going forward? And to what degree do you think they'll be able to get it since you're on the hill all the time? Yeah. Well, I think it's important to kind of put this in the context of the fact that Joe Biden is a former senator who is building administration full of former members of Congress and congressional staff. This is an administration just that is shaping up to be just stacked with people who understand how Capitol Hill works. Now, whether or not that translates to actually getting things done is a completely different question. It certainly means that there will be people who know how to speak the language of Congress, which is not something that you could really say about the Trump administration. But, you know, when it comes to actually getting a deal done and when it comes to coronavirus relief in particular, one thing that I keep hearing from Republicans is that they hear Joe Biden saying that this bill that was just passed that the president just signed is a down payment. What they think is that it's a bridge to a time when people are vaccinated in the world who's going back to normal. And they think that, you know, the response that is needed will be completely different. And they don't necessarily think that that means there's got to be a whole lot more federal spending to prop up the economy if the economy is back and humming. There is a certain expectation among some Republicans that I talk to that they need to reign in the spending that has been done over this past year because it really is an eye-popping amount of money. You know, the difference is that Democrats say, yeah, it's an eye-popping amount of money because it was absolutely necessary and there will be more spending needed. And that is a pretty fundamental difference that doesn't just get resolved by putting a new president in the White House. Right, yeah. All right. Well, let's leave it there for now. But remember, you can join our brand new book club by joining our Facebook group. Again, that URL is n.pr slash politics group. So go there, request a join. Until then, I'm Danielle Kurtzleben. I cover politics. I'm Kelsey Snell. I cover Congress. And I'm Franco Ardoniaz. I cover the White House. And thank you for listening to the n.pr politics podcast. Every episode of It's Been a Minute, NPR's What's Happening in Culture Podcast starts by asking three questions. Who? How? Why now? If the culture is asking it, we're talking about it. At NPR, we stand for your right to be curious and indulge your cultural curiosity. Follow it's been a minute wherever you get your podcasts. And we'll break down the zeitgeisty topics that are filling your feed."
+}

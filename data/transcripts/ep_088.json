@@ -1,0 +1,1453 @@
+{
+  "language": "en",
+  "language_probability": 0.999,
+  "duration_sec": 1467.35,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 19.32,
+      "text": "This is the 10% happier podcast, I'm Dan Harris."
+    },
+    {
+      "start": 19.32,
+      "end": 20.32,
+      "text": "Happy Sunday, everybody."
+    },
+    {
+      "start": 20.32,
+      "end": 21.8,
+      "text": "Hope you're having a good weekend."
+    },
+    {
+      "start": 21.8,
+      "end": 26.04,
+      "text": "Today, we're going to answer a very common meditation question."
+    },
+    {
+      "start": 26.04,
+      "end": 30.6,
+      "text": "How do I meditate when I'm in physical pain or psychological pain?"
+    },
+    {
+      "start": 30.6,
+      "end": 34.6,
+      "text": "For better and for worse, Seb and Asalasi has a lot of experience with this."
+    },
+    {
+      "start": 34.6,
+      "end": 37.96,
+      "text": "She's gone through four rounds of cancer treatment."
+    },
+    {
+      "start": 37.96,
+      "end": 39.88,
+      "text": "She's also gone through a divorce."
+    },
+    {
+      "start": 39.88,
+      "end": 43.64,
+      "text": "So she understands both physical and psychological pain."
+    },
+    {
+      "start": 43.64,
+      "end": 48.0,
+      "text": "Before we dive in on this, let me just quickly say that Seb is the teacher of the month over"
+    },
+    {
+      "start": 48.0,
+      "end": 49.56,
+      "text": "on DanHarris.com."
+    },
+    {
+      "start": 49.56,
+      "end": 54.04,
+      "text": "That means she's producing guided meditations to go along with all of her Monday, Wednesday"
+    },
+    {
+      "start": 54.04,
+      "end": 55.04,
+      "text": "episodes."
+    },
+    {
+      "start": 55.04,
+      "end": 58.48,
+      "text": "We're doing live meditation and Q&A sessions."
+    },
+    {
+      "start": 58.48,
+      "end": 60.84,
+      "text": "As you know, we do these every Tuesday at four Eastern."
+    },
+    {
+      "start": 60.84,
+      "end": 64.64,
+      "text": "I'll be doing the next one solo, but she'll do the one after that."
+    },
+    {
+      "start": 64.64,
+      "end": 67.2,
+      "text": "Another thing I want to say before we dive in is that if you want to come meditate with"
+    },
+    {
+      "start": 67.2,
+      "end": 70.04,
+      "text": "me in person, I've got two events coming up."
+    },
+    {
+      "start": 70.04,
+      "end": 73.24,
+      "text": "There are a few tickets left for the meditation party retreat."
+    },
+    {
+      "start": 73.24,
+      "end": 78.48,
+      "text": "I'll be doing with Seb and A. Jeff Warren and a Fosu Jones Corte, the weekend of October"
+    },
+    {
+      "start": 78.48,
+      "end": 81.64,
+      "text": "24th at the Omega Institute in upstate New York."
+    },
+    {
+      "start": 81.64,
+      "end": 84.4,
+      "text": "We do a mix of meditation, Q&A, and socializing."
+    },
+    {
+      "start": 84.4,
+      "end": 89.2,
+      "text": "There's also plenty of free time for yoga, massage, tennis, hiking, pickleball, whatever."
+    },
+    {
+      "start": 89.2,
+      "end": 91.28,
+      "text": "The other event is on November 18th."
+    },
+    {
+      "start": 91.28,
+      "end": 95.72,
+      "text": "That's a live taping of this podcast in New York City with the comedian Pete Holmes."
+    },
+    {
+      "start": 95.72,
+      "end": 99.72,
+      "text": "It's a benefit for the New York Insight Meditation Center."
+    },
+    {
+      "start": 99.72,
+      "end": 103.92,
+      "text": "If you want to come to either or both of these things, there are links in the show notes."
+    },
+    {
+      "start": 103.92,
+      "end": 109.32,
+      "text": "Okay, we'll get started with Seb and A. Celaci who you'll hear in conversation with my executive"
+    },
+    {
+      "start": 109.32,
+      "end": 112.92,
+      "text": "producer, DJ Cashmere, right after this."
+    },
+    {
+      "start": 112.92,
+      "end": 113.92,
+      "text": "Hey, it's Dan."
+    },
+    {
+      "start": 113.92,
+      "end": 115.84,
+      "text": "I just want to tell you about something I'm really proud of."
+    },
+    {
+      "start": 115.84,
+      "end": 122.28,
+      "text": "The new community we are building over on my new app, which is called 10% with Dan Harris."
+    },
+    {
+      "start": 122.28,
+      "end": 125.52,
+      "text": "Here's something I believe with no reservation."
+    },
+    {
+      "start": 125.52,
+      "end": 128.8,
+      "text": "Taking care of your own mind is not selfish."
+    },
+    {
+      "start": 128.8,
+      "end": 131.84,
+      "text": "It's actually essential if you want to show up for the world."
+    },
+    {
+      "start": 131.84,
+      "end": 137.6,
+      "text": "If you want to deal with the various emergencies on the planet right now, there is in fact a geopolitical"
+    },
+    {
+      "start": 137.6,
+      "end": 139.6,
+      "text": "case for you to get your shit together."
+    },
+    {
+      "start": 139.6,
+      "end": 142.6,
+      "text": "In other words, taking care of your own mind is good citizenship."
+    },
+    {
+      "start": 142.6,
+      "end": 144.92,
+      "text": "I think about it like an upward spiral."
+    },
+    {
+      "start": 144.92,
+      "end": 149.48,
+      "text": "You train your mind that makes you happier and less reactive because you're steadier that"
+    },
+    {
+      "start": 149.48,
+      "end": 154.84,
+      "text": "improves your relationships with everybody around you and because relationships are crucial"
+    },
+    {
+      "start": 154.84,
+      "end": 158.56,
+      "text": "to human happiness, you get even happier than your relationships get even better and"
+    },
+    {
+      "start": 158.56,
+      "end": 159.56,
+      "text": "up you go."
+    },
+    {
+      "start": 159.56,
+      "end": 163.92,
+      "text": "Our mission over at this new app is to guide you through this process with a growing library"
+    },
+    {
+      "start": 163.92,
+      "end": 168.68,
+      "text": "of meditations from world class teachers like Seven A Slassy and Joseph Goldstein and"
+    },
+    {
+      "start": 168.68,
+      "end": 169.68,
+      "text": "on and on."
+    },
+    {
+      "start": 169.68,
+      "end": 175.76,
+      "text": "Also, add free access to our full podcast archive, exclusive live stream events where we guide"
+    },
+    {
+      "start": 175.76,
+      "end": 177.52,
+      "text": "meditations and take your questions."
+    },
+    {
+      "start": 177.52,
+      "end": 179.76,
+      "text": "We do those every week and much more."
+    },
+    {
+      "start": 179.76,
+      "end": 181.4,
+      "text": "Head on over to DanHarris.com."
+    },
+    {
+      "start": 181.4,
+      "end": 185.6,
+      "text": "You can try it for two weeks free and if you cannot afford a subscription, we'll give"
+    },
+    {
+      "start": 185.6,
+      "end": 189.16,
+      "text": "you one no questions asked."
+    },
+    {
+      "start": 189.16,
+      "end": 190.16,
+      "text": "Seven A Slassy."
+    },
+    {
+      "start": 190.16,
+      "end": 191.16,
+      "text": "Welcome back."
+    },
+    {
+      "start": 191.44,
+      "end": 194.68,
+      "text": "DJ Kashmir, thanks for having me."
+    },
+    {
+      "start": 194.68,
+      "end": 199.68,
+      "text": "It's always a pleasure and I'm really looking forward to teeing up this question for you"
+    },
+    {
+      "start": 199.68,
+      "end": 201.96,
+      "text": "because we get it all the time."
+    },
+    {
+      "start": 201.96,
+      "end": 208.76,
+      "text": "We have a lot of folks in our virtual Sangha, our online community."
+    },
+    {
+      "start": 208.76,
+      "end": 210.52,
+      "text": "Sometimes you call it the renegade Sangha."
+    },
+    {
+      "start": 210.52,
+      "end": 215.0,
+      "text": "People who listen and subscribe to DanHarris.com and are along for the ride."
+    },
+    {
+      "start": 215.0,
+      "end": 219.88,
+      "text": "A lot of folks who ask us about how to meditate with pain, with physical pain, whether that"
+    },
+    {
+      "start": 219.88,
+      "end": 226.48,
+      "text": "be a cute and severe momentary pain or whether that be chronic pain, and I know this is"
+    },
+    {
+      "start": 226.48,
+      "end": 231.24,
+      "text": "something that you have a lot of experience with and I'm sure you've been asked a million"
+    },
+    {
+      "start": 231.24,
+      "end": 232.24,
+      "text": "times too."
+    },
+    {
+      "start": 232.24,
+      "end": 237.4,
+      "text": "I'm asking you now on behalf of all those folks who are asking us."
+    },
+    {
+      "start": 237.4,
+      "end": 244.84,
+      "text": "Yeah, this is such an important question and a tender question and I feel like it's also"
+    },
+    {
+      "start": 244.84,
+      "end": 245.84,
+      "text": "a tricky one."
+    },
+    {
+      "start": 246.12,
+      "end": 250.76,
+      "text": "Yes, I have experienced pain from cancer over these 20 years."
+    },
+    {
+      "start": 250.76,
+      "end": 256.32,
+      "text": "I've probably experienced the most pain in the past four and it really transformed my"
+    },
+    {
+      "start": 256.32,
+      "end": 262.84,
+      "text": "relationship to pain itself, but also how I teach and talk about pain and yeah, I almost"
+    },
+    {
+      "start": 262.84,
+      "end": 268.84,
+      "text": "feel guilty for the ways that I've given instruction, answered questions about pain"
+    },
+    {
+      "start": 268.84,
+      "end": 277.56,
+      "text": "in the past and stuck to a classical mindfulness approach of being with the experience, always"
+    },
+    {
+      "start": 277.56,
+      "end": 283.44,
+      "text": "with titration and allowing people to bring compassion to themselves, but there's a quality"
+    },
+    {
+      "start": 283.44,
+      "end": 289.32,
+      "text": "in which I privilege the meditation over tending to the pain."
+    },
+    {
+      "start": 289.32,
+      "end": 296.12,
+      "text": "And it's hard because there is a mental amplification of physical pain that I think meditating"
+    },
+    {
+      "start": 296.12,
+      "end": 304.24,
+      "text": "with pain and being with pain really helps us see that there's a way in which we are projecting"
+    },
+    {
+      "start": 304.24,
+      "end": 305.24,
+      "text": "pain often."
+    },
+    {
+      "start": 305.24,
+      "end": 311.2,
+      "text": "I know I've done that where pain will arise and then I'm projecting out from the actual"
+    },
+    {
+      "start": 311.2,
+      "end": 317.52,
+      "text": "experience and almost amplifying or increasing the pain with my thought about the pain."
+    },
+    {
+      "start": 317.52,
+      "end": 322.52,
+      "text": "And if I can actually be with the experience of the pain, it's sensation, it's vibration,"
+    },
+    {
+      "start": 322.52,
+      "end": 328.68,
+      "text": "it's tingling, it might even be stabbing, but it's an actual felt sense experience and"
+    },
+    {
+      "start": 328.68,
+      "end": 334.32,
+      "text": "there's such power and beauty in being able to experience that for oneself and start"
+    },
+    {
+      "start": 334.32,
+      "end": 340.24,
+      "text": "to have a relationship to pain as a changing and permanent physical thing."
+    },
+    {
+      "start": 340.24,
+      "end": 349.36,
+      "text": "And there is a version that we all have to pain, a dislike of pain, leaving out maybe"
+    },
+    {
+      "start": 349.36,
+      "end": 355.92,
+      "text": "the greatest massacres if that's your practice, go for it, but for most of us, we're trying"
+    },
+    {
+      "start": 355.92,
+      "end": 364.32,
+      "text": "to avoid pain and there's a lot of also ideas about pain that are culturally contextual."
+    },
+    {
+      "start": 364.32,
+      "end": 371.56,
+      "text": "And this happens a lot, I think, in Buddhist contexts that if progress on the path is the"
+    },
+    {
+      "start": 371.56,
+      "end": 376.48,
+      "text": "easing of suffering, then if you're in a lot of pain, physically, emotionally, mentally,"
+    },
+    {
+      "start": 376.48,
+      "end": 379.76,
+      "text": "then you must be doing something wrong, right?"
+    },
+    {
+      "start": 379.76,
+      "end": 384.32,
+      "text": "And so there's this judgment of pain that we add on top of the pain we're having."
+    },
+    {
+      "start": 384.32,
+      "end": 389.56,
+      "text": "And then in the new age world, that can turn into if you're not getting wealthier and"
+    },
+    {
+      "start": 389.56,
+      "end": 394.64,
+      "text": "happier and physically stronger than you're not spiritual enough."
+    },
+    {
+      "start": 394.64,
+      "end": 402.44,
+      "text": "So it's like this wellness culture grift that physical health and mental health equals"
+    },
+    {
+      "start": 402.44,
+      "end": 404.08,
+      "text": "worth."
+    },
+    {
+      "start": 404.08,
+      "end": 407.8,
+      "text": "And Bell Hooks has a quote, I don't know it off the top of my head right now, but it quoted"
+    },
+    {
+      "start": 407.8,
+      "end": 412.2,
+      "text": "often where she basically talks about how our culture considers those without pain the"
+    },
+    {
+      "start": 412.2,
+      "end": 414.64,
+      "text": "most worthy, right?"
+    },
+    {
+      "start": 414.64,
+      "end": 417.88,
+      "text": "And so that's why I feel like it's such a tender question."
+    },
+    {
+      "start": 417.88,
+      "end": 423.16,
+      "text": "And it's something, you know, we spoke about before how personal practice is, it's sometimes"
+    },
+    {
+      "start": 423.16,
+      "end": 429.56,
+      "text": "hard to give general instructions because it's such a personal experience, including how"
+    },
+    {
+      "start": 429.56,
+      "end": 432.24,
+      "text": "much pain we can tolerate, right?"
+    },
+    {
+      "start": 432.24,
+      "end": 436.36,
+      "text": "So what's painful for me physically might be really different than what's painful for"
+    },
+    {
+      "start": 436.36,
+      "end": 438.24,
+      "text": "you or someone else."
+    },
+    {
+      "start": 438.24,
+      "end": 445.16,
+      "text": "And so it really becomes a living practice of really understanding what's happening."
+    },
+    {
+      "start": 445.16,
+      "end": 449.72,
+      "text": "Are we really in touch with our sensations and our experience of pain or are we spinning"
+    },
+    {
+      "start": 449.72,
+      "end": 450.72,
+      "text": "out?"
+    },
+    {
+      "start": 450.72,
+      "end": 451.72,
+      "text": "Will this get worse?"
+    },
+    {
+      "start": 451.72,
+      "end": 456.16,
+      "text": "Is it because I didn't do this yesterday or I ate that today, you know, sort of these"
+    },
+    {
+      "start": 456.16,
+      "end": 461.12,
+      "text": "judgments of ourselves, is it tied up with this idea of like, I must be doing life wrong"
+    },
+    {
+      "start": 461.12,
+      "end": 467.2,
+      "text": "or meditation wrong or spirituality wrong if I'm in pain and really get in touch with"
+    },
+    {
+      "start": 467.2,
+      "end": 469.4,
+      "text": "what's needed in the body now."
+    },
+    {
+      "start": 469.4,
+      "end": 473.8,
+      "text": "This has really come up for me, as I said in the past four years, but also this year,"
+    },
+    {
+      "start": 473.8,
+      "end": 479.96,
+      "text": "the past eight months or so, that I've had some of the worst pain I've ever experienced"
+    },
+    {
+      "start": 479.96,
+      "end": 480.96,
+      "text": "in my life."
+    },
+    {
+      "start": 481.76,
+      "end": 486.6,
+      "text": "It required different interventions at times, you know, sometimes pain meds, a lot of"
+    },
+    {
+      "start": 486.6,
+      "end": 491.8,
+      "text": "time movement, which we don't really allow ourselves if we're in some idea of a formal"
+    },
+    {
+      "start": 491.8,
+      "end": 494.72,
+      "text": "practice or meditation with pain."
+    },
+    {
+      "start": 494.72,
+      "end": 499.76,
+      "text": "A lot of different sort of elements like water is really helpful for me with pain."
+    },
+    {
+      "start": 499.76,
+      "end": 504.44,
+      "text": "So I'm lucky I have a big bath, and so I take a lot of baths and I'm meditating the"
+    },
+    {
+      "start": 504.44,
+      "end": 505.44,
+      "text": "bath."
+    },
+    {
+      "start": 505.44,
+      "end": 507.24,
+      "text": "That's how I start my day."
+    },
+    {
+      "start": 507.24,
+      "end": 511.6,
+      "text": "I just said a lot and would love to hear what you have to say to you, but that's sort"
+    },
+    {
+      "start": 511.6,
+      "end": 514.92,
+      "text": "of my top thoughts about it."
+    },
+    {
+      "start": 514.92,
+      "end": 516.52,
+      "text": "That was so fascinating."
+    },
+    {
+      "start": 516.52,
+      "end": 519.64,
+      "text": "I feel like I'm hearing at least a few major threads in there."
+    },
+    {
+      "start": 519.64,
+      "end": 528.12,
+      "text": "One is this sort of classic meditation instruction, which has some real value, especially if the"
+    },
+    {
+      "start": 528.12,
+      "end": 535.52,
+      "text": "pain is relatively bearable of being with it, of trying to detach yourself from the story"
+    },
+    {
+      "start": 535.52,
+      "end": 537.12,
+      "text": "you're telling about it."
+    },
+    {
+      "start": 537.12,
+      "end": 540.96,
+      "text": "Yeah, there's a big difference between my foot hurts."
+    },
+    {
+      "start": 540.96,
+      "end": 544.28,
+      "text": "I'm feeling how my foot hurts, stabbing, pulsing."
+    },
+    {
+      "start": 544.28,
+      "end": 548.24,
+      "text": "There's a big difference between that and my foot hurts."
+    },
+    {
+      "start": 548.24,
+      "end": 551.16,
+      "text": "It's probably infected."
+    },
+    {
+      "start": 551.16,
+      "end": 552.16,
+      "text": "I'm going to die."
+    },
+    {
+      "start": 552.16,
+      "end": 553.16,
+      "text": "I'm too young to die."
+    },
+    {
+      "start": 553.16,
+      "end": 554.16,
+      "text": "Right."
+    },
+    {
+      "start": 554.16,
+      "end": 556.16,
+      "text": "And now we're at a panic attack."
+    },
+    {
+      "start": 556.16,
+      "end": 558.16,
+      "text": "Oh, I'm hearing that."
+    },
+    {
+      "start": 558.16,
+      "end": 562.36,
+      "text": "And then I'm also hearing that like you have evolved over the years in such a way where"
+    },
+    {
+      "start": 562.36,
+      "end": 567.92,
+      "text": "it's like just a deep awareness that's not always the right move or the most supportive"
+    },
+    {
+      "start": 567.92,
+      "end": 571.08,
+      "text": "move or at least that it's often tied up in all these other things."
+    },
+    {
+      "start": 571.08,
+      "end": 574.84,
+      "text": "The stories we're telling ourselves about how the pain is our fault or how the pain"
+    },
+    {
+      "start": 574.84,
+      "end": 581.68,
+      "text": "reflects a lack of worthiness or even just a sort of militant need to stay with the pain"
+    },
+    {
+      "start": 581.68,
+      "end": 585.56,
+      "text": "and be a good meditator in a moment where what's really needed is like an ice pack or"
+    },
+    {
+      "start": 585.56,
+      "end": 589.12,
+      "text": "medication or a walk or a bath or something like that."
+    },
+    {
+      "start": 589.12,
+      "end": 593.76,
+      "text": "And I think maybe I'm also picking up on something I hear from a lot of the very best"
+    },
+    {
+      "start": 593.76,
+      "end": 599.6,
+      "text": "meditation teachers, which is like a sort of humble reluctance to just give blanket advice"
+    },
+    {
+      "start": 599.6,
+      "end": 603.6,
+      "text": "knowing how idiosyncratic this experience is for people who are listening."
+    },
+    {
+      "start": 603.6,
+      "end": 607.72,
+      "text": "So that's my attempt to sort of reflect what I think I'm hearing."
+    },
+    {
+      "start": 607.72,
+      "end": 609.84,
+      "text": "Where did I go wrong there if anywhere?"
+    },
+    {
+      "start": 609.84,
+      "end": 610.84,
+      "text": "No, nowhere."
+    },
+    {
+      "start": 610.84,
+      "end": 616.16,
+      "text": "And you know, I would add to that last bit that every experience of pain is different also"
+    },
+    {
+      "start": 616.16,
+      "end": 619.48,
+      "text": "because each of our experiences of pain are different."
+    },
+    {
+      "start": 619.48,
+      "end": 623.96,
+      "text": "But it's so interesting sometimes or often when I'm at the doctors, they ask me, you know,"
+    },
+    {
+      "start": 623.96,
+      "end": 624.96,
+      "text": "are you in pain?"
+    },
+    {
+      "start": 624.96,
+      "end": 631.6,
+      "text": "They give you that one to ten score or whatever the pain, the score or your pain."
+    },
+    {
+      "start": 631.6,
+      "end": 635.28,
+      "text": "But what is one and what is ten to you?"
+    },
+    {
+      "start": 635.28,
+      "end": 641.48,
+      "text": "And I've taken to describing what I'm experiencing on a day-to-day basis as discomfort so that"
+    },
+    {
+      "start": 641.48,
+      "end": 648.0,
+      "text": "they understand that acute pain is something that I reserve for very specific experiences."
+    },
+    {
+      "start": 648.0,
+      "end": 653.96,
+      "text": "That might feel like unbearable to someone else or really easy to another person."
+    },
+    {
+      "start": 653.96,
+      "end": 658.48,
+      "text": "And really starting to understand that for ourselves, I'm always fascinated by the fact"
+    },
+    {
+      "start": 658.48,
+      "end": 662.96,
+      "text": "that physical pain and mental and emotional pain are processed in the same part of the"
+    },
+    {
+      "start": 662.96,
+      "end": 664.6,
+      "text": "brain."
+    },
+    {
+      "start": 664.6,
+      "end": 670.16,
+      "text": "And so there's a similar quality here that what seems overwhelming and unbearable for"
+    },
+    {
+      "start": 670.16,
+      "end": 676.24,
+      "text": "some people emotionally or mentally just seems like Tuesday for someone else."
+    },
+    {
+      "start": 676.24,
+      "end": 681.4,
+      "text": "This practice of really paying attention, bringing awareness to our experience, our mind,"
+    },
+    {
+      "start": 681.4,
+      "end": 689.04,
+      "text": "our body, our emotions, that we start to really untangle what this particular experience"
+    },
+    {
+      "start": 689.04,
+      "end": 694.84,
+      "text": "of suffering is for us because it is so unique and it's wound up in so many other patterns"
+    },
+    {
+      "start": 694.84,
+      "end": 697.2,
+      "text": "to or issues of control."
+    },
+    {
+      "start": 697.2,
+      "end": 702.76,
+      "text": "I feel like I have a lot of issues around control with pain that I'm always trying to prevent"
+    },
+    {
+      "start": 702.76,
+      "end": 709.24,
+      "text": "pain because I experience it so much right now and really allowing myself to take care"
+    },
+    {
+      "start": 709.24,
+      "end": 715.08,
+      "text": "of my body without that need to be so deterministic about what's going to happen and really just"
+    },
+    {
+      "start": 715.08,
+      "end": 718.96,
+      "text": "live with what is occurring in each moment."
+    },
+    {
+      "start": 718.96,
+      "end": 725.28,
+      "text": "Again is such a deep teacher that way, all pain, but especially physical pain because"
+    },
+    {
+      "start": 725.28,
+      "end": 729.04,
+      "text": "it often leads to the mental and emotional suffering."
+    },
+    {
+      "start": 729.04,
+      "end": 733.44,
+      "text": "I never heard that what you said about how mental, emotional, physical pain are all processed"
+    },
+    {
+      "start": 733.44,
+      "end": 738.8,
+      "text": "in the same part of the brain that that feels like it has all kinds of implications."
+    },
+    {
+      "start": 738.8,
+      "end": 739.8,
+      "text": "Yeah, right."
+    },
+    {
+      "start": 739.8,
+      "end": 745.24,
+      "text": "I'm remembering maybe a month after the birth of my daughter, my wife was feeling really ill"
+    },
+    {
+      "start": 745.96,
+      "end": 752.52,
+      "text": "and we went to an urgent care in the middle of the night and as she was describing her symptoms,"
+    },
+    {
+      "start": 752.52,
+      "end": 759.16,
+      "text": "the provider said something along the lines of, it sounds like a kidney infection, but that's"
+    },
+    {
+      "start": 759.16,
+      "end": 766.12,
+      "text": "probably not it because you'd be in a lot of pain and sure enough it was a kidney infection"
+    },
+    {
+      "start": 766.12,
+      "end": 772.92,
+      "text": "and sure enough she had been in a lot of pain but for a million complicated reasons or pain"
+    },
+    {
+      "start": 773.0,
+      "end": 779.0,
+      "text": "tolerance and how she feels about expressing her pain and how other people believe or don't"
+    },
+    {
+      "start": 779.0,
+      "end": 783.32,
+      "text": "believe it when she says she's in pain, she sort of presented to this provider as someone who"
+    },
+    {
+      "start": 783.32,
+      "end": 787.72,
+      "text": "couldn't possibly have a kidney infection when in fact she did and it just, I think it speaks"
+    },
+    {
+      "start": 787.72,
+      "end": 791.96,
+      "text": "to what you're saying about how pain means different things to different people, pain tolerance"
+    },
+    {
+      "start": 791.96,
+      "end": 797.88,
+      "text": "means different things to different people and we've all got our own ways of handling it or not"
+    },
+    {
+      "start": 797.88,
+      "end": 798.88,
+      "text": "handling it."
+    },
+    {
+      "start": 798.88,
+      "end": 799.76,
+      "text": "It's pretty deep stuff."
+    },
+    {
+      "start": 800.24,
+      "end": 808.0,
+      "text": "It is deep and it takes us into some of the deepest teachings about identification too because"
+    },
+    {
+      "start": 808.72,
+      "end": 814.8,
+      "text": "I've shown to have a high pain tolerance so my doctors are cautious with me when I say that I'm"
+    },
+    {
+      "start": 814.8,
+      "end": 820.32,
+      "text": "experiencing or not experiencing pain like what do I really mean and there's a way in which"
+    },
+    {
+      "start": 820.32,
+      "end": 827.84,
+      "text": "that can become sort of like a flex right, like I can stand it and or we can get really like"
+    },
+    {
+      "start": 827.84,
+      "end": 834.88,
+      "text": "collapse by our pain and my pain and both are kind of an over-identification and something that"
+    },
+    {
+      "start": 834.88,
+      "end": 842.16,
+      "text": "happened to me very early in my cancer journey like maybe 18 years ago or something I was hospitalized"
+    },
+    {
+      "start": 842.16,
+      "end": 850.08,
+      "text": "and really sick and I was looking at a newspaper and it was Darfur and there was a woman and her"
+    },
+    {
+      "start": 850.08,
+      "end": 855.6,
+      "text": "starving baby on the cover and these images we can imagine are familiar to us now too and"
+    },
+    {
+      "start": 856.24,
+      "end": 860.64,
+      "text": "I was sort of in this mode of like why me without the pain and suffering I had"
+    },
+    {
+      "start": 860.64,
+      "end": 866.08,
+      "text": "and then just seeing that image is like why not me this pain is not mine alone"
+    },
+    {
+      "start": 866.8,
+      "end": 874.32,
+      "text": "and this suffering is so universal it's so human yeah so that question of why not me can become"
+    },
+    {
+      "start": 874.88,
+      "end": 881.92,
+      "text": "a beautiful thing to drop into our practice not as more punishment I should be suffering but just"
+    },
+    {
+      "start": 881.92,
+      "end": 890.16,
+      "text": "to understand that this is human this is what it means to be alive and pain illness all forms of"
+    },
+    {
+      "start": 890.16,
+      "end": 895.2,
+      "text": "unwellness are part of it. It reminds me of something I've been trying lately in my own practice"
+    },
+    {
+      "start": 895.2,
+      "end": 904.32,
+      "text": "sister Dong Yang who's a frequent flyer on the show has a poem about the wave and the ocean"
+    },
+    {
+      "start": 904.32,
+      "end": 911.28,
+      "text": "and basically this idea that the wave suffers if it feels like it's separate from the ocean and of"
+    },
+    {
+      "start": 911.28,
+      "end": 916.24,
+      "text": "course it's not separate from the ocean and I've been experiencing a bit of an uptick in"
+    },
+    {
+      "start": 917.28,
+      "end": 926.16,
+      "text": "sort of low grade panic symptoms recently and something I've been trying when I can remember is"
+    },
+    {
+      "start": 926.16,
+      "end": 932.48,
+      "text": "to just drop the phrase into my mind you're not the wave you're the ocean just as a way of sort of"
+    },
+    {
+      "start": 932.48,
+      "end": 939.44,
+      "text": "acknowledging like this is a thing that's happening to me right now but it's not unique and"
+    },
+    {
+      "start": 939.76,
+      "end": 948.24,
+      "text": "we're all suffering and the story of this moment is less than even a drop in the ocean and"
+    },
+    {
+      "start": 948.96,
+      "end": 953.84,
+      "text": "it seems like pretty abstract and like it probably shouldn't work but it always brings my heart"
+    },
+    {
+      "start": 953.84,
+      "end": 960.24,
+      "text": "right down when I remember to do it I love that and I love that it's a ocean metaphor and a"
+    },
+    {
+      "start": 960.24,
+      "end": 966.0,
+      "text": "nature metaphor because it also takes it out only of the human realm right that we're"
+    },
+    {
+      "start": 966.08,
+      "end": 973.76,
+      "text": "part of this huge interconnected web of life and there are all sorts of manifestations of"
+    },
+    {
+      "start": 973.76,
+      "end": 980.56,
+      "text": "experience in that putting animal and more than human and so I love that it works for you"
+    },
+    {
+      "start": 981.68,
+      "end": 984.88,
+      "text": "I want to ask you one more thing before you go I've been meaning to go back to something you"
+    },
+    {
+      "start": 984.88,
+      "end": 995.44,
+      "text": "said a few minutes back you were talking about how given the idiosyncratic nature of pain"
+    },
+    {
+      "start": 995.44,
+      "end": 1000.56,
+      "text": "and all the different nuances and complexities that can show up for any individual person in any"
+    },
+    {
+      "start": 1000.56,
+      "end": 1008.08,
+      "text": "individual moment you said something about how really what it actually comes down to is being"
+    },
+    {
+      "start": 1008.08,
+      "end": 1013.6,
+      "text": "in touch with what the body needs right now and if you can answer that then you'll have a better"
+    },
+    {
+      "start": 1013.6,
+      "end": 1021.6,
+      "text": "sense of whether it's a walk or a bathroom ice pack or a sitting meditation or a bath meditation"
+    },
+    {
+      "start": 1021.68,
+      "end": 1027.76,
+      "text": "or whatever it might be and this is advice that has come up multiple times even just in the course"
+    },
+    {
+      "start": 1027.76,
+      "end": 1035.52,
+      "text": "of these last few Sunday interviews we've been doing and every time I hear it it feels intuitively"
+    },
+    {
+      "start": 1035.52,
+      "end": 1043.68,
+      "text": "right and just way way harder to do than to say and I was just wondering if you could say just a"
+    },
+    {
+      "start": 1043.68,
+      "end": 1050.8,
+      "text": "little bit about the how of trying to answer that question for ourselves what is my body need right"
+    },
+    {
+      "start": 1050.8,
+      "end": 1061.04,
+      "text": "now that's such a good question and I want to preface it with if we're not feeling chronic pain"
+    },
+    {
+      "start": 1062.08,
+      "end": 1070.96,
+      "text": "or emotional distress or something that feels like it needs a particular tending to that feels"
+    },
+    {
+      "start": 1070.96,
+      "end": 1076.72,
+      "text": "particularly tender or destabilizing even that could be a time when we want to"
+    },
+    {
+      "start": 1077.04,
+      "end": 1084.64,
+      "text": "feel into what is needed and that is a somatic practice that I think I'll talk to in a second"
+    },
+    {
+      "start": 1084.64,
+      "end": 1091.84,
+      "text": "if we are not in that tender or destabilizing place I think it can be really helpful especially if"
+    },
+    {
+      "start": 1091.84,
+      "end": 1097.68,
+      "text": "we're at the beginning stages of our practice to not sort of choose here and there to stick with a"
+    },
+    {
+      "start": 1097.68,
+      "end": 1104.16,
+      "text": "practice so we start to learn our own systems right so it can be helpful to say I'm only going to"
+    },
+    {
+      "start": 1104.16,
+      "end": 1112.72,
+      "text": "practice breath meditation for a month three weeks two weeks one week even but to really explore"
+    },
+    {
+      "start": 1112.72,
+      "end": 1119.52,
+      "text": "something so that we gain some traction some understanding and that might turn into a year of"
+    },
+    {
+      "start": 1119.52,
+      "end": 1126.64,
+      "text": "a particular kind of practice it really is such a power in becoming our own masters of"
+    },
+    {
+      "start": 1126.64,
+      "end": 1131.6,
+      "text": "particular ways of understanding our own systems right so if we're jumping from practice to practice"
+    },
+    {
+      "start": 1131.6,
+      "end": 1136.4,
+      "text": "it's a little harder to do of course we'll start to understand things but we won't see the same"
+    },
+    {
+      "start": 1136.4,
+      "end": 1143.04,
+      "text": "sort of patterned and habits of mind and body and heart that we would see if we were sticking with"
+    },
+    {
+      "start": 1143.04,
+      "end": 1149.92,
+      "text": "practice so I'll say that first and then say if we feel like we're ready to kind of work more"
+    },
+    {
+      "start": 1149.92,
+      "end": 1154.72,
+      "text": "intuitively I don't even want to say intuitively because I think there's a lot of intuition involved"
+    },
+    {
+      "start": 1154.72,
+      "end": 1161.36,
+      "text": "in sticking with the practice too but if we want to work more improvisationally and playfully and"
+    },
+    {
+      "start": 1161.36,
+      "end": 1166.4,
+      "text": "you know we feel like okay I get this meditation thing and I want to see like if I can feel into"
+    },
+    {
+      "start": 1166.4,
+      "end": 1172.16,
+      "text": "what was right for me because I know these different practices now and I have a good handle and I"
+    },
+    {
+      "start": 1172.16,
+      "end": 1178.4,
+      "text": "want to see which ones work for what for me it would involve coming to some sort of stillness"
+    },
+    {
+      "start": 1178.4,
+      "end": 1183.52,
+      "text": "and that might be standing and swaying it doesn't have to be perfectly like hopefully not rigid"
+    },
+    {
+      "start": 1183.52,
+      "end": 1190.0,
+      "text": "and dropping the question in and listening is seeing even if I can bring my awareness away from"
+    },
+    {
+      "start": 1190.0,
+      "end": 1195.84,
+      "text": "my head which is not necessarily the place where thoughts come from that's our idea of the brain"
+    },
+    {
+      "start": 1195.84,
+      "end": 1199.6,
+      "text": "but there's a way in which we can be very head centered and so when we drop into the body"
+    },
+    {
+      "start": 1200.32,
+      "end": 1206.16,
+      "text": "feel the belly feel the chest feel the feet on the floor we can kind of listen to other cues"
+    },
+    {
+      "start": 1206.16,
+      "end": 1211.12,
+      "text": "just besides our thoughts and just say you know what what do I feel like today and really feel"
+    },
+    {
+      "start": 1211.12,
+      "end": 1217.12,
+      "text": "as the operative word there right so we're sensing into okay yeah feel like a tightness in my"
+    },
+    {
+      "start": 1217.12,
+      "end": 1222.16,
+      "text": "belly I think I want to do some lying down practice so that I'm not holding my belly in that way"
+    },
+    {
+      "start": 1222.16,
+      "end": 1227.76,
+      "text": "like I can really relax my whole body or oh my my heart feels a little constricted met to always"
+    },
+    {
+      "start": 1227.76,
+      "end": 1233.04,
+      "text": "makes that feel my heart feel open because I focus my attention there and the way that I learned it"
+    },
+    {
+      "start": 1233.04,
+      "end": 1239.44,
+      "text": "or I have a lot of emotions boiling and I want to do a rain practice so that there is more of a"
+    },
+    {
+      "start": 1239.44,
+      "end": 1243.76,
+      "text": "sense of what's happening right now that's grounded in more than just our like planning mind"
+    },
+    {
+      "start": 1243.92,
+      "end": 1253.92,
+      "text": "so if we're relatively new and or if we're feeling a relative level of okayness in our body it can"
+    },
+    {
+      "start": 1253.92,
+      "end": 1260.64,
+      "text": "be a really good idea to pick one practice and stick with it for a period of time to deepen and if"
+    },
+    {
+      "start": 1260.64,
+      "end": 1267.52,
+      "text": "we're a little further along and or if we're really going through a thing a good place to start can"
+    },
+    {
+      "start": 1267.52,
+      "end": 1274.56,
+      "text": "just be to try to drop that question bring our attention to the body what's needed right now"
+    },
+    {
+      "start": 1274.56,
+      "end": 1280.96,
+      "text": "and just see what comes up yeah that's something people could try and that's with the caveat that like"
+    },
+    {
+      "start": 1281.6,
+      "end": 1286.16,
+      "text": "neither people who really like doing something different every day from the get go and that works"
+    },
+    {
+      "start": 1286.16,
+      "end": 1294.08,
+      "text": "for them so all of it comes back to really knowing ourselves right I had a teacher one time I was"
+    },
+    {
+      "start": 1294.08,
+      "end": 1300.08,
+      "text": "expressing how in part as a symptom of working on this show I was feeling a little flooded by too"
+    },
+    {
+      "start": 1300.08,
+      "end": 1307.52,
+      "text": "many practice options yeah and also I was in a period where I really felt like just answering"
+    },
+    {
+      "start": 1307.52,
+      "end": 1312.24,
+      "text": "basic questions like what is my body need or how am I feeling or what emotions coming up like even"
+    },
+    {
+      "start": 1312.24,
+      "end": 1318.8,
+      "text": "that felt really far away and so the advice I got which I followed for most of a couple of years"
+    },
+    {
+      "start": 1318.8,
+      "end": 1327.92,
+      "text": "was just sit down follow one inhale one exhale and then see what's happening in your body"
+    },
+    {
+      "start": 1328.72,
+      "end": 1333.92,
+      "text": "and then do another inhale and another exhale and just see what's happening in your body rinse repeat"
+    },
+    {
+      "start": 1333.92,
+      "end": 1340.64,
+      "text": "for however many minutes you have and it was like it was just such good advice was the best of both"
+    },
+    {
+      "start": 1340.64,
+      "end": 1346.16,
+      "text": "worlds in a sense you know it was just linear enough just simple enough but it was like forcing you"
+    },
+    {
+      "start": 1346.16,
+      "end": 1353.76,
+      "text": "to keep trying to build that muscle of listening a little bit more after I don't know for me at that time"
+    },
+    {
+      "start": 1354.56,
+      "end": 1363.2,
+      "text": "30 years 35 years of not really doing that yeah the simpler often the better I think that's a"
+    },
+    {
+      "start": 1363.2,
+      "end": 1369.2,
+      "text": "good place to wrap for today I just want to thank you again a lot of folks who are listening today"
+    },
+    {
+      "start": 1369.2,
+      "end": 1374.32,
+      "text": "will be will have had you in their ears for a few weeks and I'll have you in their ears for another"
+    },
+    {
+      "start": 1374.32,
+      "end": 1379.44,
+      "text": "week and a half or so before our next teacher the month comes on and yeah just so appreciate what"
+    },
+    {
+      "start": 1379.44,
+      "end": 1385.12,
+      "text": "you're offering and excited to do this again sometime thank you DJ so was it fun"
+    },
+    {
+      "start": 1390.0,
+      "end": 1395.68,
+      "text": "thanks to seven DJ don't forget that seven a is doing companion meditations for all of our"
+    },
+    {
+      "start": 1395.68,
+      "end": 1402.72,
+      "text": "Monday Wednesday episodes and also weekly live guided meditation and Q&A sessions over on Dan"
+    },
+    {
+      "start": 1402.72,
+      "end": 1408.88,
+      "text": "Harris calm and our next one is coming up our next live session is coming up on October 21st at"
+    },
+    {
+      "start": 1408.88,
+      "end": 1413.92,
+      "text": "four Eastern we do these every Tuesday at four I'll be doing that one solo also there are links in"
+    },
+    {
+      "start": 1413.92,
+      "end": 1418.32,
+      "text": "the show notes if you want to sign up for the meditation party retreat that seven I will be doing"
+    },
+    {
+      "start": 1418.96,
+      "end": 1425.12,
+      "text": "the weekend of the 24th or if you want to sign up for the New York Insight meditation center"
+    },
+    {
+      "start": 1425.12,
+      "end": 1430.4,
+      "text": "benefit that I'll be doing with the comedian Pete Holmes which is coming up in November that's a"
+    },
+    {
+      "start": 1430.4,
+      "end": 1436.64,
+      "text": "live taping of this podcast you should come to either or both we'd love to see you there before I"
+    },
+    {
+      "start": 1436.64,
+      "end": 1441.12,
+      "text": "go thank you very much to everybody who worked so hard on the show our producers are Tara Anderson"
+    },
+    {
+      "start": 1441.12,
+      "end": 1446.0,
+      "text": "Caroline Keenan and Eleanor Vesili are recording and engineering is handled by the great folks over at"
+    },
+    {
+      "start": 1446.0,
+      "end": 1451.68,
+      "text": "pod people Lauren Smith is our managing producer Marissa Schneiderman is our senior producer DJ"
+    },
+    {
+      "start": 1451.68,
+      "end": 1456.88,
+      "text": "Kashmir is our executive producer and Nick Thorburn of the band Islands wrote our theme"
+    }
+  ],
+  "full_text": "This is the 10% happier podcast, I'm Dan Harris. Happy Sunday, everybody. Hope you're having a good weekend. Today, we're going to answer a very common meditation question. How do I meditate when I'm in physical pain or psychological pain? For better and for worse, Seb and Asalasi has a lot of experience with this. She's gone through four rounds of cancer treatment. She's also gone through a divorce. So she understands both physical and psychological pain. Before we dive in on this, let me just quickly say that Seb is the teacher of the month over on DanHarris.com. That means she's producing guided meditations to go along with all of her Monday, Wednesday episodes. We're doing live meditation and Q&A sessions. As you know, we do these every Tuesday at four Eastern. I'll be doing the next one solo, but she'll do the one after that. Another thing I want to say before we dive in is that if you want to come meditate with me in person, I've got two events coming up. There are a few tickets left for the meditation party retreat. I'll be doing with Seb and A. Jeff Warren and a Fosu Jones Corte, the weekend of October 24th at the Omega Institute in upstate New York. We do a mix of meditation, Q&A, and socializing. There's also plenty of free time for yoga, massage, tennis, hiking, pickleball, whatever. The other event is on November 18th. That's a live taping of this podcast in New York City with the comedian Pete Holmes. It's a benefit for the New York Insight Meditation Center. If you want to come to either or both of these things, there are links in the show notes. Okay, we'll get started with Seb and A. Celaci who you'll hear in conversation with my executive producer, DJ Cashmere, right after this. Hey, it's Dan. I just want to tell you about something I'm really proud of. The new community we are building over on my new app, which is called 10% with Dan Harris. Here's something I believe with no reservation. Taking care of your own mind is not selfish. It's actually essential if you want to show up for the world. If you want to deal with the various emergencies on the planet right now, there is in fact a geopolitical case for you to get your shit together. In other words, taking care of your own mind is good citizenship. I think about it like an upward spiral. You train your mind that makes you happier and less reactive because you're steadier that improves your relationships with everybody around you and because relationships are crucial to human happiness, you get even happier than your relationships get even better and up you go. Our mission over at this new app is to guide you through this process with a growing library of meditations from world class teachers like Seven A Slassy and Joseph Goldstein and on and on. Also, add free access to our full podcast archive, exclusive live stream events where we guide meditations and take your questions. We do those every week and much more. Head on over to DanHarris.com. You can try it for two weeks free and if you cannot afford a subscription, we'll give you one no questions asked. Seven A Slassy. Welcome back. DJ Kashmir, thanks for having me. It's always a pleasure and I'm really looking forward to teeing up this question for you because we get it all the time. We have a lot of folks in our virtual Sangha, our online community. Sometimes you call it the renegade Sangha. People who listen and subscribe to DanHarris.com and are along for the ride. A lot of folks who ask us about how to meditate with pain, with physical pain, whether that be a cute and severe momentary pain or whether that be chronic pain, and I know this is something that you have a lot of experience with and I'm sure you've been asked a million times too. I'm asking you now on behalf of all those folks who are asking us. Yeah, this is such an important question and a tender question and I feel like it's also a tricky one. Yes, I have experienced pain from cancer over these 20 years. I've probably experienced the most pain in the past four and it really transformed my relationship to pain itself, but also how I teach and talk about pain and yeah, I almost feel guilty for the ways that I've given instruction, answered questions about pain in the past and stuck to a classical mindfulness approach of being with the experience, always with titration and allowing people to bring compassion to themselves, but there's a quality in which I privilege the meditation over tending to the pain. And it's hard because there is a mental amplification of physical pain that I think meditating with pain and being with pain really helps us see that there's a way in which we are projecting pain often. I know I've done that where pain will arise and then I'm projecting out from the actual experience and almost amplifying or increasing the pain with my thought about the pain. And if I can actually be with the experience of the pain, it's sensation, it's vibration, it's tingling, it might even be stabbing, but it's an actual felt sense experience and there's such power and beauty in being able to experience that for oneself and start to have a relationship to pain as a changing and permanent physical thing. And there is a version that we all have to pain, a dislike of pain, leaving out maybe the greatest massacres if that's your practice, go for it, but for most of us, we're trying to avoid pain and there's a lot of also ideas about pain that are culturally contextual. And this happens a lot, I think, in Buddhist contexts that if progress on the path is the easing of suffering, then if you're in a lot of pain, physically, emotionally, mentally, then you must be doing something wrong, right? And so there's this judgment of pain that we add on top of the pain we're having. And then in the new age world, that can turn into if you're not getting wealthier and happier and physically stronger than you're not spiritual enough. So it's like this wellness culture grift that physical health and mental health equals worth. And Bell Hooks has a quote, I don't know it off the top of my head right now, but it quoted often where she basically talks about how our culture considers those without pain the most worthy, right? And so that's why I feel like it's such a tender question. And it's something, you know, we spoke about before how personal practice is, it's sometimes hard to give general instructions because it's such a personal experience, including how much pain we can tolerate, right? So what's painful for me physically might be really different than what's painful for you or someone else. And so it really becomes a living practice of really understanding what's happening. Are we really in touch with our sensations and our experience of pain or are we spinning out? Will this get worse? Is it because I didn't do this yesterday or I ate that today, you know, sort of these judgments of ourselves, is it tied up with this idea of like, I must be doing life wrong or meditation wrong or spirituality wrong if I'm in pain and really get in touch with what's needed in the body now. This has really come up for me, as I said in the past four years, but also this year, the past eight months or so, that I've had some of the worst pain I've ever experienced in my life. It required different interventions at times, you know, sometimes pain meds, a lot of time movement, which we don't really allow ourselves if we're in some idea of a formal practice or meditation with pain. A lot of different sort of elements like water is really helpful for me with pain. So I'm lucky I have a big bath, and so I take a lot of baths and I'm meditating the bath. That's how I start my day. I just said a lot and would love to hear what you have to say to you, but that's sort of my top thoughts about it. That was so fascinating. I feel like I'm hearing at least a few major threads in there. One is this sort of classic meditation instruction, which has some real value, especially if the pain is relatively bearable of being with it, of trying to detach yourself from the story you're telling about it. Yeah, there's a big difference between my foot hurts. I'm feeling how my foot hurts, stabbing, pulsing. There's a big difference between that and my foot hurts. It's probably infected. I'm going to die. I'm too young to die. Right. And now we're at a panic attack. Oh, I'm hearing that. And then I'm also hearing that like you have evolved over the years in such a way where it's like just a deep awareness that's not always the right move or the most supportive move or at least that it's often tied up in all these other things. The stories we're telling ourselves about how the pain is our fault or how the pain reflects a lack of worthiness or even just a sort of militant need to stay with the pain and be a good meditator in a moment where what's really needed is like an ice pack or medication or a walk or a bath or something like that. And I think maybe I'm also picking up on something I hear from a lot of the very best meditation teachers, which is like a sort of humble reluctance to just give blanket advice knowing how idiosyncratic this experience is for people who are listening. So that's my attempt to sort of reflect what I think I'm hearing. Where did I go wrong there if anywhere? No, nowhere. And you know, I would add to that last bit that every experience of pain is different also because each of our experiences of pain are different. But it's so interesting sometimes or often when I'm at the doctors, they ask me, you know, are you in pain? They give you that one to ten score or whatever the pain, the score or your pain. But what is one and what is ten to you? And I've taken to describing what I'm experiencing on a day-to-day basis as discomfort so that they understand that acute pain is something that I reserve for very specific experiences. That might feel like unbearable to someone else or really easy to another person. And really starting to understand that for ourselves, I'm always fascinated by the fact that physical pain and mental and emotional pain are processed in the same part of the brain. And so there's a similar quality here that what seems overwhelming and unbearable for some people emotionally or mentally just seems like Tuesday for someone else. This practice of really paying attention, bringing awareness to our experience, our mind, our body, our emotions, that we start to really untangle what this particular experience of suffering is for us because it is so unique and it's wound up in so many other patterns to or issues of control. I feel like I have a lot of issues around control with pain that I'm always trying to prevent pain because I experience it so much right now and really allowing myself to take care of my body without that need to be so deterministic about what's going to happen and really just live with what is occurring in each moment. Again is such a deep teacher that way, all pain, but especially physical pain because it often leads to the mental and emotional suffering. I never heard that what you said about how mental, emotional, physical pain are all processed in the same part of the brain that that feels like it has all kinds of implications. Yeah, right. I'm remembering maybe a month after the birth of my daughter, my wife was feeling really ill and we went to an urgent care in the middle of the night and as she was describing her symptoms, the provider said something along the lines of, it sounds like a kidney infection, but that's probably not it because you'd be in a lot of pain and sure enough it was a kidney infection and sure enough she had been in a lot of pain but for a million complicated reasons or pain tolerance and how she feels about expressing her pain and how other people believe or don't believe it when she says she's in pain, she sort of presented to this provider as someone who couldn't possibly have a kidney infection when in fact she did and it just, I think it speaks to what you're saying about how pain means different things to different people, pain tolerance means different things to different people and we've all got our own ways of handling it or not handling it. It's pretty deep stuff. It is deep and it takes us into some of the deepest teachings about identification too because I've shown to have a high pain tolerance so my doctors are cautious with me when I say that I'm experiencing or not experiencing pain like what do I really mean and there's a way in which that can become sort of like a flex right, like I can stand it and or we can get really like collapse by our pain and my pain and both are kind of an over-identification and something that happened to me very early in my cancer journey like maybe 18 years ago or something I was hospitalized and really sick and I was looking at a newspaper and it was Darfur and there was a woman and her starving baby on the cover and these images we can imagine are familiar to us now too and I was sort of in this mode of like why me without the pain and suffering I had and then just seeing that image is like why not me this pain is not mine alone and this suffering is so universal it's so human yeah so that question of why not me can become a beautiful thing to drop into our practice not as more punishment I should be suffering but just to understand that this is human this is what it means to be alive and pain illness all forms of unwellness are part of it. It reminds me of something I've been trying lately in my own practice sister Dong Yang who's a frequent flyer on the show has a poem about the wave and the ocean and basically this idea that the wave suffers if it feels like it's separate from the ocean and of course it's not separate from the ocean and I've been experiencing a bit of an uptick in sort of low grade panic symptoms recently and something I've been trying when I can remember is to just drop the phrase into my mind you're not the wave you're the ocean just as a way of sort of acknowledging like this is a thing that's happening to me right now but it's not unique and we're all suffering and the story of this moment is less than even a drop in the ocean and it seems like pretty abstract and like it probably shouldn't work but it always brings my heart right down when I remember to do it I love that and I love that it's a ocean metaphor and a nature metaphor because it also takes it out only of the human realm right that we're part of this huge interconnected web of life and there are all sorts of manifestations of experience in that putting animal and more than human and so I love that it works for you I want to ask you one more thing before you go I've been meaning to go back to something you said a few minutes back you were talking about how given the idiosyncratic nature of pain and all the different nuances and complexities that can show up for any individual person in any individual moment you said something about how really what it actually comes down to is being in touch with what the body needs right now and if you can answer that then you'll have a better sense of whether it's a walk or a bathroom ice pack or a sitting meditation or a bath meditation or whatever it might be and this is advice that has come up multiple times even just in the course of these last few Sunday interviews we've been doing and every time I hear it it feels intuitively right and just way way harder to do than to say and I was just wondering if you could say just a little bit about the how of trying to answer that question for ourselves what is my body need right now that's such a good question and I want to preface it with if we're not feeling chronic pain or emotional distress or something that feels like it needs a particular tending to that feels particularly tender or destabilizing even that could be a time when we want to feel into what is needed and that is a somatic practice that I think I'll talk to in a second if we are not in that tender or destabilizing place I think it can be really helpful especially if we're at the beginning stages of our practice to not sort of choose here and there to stick with a practice so we start to learn our own systems right so it can be helpful to say I'm only going to practice breath meditation for a month three weeks two weeks one week even but to really explore something so that we gain some traction some understanding and that might turn into a year of a particular kind of practice it really is such a power in becoming our own masters of particular ways of understanding our own systems right so if we're jumping from practice to practice it's a little harder to do of course we'll start to understand things but we won't see the same sort of patterned and habits of mind and body and heart that we would see if we were sticking with practice so I'll say that first and then say if we feel like we're ready to kind of work more intuitively I don't even want to say intuitively because I think there's a lot of intuition involved in sticking with the practice too but if we want to work more improvisationally and playfully and you know we feel like okay I get this meditation thing and I want to see like if I can feel into what was right for me because I know these different practices now and I have a good handle and I want to see which ones work for what for me it would involve coming to some sort of stillness and that might be standing and swaying it doesn't have to be perfectly like hopefully not rigid and dropping the question in and listening is seeing even if I can bring my awareness away from my head which is not necessarily the place where thoughts come from that's our idea of the brain but there's a way in which we can be very head centered and so when we drop into the body feel the belly feel the chest feel the feet on the floor we can kind of listen to other cues just besides our thoughts and just say you know what what do I feel like today and really feel as the operative word there right so we're sensing into okay yeah feel like a tightness in my belly I think I want to do some lying down practice so that I'm not holding my belly in that way like I can really relax my whole body or oh my my heart feels a little constricted met to always makes that feel my heart feel open because I focus my attention there and the way that I learned it or I have a lot of emotions boiling and I want to do a rain practice so that there is more of a sense of what's happening right now that's grounded in more than just our like planning mind so if we're relatively new and or if we're feeling a relative level of okayness in our body it can be a really good idea to pick one practice and stick with it for a period of time to deepen and if we're a little further along and or if we're really going through a thing a good place to start can just be to try to drop that question bring our attention to the body what's needed right now and just see what comes up yeah that's something people could try and that's with the caveat that like neither people who really like doing something different every day from the get go and that works for them so all of it comes back to really knowing ourselves right I had a teacher one time I was expressing how in part as a symptom of working on this show I was feeling a little flooded by too many practice options yeah and also I was in a period where I really felt like just answering basic questions like what is my body need or how am I feeling or what emotions coming up like even that felt really far away and so the advice I got which I followed for most of a couple of years was just sit down follow one inhale one exhale and then see what's happening in your body and then do another inhale and another exhale and just see what's happening in your body rinse repeat for however many minutes you have and it was like it was just such good advice was the best of both worlds in a sense you know it was just linear enough just simple enough but it was like forcing you to keep trying to build that muscle of listening a little bit more after I don't know for me at that time 30 years 35 years of not really doing that yeah the simpler often the better I think that's a good place to wrap for today I just want to thank you again a lot of folks who are listening today will be will have had you in their ears for a few weeks and I'll have you in their ears for another week and a half or so before our next teacher the month comes on and yeah just so appreciate what you're offering and excited to do this again sometime thank you DJ so was it fun thanks to seven DJ don't forget that seven a is doing companion meditations for all of our Monday Wednesday episodes and also weekly live guided meditation and Q&A sessions over on Dan Harris calm and our next one is coming up our next live session is coming up on October 21st at four Eastern we do these every Tuesday at four I'll be doing that one solo also there are links in the show notes if you want to sign up for the meditation party retreat that seven I will be doing the weekend of the 24th or if you want to sign up for the New York Insight meditation center benefit that I'll be doing with the comedian Pete Holmes which is coming up in November that's a live taping of this podcast you should come to either or both we'd love to see you there before I go thank you very much to everybody who worked so hard on the show our producers are Tara Anderson Caroline Keenan and Eleanor Vesili are recording and engineering is handled by the great folks over at pod people Lauren Smith is our managing producer Marissa Schneiderman is our senior producer DJ Kashmir is our executive producer and Nick Thorburn of the band Islands wrote our theme"
+}

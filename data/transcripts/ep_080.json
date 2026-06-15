@@ -1,0 +1,1043 @@
+{
+  "language": "en",
+  "language_probability": 0.991,
+  "duration_sec": 1390.56,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.6,
+      "text": "Today, we're talking with Andrew, and I'm a digital forensics and incident response consultant."
+    },
+    {
+      "start": 5.6,
+      "end": 9.76,
+      "text": "Andrew works on a team that does incident response. Once malware is detected on the network,"
+    },
+    {
+      "start": 9.76,
+      "end": 14.72,
+      "text": "it's up to him to go in, study the malware, and remove it. Andrew, do you like doing this kind of"
+    },
+    {
+      "start": 14.72,
+      "end": 24.4,
+      "text": "work? I love it. It's wonderful. It's very exciting work. There aren't many positions where you can"
+    },
+    {
+      "start": 24.4,
+      "end": 31.44,
+      "text": "be working on a client system, and actually the threat actors on there at the same time as you"
+    },
+    {
+      "start": 31.44,
+      "end": 39.12,
+      "text": "are trying to move files around, and you are trying to thwart them in a total scenario. It can be very"
+    },
+    {
+      "start": 39.12,
+      "end": 48.24,
+      "text": "exciting. It can be very exciting. This is Darknet Diaries. True stories from the dark side of"
+    },
+    {
+      "start": 48.24,
+      "end": 62.64,
+      "text": "the internet. I'm Jack ReCiter. This episode is sponsored by Drauta. Let's face it. If you're"
+    },
+    {
+      "start": 62.64,
+      "end": 68.32,
+      "text": "leading GRC at your organization, chances are you're drowning in a sea of spreadsheets every day,"
+    },
+    {
+      "start": 68.32,
+      "end": 73.04,
+      "text": "balancing security, risk, and compliance in an ever-changing landscape of threats and regulatory"
+    },
+    {
+      "start": 73.04,
+      "end": 78.96,
+      "text": "frameworks can feel like running a never-ending marathon. Enter Drauta's agentic trust management"
+    },
+    {
+      "start": 78.96,
+      "end": 84.56,
+      "text": "platform designed for leaders like you. Drauta automates the tedious tasks, security questionnaires,"
+    },
+    {
+      "start": 84.56,
+      "end": 90.08,
+      "text": "responses, continuous evidence collection, and much more, saving you hundreds of hours each year."
+    },
+    {
+      "start": 90.08,
+      "end": 94.32,
+      "text": "With Drauta, you can spend less time chasing documents and more time solving real security"
+    },
+    {
+      "start": 94.32,
+      "end": 99.36,
+      "text": "problems. With Drauta, you also get access to a powerful trust center, a live customizable"
+    },
+    {
+      "start": 99.76,
+      "end": 103.92,
+      "text": "product that supports you in expediting your never-ending security review requests in the deal"
+    },
+    {
+      "start": 103.92,
+      "end": 109.2,
+      "text": "process. It's perfect for sharing your security posture with stakeholders or potential customers"
+    },
+    {
+      "start": 109.2,
+      "end": 113.68,
+      "text": "cutting down on the back and forth questions and building trust at every interaction. Ready to"
+    },
+    {
+      "start": 113.68,
+      "end": 120.24,
+      "text": "modernize your GRC program and take back your time? Visit Drauta.com slash Darknet Diaries to learn"
+    },
+    {
+      "start": 120.88,
+      "end": 127.12,
+      "text": "more. That's Drauta, spelled D-R-A-T-A. Drauta.com slash Darknet Diaries."
+    },
+    {
+      "start": 132.16,
+      "end": 137.28,
+      "text": "This episode is sponsored by Vanta. What's the one thing in business that's spreading as fast as"
+    },
+    {
+      "start": 137.28,
+      "end": 144.4,
+      "text": "AI? AI risk. Every new tool your team signs up for, every vendor that turns on AI features,"
+    },
+    {
+      "start": 144.4,
+      "end": 150.08,
+      "text": "every new integration, each one is an opportunity for something to go wrong, and most security programs"
+    },
+    {
+      "start": 150.08,
+      "end": 156.88,
+      "text": "weren't built for AI's pace of growth. Enter Vanta. Vanta is the number one agentic trust platform"
+    },
+    {
+      "start": 156.88,
+      "end": 162.8,
+      "text": "used by over 16,000 fast-moving companies like Ramp, Cursor, and Harvey to ensure they're always"
+    },
+    {
+      "start": 162.8,
+      "end": 168.48,
+      "text": "audit ready. And now Vanta is helping companies like yours watch for the risks that show up between"
+    },
+    {
+      "start": 168.48,
+      "end": 174.4,
+      "text": "audits. Across your vendors, your AI tools, your whole environment. How? The Vanta agent works like"
+    },
+    {
+      "start": 174.4,
+      "end": 180.72,
+      "text": "a 24-7 GRC engineer in the background, finding issues, drafting fixes for you, and cutting vendor"
+    },
+    {
+      "start": 180.72,
+      "end": 186.88,
+      "text": "assessment time by up to 50%. Whether you're a fast growing startup or a global enterprise, Vanta is"
+    },
+    {
+      "start": 186.88,
+      "end": 191.84,
+      "text": "here to help you automate your security and compliance and earn and prove trust. Get started today"
+    },
+    {
+      "start": 191.84,
+      "end": 199.36,
+      "text": "at Vanta.com-slash-darknet. That's spelled V-A-N-T-A-Vanta.com-slash-darknet."
+    },
+    {
+      "start": 202.88,
+      "end": 207.6,
+      "text": "Andrew works for his security assessment and digital forensics company. Other companies hire"
+    },
+    {
+      "start": 207.6,
+      "end": 212.24,
+      "text": "his team to come in and do security work. It's actually pretty common for a company to outsource"
+    },
+    {
+      "start": 212.24,
+      "end": 216.96,
+      "text": "their security team to someone else. It's expensive and hard to maintain an internal group of"
+    },
+    {
+      "start": 216.96,
+      "end": 221.52,
+      "text": "security experts. So Andrew is often seen traveling around, taking care of threats"
+    },
+    {
+      "start": 221.52,
+      "end": 225.92,
+      "text": "in his client's networks. And he wants to share an interesting story with us today."
+    },
+    {
+      "start": 226.56,
+      "end": 231.04,
+      "text": "About the time he faced a hacker in a company that develops cutting-edge technology."
+    },
+    {
+      "start": 231.04,
+      "end": 241.36,
+      "text": "The client is a global firm, it's a technology firm. We were looking at, we had to go on-site"
+    },
+    {
+      "start": 241.36,
+      "end": 249.12,
+      "text": "in their European bases to work with their team there. We won't give the name of the company,"
+    },
+    {
+      "start": 249.12,
+      "end": 254.08,
+      "text": "but this company in particular spends a lot of time and money developing new technology."
+    },
+    {
+      "start": 254.08,
+      "end": 258.88,
+      "text": "They have a full R&D department and is working on cutting-edge tech. In fact they're developing tech"
+    },
+    {
+      "start": 258.88,
+      "end": 264.32,
+      "text": "that no other company is developing. So what are their most precious assets is intellectual property"
+    },
+    {
+      "start": 264.32,
+      "end": 268.96,
+      "text": "or otherwise known as IP. So the company wants to make sure there aren't any hackers stealing"
+    },
+    {
+      "start": 268.96,
+      "end": 277.44,
+      "text": "this information. It started off as a compromise assessment. Sometimes companies hire a security"
+    },
+    {
+      "start": 277.44,
+      "end": 281.6,
+      "text": "team to examine the network to see if there's any evidence that a hacker is in the network."
+    },
+    {
+      "start": 281.6,
+      "end": 288.4,
+      "text": "They wanted us to go in, put some stuff in their network, put some stuff on their end points,"
+    },
+    {
+      "start": 289.2,
+      "end": 296.48,
+      "text": "just have a look around, use the intel that we'd already built up in the team during the"
+    },
+    {
+      "start": 296.48,
+      "end": 303.36,
+      "text": "engagements that we've done previously. And just basically have a look around and see what came out."
+    },
+    {
+      "start": 303.68,
+      "end": 310.4,
+      "text": "So the team starts examining the logs in the network and they look at different security"
+    },
+    {
+      "start": 310.4,
+      "end": 317.76,
+      "text": "devices and network activity. The security assessment involved using intel that my colleagues"
+    },
+    {
+      "start": 317.76,
+      "end": 327.44,
+      "text": "had seen elsewhere and in other engagements for APT groups and they spotted a few pieces of"
+    },
+    {
+      "start": 327.44,
+      "end": 333.44,
+      "text": "evidence which I'm not sure exactly what it was. It may have been a specific malware that"
+    },
+    {
+      "start": 333.44,
+      "end": 340.08,
+      "text": "they'd seen used elsewhere but they were able to identify that there was an active threat actor"
+    },
+    {
+      "start": 340.08,
+      "end": 348.16,
+      "text": "in that client's environment. He mentioned APT in threat actor. This is the worst kind of hacker"
+    },
+    {
+      "start": 348.16,
+      "end": 352.96,
+      "text": "to find in your network. The term threat actor is just a fancy way to describe someone who poses"
+    },
+    {
+      "start": 352.96,
+      "end": 358.88,
+      "text": "a threat to your network. But an APT stands for advanced persistent threat and it describes a"
+    },
+    {
+      "start": 358.88,
+      "end": 364.56,
+      "text": "group of highly skilled and motivated hackers that have a specific goal of what they want to accomplish."
+    },
+    {
+      "start": 364.56,
+      "end": 370.48,
+      "text": "But what's more is they often have significant resources such as being sponsored by a nation state"
+    },
+    {
+      "start": 370.48,
+      "end": 378.72,
+      "text": "or simply well-funded. So I've been told it's state sponsored. I mean it's in the east, I guess,"
+    },
+    {
+      "start": 380.24,
+      "end": 388.0,
+      "text": "the group itself has been known to infiltrate other technology companies."
+    },
+    {
+      "start": 388.64,
+      "end": 394.08,
+      "text": "To be attacked by an APT means you're facing a very skilled and serious attacker who likely won't"
+    },
+    {
+      "start": 394.08,
+      "end": 399.36,
+      "text": "go away easily. It's extremely difficult to detect an APT in an network. Someone has to have"
+    },
+    {
+      "start": 399.36,
+      "end": 404.08,
+      "text": "studied that APT for months or maybe years to understand the malware they use in their tactics"
+    },
+    {
+      "start": 404.64,
+      "end": 409.6,
+      "text": "and then publish that data to the world. Then if we detect certain malware in the network,"
+    },
+    {
+      "start": 409.6,
+      "end": 414.48,
+      "text": "we may be able to link it back to that specific APT. But the problem is once that report gets"
+    },
+    {
+      "start": 414.48,
+      "end": 419.52,
+      "text": "published other people have access to those techniques too and the APT group may change their tactics"
+    },
+    {
+      "start": 419.52,
+      "end": 425.12,
+      "text": "to be more covert. In this case the malware found in the network matched exactly the same malware"
+    },
+    {
+      "start": 425.12,
+      "end": 429.12,
+      "text": "that someone had published in a report which linked it back to that APT group."
+    },
+    {
+      "start": 429.12,
+      "end": 437.04,
+      "text": "So we spun it up to the company that I worked for, spun it up to a fall incident response"
+    },
+    {
+      "start": 437.04,
+      "end": 443.28,
+      "text": "engagement and I came in as part of the team that was doing some of the forensics work so they"
+    },
+    {
+      "start": 443.28,
+      "end": 448.08,
+      "text": "would ask us to take a look at the data that they were collecting."
+    },
+    {
+      "start": 450.16,
+      "end": 454.88,
+      "text": "This process is fascinating to me. The forensic team first identifies and isolates the malware."
+    },
+    {
+      "start": 455.12,
+      "end": 460.64,
+      "text": "And they study it and they develop a profile for that malware. Things like file size, file names"
+    },
+    {
+      "start": 460.64,
+      "end": 465.12,
+      "text": "and the activity the malware is doing. Is it reaching out to the internet? Is it trying to access"
+    },
+    {
+      "start": 465.12,
+      "end": 470.32,
+      "text": "something internal? Is it using specific ports? All this gets collected and so now we know the"
+    },
+    {
+      "start": 470.32,
+      "end": 476.72,
+      "text": "indicators of compromise or IOCs. This is given to another security team which they can use to look"
+    },
+    {
+      "start": 476.72,
+      "end": 482.48,
+      "text": "for those IOCs in the logs which would then reveal more places this malware has been in the network."
+    },
+    {
+      "start": 482.48,
+      "end": 486.96,
+      "text": "These teams would continue to feed each other information to learn and detect more and more"
+    },
+    {
+      "start": 486.96,
+      "end": 491.36,
+      "text": "about this APT in the network. And then that went on for a few months."
+    },
+    {
+      "start": 493.12,
+      "end": 498.96,
+      "text": "Why not remove the malware right away? It's a good question. We do get asked a lot why we don't"
+    },
+    {
+      "start": 498.96,
+      "end": 506.32,
+      "text": "immediately remediate. The client environment, it's a global company. They have a lot of satellite"
+    },
+    {
+      "start": 506.32,
+      "end": 516.48,
+      "text": "offices, quite a complex infrastructure. So what we would do, and this is quite common for all"
+    },
+    {
+      "start": 516.48,
+      "end": 523.76,
+      "text": "IR companies, is that you'll have a monitoring period or a discovery phase where you will"
+    },
+    {
+      "start": 525.6,
+      "end": 532.4,
+      "text": "look for where the threat actor is active in the environment, what tools they are using,"
+    },
+    {
+      "start": 533.2,
+      "end": 537.6,
+      "text": "try and identify how many back doors these people have into their environment."
+    },
+    {
+      "start": 538.8,
+      "end": 545.12,
+      "text": "We wanted to get as accurate a picture as possible as to where they were active,"
+    },
+    {
+      "start": 545.12,
+      "end": 551.76,
+      "text": "where they were coming in, where their ingress points were, where they were moving data out because"
+    },
+    {
+      "start": 551.76,
+      "end": 558.0,
+      "text": "we had seen that. Just so when we came to remediation, it wasn't the case that we were"
+    },
+    {
+      "start": 558.96,
+      "end": 565.44,
+      "text": "removing some of their infrastructure, only for them to come back in the following week,"
+    },
+    {
+      "start": 565.44,
+      "end": 571.6,
+      "text": "somewhere else that we hadn't seen. The other concern there is that they know that we are onto them."
+    },
+    {
+      "start": 572.24,
+      "end": 577.6,
+      "text": "Once you do that remediation, once you do that kick it, they know you're onto them."
+    },
+    {
+      "start": 578.32,
+      "end": 583.2,
+      "text": "And they will change their tools and their tactics and their procedures. And that makes you"
+    },
+    {
+      "start": 583.76,
+      "end": 594.0,
+      "text": "blind, I guess, depending on what else you implemented. So for a threat actor, for any adversary,"
+    },
+    {
+      "start": 594.88,
+      "end": 600.4,
+      "text": "to know that you are onto them, and you remove what they have used in an environment,"
+    },
+    {
+      "start": 601.36,
+      "end": 608.16,
+      "text": "if they have a backup plan, they'll go to that. And whether that's immediately or over a period"
+    },
+    {
+      "start": 608.32,
+      "end": 615.36,
+      "text": "of time that they leave labs before they come back in. So the team spends a few months researching"
+    },
+    {
+      "start": 615.36,
+      "end": 620.96,
+      "text": "this hacking group and what they're doing, and what was discovered confirms the company's worst fears."
+    },
+    {
+      "start": 621.6,
+      "end": 630.08,
+      "text": "So they were looking for R&D systems, so they were looking to exultrate and they did exultrate some"
+    },
+    {
+      "start": 631.12,
+      "end": 637.76,
+      "text": "intellectual property. This hacking group not only successfully broke into the network,"
+    },
+    {
+      "start": 637.76,
+      "end": 643.2,
+      "text": "but they're successfully exultrating or stealing the latest cutting edge technology from the company."
+    },
+    {
+      "start": 643.76,
+      "end": 649.84,
+      "text": "For a tech company that's this advanced, having their intellectual property stolen is a huge problem,"
+    },
+    {
+      "start": 649.84,
+      "end": 652.72,
+      "text": "which may have millions of dollars of impact to the company."
+    },
+    {
+      "start": 653.68,
+      "end": 661.36,
+      "text": "I don't have a financial amount, but there was a lot of concern simply because they were working on"
+    },
+    {
+      "start": 661.52,
+      "end": 674.4,
+      "text": "a sort of next-gen killer tech, I guess, which if a competitor's hands or any other company's hands"
+    },
+    {
+      "start": 674.4,
+      "end": 678.72,
+      "text": "would obviously affect the performance of their company quite significantly."
+    },
+    {
+      "start": 679.76,
+      "end": 684.88,
+      "text": "But I mean, it's the same with every client that we've ever worked with. They don't want any kind"
+    },
+    {
+      "start": 684.88,
+      "end": 693.6,
+      "text": "of ex-fell at all, but this specific one we saw quite intensive interest in their R&D department."
+    },
+    {
+      "start": 699.92,
+      "end": 704.96,
+      "text": "This episode is sponsored by Ripling. Let's face it, any AI can give you business insights,"
+    },
+    {
+      "start": 704.96,
+      "end": 711.2,
+      "text": "but Ripling gives you AI that takes action across your global workforce. So what makes them different?"
+    },
+    {
+      "start": 711.2,
+      "end": 717.36,
+      "text": "Ripling AI is built on your live global workforce data. It's one platform giving you one unified"
+    },
+    {
+      "start": 717.36,
+      "end": 723.44,
+      "text": "source of truth, with HR, IT, and finance connected from day one. This means they can operate with the"
+    },
+    {
+      "start": 723.44,
+      "end": 729.2,
+      "text": "full context of your live business, surfacing insights and taking action using your org chart"
+    },
+    {
+      "start": 729.2,
+      "end": 734.8,
+      "text": "and comp history and device inventory even tenure and so much more. This means you can ask Ripling"
+    },
+    {
+      "start": 734.8,
+      "end": 739.84,
+      "text": "AI something like, who are my top performers this year? And instantly receiver reports supported"
+    },
+    {
+      "start": 739.84,
+      "end": 745.84,
+      "text": "by your data. It can take this report and suggest a retention strategy turning insight into action."
+    },
+    {
+      "start": 745.84,
+      "end": 752.24,
+      "text": "Don't settle for AI that's all talk. Head to ripling.ai slash darknet and get the only AI"
+    },
+    {
+      "start": 752.24,
+      "end": 757.68,
+      "text": "built to give you full visibility across your business and take complex actions across your entire"
+    },
+    {
+      "start": 757.68,
+      "end": 767.92,
+      "text": "organization. That's Ripling spelled R-I-P-P-L-I-N-G. Ripling.ai slash darknet. Sign up for exclusive access"
+    },
+    {
+      "start": 767.92,
+      "end": 775.76,
+      "text": "today. The company was terrified that their IP was being stolen and wanted the malware"
+    },
+    {
+      "start": 775.76,
+      "end": 780.32,
+      "text": "removed immediately. But the security team still needed to understand the threat and study it"
+    },
+    {
+      "start": 780.32,
+      "end": 787.04,
+      "text": "further. They weren't ready to remove it. So we saw that they were active and we did a lot of"
+    },
+    {
+      "start": 787.04,
+      "end": 792.88,
+      "text": "forensic work. We did a lot of deployment into different areas. And like I said, we built that"
+    },
+    {
+      "start": 792.88,
+      "end": 802.4,
+      "text": "knowledge package up for remediation. Now we were able to. So this was, I became involved in 2015"
+    },
+    {
+      "start": 803.44,
+      "end": 813.6,
+      "text": "and the earliest evidence that we found was in 2010. And that wasn't the entry point. That was"
+    },
+    {
+      "start": 813.6,
+      "end": 819.28,
+      "text": "just the earliest sign of activity that we could find was 2010. So we had evidence to suggest that"
+    },
+    {
+      "start": 819.28,
+      "end": 830.16,
+      "text": "the threat acted being in there for five years at least. The evidence we found I think was"
+    },
+    {
+      "start": 832.24,
+      "end": 838.88,
+      "text": "it was some file activity on one of the drives which somebody had dated as 2010"
+    },
+    {
+      "start": 840.96,
+      "end": 847.6,
+      "text": "which could have been planting something. I don't know the details of it. More than the date"
+    },
+    {
+      "start": 848.08,
+      "end": 854.56,
+      "text": "because I remember sitting in the boardroom with the client in their office and there was a team"
+    },
+    {
+      "start": 854.56,
+      "end": 860.64,
+      "text": "of us there and we kind of broke it to them in 2010 was the earliest we could find and you know"
+    },
+    {
+      "start": 861.6,
+      "end": 866.4,
+      "text": "it kind of hits home that they've had for half a decade. Somebody has had access to their"
+    },
+    {
+      "start": 866.4,
+      "end": 874.88,
+      "text": "environment without their awareness. How did the client take this kind of news? It was a mixed"
+    },
+    {
+      "start": 874.88,
+      "end": 881.12,
+      "text": "response. Some of them, some of the people there got angry and wanted to know why we weren't"
+    },
+    {
+      "start": 881.12,
+      "end": 888.0,
+      "text": "remediating immediately which comes back to your original question. Then there were others who were"
+    },
+    {
+      "start": 889.92,
+      "end": 895.92,
+      "text": "on board. How do we progress this? What are we seeing? What do we do next?"
+    },
+    {
+      "start": 896.64,
+      "end": 905.2,
+      "text": "You know and there was fear obviously because like I said it's a technology firm they have"
+    },
+    {
+      "start": 905.2,
+      "end": 908.96,
+      "text": "they have their R&D and they want to be the best in the market and they want to know what's"
+    },
+    {
+      "start": 908.96,
+      "end": 915.84,
+      "text": "being filtered out the door but if we're only sort of coming into their environment in I think it was"
+    },
+    {
+      "start": 915.84,
+      "end": 923.44,
+      "text": "early 2015 before I started you know like I said that's half a decade when the that this entity could"
+    },
+    {
+      "start": 923.44,
+      "end": 930.4,
+      "text": "have been moving data out. So it was a mixed bag of emotions and all completely understandable."
+    },
+    {
+      "start": 930.4,
+      "end": 937.6,
+      "text": "It's at the end of the day we're strangers sitting in a room telling them that they've been"
+    },
+    {
+      "start": 937.6,
+      "end": 943.68,
+      "text": "owned for a long time but that we are not in a position yet to remediate because we're not ready."
+    },
+    {
+      "start": 945.52,
+      "end": 950.88,
+      "text": "It's a difficult subject, it's a difficult topic and to discuss with any client."
+    },
+    {
+      "start": 951.52,
+      "end": 955.68,
+      "text": "So the security team goes back to studying the APT to collect even more data."
+    },
+    {
+      "start": 955.68,
+      "end": 963.28,
+      "text": "We were still seeing activity during the examinations during the monitoring phase during the discovery phase"
+    },
+    {
+      "start": 964.64,
+      "end": 970.56,
+      "text": "and it was quite interesting because they were active you know we could see lateral movement we"
+    },
+    {
+      "start": 970.56,
+      "end": 976.08,
+      "text": "could see them doing things like like basically logging in to make sure that their stuff was still"
+    },
+    {
+      "start": 976.08,
+      "end": 982.56,
+      "text": "sitting on the end points that they could reach out to certain you know C2 communications"
+    },
+    {
+      "start": 983.36,
+      "end": 991.76,
+      "text": "updating their their their tools you know it's it's interesting to see them do it because"
+    },
+    {
+      "start": 991.76,
+      "end": 997.36,
+      "text": "these guys in the background who are logging in and making sure that their malware is you know"
+    },
+    {
+      "start": 997.36,
+      "end": 1004.88,
+      "text": "it's still running and you know deploying newer versions it was it was it was I don't really"
+    },
+    {
+      "start": 1004.88,
+      "end": 1008.88,
+      "text": "want to say it was interesting to watch because obviously this is a this is a company's livelihood"
+    },
+    {
+      "start": 1008.88,
+      "end": 1016.48,
+      "text": "but you know from our from a detached perspective watching how they functioned was was was very"
+    },
+    {
+      "start": 1016.48,
+      "end": 1023.36,
+      "text": "interesting. So now that a few months have gone by the forensics team feels confident enough that"
+    },
+    {
+      "start": 1023.36,
+      "end": 1028.32,
+      "text": "they've collected enough information that they can remove the APT from the network once and for all."
+    },
+    {
+      "start": 1029.04,
+      "end": 1034.32,
+      "text": "They've discovered the potential ways that got in and what logins it's used and where it's gone"
+    },
+    {
+      "start": 1034.32,
+      "end": 1039.68,
+      "text": "and what it's done. So it's time to remediate and finally kick this hacking group off the network"
+    },
+    {
+      "start": 1040.48,
+      "end": 1047.92,
+      "text": "but all of a sudden the activity from the APT stopped. In the weeks up to the remediation the threat"
+    },
+    {
+      "start": 1047.92,
+      "end": 1052.88,
+      "text": "acted gone quiet had gone very quiet we weren't seeing any kind of movement we weren't seeing"
+    },
+    {
+      "start": 1053.68,
+      "end": 1063.36,
+      "text": "anything really which which usually means that they've either succeeded in what they came to do"
+    },
+    {
+      "start": 1063.36,
+      "end": 1069.2,
+      "text": "or you know something else. So Andrew and his team are all ready to clean this off the network"
+    },
+    {
+      "start": 1069.2,
+      "end": 1074.24,
+      "text": "but he has to fly to the office location to do the remediation so he packs his things and heads"
+    },
+    {
+      "start": 1074.24,
+      "end": 1080.0,
+      "text": "to the airport. He's scheduled to do the remediation in just two days. I was sitting in the airport"
+    },
+    {
+      "start": 1080.0,
+      "end": 1084.56,
+      "text": "waiting to fly out and my colleague for me and he was supposed to have been coming up with me but he"
+    },
+    {
+      "start": 1085.68,
+      "end": 1091.04,
+      "text": "some last minute issues and couldn't be out there so I was kind of there was a few of us going up"
+    },
+    {
+      "start": 1091.04,
+      "end": 1097.68,
+      "text": "but he couldn't make it with me but he he for me happened he said um have you have you seen the news"
+    },
+    {
+      "start": 1097.76,
+      "end": 1103.12,
+      "text": "and it was um it wasn't headline news it was just some kind of financial news where"
+    },
+    {
+      "start": 1104.64,
+      "end": 1113.28,
+      "text": "the firm that we were working for had been the subject of a a buyout a very expensive buyout attempt"
+    },
+    {
+      "start": 1114.08,
+      "end": 1120.24,
+      "text": "buy a company that was from the same part of the world that we believe the the threat act"
+    },
+    {
+      "start": 1120.24,
+      "end": 1126.96,
+      "text": "there was from as soon as as soon as my colleague for me in the airport and I kind of told everyone"
+    },
+    {
+      "start": 1126.96,
+      "end": 1134.16,
+      "text": "else that I was flying out with and it was kind of a I wonder you know penny drops kind of thing"
+    },
+    {
+      "start": 1134.16,
+      "end": 1140.32,
+      "text": "and I know this is obviously I mean this is it's a what if right that we we don't know for sure"
+    },
+    {
+      "start": 1140.32,
+      "end": 1148.72,
+      "text": "but the timing to me seemed you know awfully convenient and like I said for the last couple of weeks"
+    },
+    {
+      "start": 1148.72,
+      "end": 1155.44,
+      "text": "the threat acted gone quiet and then all of a sudden out with the blue came this this this attempt"
+    },
+    {
+      "start": 1155.44,
+      "end": 1160.64,
+      "text": "at a buyout and it was it was for a phenomenal amount of money a phenomenal amount of money um"
+    },
+    {
+      "start": 1161.84,
+      "end": 1167.84,
+      "text": "and you know it it it came as a surprise to everyone but when I actually told the people I was"
+    },
+    {
+      "start": 1167.84,
+      "end": 1175.52,
+      "text": "I was working with it there was that kind of yeah I wonder if if if that was what was going on"
+    },
+    {
+      "start": 1176.4,
+      "end": 1182.48,
+      "text": "and that got me thinking about how these companies they get compromised by these by these"
+    },
+    {
+      "start": 1182.48,
+      "end": 1190.56,
+      "text": "state sponsor groups as a as a means of due diligence I guess you know has the company how much"
+    },
+    {
+      "start": 1190.56,
+      "end": 1195.44,
+      "text": "are they worth what kind of IP do they have what kind of you know what's their R&D department look"
+    },
+    {
+      "start": 1195.44,
+      "end": 1203.6,
+      "text": "like as a means of should we buy them can we make money off it and it's the client has designed"
+    },
+    {
+      "start": 1203.6,
+      "end": 1209.28,
+      "text": "something where it could be the next big thing it could be that really could be the next big thing and"
+    },
+    {
+      "start": 1209.28,
+      "end": 1216.72,
+      "text": "and it it just makes me wonder whether or not they are they are the subject of these compromises"
+    },
+    {
+      "start": 1216.72,
+      "end": 1224.88,
+      "text": "as a as a means of some other third party conducting due diligence um because there've been a couple"
+    },
+    {
+      "start": 1224.88,
+      "end": 1231.68,
+      "text": "of things in the media where companies that are being genuinely purchased have inflated their figures"
+    },
+    {
+      "start": 1231.84,
+      "end": 1242.24,
+      "text": "um prior to acquisition um and you know if if if you're getting if you're compromised and they're"
+    },
+    {
+      "start": 1242.24,
+      "end": 1248.0,
+      "text": "in there looking at your your accounts I guess and you're what you know what what you've got going"
+    },
+    {
+      "start": 1248.0,
+      "end": 1254.96,
+      "text": "on there I mean that that's a perfect opportunity to get what a company is worth um you know"
+    },
+    {
+      "start": 1254.96,
+      "end": 1260.88,
+      "text": "and feed death back to whoever so that that was that was my train of all comment"
+    },
+    {
+      "start": 1262.72,
+      "end": 1270.88,
+      "text": "as far as remediation goals it was very quiet touchward um we didn't hear anything after that um"
+    },
+    {
+      "start": 1272.16,
+      "end": 1281.28,
+      "text": "we were you know once you do a remediation you kind of on on high alert for some kind of"
+    },
+    {
+      "start": 1282.24,
+      "end": 1287.92,
+      "text": "activity afterwards whether the threat actor realises you've you've closed closed them out of the"
+    },
+    {
+      "start": 1287.92,
+      "end": 1292.32,
+      "text": "environment um and then try and make their way back in and that's a good opportunity to look for"
+    },
+    {
+      "start": 1293.44,
+      "end": 1297.12,
+      "text": "that stuff that was you know there's no other way of putting it there the stuff that was missed during"
+    },
+    {
+      "start": 1297.12,
+      "end": 1304.48,
+      "text": "the the the the monitoring phase the the discovery phase um but that one was very quiet"
+    },
+    {
+      "start": 1305.44,
+      "end": 1311.44,
+      "text": "so did they accept the buyout offer yes they uh they succeeded in buying the company"
+    },
+    {
+      "start": 1312.8,
+      "end": 1314.88,
+      "text": "yeah and it just gets you thinking"
+    },
+    {
+      "start": 1316.56,
+      "end": 1322.56,
+      "text": "hacking is it's like a business for everything I've seen I've never worked on an engagement where there's"
+    },
+    {
+      "start": 1322.56,
+      "end": 1330.24,
+      "text": "been any destruction to data any any corruption any deletion that there's there's been no"
+    },
+    {
+      "start": 1331.2,
+      "end": 1338.96,
+      "text": "well well theft I guess in itself it is malicious I've not seen anything beyond theft I've never seen"
+    },
+    {
+      "start": 1338.96,
+      "end": 1344.16,
+      "text": "you know the cybervandalism or the the hack to vism or anything like that I've always seen it as"
+    },
+    {
+      "start": 1344.16,
+      "end": 1350.48,
+      "text": "it's always been attempts thefted intellectual property and I I think that's a business I think"
+    },
+    {
+      "start": 1350.48,
+      "end": 1357.52,
+      "text": "I think in the real world in the in in the above board world of business people steal ideas every day"
+    },
+    {
+      "start": 1357.52,
+      "end": 1364.8,
+      "text": "and I just think this is another form of it and you know I think companies need to to think"
+    },
+    {
+      "start": 1364.8,
+      "end": 1373.04,
+      "text": "differently to the to the way they are right now um about how these these groups and their"
+    },
+    {
+      "start": 1373.04,
+      "end": 1378.0,
+      "text": "sponsors are thinking it's all about money it's all about money"
+    },
+    {
+      "start": 1378.0,
+      "end": 1389.12,
+      "text": "you've been listening to darknet diaries for show notes and links check out darknet diaries.com"
+    }
+  ],
+  "full_text": "Today, we're talking with Andrew, and I'm a digital forensics and incident response consultant. Andrew works on a team that does incident response. Once malware is detected on the network, it's up to him to go in, study the malware, and remove it. Andrew, do you like doing this kind of work? I love it. It's wonderful. It's very exciting work. There aren't many positions where you can be working on a client system, and actually the threat actors on there at the same time as you are trying to move files around, and you are trying to thwart them in a total scenario. It can be very exciting. It can be very exciting. This is Darknet Diaries. True stories from the dark side of the internet. I'm Jack ReCiter. This episode is sponsored by Drauta. Let's face it. If you're leading GRC at your organization, chances are you're drowning in a sea of spreadsheets every day, balancing security, risk, and compliance in an ever-changing landscape of threats and regulatory frameworks can feel like running a never-ending marathon. Enter Drauta's agentic trust management platform designed for leaders like you. Drauta automates the tedious tasks, security questionnaires, responses, continuous evidence collection, and much more, saving you hundreds of hours each year. With Drauta, you can spend less time chasing documents and more time solving real security problems. With Drauta, you also get access to a powerful trust center, a live customizable product that supports you in expediting your never-ending security review requests in the deal process. It's perfect for sharing your security posture with stakeholders or potential customers cutting down on the back and forth questions and building trust at every interaction. Ready to modernize your GRC program and take back your time? Visit Drauta.com slash Darknet Diaries to learn more. That's Drauta, spelled D-R-A-T-A. Drauta.com slash Darknet Diaries. This episode is sponsored by Vanta. What's the one thing in business that's spreading as fast as AI? AI risk. Every new tool your team signs up for, every vendor that turns on AI features, every new integration, each one is an opportunity for something to go wrong, and most security programs weren't built for AI's pace of growth. Enter Vanta. Vanta is the number one agentic trust platform used by over 16,000 fast-moving companies like Ramp, Cursor, and Harvey to ensure they're always audit ready. And now Vanta is helping companies like yours watch for the risks that show up between audits. Across your vendors, your AI tools, your whole environment. How? The Vanta agent works like a 24-7 GRC engineer in the background, finding issues, drafting fixes for you, and cutting vendor assessment time by up to 50%. Whether you're a fast growing startup or a global enterprise, Vanta is here to help you automate your security and compliance and earn and prove trust. Get started today at Vanta.com-slash-darknet. That's spelled V-A-N-T-A-Vanta.com-slash-darknet. Andrew works for his security assessment and digital forensics company. Other companies hire his team to come in and do security work. It's actually pretty common for a company to outsource their security team to someone else. It's expensive and hard to maintain an internal group of security experts. So Andrew is often seen traveling around, taking care of threats in his client's networks. And he wants to share an interesting story with us today. About the time he faced a hacker in a company that develops cutting-edge technology. The client is a global firm, it's a technology firm. We were looking at, we had to go on-site in their European bases to work with their team there. We won't give the name of the company, but this company in particular spends a lot of time and money developing new technology. They have a full R&D department and is working on cutting-edge tech. In fact they're developing tech that no other company is developing. So what are their most precious assets is intellectual property or otherwise known as IP. So the company wants to make sure there aren't any hackers stealing this information. It started off as a compromise assessment. Sometimes companies hire a security team to examine the network to see if there's any evidence that a hacker is in the network. They wanted us to go in, put some stuff in their network, put some stuff on their end points, just have a look around, use the intel that we'd already built up in the team during the engagements that we've done previously. And just basically have a look around and see what came out. So the team starts examining the logs in the network and they look at different security devices and network activity. The security assessment involved using intel that my colleagues had seen elsewhere and in other engagements for APT groups and they spotted a few pieces of evidence which I'm not sure exactly what it was. It may have been a specific malware that they'd seen used elsewhere but they were able to identify that there was an active threat actor in that client's environment. He mentioned APT in threat actor. This is the worst kind of hacker to find in your network. The term threat actor is just a fancy way to describe someone who poses a threat to your network. But an APT stands for advanced persistent threat and it describes a group of highly skilled and motivated hackers that have a specific goal of what they want to accomplish. But what's more is they often have significant resources such as being sponsored by a nation state or simply well-funded. So I've been told it's state sponsored. I mean it's in the east, I guess, the group itself has been known to infiltrate other technology companies. To be attacked by an APT means you're facing a very skilled and serious attacker who likely won't go away easily. It's extremely difficult to detect an APT in an network. Someone has to have studied that APT for months or maybe years to understand the malware they use in their tactics and then publish that data to the world. Then if we detect certain malware in the network, we may be able to link it back to that specific APT. But the problem is once that report gets published other people have access to those techniques too and the APT group may change their tactics to be more covert. In this case the malware found in the network matched exactly the same malware that someone had published in a report which linked it back to that APT group. So we spun it up to the company that I worked for, spun it up to a fall incident response engagement and I came in as part of the team that was doing some of the forensics work so they would ask us to take a look at the data that they were collecting. This process is fascinating to me. The forensic team first identifies and isolates the malware. And they study it and they develop a profile for that malware. Things like file size, file names and the activity the malware is doing. Is it reaching out to the internet? Is it trying to access something internal? Is it using specific ports? All this gets collected and so now we know the indicators of compromise or IOCs. This is given to another security team which they can use to look for those IOCs in the logs which would then reveal more places this malware has been in the network. These teams would continue to feed each other information to learn and detect more and more about this APT in the network. And then that went on for a few months. Why not remove the malware right away? It's a good question. We do get asked a lot why we don't immediately remediate. The client environment, it's a global company. They have a lot of satellite offices, quite a complex infrastructure. So what we would do, and this is quite common for all IR companies, is that you'll have a monitoring period or a discovery phase where you will look for where the threat actor is active in the environment, what tools they are using, try and identify how many back doors these people have into their environment. We wanted to get as accurate a picture as possible as to where they were active, where they were coming in, where their ingress points were, where they were moving data out because we had seen that. Just so when we came to remediation, it wasn't the case that we were removing some of their infrastructure, only for them to come back in the following week, somewhere else that we hadn't seen. The other concern there is that they know that we are onto them. Once you do that remediation, once you do that kick it, they know you're onto them. And they will change their tools and their tactics and their procedures. And that makes you blind, I guess, depending on what else you implemented. So for a threat actor, for any adversary, to know that you are onto them, and you remove what they have used in an environment, if they have a backup plan, they'll go to that. And whether that's immediately or over a period of time that they leave labs before they come back in. So the team spends a few months researching this hacking group and what they're doing, and what was discovered confirms the company's worst fears. So they were looking for R&D systems, so they were looking to exultrate and they did exultrate some intellectual property. This hacking group not only successfully broke into the network, but they're successfully exultrating or stealing the latest cutting edge technology from the company. For a tech company that's this advanced, having their intellectual property stolen is a huge problem, which may have millions of dollars of impact to the company. I don't have a financial amount, but there was a lot of concern simply because they were working on a sort of next-gen killer tech, I guess, which if a competitor's hands or any other company's hands would obviously affect the performance of their company quite significantly. But I mean, it's the same with every client that we've ever worked with. They don't want any kind of ex-fell at all, but this specific one we saw quite intensive interest in their R&D department. This episode is sponsored by Ripling. Let's face it, any AI can give you business insights, but Ripling gives you AI that takes action across your global workforce. So what makes them different? Ripling AI is built on your live global workforce data. It's one platform giving you one unified source of truth, with HR, IT, and finance connected from day one. This means they can operate with the full context of your live business, surfacing insights and taking action using your org chart and comp history and device inventory even tenure and so much more. This means you can ask Ripling AI something like, who are my top performers this year? And instantly receiver reports supported by your data. It can take this report and suggest a retention strategy turning insight into action. Don't settle for AI that's all talk. Head to ripling.ai slash darknet and get the only AI built to give you full visibility across your business and take complex actions across your entire organization. That's Ripling spelled R-I-P-P-L-I-N-G. Ripling.ai slash darknet. Sign up for exclusive access today. The company was terrified that their IP was being stolen and wanted the malware removed immediately. But the security team still needed to understand the threat and study it further. They weren't ready to remove it. So we saw that they were active and we did a lot of forensic work. We did a lot of deployment into different areas. And like I said, we built that knowledge package up for remediation. Now we were able to. So this was, I became involved in 2015 and the earliest evidence that we found was in 2010. And that wasn't the entry point. That was just the earliest sign of activity that we could find was 2010. So we had evidence to suggest that the threat acted being in there for five years at least. The evidence we found I think was it was some file activity on one of the drives which somebody had dated as 2010 which could have been planting something. I don't know the details of it. More than the date because I remember sitting in the boardroom with the client in their office and there was a team of us there and we kind of broke it to them in 2010 was the earliest we could find and you know it kind of hits home that they've had for half a decade. Somebody has had access to their environment without their awareness. How did the client take this kind of news? It was a mixed response. Some of them, some of the people there got angry and wanted to know why we weren't remediating immediately which comes back to your original question. Then there were others who were on board. How do we progress this? What are we seeing? What do we do next? You know and there was fear obviously because like I said it's a technology firm they have they have their R&D and they want to be the best in the market and they want to know what's being filtered out the door but if we're only sort of coming into their environment in I think it was early 2015 before I started you know like I said that's half a decade when the that this entity could have been moving data out. So it was a mixed bag of emotions and all completely understandable. It's at the end of the day we're strangers sitting in a room telling them that they've been owned for a long time but that we are not in a position yet to remediate because we're not ready. It's a difficult subject, it's a difficult topic and to discuss with any client. So the security team goes back to studying the APT to collect even more data. We were still seeing activity during the examinations during the monitoring phase during the discovery phase and it was quite interesting because they were active you know we could see lateral movement we could see them doing things like like basically logging in to make sure that their stuff was still sitting on the end points that they could reach out to certain you know C2 communications updating their their their tools you know it's it's interesting to see them do it because these guys in the background who are logging in and making sure that their malware is you know it's still running and you know deploying newer versions it was it was it was I don't really want to say it was interesting to watch because obviously this is a this is a company's livelihood but you know from our from a detached perspective watching how they functioned was was was very interesting. So now that a few months have gone by the forensics team feels confident enough that they've collected enough information that they can remove the APT from the network once and for all. They've discovered the potential ways that got in and what logins it's used and where it's gone and what it's done. So it's time to remediate and finally kick this hacking group off the network but all of a sudden the activity from the APT stopped. In the weeks up to the remediation the threat acted gone quiet had gone very quiet we weren't seeing any kind of movement we weren't seeing anything really which which usually means that they've either succeeded in what they came to do or you know something else. So Andrew and his team are all ready to clean this off the network but he has to fly to the office location to do the remediation so he packs his things and heads to the airport. He's scheduled to do the remediation in just two days. I was sitting in the airport waiting to fly out and my colleague for me and he was supposed to have been coming up with me but he some last minute issues and couldn't be out there so I was kind of there was a few of us going up but he couldn't make it with me but he he for me happened he said um have you have you seen the news and it was um it wasn't headline news it was just some kind of financial news where the firm that we were working for had been the subject of a a buyout a very expensive buyout attempt buy a company that was from the same part of the world that we believe the the threat act there was from as soon as as soon as my colleague for me in the airport and I kind of told everyone else that I was flying out with and it was kind of a I wonder you know penny drops kind of thing and I know this is obviously I mean this is it's a what if right that we we don't know for sure but the timing to me seemed you know awfully convenient and like I said for the last couple of weeks the threat acted gone quiet and then all of a sudden out with the blue came this this this attempt at a buyout and it was it was for a phenomenal amount of money a phenomenal amount of money um and you know it it it came as a surprise to everyone but when I actually told the people I was I was working with it there was that kind of yeah I wonder if if if that was what was going on and that got me thinking about how these companies they get compromised by these by these state sponsor groups as a as a means of due diligence I guess you know has the company how much are they worth what kind of IP do they have what kind of you know what's their R&D department look like as a means of should we buy them can we make money off it and it's the client has designed something where it could be the next big thing it could be that really could be the next big thing and and it it just makes me wonder whether or not they are they are the subject of these compromises as a as a means of some other third party conducting due diligence um because there've been a couple of things in the media where companies that are being genuinely purchased have inflated their figures um prior to acquisition um and you know if if if you're getting if you're compromised and they're in there looking at your your accounts I guess and you're what you know what what you've got going on there I mean that that's a perfect opportunity to get what a company is worth um you know and feed death back to whoever so that that was that was my train of all comment as far as remediation goals it was very quiet touchward um we didn't hear anything after that um we were you know once you do a remediation you kind of on on high alert for some kind of activity afterwards whether the threat actor realises you've you've closed closed them out of the environment um and then try and make their way back in and that's a good opportunity to look for that stuff that was you know there's no other way of putting it there the stuff that was missed during the the the the monitoring phase the the discovery phase um but that one was very quiet so did they accept the buyout offer yes they uh they succeeded in buying the company yeah and it just gets you thinking hacking is it's like a business for everything I've seen I've never worked on an engagement where there's been any destruction to data any any corruption any deletion that there's there's been no well well theft I guess in itself it is malicious I've not seen anything beyond theft I've never seen you know the cybervandalism or the the hack to vism or anything like that I've always seen it as it's always been attempts thefted intellectual property and I I think that's a business I think I think in the real world in the in in the above board world of business people steal ideas every day and I just think this is another form of it and you know I think companies need to to think differently to the to the way they are right now um about how these these groups and their sponsors are thinking it's all about money it's all about money you've been listening to darknet diaries for show notes and links check out darknet diaries.com"
+}

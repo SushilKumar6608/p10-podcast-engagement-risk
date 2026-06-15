@@ -1,0 +1,1383 @@
+{
+  "language": "en",
+  "language_probability": 0.997,
+  "duration_sec": 1375.09,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.0,
+      "text": "This is the 10% Happier Podcast, I'm Dan Harris."
+    },
+    {
+      "start": 10.0,
+      "end": 20.92,
+      "text": "Hey, Happy Friday to you."
+    },
+    {
+      "start": 20.92,
+      "end": 27.56,
+      "text": "All this month on Fridays, we are highlighting some of our favorite moments from past episodes"
+    },
+    {
+      "start": 27.56,
+      "end": 32.04,
+      "text": "as selected by members of the team here at 10% Happier."
+    },
+    {
+      "start": 32.04,
+      "end": 37.28,
+      "text": "I have wanted to call this feature staff infection, but my staff doesn't think that's funny."
+    },
+    {
+      "start": 37.28,
+      "end": 38.28,
+      "text": "I think it's funny."
+    },
+    {
+      "start": 38.28,
+      "end": 42.72,
+      "text": "Anyway, last week, you heard a little bit of our 2024 interview with Bill Hader at the"
+    },
+    {
+      "start": 42.72,
+      "end": 43.72,
+      "text": "comedian."
+    },
+    {
+      "start": 43.72,
+      "end": 48.26,
+      "text": "That little chunk of Bill's interview was introduced by our digital media manager, Hayden"
+    },
+    {
+      "start": 48.26,
+      "end": 49.26,
+      "text": "Brum."
+    },
+    {
+      "start": 49.26,
+      "end": 54.44,
+      "text": "Today, we're viewing InterStraight Up Dharma with the venerable Bikku Bodhi, Buddhist monk"
+    },
+    {
+      "start": 54.44,
+      "end": 57.36,
+      "text": "and teacher who was on the show back in 2022."
+    },
+    {
+      "start": 57.36,
+      "end": 63.48,
+      "text": "We'll hear a short introduction from our producer, Tara Anderson, why this interview had such"
+    },
+    {
+      "start": 63.48,
+      "end": 64.48,
+      "text": "an impact on her."
+    },
+    {
+      "start": 64.48,
+      "end": 68.72,
+      "text": "And then you'll hear the moment from the interview that she is specifically referencing."
+    },
+    {
+      "start": 68.72,
+      "end": 72.56,
+      "text": "Before we do that, though, I just want to tell you that if you sign up over on DanHarris.com,"
+    },
+    {
+      "start": 72.56,
+      "end": 78.0,
+      "text": "you will get bespoke companion meditations that now come with every Monday and Wednesday"
+    },
+    {
+      "start": 78.0,
+      "end": 81.36,
+      "text": "episode of this podcast, and Don Mauricio is our teacher of the month."
+    },
+    {
+      "start": 81.36,
+      "end": 85.08,
+      "text": "She is crafting meditations for all the Monday, Wednesday episodes."
+    },
+    {
+      "start": 85.08,
+      "end": 88.56,
+      "text": "We'll announce our teacher of the month for next month very soon."
+    },
+    {
+      "start": 88.56,
+      "end": 93.36,
+      "text": "But in the meantime, head on over to DanHarris.com to sign up for those guided meditations."
+    },
+    {
+      "start": 93.36,
+      "end": 97.52,
+      "text": "Coming up after a quick ad break, we're going to hear from Tara, one of our producers,"
+    },
+    {
+      "start": 97.52,
+      "end": 99.36,
+      "text": "then Bikku Bodhi."
+    },
+    {
+      "start": 99.36,
+      "end": 100.36,
+      "text": "Keep it here."
+    },
+    {
+      "start": 100.36,
+      "end": 101.36,
+      "text": "Hey, it's Dan."
+    },
+    {
+      "start": 101.36,
+      "end": 103.8,
+      "text": "I just want to tell you about something I'm really proud of."
+    },
+    {
+      "start": 103.8,
+      "end": 109.24,
+      "text": "The new community we are building over on my new app, which is called 10% with Dan"
+    },
+    {
+      "start": 109.24,
+      "end": 110.24,
+      "text": "Harris."
+    },
+    {
+      "start": 110.24,
+      "end": 113.52,
+      "text": "Here's something I believe with no reservation."
+    },
+    {
+      "start": 113.52,
+      "end": 116.76,
+      "text": "Taking care of your own mind is not selfish."
+    },
+    {
+      "start": 116.76,
+      "end": 120.88,
+      "text": "It's actually essential if you want to show up for the world, if you want to deal with"
+    },
+    {
+      "start": 120.88,
+      "end": 123.24,
+      "text": "the various emergencies on the planet right now."
+    },
+    {
+      "start": 123.24,
+      "end": 127.52,
+      "text": "There is, in fact, a geopolitical case for you to get your shit together."
+    },
+    {
+      "start": 127.52,
+      "end": 130.56,
+      "text": "In other words, taking care of your own mind is good citizenship."
+    },
+    {
+      "start": 130.56,
+      "end": 132.88,
+      "text": "I think about it like an upward spiral."
+    },
+    {
+      "start": 132.88,
+      "end": 137.4,
+      "text": "You train your mind that makes you happier and less reactive because you're steadier."
+    },
+    {
+      "start": 137.4,
+      "end": 142.76,
+      "text": "That improves your relationships with everybody around you and because relationships are crucial"
+    },
+    {
+      "start": 142.76,
+      "end": 146.6,
+      "text": "to human happiness, you get even happier, then your relationships get even better and up"
+    },
+    {
+      "start": 146.6,
+      "end": 147.6,
+      "text": "you go."
+    },
+    {
+      "start": 147.6,
+      "end": 151.88,
+      "text": "Our mission over at this new app is to guide you through this process with a growing library"
+    },
+    {
+      "start": 151.88,
+      "end": 156.64,
+      "text": "of meditations from world class teachers like Seven A Slassey and Joseph Goldstein and"
+    },
+    {
+      "start": 156.64,
+      "end": 157.64,
+      "text": "on and on."
+    },
+    {
+      "start": 157.64,
+      "end": 163.72,
+      "text": "Also, add free access to our full podcast archive, exclusive live stream events where we guide"
+    },
+    {
+      "start": 163.72,
+      "end": 167.72,
+      "text": "meditations and take your questions, we do those every week, and much more."
+    },
+    {
+      "start": 167.72,
+      "end": 172.6,
+      "text": "Head on over to DanHarris.com, you can try it for two weeks free and if you cannot afford"
+    },
+    {
+      "start": 172.6,
+      "end": 177.24,
+      "text": "a subscription, we'll give you one, no questions asked."
+    },
+    {
+      "start": 177.24,
+      "end": 178.56,
+      "text": "This is Tara Anderson."
+    },
+    {
+      "start": 178.56,
+      "end": 184.04,
+      "text": "I'm a producer on the podcast team and I want to share a part of an interview with Bikou"
+    },
+    {
+      "start": 184.04,
+      "end": 185.04,
+      "text": "Bodhi."
+    },
+    {
+      "start": 185.04,
+      "end": 191.52,
+      "text": "This episode came out in September of 2022 when I had just started my job with 10% happier"
+    },
+    {
+      "start": 191.52,
+      "end": 196.12,
+      "text": "and I was asked to listen to a chunk of it for a quality check."
+    },
+    {
+      "start": 196.12,
+      "end": 200.6,
+      "text": "That's the last step we go through before publishing an episode just to make sure everything"
+    },
+    {
+      "start": 200.6,
+      "end": 202.2,
+      "text": "sounds okay."
+    },
+    {
+      "start": 202.2,
+      "end": 207.04,
+      "text": "I didn't know anything about the guests but I did know a little bit about the topic,"
+    },
+    {
+      "start": 207.04,
+      "end": 210.2,
+      "text": "the four foundations of mindfulness."
+    },
+    {
+      "start": 210.2,
+      "end": 216.36,
+      "text": "This episode was part of a series on those four foundations and this one was about mindfulness"
+    },
+    {
+      "start": 216.36,
+      "end": 223.44,
+      "text": "of mind, which is being aware of what's going on in your mind itself, which is meta as"
+    },
+    {
+      "start": 223.44,
+      "end": 227.36,
+      "text": "hell and can be pretty confusing."
+    },
+    {
+      "start": 227.36,
+      "end": 231.28,
+      "text": "The first thing I noticed about Bikou Bodhi was that he sounds just like Christopher"
+    },
+    {
+      "start": 231.28,
+      "end": 232.28,
+      "text": "Walken."
+    },
+    {
+      "start": 232.28,
+      "end": 237.12,
+      "text": "Turns out they're around the same age and they're both from New York City, so it makes sense."
+    },
+    {
+      "start": 237.12,
+      "end": 241.04,
+      "text": "It made me smile to think of Christopher Walken wearing monks' robes, talking about"
+    },
+    {
+      "start": 241.04,
+      "end": 243.56,
+      "text": "these Buddhist concepts."
+    },
+    {
+      "start": 243.56,
+      "end": 247.8,
+      "text": "The second thing I noticed was how clear and precise his words are."
+    },
+    {
+      "start": 247.8,
+      "end": 252.72,
+      "text": "He uses a few Buddhist terms but he's quick to define them so anyone can follow."
+    },
+    {
+      "start": 252.72,
+      "end": 258.04,
+      "text": "And Dan, as usual, does a great job of restating and summarizing for the audience."
+    },
+    {
+      "start": 258.04,
+      "end": 263.08,
+      "text": "I was only supposed to listen to a small part of this episode for quality purposes but"
+    },
+    {
+      "start": 263.08,
+      "end": 266.88,
+      "text": "I ended up listening to the whole thing because I was so interested."
+    },
+    {
+      "start": 266.88,
+      "end": 271.44,
+      "text": "I learned a lot and I was also really psyched that listening to this kind of material"
+    },
+    {
+      "start": 271.44,
+      "end": 273.52,
+      "text": "was my job now."
+    },
+    {
+      "start": 273.52,
+      "end": 278.68,
+      "text": "Really three years later, I get to keep learning and I'm really happy to play a part in bringing"
+    },
+    {
+      "start": 278.68,
+      "end": 281.36,
+      "text": "this kind of conversation to our listeners."
+    },
+    {
+      "start": 281.36,
+      "end": 282.6,
+      "text": "Hope you enjoy."
+    },
+    {
+      "start": 282.6,
+      "end": 284.12,
+      "text": "Thank you so much, Tara."
+    },
+    {
+      "start": 284.12,
+      "end": 285.12,
+      "text": "All right."
+    },
+    {
+      "start": 285.12,
+      "end": 289.52,
+      "text": "Now let's hear the part of the interview with Bikou Bodhi that Tara is referencing."
+    },
+    {
+      "start": 289.52,
+      "end": 295.16,
+      "text": "He starts by explaining the definition of mindfulness of mind and then he goes into the actual"
+    },
+    {
+      "start": 295.16,
+      "end": 297.08,
+      "text": "how-to of it all."
+    },
+    {
+      "start": 297.08,
+      "end": 302.88,
+      "text": "So how do you learn to get a more resolution on your mind states which tend to change throughout"
+    },
+    {
+      "start": 302.88,
+      "end": 303.88,
+      "text": "the day?"
+    },
+    {
+      "start": 303.88,
+      "end": 304.88,
+      "text": "Yeah."
+    },
+    {
+      "start": 304.88,
+      "end": 312.08,
+      "text": "Well, within the actual practice of Saty Bhattana, the practice of mindful observation, the"
+    },
+    {
+      "start": 312.08,
+      "end": 318.96,
+      "text": "task is not so much to make an effort to control the state of mind."
+    },
+    {
+      "start": 318.96,
+      "end": 324.52,
+      "text": "But simply to note and to observe what state of mind has arisen."
+    },
+    {
+      "start": 324.52,
+      "end": 331.16,
+      "text": "So of course, mindfulness has to work together with right efforts so that one is not indulging"
+    },
+    {
+      "start": 331.16,
+      "end": 333.28,
+      "text": "those states that arise."
+    },
+    {
+      "start": 333.28,
+      "end": 339.04,
+      "text": "But part of the right effort here is the effort just to note whatever mind state has arisen"
+    },
+    {
+      "start": 339.04,
+      "end": 343.4,
+      "text": "and to note it clearly and then to drop it to let it go."
+    },
+    {
+      "start": 343.4,
+      "end": 348.4,
+      "text": "And then it will be followed by other mind states will arise."
+    },
+    {
+      "start": 348.4,
+      "end": 355.96,
+      "text": "But this is where the observation of individual states of mind starts as it builds up momentum,"
+    },
+    {
+      "start": 355.96,
+      "end": 362.56,
+      "text": "and is thus to turn into a continuous and consistent observation of what is taking place"
+    },
+    {
+      "start": 362.56,
+      "end": 363.56,
+      "text": "within the mind."
+    },
+    {
+      "start": 363.56,
+      "end": 370.8,
+      "text": "So that the mind states are occurring, you know, not as solid blocks which control and"
+    },
+    {
+      "start": 370.8,
+      "end": 377.24,
+      "text": "dominate the mind, but just like little flickers of mental states which just popped their"
+    },
+    {
+      "start": 377.24,
+      "end": 382.56,
+      "text": "head up for a moment and then when they are recognized and identified, then they fall"
+    },
+    {
+      "start": 382.56,
+      "end": 383.56,
+      "text": "away."
+    },
+    {
+      "start": 383.56,
+      "end": 384.56,
+      "text": "Yeah."
+    },
+    {
+      "start": 384.56,
+      "end": 388.56,
+      "text": "I came up with a certain similarly to illustrate how this process takes place."
+    },
+    {
+      "start": 388.56,
+      "end": 394.96,
+      "text": "If I could relate that please, I compare this to like we have a shop in which you're a"
+    },
+    {
+      "start": 394.96,
+      "end": 403.84,
+      "text": "goods for sale and there are no mirrors, you know, in the corners to observe the rows"
+    },
+    {
+      "start": 403.84,
+      "end": 407.08,
+      "text": "and there's no inspector on the floor."
+    },
+    {
+      "start": 407.08,
+      "end": 408.08,
+      "text": "Okay."
+    },
+    {
+      "start": 408.08,
+      "end": 412.6,
+      "text": "So we have a kleptomaniac comes into their shop and he looks around that he sees that"
+    },
+    {
+      "start": 412.6,
+      "end": 416.12,
+      "text": "there are no mirrors, no observation mirrors."
+    },
+    {
+      "start": 416.12,
+      "end": 422.68,
+      "text": "And so he's able to take some goods put it into his pocket and then maybe dispel any suspicion"
+    },
+    {
+      "start": 422.68,
+      "end": 428.48,
+      "text": "he might buy a cheap item and then he walks out and he's taken the valuable items with"
+    },
+    {
+      "start": 428.48,
+      "end": 429.48,
+      "text": "him."
+    },
+    {
+      "start": 429.48,
+      "end": 430.48,
+      "text": "Okay."
+    },
+    {
+      "start": 430.48,
+      "end": 433.56,
+      "text": "So that is like the way the mind ordinarily works without observation."
+    },
+    {
+      "start": 433.56,
+      "end": 440.92,
+      "text": "But when we have corner mirrors which are reflecting the image of the hidden rows back"
+    },
+    {
+      "start": 440.92,
+      "end": 447.6,
+      "text": "to the cashier or to somebody inspector on the floor, then when the thief comes into"
+    },
+    {
+      "start": 447.6,
+      "end": 453.4,
+      "text": "the shop, then he'll look around and he'll see that he's under observation that there"
+    },
+    {
+      "start": 453.4,
+      "end": 456.8,
+      "text": "are these mirrors reflecting him in every row."
+    },
+    {
+      "start": 456.8,
+      "end": 461.8,
+      "text": "And then he'll just leave the shop empty handed and maybe go to another shop."
+    },
+    {
+      "start": 461.8,
+      "end": 468.72,
+      "text": "And so in this way, when the mind is not under observation, the way the mind ordinarily"
+    },
+    {
+      "start": 468.8,
+      "end": 476.72,
+      "text": "works, when these unwholesome or defile mental states arise, we don't recognize them."
+    },
+    {
+      "start": 476.72,
+      "end": 481.76,
+      "text": "And in that way, those states are able to gain power over the mind, to gain control over"
+    },
+    {
+      "start": 481.76,
+      "end": 484.68,
+      "text": "the mind and to dominate the mind."
+    },
+    {
+      "start": 484.68,
+      "end": 492.0,
+      "text": "But it's when we use the power of mindfulness to simply recognize the state of mind that's"
+    },
+    {
+      "start": 492.0,
+      "end": 499.0,
+      "text": "a risen, identify it, and then drop it that the state of mind is able to pass without"
+    },
+    {
+      "start": 499.0,
+      "end": 503.12,
+      "text": "doing any damage to the texture of the mind."
+    },
+    {
+      "start": 503.12,
+      "end": 505.44,
+      "text": "How do we know when we're actually being mindful?"
+    },
+    {
+      "start": 505.44,
+      "end": 515.56,
+      "text": "That's a good question because so many times, I mean, I've sat thinking I'm being mindful"
+    },
+    {
+      "start": 515.56,
+      "end": 522.64,
+      "text": "and then I realized that I've been way back in the past or planning things for the future."
+    },
+    {
+      "start": 522.64,
+      "end": 529.72,
+      "text": "But let us say that the defining characteristic of mindfulness, there are many ways to conceptualize"
+    },
+    {
+      "start": 529.72,
+      "end": 534.28,
+      "text": "mindfulness, but the way I would put it succinctly, at least with the kind of practice"
+    },
+    {
+      "start": 534.28,
+      "end": 543.48,
+      "text": "that would undertake in the foundations of mindfulness, that mindfulness is keeping oneself"
+    },
+    {
+      "start": 543.48,
+      "end": 554.44,
+      "text": "under observation, keeping either observing things going on in the physical body, or keeping"
+    },
+    {
+      "start": 554.44,
+      "end": 560.68,
+      "text": "the mind under observation, the feelings or the mind under observation."
+    },
+    {
+      "start": 560.68,
+      "end": 569.0,
+      "text": "So when one can recognize that one is sustaining that process of self-observation, then one"
+    },
+    {
+      "start": 569.0,
+      "end": 575.8,
+      "text": "knows that one is being mindful, but at other times one can be sitting with the intention"
+    },
+    {
+      "start": 575.8,
+      "end": 581.36,
+      "text": "of being mindful, but the mind will drift away from mindfulness, and that's quite natural"
+    },
+    {
+      "start": 581.36,
+      "end": 590.04,
+      "text": "and normal too, but then when one realizes that the mind is drifted, well, that recognition"
+    },
+    {
+      "start": 590.04,
+      "end": 595.64,
+      "text": "that the mind is drifted is itself a function of mindfulness."
+    },
+    {
+      "start": 595.64,
+      "end": 600.2,
+      "text": "This observation language you're using, I can see in my own mind that I can imagine this"
+    },
+    {
+      "start": 600.2,
+      "end": 606.04,
+      "text": "happening in other people's minds, a militance or a setting up of a sort of internal nanny"
+    },
+    {
+      "start": 606.04,
+      "end": 611.2,
+      "text": "state that can get compulsive rather than helpful."
+    },
+    {
+      "start": 611.2,
+      "end": 613.28,
+      "text": "Yeah, that can happen."
+    },
+    {
+      "start": 613.28,
+      "end": 623.44,
+      "text": "It depends on how one undertakes that process of observation, the kind of attitude and mindset"
+    },
+    {
+      "start": 623.52,
+      "end": 628.0,
+      "text": "that one brings to the process of what I call observation."
+    },
+    {
+      "start": 628.0,
+      "end": 636.44,
+      "text": "So it can be, as you said, something of a nanny state, if one maybe brings the wrong approach,"
+    },
+    {
+      "start": 636.44,
+      "end": 642.32,
+      "text": "but I would say that the healthy and fruitful approach is that one comes to the process"
+    },
+    {
+      "start": 642.32,
+      "end": 653.28,
+      "text": "of observation, keeping the mind soft, gentle, non-judgmental, but also curious to see"
+    },
+    {
+      "start": 653.28,
+      "end": 656.52,
+      "text": "and understand what is taking place."
+    },
+    {
+      "start": 656.52,
+      "end": 665.88,
+      "text": "I say it's primarily that sort of, but I call that soft, gentle, relaxed, but diligent"
+    },
+    {
+      "start": 665.88,
+      "end": 671.2,
+      "text": "framework in which the contemplation or observation takes place that keeps it on the"
+    },
+    {
+      "start": 671.2,
+      "end": 677.28,
+      "text": "right track and prevents it from becoming a process by which one engages in self-blame,"
+    },
+    {
+      "start": 677.28,
+      "end": 682.52,
+      "text": "self-condemnation, and so forth."
+    },
+    {
+      "start": 682.52,
+      "end": 688.32,
+      "text": "Just to go back to the practical here, as I understand it, nowhere in the Suta does the"
+    },
+    {
+      "start": 688.32,
+      "end": 695.48,
+      "text": "Buddha actually give detailed instructions on how to establish mindfulness of one's mind"
+    },
+    {
+      "start": 695.48,
+      "end": 696.48,
+      "text": "states."
+    },
+    {
+      "start": 696.48,
+      "end": 700.76,
+      "text": "But you've come up with some instructions, would you mind walking us through them?"
+    },
+    {
+      "start": 700.76,
+      "end": 707.12,
+      "text": "Yeah, and that's what's interesting also because in my own sort of experience of trying to"
+    },
+    {
+      "start": 707.12,
+      "end": 713.2,
+      "text": "practice, according to the method of the Satyibatana Suta, when it came to the mindfulness"
+    },
+    {
+      "start": 713.2,
+      "end": 722.44,
+      "text": "of the mind, couldn't find what I would call clear direct systematic explanations of how"
+    },
+    {
+      "start": 722.44,
+      "end": 726.08,
+      "text": "one undertakes the contemplation of the mind."
+    },
+    {
+      "start": 726.08,
+      "end": 729.84,
+      "text": "So as I sort of reflected on this, I developed a method."
+    },
+    {
+      "start": 729.84,
+      "end": 735.08,
+      "text": "I don't want to say that it's under copyright, patent registration, or anything like that,"
+    },
+    {
+      "start": 735.08,
+      "end": 740.2,
+      "text": "but it just seemed to be an effective way to see what's going on in the mind."
+    },
+    {
+      "start": 740.2,
+      "end": 749.72,
+      "text": "So what I did was to take as a focus point of observation the word mind."
+    },
+    {
+      "start": 749.72,
+      "end": 756.28,
+      "text": "And so to undertake this, I would have to build up a certain momentum of maybe mindfulness"
+    },
+    {
+      "start": 756.28,
+      "end": 762.6,
+      "text": "and capacity for concentration through the practice of a method like mindfulness of"
+    },
+    {
+      "start": 762.6,
+      "end": 763.6,
+      "text": "breathing."
+    },
+    {
+      "start": 763.6,
+      "end": 771.52,
+      "text": "So that the initial tendency of the mind to wander, to get overrun by thoughts and emotions"
+    },
+    {
+      "start": 771.52,
+      "end": 779.08,
+      "text": "and so on, settles down somewhat and the mind becomes more quiet and sort of stabilized."
+    },
+    {
+      "start": 779.08,
+      "end": 788.56,
+      "text": "Then I would run through the mind, the word mind, and make the task just to observe within"
+    },
+    {
+      "start": 788.56,
+      "end": 794.64,
+      "text": "the mind, the word mind as is being mentally verbalized."
+    },
+    {
+      "start": 794.64,
+      "end": 800.04,
+      "text": "And so when I'm doing this, it's not an automatic process like reciting a mantra, but when"
+    },
+    {
+      "start": 800.04,
+      "end": 808.64,
+      "text": "it's turning the mind back upon itself to watch the word mind as it is passing through"
+    },
+    {
+      "start": 808.64,
+      "end": 814.2,
+      "text": "the mind with each mental recitation of the word mind."
+    },
+    {
+      "start": 814.2,
+      "end": 820.0,
+      "text": "And so mentally reciting the word mind keeps the mind focused upon itself."
+    },
+    {
+      "start": 820.0,
+      "end": 827.84,
+      "text": "And so when it's watching the word mind, mind, mind passing through the mind, but what inevitably"
+    },
+    {
+      "start": 827.84,
+      "end": 835.84,
+      "text": "happens is before long you've lost the word mind, or you're just, or I'm just reciting"
+    },
+    {
+      "start": 835.84,
+      "end": 842.8,
+      "text": "it without mindfulness, and the mind is has wandered, it's strayed into any of the"
+    },
+    {
+      "start": 842.8,
+      "end": 845.36,
+      "text": "bypass of mental activity."
+    },
+    {
+      "start": 845.36,
+      "end": 852.2,
+      "text": "And so when that happens, what one does is to identify what is that mental state that"
+    },
+    {
+      "start": 852.2,
+      "end": 859.0,
+      "text": "has arisen, and that's where I found that I'm applying the template, that the contemplation"
+    },
+    {
+      "start": 859.0,
+      "end": 863.56,
+      "text": "of the mind section of the sati-batana suit that gives us."
+    },
+    {
+      "start": 863.56,
+      "end": 870.72,
+      "text": "So if it's a mind, say, desiring things, say thinking about the meal is coming up, maybe"
+    },
+    {
+      "start": 870.72,
+      "end": 875.96,
+      "text": "it's the morning, if I'm in my room, and then I get the smells coming from the kitchen,"
+    },
+    {
+      "start": 875.96,
+      "end": 882.24,
+      "text": "then I'm thinking, ah, craving for delicious food, mind with desire, mind with lust."
+    },
+    {
+      "start": 882.24,
+      "end": 887.96,
+      "text": "If I'm thinking of somebody did something wrong to me, and I'm angry about it, then"
+    },
+    {
+      "start": 887.96,
+      "end": 897.8,
+      "text": "it's mind with hatred, mind with anger, if I'm just maybe engaging in some speculations"
+    },
+    {
+      "start": 897.8,
+      "end": 901.2,
+      "text": "or some doubts, then it becomes mind with delusion."
+    },
+    {
+      "start": 901.2,
+      "end": 906.64,
+      "text": "And then also while I was doing this, I also noticed that in, I would have to say that"
+    },
+    {
+      "start": 906.64,
+      "end": 913.92,
+      "text": "the section on contemplation of mind in the sati-batana suit, even though it has these 16 pairs"
+    },
+    {
+      "start": 913.92,
+      "end": 921.04,
+      "text": "of contrasting mental states, but it's not all inclusive for contemplating what is"
+    },
+    {
+      "start": 921.04,
+      "end": 923.52,
+      "text": "taking place within the mind."
+    },
+    {
+      "start": 923.52,
+      "end": 930.56,
+      "text": "So then I found it's useful to use another template, which I partly started to sketch,"
+    },
+    {
+      "start": 930.56,
+      "end": 934.48,
+      "text": "which is to see where is the mind dwelling?"
+    },
+    {
+      "start": 934.48,
+      "end": 936.36,
+      "text": "What is it dwelling on?"
+    },
+    {
+      "start": 936.36,
+      "end": 943.04,
+      "text": "And then I found that when the mind is not present, when it's not focused on the present,"
+    },
+    {
+      "start": 943.04,
+      "end": 949.68,
+      "text": "then it's gone in either of two directions, it's either gone back to the past, or it's"
+    },
+    {
+      "start": 949.68,
+      "end": 952.12,
+      "text": "jumped ahead to the future."
+    },
+    {
+      "start": 952.12,
+      "end": 959.24,
+      "text": "And so we have mind dwelling on the past, which will be remembering the past either accurately"
+    },
+    {
+      "start": 959.24,
+      "end": 961.52,
+      "text": "or inaccurately."
+    },
+    {
+      "start": 961.52,
+      "end": 968.08,
+      "text": "And then when the mind dwells on the past, they could be dwelling on the past either with,"
+    },
+    {
+      "start": 968.08,
+      "end": 977.6,
+      "text": "who might say the sorrowful emotions, that is with sadness, maybe with grief, with distress,"
+    },
+    {
+      "start": 977.6,
+      "end": 986.8,
+      "text": "regret, remorse, guilt, or it could be dwelling on the past with happy states, happy memories,"
+    },
+    {
+      "start": 986.8,
+      "end": 992.2,
+      "text": "joyful memories, nostalgia, fondness for the past."
+    },
+    {
+      "start": 992.2,
+      "end": 995.32,
+      "text": "So that would be mind dwelling on the past."
+    },
+    {
+      "start": 995.32,
+      "end": 1000.84,
+      "text": "And then we could have mind projecting on the other side of the tracks, mind projecting"
+    },
+    {
+      "start": 1000.84,
+      "end": 1002.72,
+      "text": "into the future."
+    },
+    {
+      "start": 1002.72,
+      "end": 1009.08,
+      "text": "And then the mind can be projecting into the future with imagination, with desire, craving"
+    },
+    {
+      "start": 1009.08,
+      "end": 1020.84,
+      "text": "hope, and expectations, or with other negative side, with fear, worry, anxiety, or so those"
+    },
+    {
+      "start": 1020.84,
+      "end": 1027.64,
+      "text": "would be rooted in aversion, or it could be projecting into the future in ways that would"
+    },
+    {
+      "start": 1027.64,
+      "end": 1036.2,
+      "text": "be based on delusion, with idle imaginings, with idle expectations, and so forth."
+    },
+    {
+      "start": 1036.2,
+      "end": 1040.92,
+      "text": "Probably you could expand these lists still further, but these were some of the types of"
+    },
+    {
+      "start": 1040.92,
+      "end": 1048.6,
+      "text": "mental activity that I sketched on the basis of my own lived experience in trying to practice"
+    },
+    {
+      "start": 1048.6,
+      "end": 1051.84,
+      "text": "contemplation of the mind."
+    },
+    {
+      "start": 1051.84,
+      "end": 1057.04,
+      "text": "So let me just see if I can state these meditation instructions back to the first is to repeat"
+    },
+    {
+      "start": 1057.04,
+      "end": 1065.84,
+      "text": "the word mind silently in your own mind at a decent clip, mind, mind, mind."
+    },
+    {
+      "start": 1065.84,
+      "end": 1069.28,
+      "text": "And that has the, well, actually I missed a step."
+    },
+    {
+      "start": 1069.28,
+      "end": 1074.08,
+      "text": "The first is you may want to get calm, concentrated, collected by sitting and focusing"
+    },
+    {
+      "start": 1074.08,
+      "end": 1080.6,
+      "text": "on the breath for a while, which can create some level of focus in the mind."
+    },
+    {
+      "start": 1080.6,
+      "end": 1086.88,
+      "text": "Then you bring in this kind of mantra of the word mind within your own mind."
+    },
+    {
+      "start": 1086.88,
+      "end": 1089.08,
+      "text": "Yeah, but I don't want to use the word mantra."
+    },
+    {
+      "start": 1089.08,
+      "end": 1091.88,
+      "text": "Right, because you're not, it's, it's not quite a mantra."
+    },
+    {
+      "start": 1091.88,
+      "end": 1095.68,
+      "text": "Yeah, it's not like a mechanical recitation."
+    },
+    {
+      "start": 1095.68,
+      "end": 1101.48,
+      "text": "What's the difference between your suggested use of this repetition of the word mind?"
+    },
+    {
+      "start": 1101.48,
+      "end": 1105.48,
+      "text": "It's the difference between that and what you are calling a mechanical repetition."
+    },
+    {
+      "start": 1105.48,
+      "end": 1112.0,
+      "text": "I guess the mechanical repetition, you're just reciting it without, let's say, the point"
+    },
+    {
+      "start": 1112.0,
+      "end": 1118.88,
+      "text": "the way I use the word mind, the point is to turn the mind back upon itself in order"
+    },
+    {
+      "start": 1118.88,
+      "end": 1126.44,
+      "text": "to observe the mind by running the word mind through the mind."
+    },
+    {
+      "start": 1126.44,
+      "end": 1136.64,
+      "text": "So as I'm saying this word mind, it's reminding me to look at the machinery of this thing"
+    },
+    {
+      "start": 1136.64,
+      "end": 1140.84,
+      "text": "or not a thing called the mind."
+    },
+    {
+      "start": 1140.84,
+      "end": 1143.24,
+      "text": "Inevitably then, I will get distracted."
+    },
+    {
+      "start": 1143.24,
+      "end": 1149.24,
+      "text": "At that point, when I wake up from distraction, I can see, oh, what is the state of mind"
+    },
+    {
+      "start": 1149.24,
+      "end": 1153.92,
+      "text": "in which I've been dwelling during this distraction, and I can make a note of it."
+    },
+    {
+      "start": 1153.92,
+      "end": 1159.88,
+      "text": "And then I'm starting to get into this habit of seeing the mind states that grit me."
+    },
+    {
+      "start": 1159.88,
+      "end": 1160.88,
+      "text": "Exactly."
+    },
+    {
+      "start": 1160.88,
+      "end": 1167.48,
+      "text": "And I should also add to this that at a certain point, when one develops the, let us say,"
+    },
+    {
+      "start": 1167.48,
+      "end": 1178.44,
+      "text": "the skill in observing the mind by using the word mind as a reminder to turn back and"
+    },
+    {
+      "start": 1178.44,
+      "end": 1183.84,
+      "text": "observe the mind, once one develops a certain skill and momentum with that, then what"
+    },
+    {
+      "start": 1183.84,
+      "end": 1188.92,
+      "text": "I found in my practice, that then I can then drop the word mind."
+    },
+    {
+      "start": 1188.92,
+      "end": 1197.64,
+      "text": "And then I just remain focused on that constant equal at the flux of mental activity."
+    },
+    {
+      "start": 1197.64,
+      "end": 1201.96,
+      "text": "And so at that point, when I'm seeing what's going on within the mind, occurring at very"
+    },
+    {
+      "start": 1201.96,
+      "end": 1211.6,
+      "text": "very rapid pace, just kind of rapid arising and vanishing of thoughts, feelings, emotions,"
+    },
+    {
+      "start": 1211.6,
+      "end": 1215.12,
+      "text": "and so on, just coming almost instantaneously."
+    },
+    {
+      "start": 1215.12,
+      "end": 1216.76,
+      "text": "Is that achievable off of retreat?"
+    },
+    {
+      "start": 1216.76,
+      "end": 1223.08,
+      "text": "Because I've had a few moments on meditation retreat day seven or whatever, where I click"
+    },
+    {
+      "start": 1223.08,
+      "end": 1232.32,
+      "text": "into this state of dramatically reduced mental chatter and a much more on top of whatever's"
+    },
+    {
+      "start": 1232.32,
+      "end": 1237.36,
+      "text": "happening in my mind, the things coming in through the ear and the eye and the physical"
+    },
+    {
+      "start": 1237.36,
+      "end": 1240.84,
+      "text": "sensations and the random thoughts, urges and emotions."
+    },
+    {
+      "start": 1240.84,
+      "end": 1244.64,
+      "text": "I'm right on top of it in a way that I'm not in my daily life."
+    },
+    {
+      "start": 1244.64,
+      "end": 1249.48,
+      "text": "So this kind of sustained mindfulness that you're describing, is that something we can"
+    },
+    {
+      "start": 1249.48,
+      "end": 1252.16,
+      "text": "expect in our daily, you know, ten-minute meditation?"
+    },
+    {
+      "start": 1252.16,
+      "end": 1258.44,
+      "text": "I say very difficult in a ten-minute meditation, even in the 45-minute meditation."
+    },
+    {
+      "start": 1258.44,
+      "end": 1265.52,
+      "text": "I could sort of get into that state pretty much only in a retreat setting or after doing"
+    },
+    {
+      "start": 1265.52,
+      "end": 1269.8,
+      "text": "like several hours of meditation a day and it's in a stretch."
+    },
+    {
+      "start": 1269.8,
+      "end": 1274.76,
+      "text": "In the day-to-day, like regular practice, I would do the contemplation of mind, but I'm"
+    },
+    {
+      "start": 1274.76,
+      "end": 1281.0,
+      "text": "almost reliant on using the word mind as a focal point for turning back on the mind."
+    },
+    {
+      "start": 1281.0,
+      "end": 1289.16,
+      "text": "But to get into that sort of just the unverbalized observation of the constant, rapid flux of"
+    },
+    {
+      "start": 1289.16,
+      "end": 1293.8,
+      "text": "mental events, that takes place to pick up the momentum for that."
+    },
+    {
+      "start": 1293.8,
+      "end": 1298.08,
+      "text": "It pretty much requires, for me, a retreat setting."
+    },
+    {
+      "start": 1298.08,
+      "end": 1303.64,
+      "text": "Maybe somebody who has sharper faculties can do it just with a regular daily practice,"
+    },
+    {
+      "start": 1303.64,
+      "end": 1309.36,
+      "text": "but I have rather, I'm a slow, a bit of a slow boat, yeah."
+    },
+    {
+      "start": 1309.36,
+      "end": 1315.76,
+      "text": "Well, you're in good company or bad company in this case, maybe."
+    },
+    {
+      "start": 1315.76,
+      "end": 1319.8,
+      "text": "Thank you to Bikuboti and thank you to Tara for suggesting that excerpt."
+    },
+    {
+      "start": 1319.8,
+      "end": 1320.8,
+      "text": "She has great taste."
+    },
+    {
+      "start": 1320.8,
+      "end": 1323.76,
+      "text": "We'll put a link to the full episode if you want to hear it in the show notes."
+    },
+    {
+      "start": 1323.76,
+      "end": 1329.32,
+      "text": "Don't forget to head on over to DanHarris.com to become part of our little community where"
+    },
+    {
+      "start": 1329.32,
+      "end": 1333.84,
+      "text": "we're now serving up guided meditations that go with every Monday, Wednesday, episode"
+    },
+    {
+      "start": 1333.84,
+      "end": 1334.84,
+      "text": "of this show."
+    },
+    {
+      "start": 1334.84,
+      "end": 1340.2,
+      "text": "We also have live guided video meditation sessions with me."
+    },
+    {
+      "start": 1340.2,
+      "end": 1341.92,
+      "text": "I take your questions."
+    },
+    {
+      "start": 1341.92,
+      "end": 1344.08,
+      "text": "You also get ad free versions of this show."
+    },
+    {
+      "start": 1344.08,
+      "end": 1345.52,
+      "text": "There's a lot going on."
+    },
+    {
+      "start": 1345.52,
+      "end": 1346.52,
+      "text": "Go check it out."
+    },
+    {
+      "start": 1346.52,
+      "end": 1347.52,
+      "text": "DanHarris.com."
+    },
+    {
+      "start": 1347.52,
+      "end": 1350.36,
+      "text": "Finally, thank you to everybody who worked so hard to make this show."
+    },
+    {
+      "start": 1350.36,
+      "end": 1354.6,
+      "text": "Our producers are Tara Anderson, Caroline Keenan, and Eleanor Vasili."
+    },
+    {
+      "start": 1354.6,
+      "end": 1359.0,
+      "text": "Our recording and engineering is handled by the awesome people over at Pod People."
+    },
+    {
+      "start": 1359.0,
+      "end": 1363.24,
+      "text": "Lauren Smith is our managing producer, Marissa Schneiderman is our senior producer, DJ Cash"
+    },
+    {
+      "start": 1363.24,
+      "end": 1368.32,
+      "text": "Mir is our executive producer, and Nick Thorburn of the band Islands wrote R.T."
+    }
+  ],
+  "full_text": "This is the 10% Happier Podcast, I'm Dan Harris. Hey, Happy Friday to you. All this month on Fridays, we are highlighting some of our favorite moments from past episodes as selected by members of the team here at 10% Happier. I have wanted to call this feature staff infection, but my staff doesn't think that's funny. I think it's funny. Anyway, last week, you heard a little bit of our 2024 interview with Bill Hader at the comedian. That little chunk of Bill's interview was introduced by our digital media manager, Hayden Brum. Today, we're viewing InterStraight Up Dharma with the venerable Bikku Bodhi, Buddhist monk and teacher who was on the show back in 2022. We'll hear a short introduction from our producer, Tara Anderson, why this interview had such an impact on her. And then you'll hear the moment from the interview that she is specifically referencing. Before we do that, though, I just want to tell you that if you sign up over on DanHarris.com, you will get bespoke companion meditations that now come with every Monday and Wednesday episode of this podcast, and Don Mauricio is our teacher of the month. She is crafting meditations for all the Monday, Wednesday episodes. We'll announce our teacher of the month for next month very soon. But in the meantime, head on over to DanHarris.com to sign up for those guided meditations. Coming up after a quick ad break, we're going to hear from Tara, one of our producers, then Bikku Bodhi. Keep it here. Hey, it's Dan. I just want to tell you about something I'm really proud of. The new community we are building over on my new app, which is called 10% with Dan Harris. Here's something I believe with no reservation. Taking care of your own mind is not selfish. It's actually essential if you want to show up for the world, if you want to deal with the various emergencies on the planet right now. There is, in fact, a geopolitical case for you to get your shit together. In other words, taking care of your own mind is good citizenship. I think about it like an upward spiral. You train your mind that makes you happier and less reactive because you're steadier. That improves your relationships with everybody around you and because relationships are crucial to human happiness, you get even happier, then your relationships get even better and up you go. Our mission over at this new app is to guide you through this process with a growing library of meditations from world class teachers like Seven A Slassey and Joseph Goldstein and on and on. Also, add free access to our full podcast archive, exclusive live stream events where we guide meditations and take your questions, we do those every week, and much more. Head on over to DanHarris.com, you can try it for two weeks free and if you cannot afford a subscription, we'll give you one, no questions asked. This is Tara Anderson. I'm a producer on the podcast team and I want to share a part of an interview with Bikou Bodhi. This episode came out in September of 2022 when I had just started my job with 10% happier and I was asked to listen to a chunk of it for a quality check. That's the last step we go through before publishing an episode just to make sure everything sounds okay. I didn't know anything about the guests but I did know a little bit about the topic, the four foundations of mindfulness. This episode was part of a series on those four foundations and this one was about mindfulness of mind, which is being aware of what's going on in your mind itself, which is meta as hell and can be pretty confusing. The first thing I noticed about Bikou Bodhi was that he sounds just like Christopher Walken. Turns out they're around the same age and they're both from New York City, so it makes sense. It made me smile to think of Christopher Walken wearing monks' robes, talking about these Buddhist concepts. The second thing I noticed was how clear and precise his words are. He uses a few Buddhist terms but he's quick to define them so anyone can follow. And Dan, as usual, does a great job of restating and summarizing for the audience. I was only supposed to listen to a small part of this episode for quality purposes but I ended up listening to the whole thing because I was so interested. I learned a lot and I was also really psyched that listening to this kind of material was my job now. Really three years later, I get to keep learning and I'm really happy to play a part in bringing this kind of conversation to our listeners. Hope you enjoy. Thank you so much, Tara. All right. Now let's hear the part of the interview with Bikou Bodhi that Tara is referencing. He starts by explaining the definition of mindfulness of mind and then he goes into the actual how-to of it all. So how do you learn to get a more resolution on your mind states which tend to change throughout the day? Yeah. Well, within the actual practice of Saty Bhattana, the practice of mindful observation, the task is not so much to make an effort to control the state of mind. But simply to note and to observe what state of mind has arisen. So of course, mindfulness has to work together with right efforts so that one is not indulging those states that arise. But part of the right effort here is the effort just to note whatever mind state has arisen and to note it clearly and then to drop it to let it go. And then it will be followed by other mind states will arise. But this is where the observation of individual states of mind starts as it builds up momentum, and is thus to turn into a continuous and consistent observation of what is taking place within the mind. So that the mind states are occurring, you know, not as solid blocks which control and dominate the mind, but just like little flickers of mental states which just popped their head up for a moment and then when they are recognized and identified, then they fall away. Yeah. I came up with a certain similarly to illustrate how this process takes place. If I could relate that please, I compare this to like we have a shop in which you're a goods for sale and there are no mirrors, you know, in the corners to observe the rows and there's no inspector on the floor. Okay. So we have a kleptomaniac comes into their shop and he looks around that he sees that there are no mirrors, no observation mirrors. And so he's able to take some goods put it into his pocket and then maybe dispel any suspicion he might buy a cheap item and then he walks out and he's taken the valuable items with him. Okay. So that is like the way the mind ordinarily works without observation. But when we have corner mirrors which are reflecting the image of the hidden rows back to the cashier or to somebody inspector on the floor, then when the thief comes into the shop, then he'll look around and he'll see that he's under observation that there are these mirrors reflecting him in every row. And then he'll just leave the shop empty handed and maybe go to another shop. And so in this way, when the mind is not under observation, the way the mind ordinarily works, when these unwholesome or defile mental states arise, we don't recognize them. And in that way, those states are able to gain power over the mind, to gain control over the mind and to dominate the mind. But it's when we use the power of mindfulness to simply recognize the state of mind that's a risen, identify it, and then drop it that the state of mind is able to pass without doing any damage to the texture of the mind. How do we know when we're actually being mindful? That's a good question because so many times, I mean, I've sat thinking I'm being mindful and then I realized that I've been way back in the past or planning things for the future. But let us say that the defining characteristic of mindfulness, there are many ways to conceptualize mindfulness, but the way I would put it succinctly, at least with the kind of practice that would undertake in the foundations of mindfulness, that mindfulness is keeping oneself under observation, keeping either observing things going on in the physical body, or keeping the mind under observation, the feelings or the mind under observation. So when one can recognize that one is sustaining that process of self-observation, then one knows that one is being mindful, but at other times one can be sitting with the intention of being mindful, but the mind will drift away from mindfulness, and that's quite natural and normal too, but then when one realizes that the mind is drifted, well, that recognition that the mind is drifted is itself a function of mindfulness. This observation language you're using, I can see in my own mind that I can imagine this happening in other people's minds, a militance or a setting up of a sort of internal nanny state that can get compulsive rather than helpful. Yeah, that can happen. It depends on how one undertakes that process of observation, the kind of attitude and mindset that one brings to the process of what I call observation. So it can be, as you said, something of a nanny state, if one maybe brings the wrong approach, but I would say that the healthy and fruitful approach is that one comes to the process of observation, keeping the mind soft, gentle, non-judgmental, but also curious to see and understand what is taking place. I say it's primarily that sort of, but I call that soft, gentle, relaxed, but diligent framework in which the contemplation or observation takes place that keeps it on the right track and prevents it from becoming a process by which one engages in self-blame, self-condemnation, and so forth. Just to go back to the practical here, as I understand it, nowhere in the Suta does the Buddha actually give detailed instructions on how to establish mindfulness of one's mind states. But you've come up with some instructions, would you mind walking us through them? Yeah, and that's what's interesting also because in my own sort of experience of trying to practice, according to the method of the Satyibatana Suta, when it came to the mindfulness of the mind, couldn't find what I would call clear direct systematic explanations of how one undertakes the contemplation of the mind. So as I sort of reflected on this, I developed a method. I don't want to say that it's under copyright, patent registration, or anything like that, but it just seemed to be an effective way to see what's going on in the mind. So what I did was to take as a focus point of observation the word mind. And so to undertake this, I would have to build up a certain momentum of maybe mindfulness and capacity for concentration through the practice of a method like mindfulness of breathing. So that the initial tendency of the mind to wander, to get overrun by thoughts and emotions and so on, settles down somewhat and the mind becomes more quiet and sort of stabilized. Then I would run through the mind, the word mind, and make the task just to observe within the mind, the word mind as is being mentally verbalized. And so when I'm doing this, it's not an automatic process like reciting a mantra, but when it's turning the mind back upon itself to watch the word mind as it is passing through the mind with each mental recitation of the word mind. And so mentally reciting the word mind keeps the mind focused upon itself. And so when it's watching the word mind, mind, mind passing through the mind, but what inevitably happens is before long you've lost the word mind, or you're just, or I'm just reciting it without mindfulness, and the mind is has wandered, it's strayed into any of the bypass of mental activity. And so when that happens, what one does is to identify what is that mental state that has arisen, and that's where I found that I'm applying the template, that the contemplation of the mind section of the sati-batana suit that gives us. So if it's a mind, say, desiring things, say thinking about the meal is coming up, maybe it's the morning, if I'm in my room, and then I get the smells coming from the kitchen, then I'm thinking, ah, craving for delicious food, mind with desire, mind with lust. If I'm thinking of somebody did something wrong to me, and I'm angry about it, then it's mind with hatred, mind with anger, if I'm just maybe engaging in some speculations or some doubts, then it becomes mind with delusion. And then also while I was doing this, I also noticed that in, I would have to say that the section on contemplation of mind in the sati-batana suit, even though it has these 16 pairs of contrasting mental states, but it's not all inclusive for contemplating what is taking place within the mind. So then I found it's useful to use another template, which I partly started to sketch, which is to see where is the mind dwelling? What is it dwelling on? And then I found that when the mind is not present, when it's not focused on the present, then it's gone in either of two directions, it's either gone back to the past, or it's jumped ahead to the future. And so we have mind dwelling on the past, which will be remembering the past either accurately or inaccurately. And then when the mind dwells on the past, they could be dwelling on the past either with, who might say the sorrowful emotions, that is with sadness, maybe with grief, with distress, regret, remorse, guilt, or it could be dwelling on the past with happy states, happy memories, joyful memories, nostalgia, fondness for the past. So that would be mind dwelling on the past. And then we could have mind projecting on the other side of the tracks, mind projecting into the future. And then the mind can be projecting into the future with imagination, with desire, craving hope, and expectations, or with other negative side, with fear, worry, anxiety, or so those would be rooted in aversion, or it could be projecting into the future in ways that would be based on delusion, with idle imaginings, with idle expectations, and so forth. Probably you could expand these lists still further, but these were some of the types of mental activity that I sketched on the basis of my own lived experience in trying to practice contemplation of the mind. So let me just see if I can state these meditation instructions back to the first is to repeat the word mind silently in your own mind at a decent clip, mind, mind, mind. And that has the, well, actually I missed a step. The first is you may want to get calm, concentrated, collected by sitting and focusing on the breath for a while, which can create some level of focus in the mind. Then you bring in this kind of mantra of the word mind within your own mind. Yeah, but I don't want to use the word mantra. Right, because you're not, it's, it's not quite a mantra. Yeah, it's not like a mechanical recitation. What's the difference between your suggested use of this repetition of the word mind? It's the difference between that and what you are calling a mechanical repetition. I guess the mechanical repetition, you're just reciting it without, let's say, the point the way I use the word mind, the point is to turn the mind back upon itself in order to observe the mind by running the word mind through the mind. So as I'm saying this word mind, it's reminding me to look at the machinery of this thing or not a thing called the mind. Inevitably then, I will get distracted. At that point, when I wake up from distraction, I can see, oh, what is the state of mind in which I've been dwelling during this distraction, and I can make a note of it. And then I'm starting to get into this habit of seeing the mind states that grit me. Exactly. And I should also add to this that at a certain point, when one develops the, let us say, the skill in observing the mind by using the word mind as a reminder to turn back and observe the mind, once one develops a certain skill and momentum with that, then what I found in my practice, that then I can then drop the word mind. And then I just remain focused on that constant equal at the flux of mental activity. And so at that point, when I'm seeing what's going on within the mind, occurring at very very rapid pace, just kind of rapid arising and vanishing of thoughts, feelings, emotions, and so on, just coming almost instantaneously. Is that achievable off of retreat? Because I've had a few moments on meditation retreat day seven or whatever, where I click into this state of dramatically reduced mental chatter and a much more on top of whatever's happening in my mind, the things coming in through the ear and the eye and the physical sensations and the random thoughts, urges and emotions. I'm right on top of it in a way that I'm not in my daily life. So this kind of sustained mindfulness that you're describing, is that something we can expect in our daily, you know, ten-minute meditation? I say very difficult in a ten-minute meditation, even in the 45-minute meditation. I could sort of get into that state pretty much only in a retreat setting or after doing like several hours of meditation a day and it's in a stretch. In the day-to-day, like regular practice, I would do the contemplation of mind, but I'm almost reliant on using the word mind as a focal point for turning back on the mind. But to get into that sort of just the unverbalized observation of the constant, rapid flux of mental events, that takes place to pick up the momentum for that. It pretty much requires, for me, a retreat setting. Maybe somebody who has sharper faculties can do it just with a regular daily practice, but I have rather, I'm a slow, a bit of a slow boat, yeah. Well, you're in good company or bad company in this case, maybe. Thank you to Bikuboti and thank you to Tara for suggesting that excerpt. She has great taste. We'll put a link to the full episode if you want to hear it in the show notes. Don't forget to head on over to DanHarris.com to become part of our little community where we're now serving up guided meditations that go with every Monday, Wednesday, episode of this show. We also have live guided video meditation sessions with me. I take your questions. You also get ad free versions of this show. There's a lot going on. Go check it out. DanHarris.com. Finally, thank you to everybody who worked so hard to make this show. Our producers are Tara Anderson, Caroline Keenan, and Eleanor Vasili. Our recording and engineering is handled by the awesome people over at Pod People. Lauren Smith is our managing producer, Marissa Schneiderman is our senior producer, DJ Cash Mir is our executive producer, and Nick Thorburn of the band Islands wrote R.T."
+}

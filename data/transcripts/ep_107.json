@@ -1,0 +1,2858 @@
+{
+  "language": "en",
+  "language_probability": 0.983,
+  "duration_sec": 2223.69,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.8,
+      "text": "Imagine James Bond."
+    },
+    {
+      "start": 4.8,
+      "end": 9.6,
+      "text": "Before Bond goes on a mission, he gets some vital equipment from Q. When one mission,"
+    },
+    {
+      "start": 9.6,
+      "end": 14.16,
+      "text": "he got a special ring and had a way to emit a ultra-high frequency, which when put up"
+    },
+    {
+      "start": 14.16,
+      "end": 17.04,
+      "text": "to a window, shattered the glass."
+    },
+    {
+      "start": 17.04,
+      "end": 22.8,
+      "text": "On this mission, Bond snuck into North Korea undetected, but imagine what kind of consequences"
+    },
+    {
+      "start": 22.8,
+      "end": 27.32,
+      "text": "there would be if he lost the ring while in North Korea."
+    },
+    {
+      "start": 27.32,
+      "end": 30.68,
+      "text": "With the North Korean government found the ring, they would analyze it, and they would"
+    },
+    {
+      "start": 30.68,
+      "end": 35.4,
+      "text": "discover it's cutting-edge technology, and possibly be able to reproduce that technology"
+    },
+    {
+      "start": 35.4,
+      "end": 39.8,
+      "text": "for themselves, essentially putting the technology in the wrong hands."
+    },
+    {
+      "start": 39.8,
+      "end": 45.12,
+      "text": "When analyzing the ring, they may even be able to track down its origins to MI5."
+    },
+    {
+      "start": 45.12,
+      "end": 48.76,
+      "text": "This would mean that just by finding the ring alone, North Korea could deduct that there"
+    },
+    {
+      "start": 48.76,
+      "end": 51.32,
+      "text": "was a British spy in their country."
+    },
+    {
+      "start": 51.32,
+      "end": 55.64,
+      "text": "This could cause numerous problems, maybe even a war."
+    },
+    {
+      "start": 55.64,
+      "end": 59.56,
+      "text": "In the internet world where governments hack other governments, it's crucial to not"
+    },
+    {
+      "start": 59.56,
+      "end": 65.28,
+      "text": "let the enemy know you're there, or capture your hacking techniques, because if they do,"
+    },
+    {
+      "start": 65.28,
+      "end": 70.92,
+      "text": "it could have devastating consequences."
+    },
+    {
+      "start": 70.92,
+      "end": 75.88,
+      "text": "This is Darknet Diaries, true stories from the dark side of the internet."
+    },
+    {
+      "start": 75.88,
+      "end": 84.6,
+      "text": "I'm Jack Recyder."
+    },
+    {
+      "start": 84.6,
+      "end": 86.96,
+      "text": "This episode is sponsored by Draughta."
+    },
+    {
+      "start": 86.96,
+      "end": 91.12,
+      "text": "Let's face it, if you're leading GRC at your organization, chances are you're drowning"
+    },
+    {
+      "start": 91.12,
+      "end": 96.48,
+      "text": "in a sea of spreadsheets every day, balancing security, risk, and compliance in an ever-changing"
+    },
+    {
+      "start": 96.48,
+      "end": 101.84,
+      "text": "landscape of threats and regulatory frameworks can feel like running a never-ending marathon."
+    },
+    {
+      "start": 101.84,
+      "end": 106.6,
+      "text": "Enter Draughta's agentic trust management platform designed for leaders like you."
+    },
+    {
+      "start": 106.6,
+      "end": 111.32,
+      "text": "Draughta automates the tedious tasks, security questionnaires, responses, continuous evidence"
+    },
+    {
+      "start": 111.32,
+      "end": 115.48,
+      "text": "collection, and much more, saving you hundreds of hours each year."
+    },
+    {
+      "start": 115.48,
+      "end": 119.88,
+      "text": "With Draughta, you can spend less time chasing documents and more time solving real security"
+    },
+    {
+      "start": 119.88,
+      "end": 120.88,
+      "text": "problems."
+    },
+    {
+      "start": 120.88,
+      "end": 124.96,
+      "text": "With Draughta, you also get access to a powerful trust center, a live customizable product"
+    },
+    {
+      "start": 124.96,
+      "end": 130.16,
+      "text": "that supports you in expediting your never-ending security review requests in the deal process."
+    },
+    {
+      "start": 130.16,
+      "end": 134.28,
+      "text": "It's perfect for sharing your security posture with stakeholders or potential customers"
+    },
+    {
+      "start": 134.28,
+      "end": 138.76,
+      "text": "cutting down on the back and forth questions and building trust at every interaction."
+    },
+    {
+      "start": 138.76,
+      "end": 142.76,
+      "text": "Create a modernized your GRC program and take back your time."
+    },
+    {
+      "start": 142.76,
+      "end": 146.16,
+      "text": "Visit Draughta.com slash Darknet Diaries to learn more."
+    },
+    {
+      "start": 146.16,
+      "end": 157.48,
+      "text": "That's Draughta, spelled D-R-A-T-A, Draughta.com slash Darknet Diaries."
+    },
+    {
+      "start": 157.48,
+      "end": 159.76,
+      "text": "This episode is sponsored by Vanta."
+    },
+    {
+      "start": 159.76,
+      "end": 165.24,
+      "text": "What's the one thing in business that's spreading as fast as AI, AI risk?"
+    },
+    {
+      "start": 165.24,
+      "end": 169.8,
+      "text": "Every new tool your team signs up for, every vendor that turns on AI features, every"
+    },
+    {
+      "start": 169.8,
+      "end": 174.72,
+      "text": "new integration, each one is an opportunity for something to go wrong, and most security"
+    },
+    {
+      "start": 174.72,
+      "end": 178.04,
+      "text": "programs weren't built for AI's pace of growth."
+    },
+    {
+      "start": 178.04,
+      "end": 179.04,
+      "text": "Enter Vanta."
+    },
+    {
+      "start": 179.04,
+      "end": 184.76,
+      "text": "Vanta is the number one agentic trust platform used by over 16,000 fast-moving companies"
+    },
+    {
+      "start": 184.76,
+      "end": 189.12,
+      "text": "like Ramp, Cursor, and Harvey to ensure they're always audit ready."
+    },
+    {
+      "start": 189.12,
+      "end": 194.68,
+      "text": "And now Vanta is helping companies like yours watch for the risks that show up between audits."
+    },
+    {
+      "start": 194.68,
+      "end": 197.64,
+      "text": "Use your vendors, your AI tools, your whole environment."
+    },
+    {
+      "start": 197.64,
+      "end": 198.64,
+      "text": "How?"
+    },
+    {
+      "start": 198.64,
+      "end": 204.06,
+      "text": "The Vanta agent works like a 24-7 GRC engineer in the background, finding issues, drafting"
+    },
+    {
+      "start": 204.06,
+      "end": 208.88,
+      "text": "fixes for you, and cutting vendor assessment time by up to 50%."
+    },
+    {
+      "start": 208.88,
+      "end": 212.64,
+      "text": "Whether you're a fast growing startup or a global enterprise, Vanta is here to help you"
+    },
+    {
+      "start": 212.64,
+      "end": 216.28,
+      "text": "automate your security and compliance and earn and prove trust."
+    },
+    {
+      "start": 216.28,
+      "end": 224.52,
+      "text": "I've started today at Vanta.com-slash-darknet, that's spelled V-A-N-T-A-Vanta.com-slash-darknet."
+    },
+    {
+      "start": 246.28,
+      "end": 251.0,
+      "text": "It's a team comprised of graduates from MIT and Carnegie Mellon, a team that has created"
+    },
+    {
+      "start": 251.0,
+      "end": 255.52,
+      "text": "the most cutting-edge hacking tools, a team that can utilize an almost unlimited amount"
+    },
+    {
+      "start": 255.52,
+      "end": 261.16,
+      "text": "of resources, resources like language interpreters, huge data centers, and supercomputers, a team"
+    },
+    {
+      "start": 261.16,
+      "end": 265.28,
+      "text": "that has a history of creating encryption methods and building the internet."
+    },
+    {
+      "start": 265.28,
+      "end": 270.84,
+      "text": "Yes, the hacking groups that are inside government agencies, otherwise known as nation-state"
+    },
+    {
+      "start": 270.84,
+      "end": 271.84,
+      "text": "actors."
+    },
+    {
+      "start": 271.84,
+      "end": 274.6,
+      "text": "And most of what they do is considered top secret."
+    },
+    {
+      "start": 274.6,
+      "end": 279.0,
+      "text": "So getting one of them to talk on this show is a very special privilege."
+    },
+    {
+      "start": 279.0,
+      "end": 282.46,
+      "text": "Nation-state actors are an exceptional group of hackers because they essentially have a"
+    },
+    {
+      "start": 282.46,
+      "end": 284.16,
+      "text": "license to hack."
+    },
+    {
+      "start": 284.16,
+      "end": 287.04,
+      "text": "They work without the fear of legal retribution."
+    },
+    {
+      "start": 287.04,
+      "end": 290.72,
+      "text": "They are often tasked with stealing secrets or disrupting the target through connected"
+    },
+    {
+      "start": 290.72,
+      "end": 291.72,
+      "text": "networks."
+    },
+    {
+      "start": 291.72,
+      "end": 296.4,
+      "text": "And it's important that all of what they do goes entirely under the radar and is invisible"
+    },
+    {
+      "start": 296.4,
+      "end": 297.8,
+      "text": "to the target."
+    },
+    {
+      "start": 297.8,
+      "end": 301.72,
+      "text": "Don't ask me how I found this and don't ask me who, but on this episode, we will hear"
+    },
+    {
+      "start": 301.72,
+      "end": 306.04,
+      "text": "a story from a person who has been in the innermost bowels of one of the most elite hacking"
+    },
+    {
+      "start": 306.04,
+      "end": 307.04,
+      "text": "teams in the world."
+    },
+    {
+      "start": 307.04,
+      "end": 313.44,
+      "text": "Yeah, I spent almost 15 years with the US government running offensive cyber operations,"
+    },
+    {
+      "start": 313.44,
+      "end": 315.68,
+      "text": "so I have many, many stories."
+    },
+    {
+      "start": 315.68,
+      "end": 319.16,
+      "text": "The only way they would agree to be interviewed for this show was if I kept them anonymous"
+    },
+    {
+      "start": 319.16,
+      "end": 320.84,
+      "text": "and disguise their voice."
+    },
+    {
+      "start": 320.84,
+      "end": 324.56,
+      "text": "So what you'll hear is actually a voice actor reading the transcript of the conversation"
+    },
+    {
+      "start": 324.56,
+      "end": 325.76,
+      "text": "I had with him."
+    },
+    {
+      "start": 325.76,
+      "end": 328.96,
+      "text": "You might wonder whether their story is true or not, and I'll tell you what I know."
+    },
+    {
+      "start": 328.96,
+      "end": 333.04,
+      "text": "I've been an InfoSack professional for over 10 years, and at one point, my employers"
+    },
+    {
+      "start": 333.04,
+      "end": 335.56,
+      "text": "sent me to a threat intelligence training."
+    },
+    {
+      "start": 335.56,
+      "end": 339.64,
+      "text": "There I learned all kinds of tactics, techniques, and procedures that some of the most sophisticated"
+    },
+    {
+      "start": 339.64,
+      "end": 340.64,
+      "text": "hackers use."
+    },
+    {
+      "start": 340.64,
+      "end": 345.08,
+      "text": "And while listening to this person tell their story, the tactics, techniques, and procedures"
+    },
+    {
+      "start": 345.08,
+      "end": 349.48,
+      "text": "they use match up exactly was what I learned in class, so I can vouch for that part being"
+    },
+    {
+      "start": 349.48,
+      "end": 350.48,
+      "text": "true."
+    },
+    {
+      "start": 350.48,
+      "end": 354.84,
+      "text": "But for the rest of the story, I don't know, I'll let you decide."
+    },
+    {
+      "start": 354.84,
+      "end": 357.68,
+      "text": "But you'll need some additional information."
+    },
+    {
+      "start": 357.68,
+      "end": 360.4,
+      "text": "Pretty much all governments have an intelligence department."
+    },
+    {
+      "start": 360.4,
+      "end": 364.92,
+      "text": "The US has the Central Intelligence Agency and the National Security Agency and others."
+    },
+    {
+      "start": 364.92,
+      "end": 368.64,
+      "text": "The goal of the intelligence department is to get information on enemies regarding threats"
+    },
+    {
+      "start": 368.64,
+      "end": 370.04,
+      "text": "to the nation."
+    },
+    {
+      "start": 370.04,
+      "end": 372.16,
+      "text": "This is done in the name of national security."
+    },
+    {
+      "start": 372.16,
+      "end": 374.76,
+      "text": "In short, governments spy on each other."
+    },
+    {
+      "start": 374.76,
+      "end": 376.2,
+      "text": "This shouldn't be news to you."
+    },
+    {
+      "start": 376.2,
+      "end": 380.36,
+      "text": "It's been happening for centuries, and the past spies would go undercover and physically"
+    },
+    {
+      "start": 380.36,
+      "end": 383.08,
+      "text": "break into places to extract secret data."
+    },
+    {
+      "start": 383.08,
+      "end": 387.84,
+      "text": "They were highly trained in being stealthy, being able to escape and evade, and are often"
+    },
+    {
+      "start": 387.84,
+      "end": 389.04,
+      "text": "excellent drivers."
+    },
+    {
+      "start": 389.04,
+      "end": 395.12,
+      "text": "But now, governments rely on computers to communicate, store data, and create plans."
+    },
+    {
+      "start": 395.12,
+      "end": 397.84,
+      "text": "This exposes a whole new attack surface."
+    },
+    {
+      "start": 397.84,
+      "end": 402.04,
+      "text": "Instead of physically breaking into a building to steal documents, hackers can steal documents"
+    },
+    {
+      "start": 402.04,
+      "end": 403.96,
+      "text": "from the other side of the globe."
+    },
+    {
+      "start": 403.96,
+      "end": 408.16,
+      "text": "They do this to learn about an upcoming attack, or gain knowledge of where the military is"
+    },
+    {
+      "start": 408.16,
+      "end": 412.16,
+      "text": "going, or to steal plans of a top secret weapon."
+    },
+    {
+      "start": 412.16,
+      "end": 414.96,
+      "text": "These are actively hacking into other governments."
+    },
+    {
+      "start": 414.96,
+      "end": 416.92,
+      "text": "This is the new norm."
+    },
+    {
+      "start": 416.92,
+      "end": 419.44,
+      "text": "Governments have to take their cyber defense seriously."
+    },
+    {
+      "start": 419.44,
+      "end": 423.16,
+      "text": "If for nothing else, then to protect their data from other governments."
+    },
+    {
+      "start": 423.16,
+      "end": 426.16,
+      "text": "But what does it really like when a government hacks into another government?"
+    },
+    {
+      "start": 426.16,
+      "end": 428.52,
+      "text": "Well, that's the story we're about to hear."
+    },
+    {
+      "start": 428.52,
+      "end": 433.56,
+      "text": "So let's ride shotgun, along with our nation-state actor, to hear exactly how they hack into another"
+    },
+    {
+      "start": 433.56,
+      "end": 434.56,
+      "text": "government."
+    },
+    {
+      "start": 434.56,
+      "end": 438.08,
+      "text": "This should be exciting, so strap in, and let's go for a ride."
+    },
+    {
+      "start": 438.08,
+      "end": 439.68,
+      "text": "First, let's get the mission."
+    },
+    {
+      "start": 439.68,
+      "end": 444.64,
+      "text": "A couple of years ago, we had a tasking to go after a network that belonged to a foreign"
+    },
+    {
+      "start": 444.64,
+      "end": 446.04,
+      "text": "government agency."
+    },
+    {
+      "start": 446.04,
+      "end": 450.68,
+      "text": "Our task was to get access to it and gather specific information."
+    },
+    {
+      "start": 450.68,
+      "end": 455.72,
+      "text": "And the way the nation-state operations work is that the cyber elements of a nation-state"
+    },
+    {
+      "start": 455.72,
+      "end": 459.84,
+      "text": "don't derive requirements unto themselves, they get it from someone else."
+    },
+    {
+      "start": 459.84,
+      "end": 465.2,
+      "text": "You know, someone else in the government or in the agency says, we think this information"
+    },
+    {
+      "start": 465.2,
+      "end": 470.16,
+      "text": "exists on that network, go get access to the network, but that's usually all the task"
+    },
+    {
+      "start": 470.16,
+      "end": 471.16,
+      "text": "is."
+    },
+    {
+      "start": 471.16,
+      "end": 474.04,
+      "text": "This task seems to only have a tiny amount of information."
+    },
+    {
+      "start": 474.04,
+      "end": 479.0,
+      "text": "We're only given a foreign government agency's name, some IP addresses, and a general idea"
+    },
+    {
+      "start": 479.0,
+      "end": 481.0,
+      "text": "of what data to grab."
+    },
+    {
+      "start": 481.0,
+      "end": 485.2,
+      "text": "This is nowhere near enough information to get started hacking into that network."
+    },
+    {
+      "start": 485.2,
+      "end": 489.0,
+      "text": "We don't know what tools to use, or what computers to target once we're in."
+    },
+    {
+      "start": 489.0,
+      "end": 491.44,
+      "text": "We're going to need more information."
+    },
+    {
+      "start": 491.44,
+      "end": 496.36,
+      "text": "And really the big thing for nation-states in particular, where not only the goal is"
+    },
+    {
+      "start": 496.36,
+      "end": 502.0,
+      "text": "of course to get access and collect your information, but overriding that goal is your need to"
+    },
+    {
+      "start": 502.0,
+      "end": 503.0,
+      "text": "stake clandestine."
+    },
+    {
+      "start": 503.0,
+      "end": 507.4,
+      "text": "It's not only do we need more information, but we need to get it secretly."
+    },
+    {
+      "start": 507.4,
+      "end": 510.2,
+      "text": "There are many reasons to stay hidden when doing this mission."
+    },
+    {
+      "start": 510.2,
+      "end": 512.92,
+      "text": "First, there could be political blowback."
+    },
+    {
+      "start": 512.92,
+      "end": 516.64,
+      "text": "Another country could become furious if they caught us hacking into it."
+    },
+    {
+      "start": 516.64,
+      "end": 520.4,
+      "text": "Another reason not to get caught is because of the equities of our tools, exploits, and"
+    },
+    {
+      "start": 520.4,
+      "end": 521.4,
+      "text": "infrastructure."
+    },
+    {
+      "start": 521.4,
+      "end": 525.92,
+      "text": "Just like James Bond can't afford to lose his top secret spying technology, a nation-state"
+    },
+    {
+      "start": 525.92,
+      "end": 530.4,
+      "text": "actor also uses cutting-edge hacking techniques that they don't want the target to be aware"
+    },
+    {
+      "start": 530.4,
+      "end": 531.4,
+      "text": "of."
+    },
+    {
+      "start": 531.4,
+      "end": 536.08,
+      "text": "These hacking techniques can be very expensive, and sometimes takes years of research and"
+    },
+    {
+      "start": 536.08,
+      "end": 537.96,
+      "text": "are worth millions of dollars."
+    },
+    {
+      "start": 537.96,
+      "end": 543.0,
+      "text": "So it's imperative that we stay as invisible as possible while conducting this entire mission."
+    },
+    {
+      "start": 543.0,
+      "end": 547.48,
+      "text": "Oh, and for this story, let's pick a random country to use as an example target."
+    },
+    {
+      "start": 547.48,
+      "end": 552.36,
+      "text": "So let's go with the Peruvian Ministry of Foreign Affairs."
+    },
+    {
+      "start": 552.36,
+      "end": 554.32,
+      "text": "The actual target will remain anonymous."
+    },
+    {
+      "start": 554.32,
+      "end": 558.92,
+      "text": "The military sometimes uses the term kill chain to describe how an attack takes place."
+    },
+    {
+      "start": 558.92,
+      "end": 563.76,
+      "text": "So the military calls this the preparation of the battlefield, but the cyber sort of equivalent"
+    },
+    {
+      "start": 563.76,
+      "end": 564.76,
+      "text": "to that is..."
+    },
+    {
+      "start": 564.76,
+      "end": 566.52,
+      "text": "The cyber kill chain."
+    },
+    {
+      "start": 566.52,
+      "end": 569.56,
+      "text": "This describes the different phases of a cyber attack."
+    },
+    {
+      "start": 569.56,
+      "end": 573.04,
+      "text": "I'm going to explain what that means as we walk through this story."
+    },
+    {
+      "start": 573.04,
+      "end": 577.64,
+      "text": "There are seven phases to the cyber kill chain that must be conducted to complete an attack."
+    },
+    {
+      "start": 577.64,
+      "end": 580.76,
+      "text": "Phase one is reconnaissance."
+    },
+    {
+      "start": 580.76,
+      "end": 584.04,
+      "text": "In this phase, we need to gather information about the target."
+    },
+    {
+      "start": 584.04,
+      "end": 588.56,
+      "text": "Like I said, we have no idea what type of exploit to use, or what systems to attack."
+    },
+    {
+      "start": 588.56,
+      "end": 591.48,
+      "text": "So we begin by collecting information."
+    },
+    {
+      "start": 591.48,
+      "end": 595.6,
+      "text": "Now I've got to figure out a way in, so now it's things like passive reconnaissance"
+    },
+    {
+      "start": 595.6,
+      "end": 600.44,
+      "text": "and mapping, so start figuring out what can we learn about this network without letting"
+    },
+    {
+      "start": 600.44,
+      "end": 604.92,
+      "text": "them know that we're trying to learn stuff about it."
+    },
+    {
+      "start": 604.92,
+      "end": 607.52,
+      "text": "Questions like, how big is the network?"
+    },
+    {
+      "start": 607.52,
+      "end": 614.04,
+      "text": "What kind of systems are on it, hardware, software, what kind of antivirus is deployed there?"
+    },
+    {
+      "start": 614.04,
+      "end": 616.08,
+      "text": "What is my access vector?"
+    },
+    {
+      "start": 616.08,
+      "end": 620.56,
+      "text": "So the team does a scan against the target network to see what is exposed to the internet,"
+    },
+    {
+      "start": 620.56,
+      "end": 623.08,
+      "text": "and they begin mapping what's visible to the world."
+    },
+    {
+      "start": 623.08,
+      "end": 624.16,
+      "text": "They have a website."
+    },
+    {
+      "start": 624.16,
+      "end": 628.56,
+      "text": "They're hosting a web server that's within their environment, so that's a box on the internet"
+    },
+    {
+      "start": 628.56,
+      "end": 631.12,
+      "text": "with a patchy Tomcat running on it."
+    },
+    {
+      "start": 631.12,
+      "end": 632.72,
+      "text": "Okay, so that's good to know."
+    },
+    {
+      "start": 632.72,
+      "end": 638.32,
+      "text": "So now I know that it's probably a Linux box, and a web server that potentially has vulnerabilities"
+    },
+    {
+      "start": 638.32,
+      "end": 641.76,
+      "text": "I can exploit, that's pretty interesting."
+    },
+    {
+      "start": 641.76,
+      "end": 643.52,
+      "text": "We find a couple of things like that."
+    },
+    {
+      "start": 643.52,
+      "end": 648.64,
+      "text": "Normally most governments and organizations keep their internet facing devices up to date."
+    },
+    {
+      "start": 648.64,
+      "end": 653.0,
+      "text": "This is important to do because an out-of-date system has a lot more security holes than"
+    },
+    {
+      "start": 653.0,
+      "end": 654.68,
+      "text": "one that's been updated."
+    },
+    {
+      "start": 654.68,
+      "end": 658.52,
+      "text": "But in this case, the web server was not fully patched, which means the team can use"
+    },
+    {
+      "start": 658.52,
+      "end": 661.04,
+      "text": "a known vulnerability to access it."
+    },
+    {
+      "start": 661.04,
+      "end": 663.64,
+      "text": "And we start to come up with some potential avenues."
+    },
+    {
+      "start": 663.64,
+      "end": 667.28,
+      "text": "So now we have a potential point of entry into this government's network."
+    },
+    {
+      "start": 667.28,
+      "end": 669.76,
+      "text": "But that's still not enough information."
+    },
+    {
+      "start": 669.76,
+      "end": 673.68,
+      "text": "It's important to try to understand what exactly is in their network, and it would be"
+    },
+    {
+      "start": 673.68,
+      "end": 676.28,
+      "text": "nice if we had a map of where to go once we get in."
+    },
+    {
+      "start": 676.28,
+      "end": 680.76,
+      "text": "It would also be nice if we know who the people were at work in that office to get a sense"
+    },
+    {
+      "start": 680.76,
+      "end": 683.44,
+      "text": "of the team that's defending that network."
+    },
+    {
+      "start": 683.44,
+      "end": 686.16,
+      "text": "And there are some tricky ways of figuring this out."
+    },
+    {
+      "start": 686.16,
+      "end": 693.04,
+      "text": "My way we can do that is that IT and InfoSec people at large are pretty friendly, open and"
+    },
+    {
+      "start": 693.04,
+      "end": 694.88,
+      "text": "somewhat stupid often."
+    },
+    {
+      "start": 694.88,
+      "end": 700.4,
+      "text": "So let's go with the Peruvian Ministry of Foreign Affairs between Facebook and LinkedIn"
+    },
+    {
+      "start": 700.4,
+      "end": 703.48,
+      "text": "and whatever local Peruvian version of Facebook exists down there."
+    },
+    {
+      "start": 703.48,
+      "end": 708.76,
+      "text": "I can probably find somewhere between 50 to 100 to hundreds of people that work at that"
+    },
+    {
+      "start": 708.76,
+      "end": 713.24,
+      "text": "organization that have profiles on those networks."
+    },
+    {
+      "start": 713.24,
+      "end": 718.4,
+      "text": "So I can start to collect full names and email addresses, and maybe even position titles"
+    },
+    {
+      "start": 718.4,
+      "end": 719.84,
+      "text": "of people that work in there."
+    },
+    {
+      "start": 719.84,
+      "end": 725.64,
+      "text": "So I care about the IT infrastructure, the technical infrastructure, so I'm looking for their IT"
+    },
+    {
+      "start": 725.64,
+      "end": 728.44,
+      "text": "people and their security people."
+    },
+    {
+      "start": 728.44,
+      "end": 732.72,
+      "text": "I bet I can find the systems administrator or database administrators, someone that does"
+    },
+    {
+      "start": 732.72,
+      "end": 737.8,
+      "text": "IT in that organization who has announced on the internet that they exist."
+    },
+    {
+      "start": 737.8,
+      "end": 743.12,
+      "text": "This is their name and email address, and this is what they do for that organization."
+    },
+    {
+      "start": 743.12,
+      "end": 746.28,
+      "text": "So once I start compiling all of that, I'm going to start looking for things that allow"
+    },
+    {
+      "start": 746.28,
+      "end": 750.08,
+      "text": "me to tie them to the organization, to the things they're using."
+    },
+    {
+      "start": 750.08,
+      "end": 755.28,
+      "text": "The best places to do that are, I mean, Google, but more specifically Reddit is amazing"
+    },
+    {
+      "start": 755.28,
+      "end": 756.28,
+      "text": "for this."
+    },
+    {
+      "start": 756.28,
+      "end": 759.6,
+      "text": "And then the technical forums that belong to products."
+    },
+    {
+      "start": 759.6,
+      "end": 765.96,
+      "text": "For example, if I found on LinkedIn or Facebook that Bob is an IT administrator at the Peruvian"
+    },
+    {
+      "start": 765.96,
+      "end": 771.92,
+      "text": "Ministry of Foreign Affairs, this gives me Bob's full name and email address."
+    },
+    {
+      "start": 771.92,
+      "end": 774.76,
+      "text": "I can then use Google to search his name and email address."
+    },
+    {
+      "start": 774.76,
+      "end": 779.8,
+      "text": "I find things like Bob's posting on the SysAdmin subreddit asking questions about why his"
+    },
+    {
+      "start": 779.8,
+      "end": 783.44,
+      "text": "Windows 2012 server is acting the way it is."
+    },
+    {
+      "start": 783.44,
+      "end": 788.44,
+      "text": "Or him asking questions like, I'm running a Windows 2008 or two box."
+    },
+    {
+      "start": 788.44,
+      "end": 789.64,
+      "text": "That's my domain controller."
+    },
+    {
+      "start": 789.64,
+      "end": 792.36,
+      "text": "Do I really need to update or not?"
+    },
+    {
+      "start": 792.36,
+      "end": 796.0,
+      "text": "Like, do I don't really want to, but what does everybody think?"
+    },
+    {
+      "start": 796.0,
+      "end": 797.0,
+      "text": "Should I do that?"
+    },
+    {
+      "start": 797.0,
+      "end": 800.76,
+      "text": "And when I find postings like that, I can link them back to Bob."
+    },
+    {
+      "start": 800.76,
+      "end": 806.2,
+      "text": "I can confirm things like, oh shit, they're running a domain controller on Windows 2008"
+    },
+    {
+      "start": 806.2,
+      "end": 807.68,
+      "text": "or two box."
+    },
+    {
+      "start": 807.68,
+      "end": 809.32,
+      "text": "That's fantastic."
+    },
+    {
+      "start": 809.32,
+      "end": 813.72,
+      "text": "We find things in like, in a virus and security forums."
+    },
+    {
+      "start": 813.72,
+      "end": 818.36,
+      "text": "Since our target is to get specific data out of the network, it's likely that data exists"
+    },
+    {
+      "start": 818.36,
+      "end": 819.96,
+      "text": "in a database somewhere."
+    },
+    {
+      "start": 819.96,
+      "end": 823.96,
+      "text": "So the team looks through the people who work there to try to find the database administrator"
+    },
+    {
+      "start": 823.96,
+      "end": 824.96,
+      "text": "or DBA."
+    },
+    {
+      "start": 824.96,
+      "end": 829.8,
+      "text": "I found a DBA on Facebook or LinkedIn and he's a senior DBA."
+    },
+    {
+      "start": 829.8,
+      "end": 832.64,
+      "text": "He noted that he's an expert on Oracle 11G."
+    },
+    {
+      "start": 832.64,
+      "end": 833.64,
+      "text": "Cool."
+    },
+    {
+      "start": 833.64,
+      "end": 839.64,
+      "text": "So I can assume that they're probably running Oracle, roughly 11G inside their network."
+    },
+    {
+      "start": 839.64,
+      "end": 840.64,
+      "text": "And I have a team of people."
+    },
+    {
+      "start": 840.64,
+      "end": 845.4,
+      "text": "I have like 15 people who do nothing other than spend eight hours a day for six to eight"
+    },
+    {
+      "start": 845.4,
+      "end": 850.76,
+      "text": "weeks searching, scouring the internet to collect the names, email addresses, and phone"
+    },
+    {
+      "start": 850.76,
+      "end": 854.6,
+      "text": "numbers of the people that work for my target organization."
+    },
+    {
+      "start": 854.6,
+      "end": 858.88,
+      "text": "Slim that number down to the ones that work there in the particular rules that I care"
+    },
+    {
+      "start": 858.96,
+      "end": 863.56,
+      "text": "about and then scouring the internet for everything they publicly put out there."
+    },
+    {
+      "start": 863.56,
+      "end": 868.24,
+      "text": "It has to do with anything technical and that gives us little tidbits about what we"
+    },
+    {
+      "start": 868.24,
+      "end": 876.12,
+      "text": "can expect to find in the environment."
+    },
+    {
+      "start": 876.12,
+      "end": 879.6,
+      "text": "And after looking at the data we've collected so far, we have discovered an incredibly"
+    },
+    {
+      "start": 879.6,
+      "end": 881.68,
+      "text": "important piece of information."
+    },
+    {
+      "start": 881.68,
+      "end": 885.4,
+      "text": "I know the Oracle database that they have in their environment likely has the data that"
+    },
+    {
+      "start": 885.4,
+      "end": 887.0,
+      "text": "I'm supposed to be collecting."
+    },
+    {
+      "start": 887.0,
+      "end": 890.92,
+      "text": "But after 15 people have worked full time for two months, gathering as much information"
+    },
+    {
+      "start": 890.92,
+      "end": 894.88,
+      "text": "as they can on the target, we now have a very detailed report."
+    },
+    {
+      "start": 894.88,
+      "end": 899.24,
+      "text": "We know who works there, what their roles are, what kind of systems they run, all the"
+    },
+    {
+      "start": 899.24,
+      "end": 901.96,
+      "text": "way down to the version of software on those systems."
+    },
+    {
+      "start": 901.96,
+      "end": 903.88,
+      "text": "We now have a pretty good picture of their environment."
+    },
+    {
+      "start": 903.88,
+      "end": 904.88,
+      "text": "Great."
+    },
+    {
+      "start": 904.88,
+      "end": 906.36,
+      "text": "So phase one is complete."
+    },
+    {
+      "start": 906.36,
+      "end": 910.56,
+      "text": "We now move on to phase two of the cyberkill chain, weaponization."
+    },
+    {
+      "start": 910.56,
+      "end": 915.12,
+      "text": "I can now go to my leadership, my management, the ones who ostensibly owned the equities"
+    },
+    {
+      "start": 915.12,
+      "end": 920.84,
+      "text": "that I want to now use, and I can ask them for approval to do what I'm going to do."
+    },
+    {
+      "start": 920.84,
+      "end": 925.28,
+      "text": "The equities are hacking techniques used to access a network or exploits."
+    },
+    {
+      "start": 925.28,
+      "end": 929.32,
+      "text": "Some hacking techniques are known to the public and are easier to get approval for."
+    },
+    {
+      "start": 929.32,
+      "end": 932.52,
+      "text": "Because they cost nothing to acquire and if you're caught using the exploit, it's"
+    },
+    {
+      "start": 932.52,
+      "end": 937.04,
+      "text": "hard to trace it back to us since anyone in the world has access to that exploit."
+    },
+    {
+      "start": 937.04,
+      "end": 940.2,
+      "text": "But some exploits are expensive and top secret."
+    },
+    {
+      "start": 940.2,
+      "end": 943.84,
+      "text": "These are harder to get approval for because if you get caught, the enemy could learn"
+    },
+    {
+      "start": 943.84,
+      "end": 948.36,
+      "text": "how to use your exploit, but if you're caught using an exploit that nobody in the world"
+    },
+    {
+      "start": 948.36,
+      "end": 953.8,
+      "text": "knows about, it narrows down who could possibly have an exploit like that, which could result"
+    },
+    {
+      "start": 953.8,
+      "end": 957.08,
+      "text": "in the attempted break in to be traced back to us."
+    },
+    {
+      "start": 957.08,
+      "end": 961.28,
+      "text": "So I go to leadership and I say, I have this tasking from these people to go after this"
+    },
+    {
+      "start": 961.28,
+      "end": 962.28,
+      "text": "network."
+    },
+    {
+      "start": 962.28,
+      "end": 964.24,
+      "text": "Here's everything we know about the network."
+    },
+    {
+      "start": 964.24,
+      "end": 966.56,
+      "text": "These are the systems administrators."
+    },
+    {
+      "start": 966.56,
+      "end": 971.28,
+      "text": "These are the security people, these are the names, email addresses, and phone numbers."
+    },
+    {
+      "start": 971.28,
+      "end": 976.52,
+      "text": "Based on data points, ABCD and E, we believe they're using this sort of antivirus and"
+    },
+    {
+      "start": 976.52,
+      "end": 978.0,
+      "text": "this sort of hardware."
+    },
+    {
+      "start": 978.0,
+      "end": 981.52,
+      "text": "We know they run web servers using Tomcat."
+    },
+    {
+      "start": 981.52,
+      "end": 986.52,
+      "text": "We know based on some other forum postings that they got Oracle database instances running"
+    },
+    {
+      "start": 986.52,
+      "end": 987.6,
+      "text": "on the inside."
+    },
+    {
+      "start": 987.6,
+      "end": 992.04,
+      "text": "So we put all that together and with those data points, I derive the tools and exploits"
+    },
+    {
+      "start": 992.04,
+      "end": 993.76,
+      "text": "that I need to use."
+    },
+    {
+      "start": 993.76,
+      "end": 999.08,
+      "text": "Knowing that before I get in, I can get approval to use implant X with exploit Y that are"
+    },
+    {
+      "start": 999.08,
+      "end": 1002.62,
+      "text": "specific to Oracle 11G."
+    },
+    {
+      "start": 1002.62,
+      "end": 1007.96,
+      "text": "So once I build out that case, I can get approval and that approval is based on the risk posed"
+    },
+    {
+      "start": 1007.96,
+      "end": 1012.0,
+      "text": "to those equities given what I know about the environment."
+    },
+    {
+      "start": 1012.0,
+      "end": 1017.2,
+      "text": "So when I say I know that they are probably running this antivirus and these security"
+    },
+    {
+      "start": 1017.2,
+      "end": 1022.16,
+      "text": "tools, I can say that I have these tools and these exploits and that I'm going to deploy"
+    },
+    {
+      "start": 1022.16,
+      "end": 1026.8,
+      "text": "in the network that are not detected by that antivirus and the security system that"
+    },
+    {
+      "start": 1026.8,
+      "end": 1027.8,
+      "text": "they have."
+    },
+    {
+      "start": 1028.2,
+      "end": 1033.7,
+      "text": "I had now mitigated the biggest risk of getting caught rate which is AV or security systems"
+    },
+    {
+      "start": 1033.7,
+      "end": 1039.4,
+      "text": "flagging my tools or me throwing exploits and if I can do that, then I can get approval"
+    },
+    {
+      "start": 1039.4,
+      "end": 1043.24,
+      "text": "to proceed and actually execute my operation."
+    },
+    {
+      "start": 1043.24,
+      "end": 1049.16,
+      "text": "So 60 days, 90 days go by, I built what's called a targeting package and I've got operational"
+    },
+    {
+      "start": 1049.16,
+      "end": 1052.44,
+      "text": "approval to use the equities to complete the task."
+    },
+    {
+      "start": 1052.44,
+      "end": 1056.44,
+      "text": "So we now have a point of entry, a map of the inside and know who to expect to be there"
+    },
+    {
+      "start": 1056.44,
+      "end": 1057.72,
+      "text": "when we arrive."
+    },
+    {
+      "start": 1057.72,
+      "end": 1061.92,
+      "text": "We also have all the specific exploits we need to execute this task."
+    },
+    {
+      "start": 1061.92,
+      "end": 1065.1,
+      "text": "This marks the end of our weaponization phase."
+    },
+    {
+      "start": 1065.1,
+      "end": 1067.84,
+      "text": "Phase three of the cyberkill chain is delivery."
+    },
+    {
+      "start": 1067.84,
+      "end": 1071.64,
+      "text": "We need to actually send the exploit to the system in the network."
+    },
+    {
+      "start": 1071.64,
+      "end": 1074.34,
+      "text": "This is where the mission begins to be dangerous."
+    },
+    {
+      "start": 1074.34,
+      "end": 1080.64,
+      "text": "From here on out any misstep could have terrible consequences because it could mean being caught."
+    },
+    {
+      "start": 1080.64,
+      "end": 1084.72,
+      "text": "If we were James Bond, we'd now be fully geared up and ready for action."
+    },
+    {
+      "start": 1084.72,
+      "end": 1088.28,
+      "text": "So we figured out here is the internet facing box."
+    },
+    {
+      "start": 1088.28,
+      "end": 1094.64,
+      "text": "The web server that they're using was not patched wasn't updated so I was able to actually"
+    },
+    {
+      "start": 1094.64,
+      "end": 1099.48,
+      "text": "use the known exploit to gain the right access to that machine."
+    },
+    {
+      "start": 1099.48,
+      "end": 1105.0,
+      "text": "Once I did that I put an implant down on that machine because it was pretty safe."
+    },
+    {
+      "start": 1105.0,
+      "end": 1109.44,
+      "text": "It was actually a Linux server and the nice thing about Linux is that you know, no"
+    },
+    {
+      "start": 1109.44,
+      "end": 1110.44,
+      "text": "antivirus, right?"
+    },
+    {
+      "start": 1110.44,
+      "end": 1116.64,
+      "text": "So I'm not super concerned and especially because it's a web server, I don't worry about"
+    },
+    {
+      "start": 1116.64,
+      "end": 1121.96,
+      "text": "a user seeing the screen using it and see something weird going on."
+    },
+    {
+      "start": 1121.96,
+      "end": 1128.2,
+      "text": "But anyway, so I get down on that box, sit there for a little bit, everything looks"
+    },
+    {
+      "start": 1128.2,
+      "end": 1129.2,
+      "text": "pretty good."
+    },
+    {
+      "start": 1129.2,
+      "end": 1133.8,
+      "text": "I mean, there's not much to see, it's a web server and it's got a website on it, got a database"
+    },
+    {
+      "start": 1133.8,
+      "end": 1137.44,
+      "text": "back in to it, not a whole lot going on."
+    },
+    {
+      "start": 1137.44,
+      "end": 1142.84,
+      "text": "We are now in the foreign government's network, we have successfully infiltrated it."
+    },
+    {
+      "start": 1142.84,
+      "end": 1146.64,
+      "text": "It's like we've snuck in the building, but we're only in the hallway."
+    },
+    {
+      "start": 1146.64,
+      "end": 1150.8,
+      "text": "Using the data we've collected in the last few months, we know we need to find the administrator's"
+    },
+    {
+      "start": 1150.8,
+      "end": 1153.12,
+      "text": "computer to gain control of it."
+    },
+    {
+      "start": 1153.12,
+      "end": 1157.32,
+      "text": "This leads us to the next phase of the cyberkillching, exploitation."
+    },
+    {
+      "start": 1157.32,
+      "end": 1161.12,
+      "text": "Because if we can get on the admin's computer, chances are they have all the keys to the"
+    },
+    {
+      "start": 1161.12,
+      "end": 1162.12,
+      "text": "kingdom."
+    },
+    {
+      "start": 1162.12,
+      "end": 1165.72,
+      "text": "And by using their machine, we can access anything we want."
+    },
+    {
+      "start": 1165.72,
+      "end": 1170.76,
+      "text": "The nice thing about landing on a server like that is one thing that servers do have is"
+    },
+    {
+      "start": 1170.76,
+      "end": 1174.32,
+      "text": "admins logging into them to administer them."
+    },
+    {
+      "start": 1174.32,
+      "end": 1178.88,
+      "text": "That admin is going to log in, and I'm probably going to be able to capture his credentials"
+    },
+    {
+      "start": 1178.88,
+      "end": 1184.24,
+      "text": "or that admin is going to establish an authenticated session between that server and in this case,"
+    },
+    {
+      "start": 1184.24,
+      "end": 1189.8,
+      "text": "the web server and the admin's machine, and I'm probably going to be able to float across"
+    },
+    {
+      "start": 1189.8,
+      "end": 1193.52,
+      "text": "that authenticated session and move laterally to the admin's machine."
+    },
+    {
+      "start": 1193.52,
+      "end": 1197.8,
+      "text": "There's a variety of ways that you can do that, but suffice to say it's either I'm capturing"
+    },
+    {
+      "start": 1197.8,
+      "end": 1202.76,
+      "text": "his credentials because he's going to log in to administrator or I'm just going to use"
+    },
+    {
+      "start": 1202.76,
+      "end": 1206.48,
+      "text": "his authenticated session to move laterally over."
+    },
+    {
+      "start": 1206.48,
+      "end": 1211.68,
+      "text": "So the nice thing in this case was that we knew the admin, like I said, we had done a month"
+    },
+    {
+      "start": 1211.68,
+      "end": 1218.12,
+      "text": "of open source research because we knew we were going to be exploiting the web server."
+    },
+    {
+      "start": 1218.12,
+      "end": 1220.12,
+      "text": "We knew who their website administrator was."
+    },
+    {
+      "start": 1220.12,
+      "end": 1225.04,
+      "text": "We knew the team of people inside the network that were responsible for maintaining the website,"
+    },
+    {
+      "start": 1225.04,
+      "end": 1229.84,
+      "text": "the database that sat behind the website, all the code associated with the website."
+    },
+    {
+      "start": 1229.84,
+      "end": 1233.84,
+      "text": "We knew all these people, web developers are like the worst, right?"
+    },
+    {
+      "start": 1233.84,
+      "end": 1239.0,
+      "text": "Like I T people post a lot of stuff on the internet, security people post a little bit less stuff"
+    },
+    {
+      "start": 1239.0,
+      "end": 1245.4,
+      "text": "on the internet, but developers and web administrators and web admin, they post everything on the"
+    },
+    {
+      "start": 1245.4,
+      "end": 1246.4,
+      "text": "internet."
+    },
+    {
+      "start": 1246.4,
+      "end": 1247.4,
+      "text": "It's ridiculous."
+    },
+    {
+      "start": 1247.64,
+      "end": 1252.84,
+      "text": "We found all of them and all their content and we knew them all by name."
+    },
+    {
+      "start": 1252.84,
+      "end": 1256.76,
+      "text": "We had pictures of all the guys associated with the website."
+    },
+    {
+      "start": 1256.76,
+      "end": 1257.92,
+      "text": "We knew all these guys."
+    },
+    {
+      "start": 1257.92,
+      "end": 1263.52,
+      "text": "So what was great was that once we exploited the web server, we pretty much knew it was"
+    },
+    {
+      "start": 1263.52,
+      "end": 1268.04,
+      "text": "going to be one of three people that were going to log in and administer it."
+    },
+    {
+      "start": 1268.04,
+      "end": 1272.36,
+      "text": "So the plan was to simply sit and wait for one of those three people to log in."
+    },
+    {
+      "start": 1272.36,
+      "end": 1276.0,
+      "text": "We thought we knew how they were going to log in because again, we were familiar with"
+    },
+    {
+      "start": 1276.0,
+      "end": 1278.68,
+      "text": "the systems they had deployed."
+    },
+    {
+      "start": 1278.68,
+      "end": 1282.76,
+      "text": "We could tell by the configuration on the web server how we could expect to see them"
+    },
+    {
+      "start": 1282.76,
+      "end": 1284.68,
+      "text": "log into that machine."
+    },
+    {
+      "start": 1284.68,
+      "end": 1293.56,
+      "text": "So really it just became a waiting game for us."
+    },
+    {
+      "start": 1293.56,
+      "end": 1295.88,
+      "text": "This episode is sponsored by Ripling."
+    },
+    {
+      "start": 1295.88,
+      "end": 1300.44,
+      "text": "Let's face it, any AI can give you business insights, but Ripling gives you AI that takes"
+    },
+    {
+      "start": 1300.44,
+      "end": 1302.92,
+      "text": "action across your global workforce."
+    },
+    {
+      "start": 1302.92,
+      "end": 1304.92,
+      "text": "So what makes them different?"
+    },
+    {
+      "start": 1304.92,
+      "end": 1308.68,
+      "text": "Ripling AI is built on your live global workforce data."
+    },
+    {
+      "start": 1308.68,
+      "end": 1314.16,
+      "text": "It's one platform giving you one unified source of truth with HR, IT, and finance connected"
+    },
+    {
+      "start": 1314.16,
+      "end": 1315.64,
+      "text": "from day one."
+    },
+    {
+      "start": 1315.64,
+      "end": 1320.36,
+      "text": "This means they can operate with the full context of your live business, surfacing insights"
+    },
+    {
+      "start": 1320.36,
+      "end": 1325.84,
+      "text": "and taking action using your org chart and comp history and device inventory even tenure"
+    },
+    {
+      "start": 1325.84,
+      "end": 1327.08,
+      "text": "and so much more."
+    },
+    {
+      "start": 1327.08,
+      "end": 1331.2,
+      "text": "This means you can ask Ripling AI something like, who are my top performers this year?"
+    },
+    {
+      "start": 1331.2,
+      "end": 1334.72,
+      "text": "And instantly receiver reports supported by your data."
+    },
+    {
+      "start": 1334.72,
+      "end": 1339.52,
+      "text": "You can take this report and suggest a retention strategy turning insight into action."
+    },
+    {
+      "start": 1339.52,
+      "end": 1341.88,
+      "text": "Don't settle for AI, that's all talk."
+    },
+    {
+      "start": 1341.88,
+      "end": 1347.56,
+      "text": "Head to Ripling.ai slash darknet and get the only AI built to give you full visibility"
+    },
+    {
+      "start": 1347.56,
+      "end": 1352.32,
+      "text": "across your business and take complex actions across your entire organization."
+    },
+    {
+      "start": 1352.32,
+      "end": 1359.84,
+      "text": "That's Ripling spelled R-I-P-P-L-I-N-G Ripling.ai slash darknet."
+    },
+    {
+      "start": 1359.84,
+      "end": 1361.68,
+      "text": "Sign up for exclusive access today."
+    },
+    {
+      "start": 1364.72,
+      "end": 1370.72,
+      "text": "Sometimes waiting for an admin to log in can take a long time."
+    },
+    {
+      "start": 1370.72,
+      "end": 1373.16,
+      "text": "Days, weeks, months."
+    },
+    {
+      "start": 1373.16,
+      "end": 1377.52,
+      "text": "One trick I've heard that hackers do is to sometimes cause a problem on the web server."
+    },
+    {
+      "start": 1377.52,
+      "end": 1380.48,
+      "text": "Like make the CPU spike or crash an application."
+    },
+    {
+      "start": 1380.48,
+      "end": 1381.72,
+      "text": "But why do this?"
+    },
+    {
+      "start": 1381.72,
+      "end": 1387.0,
+      "text": "Well, if the web server is acting problematic, it will result in an admin logging into troubleshoot"
+    },
+    {
+      "start": 1387.0,
+      "end": 1388.0,
+      "text": "it."
+    },
+    {
+      "start": 1388.0,
+      "end": 1392.12,
+      "text": "And when they do, pow, they've just walked into the trap."
+    },
+    {
+      "start": 1392.12,
+      "end": 1394.56,
+      "text": "But in our case, the waiting wasn't that long."
+    },
+    {
+      "start": 1394.56,
+      "end": 1402.08,
+      "text": "So one of the admin's logs in, we see it happen, we get the information that we need,"
+    },
+    {
+      "start": 1402.08,
+      "end": 1409.36,
+      "text": "we move laterally onto his machine, and we put the implant on his machine."
+    },
+    {
+      "start": 1409.36,
+      "end": 1413.08,
+      "text": "You just heard the fifth phase of the cyber kill chain, installation."
+    },
+    {
+      "start": 1413.08,
+      "end": 1416.36,
+      "text": "We've just installed an implants on the target system."
+    },
+    {
+      "start": 1416.36,
+      "end": 1421.16,
+      "text": "An implant is a bug, a trojan, a remote access tool that allows us to pretty much take ownership"
+    },
+    {
+      "start": 1421.16,
+      "end": 1422.16,
+      "text": "of that computer."
+    },
+    {
+      "start": 1422.76,
+      "end": 1424.52,
+      "text": "For those of you familiar with MetaSploit?"
+    },
+    {
+      "start": 1424.52,
+      "end": 1430.2,
+      "text": "Just imagine basically something like MetaSploit on lots of steroids."
+    },
+    {
+      "start": 1430.2,
+      "end": 1433.56,
+      "text": "The next phase of the cyber kill chain is command and control."
+    },
+    {
+      "start": 1433.56,
+      "end": 1437.56,
+      "text": "Just because the implant is on the machine doesn't mean it's going to do anything."
+    },
+    {
+      "start": 1437.56,
+      "end": 1439.08,
+      "text": "Someone needs to tell it what to do."
+    },
+    {
+      "start": 1439.08,
+      "end": 1444.44,
+      "text": "And in this case, we now have the ability to remotely access the network admin's computer."
+    },
+    {
+      "start": 1444.44,
+      "end": 1447.52,
+      "text": "This is our command and control over the target computer."
+    },
+    {
+      "start": 1447.52,
+      "end": 1450.0,
+      "text": "We are now very close to finishing our mission."
+    },
+    {
+      "start": 1450.0,
+      "end": 1454.24,
+      "text": "All that's left is for us to take control of the admin's computer and then access the"
+    },
+    {
+      "start": 1454.24,
+      "end": 1456.92,
+      "text": "database and take the data we need."
+    },
+    {
+      "start": 1456.92,
+      "end": 1461.68,
+      "text": "So we wait a little while before getting into the admin's computer to not look suspicious."
+    },
+    {
+      "start": 1461.68,
+      "end": 1466.88,
+      "text": "We waited about a day, day and a half to go interactive on the box, actually be using it"
+    },
+    {
+      "start": 1466.88,
+      "end": 1468.68,
+      "text": "interactively."
+    },
+    {
+      "start": 1468.68,
+      "end": 1473.2,
+      "text": "Once we were using it interactively while the other person was using it, we were logged"
+    },
+    {
+      "start": 1473.2,
+      "end": 1477.44,
+      "text": "on when they were, which is generally the way that works."
+    },
+    {
+      "start": 1477.48,
+      "end": 1483.48,
+      "text": "We started looking at screenshots of the desktop and we saw a browser open and we saw dozens"
+    },
+    {
+      "start": 1483.48,
+      "end": 1485.32,
+      "text": "of tabs open in the browser."
+    },
+    {
+      "start": 1485.32,
+      "end": 1489.64,
+      "text": "We started going through a lot of the screenshots and seeing the contents of the tabs."
+    },
+    {
+      "start": 1489.64,
+      "end": 1494.2,
+      "text": "And it was the person googling this weird behavior that Windows was doing."
+    },
+    {
+      "start": 1494.2,
+      "end": 1498.04,
+      "text": "The administrator's computer that we have infiltrated was acting strange."
+    },
+    {
+      "start": 1498.04,
+      "end": 1502.04,
+      "text": "It was displaying lots of errors and certain programs were crashing."
+    },
+    {
+      "start": 1502.04,
+      "end": 1505.52,
+      "text": "It definitely looked like this admin had a virus of some kind."
+    },
+    {
+      "start": 1505.52,
+      "end": 1510.28,
+      "text": "And at first we saw that we were thinking, well, that's weird."
+    },
+    {
+      "start": 1510.28,
+      "end": 1514.4,
+      "text": "I wonder if these problems on his computer predate our presence there."
+    },
+    {
+      "start": 1514.4,
+      "end": 1520.68,
+      "text": "We didn't really know, but we had the sneaking suspicion that it had something to do with"
+    },
+    {
+      "start": 1520.68,
+      "end": 1524.56,
+      "text": "us."
+    },
+    {
+      "start": 1524.56,
+      "end": 1529.44,
+      "text": "So I mean else to us and the time from when we collected our information initially through"
+    },
+    {
+      "start": 1529.44,
+      "end": 1534.8,
+      "text": "the open source and when we put the implant down, he had upgraded his operating system."
+    },
+    {
+      "start": 1534.8,
+      "end": 1538.4,
+      "text": "He had upgraded Windows essentially to the next version."
+    },
+    {
+      "start": 1538.4,
+      "end": 1543.76,
+      "text": "Normally the worst case scenario is that your implant doesn't work because it's not compatible"
+    },
+    {
+      "start": 1543.76,
+      "end": 1545.8,
+      "text": "right for whatever reason."
+    },
+    {
+      "start": 1545.8,
+      "end": 1551.28,
+      "text": "It's not compatible and just doesn't work and that sucks and you're really upset by that."
+    },
+    {
+      "start": 1551.28,
+      "end": 1556.6,
+      "text": "I would have preferred that to be the outcome here instead."
+    },
+    {
+      "start": 1556.6,
+      "end": 1560.68,
+      "text": "The implant worked from the extent of it went down and installed where it should have"
+    },
+    {
+      "start": 1560.68,
+      "end": 1563.04,
+      "text": "and began operating as expected."
+    },
+    {
+      "start": 1563.04,
+      "end": 1566.32,
+      "text": "The problem was that it wasn't playing well with the newer version of Windows that was"
+    },
+    {
+      "start": 1566.32,
+      "end": 1572.56,
+      "text": "on that box and unfortunately started causing very odd Windows behavior and that very odd"
+    },
+    {
+      "start": 1572.56,
+      "end": 1578.48,
+      "text": "behavior took on like the worst possible version, which was things that were very visible to"
+    },
+    {
+      "start": 1578.48,
+      "end": 1579.48,
+      "text": "the user."
+    },
+    {
+      "start": 1579.48,
+      "end": 1585.4,
+      "text": "So now that we're on the box and we know exactly what version of Windows it was, we recreated"
+    },
+    {
+      "start": 1585.4,
+      "end": 1587.4,
+      "text": "it in our own lab environment."
+    },
+    {
+      "start": 1587.4,
+      "end": 1592.2,
+      "text": "So I know what version of Windows it is and I know the hardware, I basically rebuilt that"
+    },
+    {
+      "start": 1592.24,
+      "end": 1597.44,
+      "text": "same exact machine in our environment and tossed our implant on it and saw that our implant"
+    },
+    {
+      "start": 1597.44,
+      "end": 1599.8,
+      "text": "was causing this weird behavior."
+    },
+    {
+      "start": 1599.8,
+      "end": 1608.92,
+      "text": "So this was really, really bad news for us because this is how you get caught, right?"
+    },
+    {
+      "start": 1608.92,
+      "end": 1610.04,
+      "text": "It was terrifying."
+    },
+    {
+      "start": 1610.04,
+      "end": 1615.16,
+      "text": "From this standpoint of political blowback, these things get like notifications of this"
+    },
+    {
+      "start": 1615.16,
+      "end": 1618.88,
+      "text": "sort of stuff goes up to the most senior levels of government, right?"
+    },
+    {
+      "start": 1618.88,
+      "end": 1622.68,
+      "text": "Because when you get caught on a network like this, you have prime ministers calling each"
+    },
+    {
+      "start": 1622.68,
+      "end": 1623.68,
+      "text": "other."
+    },
+    {
+      "start": 1623.68,
+      "end": 1628.08,
+      "text": "So if things got bad enough, we would have to be informing all the way up through the"
+    },
+    {
+      "start": 1628.08,
+      "end": 1632.4,
+      "text": "leadership of the agencies and all the way up into the senior leadership of government."
+    },
+    {
+      "start": 1632.4,
+      "end": 1639.0,
+      "text": "So everybody was very concerned at this point because we had already been on the web server."
+    },
+    {
+      "start": 1639.0,
+      "end": 1641.0,
+      "text": "We had done a lot of work already."
+    },
+    {
+      "start": 1641.0,
+      "end": 1642.16,
+      "text": "We felt pretty comfortable."
+    },
+    {
+      "start": 1642.16,
+      "end": 1647.2,
+      "text": "So we were already deploying pretty sophisticated big implants onto the network."
+    },
+    {
+      "start": 1647.2,
+      "end": 1651.12,
+      "text": "This one that was causing these problems was not a stage one loader."
+    },
+    {
+      "start": 1651.12,
+      "end": 1655.96,
+      "text": "This was a relatively sophisticated, actually pretty sophisticated, fully featured implant"
+    },
+    {
+      "start": 1655.96,
+      "end": 1660.4,
+      "text": "at this point that we couldn't afford to lose nor could we afford to get caught on the"
+    },
+    {
+      "start": 1660.4,
+      "end": 1662.2,
+      "text": "network."
+    },
+    {
+      "start": 1662.2,
+      "end": 1666.96,
+      "text": "So once we realized what was happening, you know, this is again the government, right?"
+    },
+    {
+      "start": 1666.96,
+      "end": 1669.56,
+      "text": "So all the alarms start going off."
+    },
+    {
+      "start": 1669.56,
+      "end": 1671.88,
+      "text": "You have to start telling a lot of people."
+    },
+    {
+      "start": 1671.88,
+      "end": 1676.4,
+      "text": "I've just started writing a lot of memos and going to a lot of meetings to try to get everyone"
+    },
+    {
+      "start": 1676.4,
+      "end": 1680.96,
+      "text": "up to speed on what's happening, what the risks are, and what we're going to do."
+    },
+    {
+      "start": 1680.96,
+      "end": 1687.6,
+      "text": "And of course, now the first instinct is to delete it or remove it in your implant."
+    },
+    {
+      "start": 1687.6,
+      "end": 1693.52,
+      "text": "Unfortunately, because it was already causing so many stability issues, the concern was if"
+    },
+    {
+      "start": 1693.52,
+      "end": 1699.96,
+      "text": "we try to get to it to delete it, it might make it even worse."
+    },
+    {
+      "start": 1699.96,
+      "end": 1703.8,
+      "text": "We didn't know so the risk was don't do anything."
+    },
+    {
+      "start": 1703.8,
+      "end": 1707.44,
+      "text": "And right now, he just thought that he was having technical problems, not that there"
+    },
+    {
+      "start": 1707.44,
+      "end": 1708.64,
+      "text": "was a security issue."
+    },
+    {
+      "start": 1708.64,
+      "end": 1714.16,
+      "text": "So we thought, okay, the risk is either stay with what we've got and write out the technical"
+    },
+    {
+      "start": 1714.16,
+      "end": 1718.28,
+      "text": "stuff and hope he doesn't figure out that it's not actually a technical problem, it's"
+    },
+    {
+      "start": 1718.28,
+      "end": 1722.64,
+      "text": "a security problem, or we try to delete it and cause some other weird thing to happen"
+    },
+    {
+      "start": 1722.64,
+      "end": 1726.2,
+      "text": "that makes it even worse and then we're totally screwed."
+    },
+    {
+      "start": 1726.2,
+      "end": 1731.72,
+      "text": "So we decided to leave it and not delete it and sort of take the bet and it got worse"
+    },
+    {
+      "start": 1731.72,
+      "end": 1735.2,
+      "text": "for about a week."
+    },
+    {
+      "start": 1735.2,
+      "end": 1739.48,
+      "text": "Because not only do we watch them from Googling for solutions to the problem, like Googling"
+    },
+    {
+      "start": 1739.48,
+      "end": 1745.12,
+      "text": "the symptoms that he's seeing in Windows, we actually were reading his emails and seeing"
+    },
+    {
+      "start": 1745.12,
+      "end": 1749.52,
+      "text": "his chats with IT people telling them what was going on and putting in trouble tickets"
+    },
+    {
+      "start": 1749.52,
+      "end": 1753.76,
+      "text": "and you know, we saw the chat with his IT guy that was like, hey, can you come to my desk"
+    },
+    {
+      "start": 1753.76,
+      "end": 1755.64,
+      "text": "at like two o'clock to take a look?"
+    },
+    {
+      "start": 1755.64,
+      "end": 1759.28,
+      "text": "And I mean, we started, you know, that everyone started getting very concerned at that"
+    },
+    {
+      "start": 1759.28,
+      "end": 1763.92,
+      "text": "point more than we already were."
+    },
+    {
+      "start": 1763.92,
+      "end": 1769.28,
+      "text": "Things are not going well at this point, it's very tense and concerning in the office."
+    },
+    {
+      "start": 1769.28,
+      "end": 1772.56,
+      "text": "The implant being used was expensive and secret."
+    },
+    {
+      "start": 1772.56,
+      "end": 1776.44,
+      "text": "If it was discovered, it could result in tracing it back to the attackers and losing this"
+    },
+    {
+      "start": 1776.44,
+      "end": 1778.88,
+      "text": "expensive and secret implant."
+    },
+    {
+      "start": 1778.88,
+      "end": 1782.96,
+      "text": "But at this point, we have successfully completed six out of the seven phases of the cyber"
+    },
+    {
+      "start": 1782.96,
+      "end": 1783.96,
+      "text": "kill chain."
+    },
+    {
+      "start": 1783.96,
+      "end": 1788.56,
+      "text": "There's only one phase left and that's doing the action on the objective."
+    },
+    {
+      "start": 1788.56,
+      "end": 1792.68,
+      "text": "In our case, our objective is to use the administrator's computer to get the data out of the"
+    },
+    {
+      "start": 1792.68,
+      "end": 1794.48,
+      "text": "Oracle database."
+    },
+    {
+      "start": 1794.48,
+      "end": 1797.0,
+      "text": "The team is hesitant about finishing the job."
+    },
+    {
+      "start": 1797.0,
+      "end": 1802.48,
+      "text": "Well, so the problem that it was a big network and we knew the database that we wanted."
+    },
+    {
+      "start": 1802.48,
+      "end": 1808.12,
+      "text": "We knew that there was a database of a particular type that we want to get access to, but we"
+    },
+    {
+      "start": 1808.12,
+      "end": 1810.88,
+      "text": "didn't know exactly where it was on the network."
+    },
+    {
+      "start": 1810.88,
+      "end": 1814.36,
+      "text": "And at this point, we have a high risk of getting caught and the problem is, you know, we're"
+    },
+    {
+      "start": 1814.36,
+      "end": 1815.96,
+      "text": "watching them troubleshooting this."
+    },
+    {
+      "start": 1815.96,
+      "end": 1818.96,
+      "text": "And if they're troubleshooting and troubleshooting and troubleshooting and then at some"
+    },
+    {
+      "start": 1818.96,
+      "end": 1822.32,
+      "text": "point, they figure out that there's something really wrong here and we need to call on the"
+    },
+    {
+      "start": 1822.32,
+      "end": 1825.6,
+      "text": "security people and start looking a little bit closer."
+    },
+    {
+      "start": 1825.6,
+      "end": 1830.84,
+      "text": "The last thing we would want to would be to have a wider presence on the network."
+    },
+    {
+      "start": 1830.84,
+      "end": 1835.04,
+      "text": "Even if it's on other machines elsewhere on the network that can, at the moment that"
+    },
+    {
+      "start": 1835.04,
+      "end": 1840.52,
+      "text": "your incident response gets involved and starts locking things down, we're screwed."
+    },
+    {
+      "start": 1840.52,
+      "end": 1844.68,
+      "text": "So at that point, we want to minimize our presence to the least amount of exposure that"
+    },
+    {
+      "start": 1844.68,
+      "end": 1847.2,
+      "text": "we can without losing our access."
+    },
+    {
+      "start": 1847.2,
+      "end": 1852.12,
+      "text": "So for now, that minimization was this computer that we're on that's having the problem and"
+    },
+    {
+      "start": 1852.12,
+      "end": 1853.12,
+      "text": "the web server."
+    },
+    {
+      "start": 1853.12,
+      "end": 1854.52,
+      "text": "That was it."
+    },
+    {
+      "start": 1854.52,
+      "end": 1860.16,
+      "text": "And the very, very clear without even any debate decision was, sit, stay quiet, don't"
+    },
+    {
+      "start": 1860.16,
+      "end": 1861.16,
+      "text": "do anything."
+    },
+    {
+      "start": 1861.16,
+      "end": 1866.56,
+      "text": "Let this play out because nobody wanted to increase the risk profile until we knew how"
+    },
+    {
+      "start": 1866.56,
+      "end": 1868.36,
+      "text": "this was going to turn out."
+    },
+    {
+      "start": 1868.36,
+      "end": 1871.96,
+      "text": "So the team waits and watches."
+    },
+    {
+      "start": 1871.96,
+      "end": 1876.4,
+      "text": "They always go by, administrators trying to troubleshoot the errors they're seeing."
+    },
+    {
+      "start": 1876.4,
+      "end": 1879.96,
+      "text": "A week goes by, it continues the troubleshoot."
+    },
+    {
+      "start": 1879.96,
+      "end": 1883.68,
+      "text": "And in the second week, the admin asks for help from IT."
+    },
+    {
+      "start": 1883.68,
+      "end": 1889.4,
+      "text": "Yeah, so second week, the IT people are coming in and they're looking at the computer and"
+    },
+    {
+      "start": 1889.4,
+      "end": 1893.52,
+      "text": "we know that they're coming to the person's desk because we see them setting up appointments"
+    },
+    {
+      "start": 1893.52,
+      "end": 1898.8,
+      "text": "and we reach this point where we can tell in the nature of the trouble ticket that they've"
+    },
+    {
+      "start": 1898.8,
+      "end": 1899.8,
+      "text": "had a dead end."
+    },
+    {
+      "start": 1899.8,
+      "end": 1900.8,
+      "text": "They can't figure out why."
+    },
+    {
+      "start": 1900.8,
+      "end": 1902.68,
+      "text": "They can't figure out what's happening."
+    },
+    {
+      "start": 1902.68,
+      "end": 1905.0,
+      "text": "They can't figure out the reason for what's happening."
+    },
+    {
+      "start": 1905.0,
+      "end": 1910.56,
+      "text": "They can't locate the cause and it seems non-deterministic to them."
+    },
+    {
+      "start": 1910.56,
+      "end": 1912.68,
+      "text": "We know why it's happening."
+    },
+    {
+      "start": 1912.68,
+      "end": 1917.48,
+      "text": "I know what the implant is doing and why it's causing windows to behave that way, but since"
+    },
+    {
+      "start": 1917.48,
+      "end": 1922.96,
+      "text": "they don't know the implants there, to them the behavior is entirely non-deterministic."
+    },
+    {
+      "start": 1922.96,
+      "end": 1928.68,
+      "text": "So because it's non-deterministic, they can't devise the technical solution for it and"
+    },
+    {
+      "start": 1928.68,
+      "end": 1932.92,
+      "text": "the ultimate solution that they came to was to just wipe it and start over."
+    },
+    {
+      "start": 1932.92,
+      "end": 1939.0,
+      "text": "It was a fancy implant, but it was just user-level and it was on the hard drive."
+    },
+    {
+      "start": 1939.0,
+      "end": 1944.4,
+      "text": "So at the moment they wiped the drive and we imaged it, we were fine."
+    },
+    {
+      "start": 1944.4,
+      "end": 1948.92,
+      "text": "They removed our implant and we were good."
+    },
+    {
+      "start": 1948.92,
+      "end": 1952.68,
+      "text": "It was a significant relief."
+    },
+    {
+      "start": 1952.68,
+      "end": 1957.52,
+      "text": "Thank God it's over, but you know, holy shit, are we all getting fired?"
+    },
+    {
+      "start": 1957.52,
+      "end": 1961.84,
+      "text": "There's just anyone's reasonable reaction to workplace events like that where things"
+    },
+    {
+      "start": 1961.84,
+      "end": 1964.04,
+      "text": "have gone horribly wrong."
+    },
+    {
+      "start": 1964.04,
+      "end": 1968.0,
+      "text": "You're essentially in charge of that group that where things went wrong."
+    },
+    {
+      "start": 1968.0,
+      "end": 1969.96,
+      "text": "It was all on me."
+    },
+    {
+      "start": 1969.96,
+      "end": 1975.68,
+      "text": "So there was that moment of, you know, I guess I'll get a box and pack up my desk."
+    },
+    {
+      "start": 1975.68,
+      "end": 1981.68,
+      "text": "But A, it's the government, so no one gets fired and B, that really wasn't the outcome."
+    },
+    {
+      "start": 1981.68,
+      "end": 1985.76,
+      "text": "There's a whole post-mortem that we did after this to look at what happened."
+    },
+    {
+      "start": 1985.76,
+      "end": 1991.0,
+      "text": "How it happened, why it happened, how to prevent it, and you know, the determination after"
+    },
+    {
+      "start": 1991.0,
+      "end": 1995.44,
+      "text": "the fact was there was no negligence at play."
+    },
+    {
+      "start": 1995.44,
+      "end": 1997.12,
+      "text": "No one did anything wrong."
+    },
+    {
+      "start": 1997.12,
+      "end": 2002.48,
+      "text": "This is just what happened, a chance of us doing two months of research, taking 30 days"
+    },
+    {
+      "start": 2002.48,
+      "end": 2008.76,
+      "text": "to make decisions and have meetings and then executing the operation in that 30 days,"
+    },
+    {
+      "start": 2008.76,
+      "end": 2010.48,
+      "text": "one of the admins upgrading windows."
+    },
+    {
+      "start": 2010.48,
+      "end": 2015.72,
+      "text": "That's not a super-high chance of that happening and we just got unlucky, right?"
+    },
+    {
+      "start": 2015.72,
+      "end": 2021.64,
+      "text": "Unfortunately, like those two stars crossed in the sky and that happened."
+    },
+    {
+      "start": 2021.64,
+      "end": 2026.4,
+      "text": "You know, if it had been six months and we didn't try to re-update our information and make"
+    },
+    {
+      "start": 2026.4,
+      "end": 2030.84,
+      "text": "it fresher, the outcome would likely have been, you waited too long, right?"
+    },
+    {
+      "start": 2030.84,
+      "end": 2034.72,
+      "text": "You should have known that six months too much can change in six months."
+    },
+    {
+      "start": 2034.72,
+      "end": 2038.92,
+      "text": "But 30 days was reasonable because I mean, again, it's like every minute, it takes 30"
+    },
+    {
+      "start": 2038.92,
+      "end": 2042.8,
+      "text": "days to push the paperwork and get meetings and just do the administrative stuff you need"
+    },
+    {
+      "start": 2042.8,
+      "end": 2043.8,
+      "text": "to do."
+    },
+    {
+      "start": 2043.8,
+      "end": 2048.32,
+      "text": "In fact, did that happen in 30 days, that guy updated the windows box?"
+    },
+    {
+      "start": 2048.32,
+      "end": 2050.8,
+      "text": "That was seen as acceptable."
+    },
+    {
+      "start": 2050.8,
+      "end": 2055.32,
+      "text": "The only other follow-up was when we moved laterally onto that machine, you know, should we have"
+    },
+    {
+      "start": 2055.32,
+      "end": 2060.2,
+      "text": "done anything tactically before we put the implant down on that box?"
+    },
+    {
+      "start": 2060.2,
+      "end": 2064.8,
+      "text": "And there was this debate on that, should we have captured the credentials and just"
+    },
+    {
+      "start": 2064.8,
+      "end": 2069.4,
+      "text": "interactively interacted with that machine, just to capture things like its OS and antivirus"
+    },
+    {
+      "start": 2069.4,
+      "end": 2071.08,
+      "text": "and all that."
+    },
+    {
+      "start": 2071.08,
+      "end": 2075.8,
+      "text": "That was an operational decision that we made at the time, a very tactical decision."
+    },
+    {
+      "start": 2075.8,
+      "end": 2080.44,
+      "text": "But because we had done the open source and we knew what was there, there were seemingly"
+    },
+    {
+      "start": 2080.44,
+      "end": 2083.16,
+      "text": "less cause to do it."
+    },
+    {
+      "start": 2083.16,
+      "end": 2084.16,
+      "text": "And that was it."
+    },
+    {
+      "start": 2084.16,
+      "end": 2088.96,
+      "text": "So with the implant cleaned off the machine, the team can relax, knowing their cover isn't"
+    },
+    {
+      "start": 2088.96,
+      "end": 2092.28,
+      "text": "going to be blown, and their expensive exploit won't be discovered."
+    },
+    {
+      "start": 2092.28,
+      "end": 2096.8,
+      "text": "But what about that initial objective to get access to the database?"
+    },
+    {
+      "start": 2096.8,
+      "end": 2100.04,
+      "text": "We actually never got access to the database."
+    },
+    {
+      "start": 2100.04,
+      "end": 2103.52,
+      "text": "Not because of this, that actually just ended up being that the network was configured"
+    },
+    {
+      "start": 2103.52,
+      "end": 2107.6,
+      "text": "in such a way that our path to get there was extremely complicated from where we were"
+    },
+    {
+      "start": 2107.6,
+      "end": 2110.4,
+      "text": "on the network to where we needed to get to."
+    },
+    {
+      "start": 2110.4,
+      "end": 2114.28,
+      "text": "And like any other business environment, we had competing requirements."
+    },
+    {
+      "start": 2114.28,
+      "end": 2119.52,
+      "text": "So at some point, I don't know, a month and a half after this incident, after this"
+    },
+    {
+      "start": 2119.52,
+      "end": 2126.24,
+      "text": "small incident, we came to this point where, okay, I know where the Oracle server is."
+    },
+    {
+      "start": 2126.24,
+      "end": 2129.76,
+      "text": "I know who the admins are, but our ability to get to it is complicated."
+    },
+    {
+      "start": 2129.76,
+      "end": 2132.0,
+      "text": "It's going to take a little while."
+    },
+    {
+      "start": 2132.0,
+      "end": 2134.68,
+      "text": "We can do it, but do we want to do it?"
+    },
+    {
+      "start": 2134.68,
+      "end": 2139.56,
+      "text": "And at the same time, I had three other requirements that I had to satisfy."
+    },
+    {
+      "start": 2139.56,
+      "end": 2143.04,
+      "text": "And those requirements required some of the same people that I was currently using to work"
+    },
+    {
+      "start": 2143.04,
+      "end": 2144.04,
+      "text": "on this one."
+    },
+    {
+      "start": 2144.04,
+      "end": 2145.56,
+      "text": "So it was sort of like, what do we do?"
+    },
+    {
+      "start": 2145.56,
+      "end": 2152.16,
+      "text": "Do we just, you know, cut bait and walk away, or do we just all in and go for it?"
+    },
+    {
+      "start": 2152.16,
+      "end": 2156.68,
+      "text": "We decided to cut bait and walk away and that happened all the time."
+    },
+    {
+      "start": 2156.68,
+      "end": 2161.48,
+      "text": "Just because I think any hacker, whether you're a nation-state ABT or, you know, your kid"
+    },
+    {
+      "start": 2161.48,
+      "end": 2167.44,
+      "text": "and your mom's basement, everyone knows that it's a lot of luck that stuff works."
+    },
+    {
+      "start": 2167.44,
+      "end": 2170.92,
+      "text": "Only so much thought and intelligence goes into it."
+    },
+    {
+      "start": 2170.92,
+      "end": 2176.56,
+      "text": "It's a lot of luck at the end of the day and I'd say statistically in my years doing it,"
+    },
+    {
+      "start": 2176.56,
+      "end": 2180.96,
+      "text": "the luck isn't there or runs out more than half of the amount of time."
+    },
+    {
+      "start": 2180.96,
+      "end": 2185.04,
+      "text": "It's because it's hard, right, and getting harder because people are just in general more"
+    },
+    {
+      "start": 2185.04,
+      "end": 2188.16,
+      "text": "aware of cybersecurity and information security."
+    },
+    {
+      "start": 2188.16,
+      "end": 2193.64,
+      "text": "And they're slightly smarter, just enough to know, maybe not to click on a link or maybe"
+    },
+    {
+      "start": 2193.64,
+      "end": 2197.6,
+      "text": "not to visit that website from work or from your work computer and maybe don't click"
+    },
+    {
+      "start": 2197.6,
+      "end": 2200.08,
+      "text": "okay when it's as flashing as the update."
+    },
+    {
+      "start": 2200.08,
+      "end": 2204.44,
+      "text": "So there's just enough people that are just enough smarter, where this is getting just"
+    },
+    {
+      "start": 2204.44,
+      "end": 2221.8,
+      "text": "that much harder every single day."
+    }
+  ],
+  "full_text": "Imagine James Bond. Before Bond goes on a mission, he gets some vital equipment from Q. When one mission, he got a special ring and had a way to emit a ultra-high frequency, which when put up to a window, shattered the glass. On this mission, Bond snuck into North Korea undetected, but imagine what kind of consequences there would be if he lost the ring while in North Korea. With the North Korean government found the ring, they would analyze it, and they would discover it's cutting-edge technology, and possibly be able to reproduce that technology for themselves, essentially putting the technology in the wrong hands. When analyzing the ring, they may even be able to track down its origins to MI5. This would mean that just by finding the ring alone, North Korea could deduct that there was a British spy in their country. This could cause numerous problems, maybe even a war. In the internet world where governments hack other governments, it's crucial to not let the enemy know you're there, or capture your hacking techniques, because if they do, it could have devastating consequences. This is Darknet Diaries, true stories from the dark side of the internet. I'm Jack Recyder. This episode is sponsored by Draughta. Let's face it, if you're leading GRC at your organization, chances are you're drowning in a sea of spreadsheets every day, balancing security, risk, and compliance in an ever-changing landscape of threats and regulatory frameworks can feel like running a never-ending marathon. Enter Draughta's agentic trust management platform designed for leaders like you. Draughta automates the tedious tasks, security questionnaires, responses, continuous evidence collection, and much more, saving you hundreds of hours each year. With Draughta, you can spend less time chasing documents and more time solving real security problems. With Draughta, you also get access to a powerful trust center, a live customizable product that supports you in expediting your never-ending security review requests in the deal process. It's perfect for sharing your security posture with stakeholders or potential customers cutting down on the back and forth questions and building trust at every interaction. Create a modernized your GRC program and take back your time. Visit Draughta.com slash Darknet Diaries to learn more. That's Draughta, spelled D-R-A-T-A, Draughta.com slash Darknet Diaries. This episode is sponsored by Vanta. What's the one thing in business that's spreading as fast as AI, AI risk? Every new tool your team signs up for, every vendor that turns on AI features, every new integration, each one is an opportunity for something to go wrong, and most security programs weren't built for AI's pace of growth. Enter Vanta. Vanta is the number one agentic trust platform used by over 16,000 fast-moving companies like Ramp, Cursor, and Harvey to ensure they're always audit ready. And now Vanta is helping companies like yours watch for the risks that show up between audits. Use your vendors, your AI tools, your whole environment. How? The Vanta agent works like a 24-7 GRC engineer in the background, finding issues, drafting fixes for you, and cutting vendor assessment time by up to 50%. Whether you're a fast growing startup or a global enterprise, Vanta is here to help you automate your security and compliance and earn and prove trust. I've started today at Vanta.com-slash-darknet, that's spelled V-A-N-T-A-Vanta.com-slash-darknet. It's a team comprised of graduates from MIT and Carnegie Mellon, a team that has created the most cutting-edge hacking tools, a team that can utilize an almost unlimited amount of resources, resources like language interpreters, huge data centers, and supercomputers, a team that has a history of creating encryption methods and building the internet. Yes, the hacking groups that are inside government agencies, otherwise known as nation-state actors. And most of what they do is considered top secret. So getting one of them to talk on this show is a very special privilege. Nation-state actors are an exceptional group of hackers because they essentially have a license to hack. They work without the fear of legal retribution. They are often tasked with stealing secrets or disrupting the target through connected networks. And it's important that all of what they do goes entirely under the radar and is invisible to the target. Don't ask me how I found this and don't ask me who, but on this episode, we will hear a story from a person who has been in the innermost bowels of one of the most elite hacking teams in the world. Yeah, I spent almost 15 years with the US government running offensive cyber operations, so I have many, many stories. The only way they would agree to be interviewed for this show was if I kept them anonymous and disguise their voice. So what you'll hear is actually a voice actor reading the transcript of the conversation I had with him. You might wonder whether their story is true or not, and I'll tell you what I know. I've been an InfoSack professional for over 10 years, and at one point, my employers sent me to a threat intelligence training. There I learned all kinds of tactics, techniques, and procedures that some of the most sophisticated hackers use. And while listening to this person tell their story, the tactics, techniques, and procedures they use match up exactly was what I learned in class, so I can vouch for that part being true. But for the rest of the story, I don't know, I'll let you decide. But you'll need some additional information. Pretty much all governments have an intelligence department. The US has the Central Intelligence Agency and the National Security Agency and others. The goal of the intelligence department is to get information on enemies regarding threats to the nation. This is done in the name of national security. In short, governments spy on each other. This shouldn't be news to you. It's been happening for centuries, and the past spies would go undercover and physically break into places to extract secret data. They were highly trained in being stealthy, being able to escape and evade, and are often excellent drivers. But now, governments rely on computers to communicate, store data, and create plans. This exposes a whole new attack surface. Instead of physically breaking into a building to steal documents, hackers can steal documents from the other side of the globe. They do this to learn about an upcoming attack, or gain knowledge of where the military is going, or to steal plans of a top secret weapon. These are actively hacking into other governments. This is the new norm. Governments have to take their cyber defense seriously. If for nothing else, then to protect their data from other governments. But what does it really like when a government hacks into another government? Well, that's the story we're about to hear. So let's ride shotgun, along with our nation-state actor, to hear exactly how they hack into another government. This should be exciting, so strap in, and let's go for a ride. First, let's get the mission. A couple of years ago, we had a tasking to go after a network that belonged to a foreign government agency. Our task was to get access to it and gather specific information. And the way the nation-state operations work is that the cyber elements of a nation-state don't derive requirements unto themselves, they get it from someone else. You know, someone else in the government or in the agency says, we think this information exists on that network, go get access to the network, but that's usually all the task is. This task seems to only have a tiny amount of information. We're only given a foreign government agency's name, some IP addresses, and a general idea of what data to grab. This is nowhere near enough information to get started hacking into that network. We don't know what tools to use, or what computers to target once we're in. We're going to need more information. And really the big thing for nation-states in particular, where not only the goal is of course to get access and collect your information, but overriding that goal is your need to stake clandestine. It's not only do we need more information, but we need to get it secretly. There are many reasons to stay hidden when doing this mission. First, there could be political blowback. Another country could become furious if they caught us hacking into it. Another reason not to get caught is because of the equities of our tools, exploits, and infrastructure. Just like James Bond can't afford to lose his top secret spying technology, a nation-state actor also uses cutting-edge hacking techniques that they don't want the target to be aware of. These hacking techniques can be very expensive, and sometimes takes years of research and are worth millions of dollars. So it's imperative that we stay as invisible as possible while conducting this entire mission. Oh, and for this story, let's pick a random country to use as an example target. So let's go with the Peruvian Ministry of Foreign Affairs. The actual target will remain anonymous. The military sometimes uses the term kill chain to describe how an attack takes place. So the military calls this the preparation of the battlefield, but the cyber sort of equivalent to that is... The cyber kill chain. This describes the different phases of a cyber attack. I'm going to explain what that means as we walk through this story. There are seven phases to the cyber kill chain that must be conducted to complete an attack. Phase one is reconnaissance. In this phase, we need to gather information about the target. Like I said, we have no idea what type of exploit to use, or what systems to attack. So we begin by collecting information. Now I've got to figure out a way in, so now it's things like passive reconnaissance and mapping, so start figuring out what can we learn about this network without letting them know that we're trying to learn stuff about it. Questions like, how big is the network? What kind of systems are on it, hardware, software, what kind of antivirus is deployed there? What is my access vector? So the team does a scan against the target network to see what is exposed to the internet, and they begin mapping what's visible to the world. They have a website. They're hosting a web server that's within their environment, so that's a box on the internet with a patchy Tomcat running on it. Okay, so that's good to know. So now I know that it's probably a Linux box, and a web server that potentially has vulnerabilities I can exploit, that's pretty interesting. We find a couple of things like that. Normally most governments and organizations keep their internet facing devices up to date. This is important to do because an out-of-date system has a lot more security holes than one that's been updated. But in this case, the web server was not fully patched, which means the team can use a known vulnerability to access it. And we start to come up with some potential avenues. So now we have a potential point of entry into this government's network. But that's still not enough information. It's important to try to understand what exactly is in their network, and it would be nice if we had a map of where to go once we get in. It would also be nice if we know who the people were at work in that office to get a sense of the team that's defending that network. And there are some tricky ways of figuring this out. My way we can do that is that IT and InfoSec people at large are pretty friendly, open and somewhat stupid often. So let's go with the Peruvian Ministry of Foreign Affairs between Facebook and LinkedIn and whatever local Peruvian version of Facebook exists down there. I can probably find somewhere between 50 to 100 to hundreds of people that work at that organization that have profiles on those networks. So I can start to collect full names and email addresses, and maybe even position titles of people that work in there. So I care about the IT infrastructure, the technical infrastructure, so I'm looking for their IT people and their security people. I bet I can find the systems administrator or database administrators, someone that does IT in that organization who has announced on the internet that they exist. This is their name and email address, and this is what they do for that organization. So once I start compiling all of that, I'm going to start looking for things that allow me to tie them to the organization, to the things they're using. The best places to do that are, I mean, Google, but more specifically Reddit is amazing for this. And then the technical forums that belong to products. For example, if I found on LinkedIn or Facebook that Bob is an IT administrator at the Peruvian Ministry of Foreign Affairs, this gives me Bob's full name and email address. I can then use Google to search his name and email address. I find things like Bob's posting on the SysAdmin subreddit asking questions about why his Windows 2012 server is acting the way it is. Or him asking questions like, I'm running a Windows 2008 or two box. That's my domain controller. Do I really need to update or not? Like, do I don't really want to, but what does everybody think? Should I do that? And when I find postings like that, I can link them back to Bob. I can confirm things like, oh shit, they're running a domain controller on Windows 2008 or two box. That's fantastic. We find things in like, in a virus and security forums. Since our target is to get specific data out of the network, it's likely that data exists in a database somewhere. So the team looks through the people who work there to try to find the database administrator or DBA. I found a DBA on Facebook or LinkedIn and he's a senior DBA. He noted that he's an expert on Oracle 11G. Cool. So I can assume that they're probably running Oracle, roughly 11G inside their network. And I have a team of people. I have like 15 people who do nothing other than spend eight hours a day for six to eight weeks searching, scouring the internet to collect the names, email addresses, and phone numbers of the people that work for my target organization. Slim that number down to the ones that work there in the particular rules that I care about and then scouring the internet for everything they publicly put out there. It has to do with anything technical and that gives us little tidbits about what we can expect to find in the environment. And after looking at the data we've collected so far, we have discovered an incredibly important piece of information. I know the Oracle database that they have in their environment likely has the data that I'm supposed to be collecting. But after 15 people have worked full time for two months, gathering as much information as they can on the target, we now have a very detailed report. We know who works there, what their roles are, what kind of systems they run, all the way down to the version of software on those systems. We now have a pretty good picture of their environment. Great. So phase one is complete. We now move on to phase two of the cyberkill chain, weaponization. I can now go to my leadership, my management, the ones who ostensibly owned the equities that I want to now use, and I can ask them for approval to do what I'm going to do. The equities are hacking techniques used to access a network or exploits. Some hacking techniques are known to the public and are easier to get approval for. Because they cost nothing to acquire and if you're caught using the exploit, it's hard to trace it back to us since anyone in the world has access to that exploit. But some exploits are expensive and top secret. These are harder to get approval for because if you get caught, the enemy could learn how to use your exploit, but if you're caught using an exploit that nobody in the world knows about, it narrows down who could possibly have an exploit like that, which could result in the attempted break in to be traced back to us. So I go to leadership and I say, I have this tasking from these people to go after this network. Here's everything we know about the network. These are the systems administrators. These are the security people, these are the names, email addresses, and phone numbers. Based on data points, ABCD and E, we believe they're using this sort of antivirus and this sort of hardware. We know they run web servers using Tomcat. We know based on some other forum postings that they got Oracle database instances running on the inside. So we put all that together and with those data points, I derive the tools and exploits that I need to use. Knowing that before I get in, I can get approval to use implant X with exploit Y that are specific to Oracle 11G. So once I build out that case, I can get approval and that approval is based on the risk posed to those equities given what I know about the environment. So when I say I know that they are probably running this antivirus and these security tools, I can say that I have these tools and these exploits and that I'm going to deploy in the network that are not detected by that antivirus and the security system that they have. I had now mitigated the biggest risk of getting caught rate which is AV or security systems flagging my tools or me throwing exploits and if I can do that, then I can get approval to proceed and actually execute my operation. So 60 days, 90 days go by, I built what's called a targeting package and I've got operational approval to use the equities to complete the task. So we now have a point of entry, a map of the inside and know who to expect to be there when we arrive. We also have all the specific exploits we need to execute this task. This marks the end of our weaponization phase. Phase three of the cyberkill chain is delivery. We need to actually send the exploit to the system in the network. This is where the mission begins to be dangerous. From here on out any misstep could have terrible consequences because it could mean being caught. If we were James Bond, we'd now be fully geared up and ready for action. So we figured out here is the internet facing box. The web server that they're using was not patched wasn't updated so I was able to actually use the known exploit to gain the right access to that machine. Once I did that I put an implant down on that machine because it was pretty safe. It was actually a Linux server and the nice thing about Linux is that you know, no antivirus, right? So I'm not super concerned and especially because it's a web server, I don't worry about a user seeing the screen using it and see something weird going on. But anyway, so I get down on that box, sit there for a little bit, everything looks pretty good. I mean, there's not much to see, it's a web server and it's got a website on it, got a database back in to it, not a whole lot going on. We are now in the foreign government's network, we have successfully infiltrated it. It's like we've snuck in the building, but we're only in the hallway. Using the data we've collected in the last few months, we know we need to find the administrator's computer to gain control of it. This leads us to the next phase of the cyberkillching, exploitation. Because if we can get on the admin's computer, chances are they have all the keys to the kingdom. And by using their machine, we can access anything we want. The nice thing about landing on a server like that is one thing that servers do have is admins logging into them to administer them. That admin is going to log in, and I'm probably going to be able to capture his credentials or that admin is going to establish an authenticated session between that server and in this case, the web server and the admin's machine, and I'm probably going to be able to float across that authenticated session and move laterally to the admin's machine. There's a variety of ways that you can do that, but suffice to say it's either I'm capturing his credentials because he's going to log in to administrator or I'm just going to use his authenticated session to move laterally over. So the nice thing in this case was that we knew the admin, like I said, we had done a month of open source research because we knew we were going to be exploiting the web server. We knew who their website administrator was. We knew the team of people inside the network that were responsible for maintaining the website, the database that sat behind the website, all the code associated with the website. We knew all these people, web developers are like the worst, right? Like I T people post a lot of stuff on the internet, security people post a little bit less stuff on the internet, but developers and web administrators and web admin, they post everything on the internet. It's ridiculous. We found all of them and all their content and we knew them all by name. We had pictures of all the guys associated with the website. We knew all these guys. So what was great was that once we exploited the web server, we pretty much knew it was going to be one of three people that were going to log in and administer it. So the plan was to simply sit and wait for one of those three people to log in. We thought we knew how they were going to log in because again, we were familiar with the systems they had deployed. We could tell by the configuration on the web server how we could expect to see them log into that machine. So really it just became a waiting game for us. This episode is sponsored by Ripling. Let's face it, any AI can give you business insights, but Ripling gives you AI that takes action across your global workforce. So what makes them different? Ripling AI is built on your live global workforce data. It's one platform giving you one unified source of truth with HR, IT, and finance connected from day one. This means they can operate with the full context of your live business, surfacing insights and taking action using your org chart and comp history and device inventory even tenure and so much more. This means you can ask Ripling AI something like, who are my top performers this year? And instantly receiver reports supported by your data. You can take this report and suggest a retention strategy turning insight into action. Don't settle for AI, that's all talk. Head to Ripling.ai slash darknet and get the only AI built to give you full visibility across your business and take complex actions across your entire organization. That's Ripling spelled R-I-P-P-L-I-N-G Ripling.ai slash darknet. Sign up for exclusive access today. Sometimes waiting for an admin to log in can take a long time. Days, weeks, months. One trick I've heard that hackers do is to sometimes cause a problem on the web server. Like make the CPU spike or crash an application. But why do this? Well, if the web server is acting problematic, it will result in an admin logging into troubleshoot it. And when they do, pow, they've just walked into the trap. But in our case, the waiting wasn't that long. So one of the admin's logs in, we see it happen, we get the information that we need, we move laterally onto his machine, and we put the implant on his machine. You just heard the fifth phase of the cyber kill chain, installation. We've just installed an implants on the target system. An implant is a bug, a trojan, a remote access tool that allows us to pretty much take ownership of that computer. For those of you familiar with MetaSploit? Just imagine basically something like MetaSploit on lots of steroids. The next phase of the cyber kill chain is command and control. Just because the implant is on the machine doesn't mean it's going to do anything. Someone needs to tell it what to do. And in this case, we now have the ability to remotely access the network admin's computer. This is our command and control over the target computer. We are now very close to finishing our mission. All that's left is for us to take control of the admin's computer and then access the database and take the data we need. So we wait a little while before getting into the admin's computer to not look suspicious. We waited about a day, day and a half to go interactive on the box, actually be using it interactively. Once we were using it interactively while the other person was using it, we were logged on when they were, which is generally the way that works. We started looking at screenshots of the desktop and we saw a browser open and we saw dozens of tabs open in the browser. We started going through a lot of the screenshots and seeing the contents of the tabs. And it was the person googling this weird behavior that Windows was doing. The administrator's computer that we have infiltrated was acting strange. It was displaying lots of errors and certain programs were crashing. It definitely looked like this admin had a virus of some kind. And at first we saw that we were thinking, well, that's weird. I wonder if these problems on his computer predate our presence there. We didn't really know, but we had the sneaking suspicion that it had something to do with us. So I mean else to us and the time from when we collected our information initially through the open source and when we put the implant down, he had upgraded his operating system. He had upgraded Windows essentially to the next version. Normally the worst case scenario is that your implant doesn't work because it's not compatible right for whatever reason. It's not compatible and just doesn't work and that sucks and you're really upset by that. I would have preferred that to be the outcome here instead. The implant worked from the extent of it went down and installed where it should have and began operating as expected. The problem was that it wasn't playing well with the newer version of Windows that was on that box and unfortunately started causing very odd Windows behavior and that very odd behavior took on like the worst possible version, which was things that were very visible to the user. So now that we're on the box and we know exactly what version of Windows it was, we recreated it in our own lab environment. So I know what version of Windows it is and I know the hardware, I basically rebuilt that same exact machine in our environment and tossed our implant on it and saw that our implant was causing this weird behavior. So this was really, really bad news for us because this is how you get caught, right? It was terrifying. From this standpoint of political blowback, these things get like notifications of this sort of stuff goes up to the most senior levels of government, right? Because when you get caught on a network like this, you have prime ministers calling each other. So if things got bad enough, we would have to be informing all the way up through the leadership of the agencies and all the way up into the senior leadership of government. So everybody was very concerned at this point because we had already been on the web server. We had done a lot of work already. We felt pretty comfortable. So we were already deploying pretty sophisticated big implants onto the network. This one that was causing these problems was not a stage one loader. This was a relatively sophisticated, actually pretty sophisticated, fully featured implant at this point that we couldn't afford to lose nor could we afford to get caught on the network. So once we realized what was happening, you know, this is again the government, right? So all the alarms start going off. You have to start telling a lot of people. I've just started writing a lot of memos and going to a lot of meetings to try to get everyone up to speed on what's happening, what the risks are, and what we're going to do. And of course, now the first instinct is to delete it or remove it in your implant. Unfortunately, because it was already causing so many stability issues, the concern was if we try to get to it to delete it, it might make it even worse. We didn't know so the risk was don't do anything. And right now, he just thought that he was having technical problems, not that there was a security issue. So we thought, okay, the risk is either stay with what we've got and write out the technical stuff and hope he doesn't figure out that it's not actually a technical problem, it's a security problem, or we try to delete it and cause some other weird thing to happen that makes it even worse and then we're totally screwed. So we decided to leave it and not delete it and sort of take the bet and it got worse for about a week. Because not only do we watch them from Googling for solutions to the problem, like Googling the symptoms that he's seeing in Windows, we actually were reading his emails and seeing his chats with IT people telling them what was going on and putting in trouble tickets and you know, we saw the chat with his IT guy that was like, hey, can you come to my desk at like two o'clock to take a look? And I mean, we started, you know, that everyone started getting very concerned at that point more than we already were. Things are not going well at this point, it's very tense and concerning in the office. The implant being used was expensive and secret. If it was discovered, it could result in tracing it back to the attackers and losing this expensive and secret implant. But at this point, we have successfully completed six out of the seven phases of the cyber kill chain. There's only one phase left and that's doing the action on the objective. In our case, our objective is to use the administrator's computer to get the data out of the Oracle database. The team is hesitant about finishing the job. Well, so the problem that it was a big network and we knew the database that we wanted. We knew that there was a database of a particular type that we want to get access to, but we didn't know exactly where it was on the network. And at this point, we have a high risk of getting caught and the problem is, you know, we're watching them troubleshooting this. And if they're troubleshooting and troubleshooting and troubleshooting and then at some point, they figure out that there's something really wrong here and we need to call on the security people and start looking a little bit closer. The last thing we would want to would be to have a wider presence on the network. Even if it's on other machines elsewhere on the network that can, at the moment that your incident response gets involved and starts locking things down, we're screwed. So at that point, we want to minimize our presence to the least amount of exposure that we can without losing our access. So for now, that minimization was this computer that we're on that's having the problem and the web server. That was it. And the very, very clear without even any debate decision was, sit, stay quiet, don't do anything. Let this play out because nobody wanted to increase the risk profile until we knew how this was going to turn out. So the team waits and watches. They always go by, administrators trying to troubleshoot the errors they're seeing. A week goes by, it continues the troubleshoot. And in the second week, the admin asks for help from IT. Yeah, so second week, the IT people are coming in and they're looking at the computer and we know that they're coming to the person's desk because we see them setting up appointments and we reach this point where we can tell in the nature of the trouble ticket that they've had a dead end. They can't figure out why. They can't figure out what's happening. They can't figure out the reason for what's happening. They can't locate the cause and it seems non-deterministic to them. We know why it's happening. I know what the implant is doing and why it's causing windows to behave that way, but since they don't know the implants there, to them the behavior is entirely non-deterministic. So because it's non-deterministic, they can't devise the technical solution for it and the ultimate solution that they came to was to just wipe it and start over. It was a fancy implant, but it was just user-level and it was on the hard drive. So at the moment they wiped the drive and we imaged it, we were fine. They removed our implant and we were good. It was a significant relief. Thank God it's over, but you know, holy shit, are we all getting fired? There's just anyone's reasonable reaction to workplace events like that where things have gone horribly wrong. You're essentially in charge of that group that where things went wrong. It was all on me. So there was that moment of, you know, I guess I'll get a box and pack up my desk. But A, it's the government, so no one gets fired and B, that really wasn't the outcome. There's a whole post-mortem that we did after this to look at what happened. How it happened, why it happened, how to prevent it, and you know, the determination after the fact was there was no negligence at play. No one did anything wrong. This is just what happened, a chance of us doing two months of research, taking 30 days to make decisions and have meetings and then executing the operation in that 30 days, one of the admins upgrading windows. That's not a super-high chance of that happening and we just got unlucky, right? Unfortunately, like those two stars crossed in the sky and that happened. You know, if it had been six months and we didn't try to re-update our information and make it fresher, the outcome would likely have been, you waited too long, right? You should have known that six months too much can change in six months. But 30 days was reasonable because I mean, again, it's like every minute, it takes 30 days to push the paperwork and get meetings and just do the administrative stuff you need to do. In fact, did that happen in 30 days, that guy updated the windows box? That was seen as acceptable. The only other follow-up was when we moved laterally onto that machine, you know, should we have done anything tactically before we put the implant down on that box? And there was this debate on that, should we have captured the credentials and just interactively interacted with that machine, just to capture things like its OS and antivirus and all that. That was an operational decision that we made at the time, a very tactical decision. But because we had done the open source and we knew what was there, there were seemingly less cause to do it. And that was it. So with the implant cleaned off the machine, the team can relax, knowing their cover isn't going to be blown, and their expensive exploit won't be discovered. But what about that initial objective to get access to the database? We actually never got access to the database. Not because of this, that actually just ended up being that the network was configured in such a way that our path to get there was extremely complicated from where we were on the network to where we needed to get to. And like any other business environment, we had competing requirements. So at some point, I don't know, a month and a half after this incident, after this small incident, we came to this point where, okay, I know where the Oracle server is. I know who the admins are, but our ability to get to it is complicated. It's going to take a little while. We can do it, but do we want to do it? And at the same time, I had three other requirements that I had to satisfy. And those requirements required some of the same people that I was currently using to work on this one. So it was sort of like, what do we do? Do we just, you know, cut bait and walk away, or do we just all in and go for it? We decided to cut bait and walk away and that happened all the time. Just because I think any hacker, whether you're a nation-state ABT or, you know, your kid and your mom's basement, everyone knows that it's a lot of luck that stuff works. Only so much thought and intelligence goes into it. It's a lot of luck at the end of the day and I'd say statistically in my years doing it, the luck isn't there or runs out more than half of the amount of time. It's because it's hard, right, and getting harder because people are just in general more aware of cybersecurity and information security. And they're slightly smarter, just enough to know, maybe not to click on a link or maybe not to visit that website from work or from your work computer and maybe don't click okay when it's as flashing as the update. So there's just enough people that are just enough smarter, where this is getting just that much harder every single day."
+}

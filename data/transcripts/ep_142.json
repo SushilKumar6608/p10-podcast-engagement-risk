@@ -1,0 +1,2453 @@
+{
+  "language": "en",
+  "language_probability": 0.999,
+  "duration_sec": 2919.54,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.24,
+      "text": "Hey, it's Jack, host of the show."
+    },
+    {
+      "start": 2.24,
+      "end": 5.28,
+      "text": "So the last two episodes talked about hacking in the 80s and 90s,"
+    },
+    {
+      "start": 5.28,
+      "end": 7.6,
+      "text": "which was primarily phone-freaking."
+    },
+    {
+      "start": 7.6,
+      "end": 11.04,
+      "text": "In those episodes, I talked about a digital magazine called Frack,"
+    },
+    {
+      "start": 11.04,
+      "end": 13.92,
+      "text": "which was incredibly influential to the hacking scene."
+    },
+    {
+      "start": 13.92,
+      "end": 16.4,
+      "text": "It wasn't uncommon to be in a chat room and someone come in and ask,"
+    },
+    {
+      "start": 16.4,
+      "end": 18.08,
+      "text": "how do we get started as a hacker?"
+    },
+    {
+      "start": 18.08,
+      "end": 23.52,
+      "text": "And then someone else simply say, go to Frack site, start reading it at issue one,"
+    },
+    {
+      "start": 23.52,
+      "end": 26.88,
+      "text": "but at the time you're all caught up, you'll be a great hacker."
+    },
+    {
+      "start": 27.84,
+      "end": 30.8,
+      "text": "It's probably good to go and listen to the two episodes before this,"
+    },
+    {
+      "start": 30.8,
+      "end": 35.36,
+      "text": "before doing this one just to have the context, but you don't have to, if you'd rather not."
+    },
+    {
+      "start": 35.36,
+      "end": 40.32,
+      "text": "But the thing is, is that in this episode, I interviewed two of the Frack staff."
+    },
+    {
+      "start": 40.32,
+      "end": 43.44,
+      "text": "The magazine just celebrated their 40th anniversary,"
+    },
+    {
+      "start": 43.44,
+      "end": 47.44,
+      "text": "and I'm pretty sure if you run a hacker magazine for 40 years,"
+    },
+    {
+      "start": 47.44,
+      "end": 49.84,
+      "text": "there's got to be some interesting stories in there somewhere."
+    },
+    {
+      "start": 49.84,
+      "end": 57.68,
+      "text": "These are true stories from the dark side of the internet."
+    },
+    {
+      "start": 61.52,
+      "end": 62.96,
+      "text": "I'm Jack Resider."
+    },
+    {
+      "start": 64.16,
+      "end": 75.36,
+      "text": "This is Dark Net Diaries."
+    },
+    {
+      "start": 80.56,
+      "end": 84.8,
+      "text": "This episode is sponsored by Drawda."
+    },
+    {
+      "start": 84.8,
+      "end": 89.52,
+      "text": "Let's face it, if you're leading GRC at your organization, chances are you're drowning in a"
+    },
+    {
+      "start": 89.52,
+      "end": 94.64,
+      "text": "sea of spreadsheets every day, balancing security, risk, and compliance in an ever-changing"
+    },
+    {
+      "start": 94.64,
+      "end": 99.68,
+      "text": "landscape of threats and regulatory frameworks can feel like running a never-ending marathon."
+    },
+    {
+      "start": 99.68,
+      "end": 104.64,
+      "text": "Enter Drawda's agentic trust management platform designed for leaders like you."
+    },
+    {
+      "start": 104.64,
+      "end": 108.56,
+      "text": "Drawda automates the tedious tasks, security questionnaires, responses,"
+    },
+    {
+      "start": 108.56,
+      "end": 113.36,
+      "text": "continuous evidence collection, and much more, saving you hundreds of hours each year."
+    },
+    {
+      "start": 113.36,
+      "end": 118.4,
+      "text": "With Drawda, you can spend less time chasing documents and more time solving real security problems."
+    },
+    {
+      "start": 118.4,
+      "end": 121.44,
+      "text": "With Drawda, you also get access to a powerful trust center,"
+    },
+    {
+      "start": 121.44,
+      "end": 125.92,
+      "text": "a live customizable product that supports you in expediting your never-ending security"
+    },
+    {
+      "start": 125.92,
+      "end": 128.08,
+      "text": "review requests in the deal process."
+    },
+    {
+      "start": 128.08,
+      "end": 132.4,
+      "text": "It's perfect for sharing your security posture with stakeholders or potential customers"
+    },
+    {
+      "start": 132.4,
+      "end": 136.64,
+      "text": "cutting down on the back and forth questions and building trust at every interaction."
+    },
+    {
+      "start": 136.64,
+      "end": 139.92,
+      "text": "Ready to modernize your GRC program and take back your time?"
+    },
+    {
+      "start": 140.64,
+      "end": 144.0,
+      "text": "Visit Drawda.com slash Darknet Diaries to learn more."
+    },
+    {
+      "start": 144.0,
+      "end": 150.4,
+      "text": "That's Drawda spelled D-R-A-T-A. Drawda.com slash Darknet Diaries."
+    },
+    {
+      "start": 155.44,
+      "end": 157.68,
+      "text": "This episode is sponsored by Vanta."
+    },
+    {
+      "start": 157.68,
+      "end": 162.48,
+      "text": "What's the one thing in business that's spreading as fast as AI? AI risk?"
+    },
+    {
+      "start": 163.12,
+      "end": 167.6,
+      "text": "Every new tool your team signs up for, every vendor that turns on AI features,"
+    },
+    {
+      "start": 167.6,
+      "end": 172.16,
+      "text": "every new integration, each one is an opportunity for something to go wrong,"
+    },
+    {
+      "start": 172.16,
+      "end": 175.92,
+      "text": "and most security programs weren't built for AI's pace of growth."
+    },
+    {
+      "start": 175.92,
+      "end": 180.16,
+      "text": "Enter Vanta. Vanta is the number one agentic trust platform"
+    },
+    {
+      "start": 180.16,
+      "end": 185.36,
+      "text": "used by over 16,000 fast-moving companies like Ramp, Cursor, and Harvey to ensure"
+    },
+    {
+      "start": 185.36,
+      "end": 189.68,
+      "text": "they're always audit-ready. And now Vanta is helping companies like yours"
+    },
+    {
+      "start": 189.68,
+      "end": 194.32,
+      "text": "watch for the risks that show up between audits. Across your vendors, your AI tools,"
+    },
+    {
+      "start": 194.32,
+      "end": 200.96,
+      "text": "your whole environment. How? The Vanta agent works like a 24-7 GRC engineer in the background,"
+    },
+    {
+      "start": 200.96,
+      "end": 206.16,
+      "text": "finding issues, drafting fixes for you, and cutting vendor assessment time by up to 50%."
+    },
+    {
+      "start": 206.72,
+      "end": 209.6,
+      "text": "Whether you're a fast growing startup or a global enterprise,"
+    },
+    {
+      "start": 209.6,
+      "end": 214.16,
+      "text": "Vanta is here to help you automate your security and compliance and earn and prove trust."
+    },
+    {
+      "start": 214.48,
+      "end": 222.64,
+      "text": "Get started today at Vanta.com-slash-darknet. That's spelled V-A-N-T-A-Vanta.com-slash-darknet."
+    },
+    {
+      "start": 225.84,
+      "end": 230.4,
+      "text": "Okay, first, let's start out with some introductions. Hi, my name is Skipper."
+    },
+    {
+      "start": 230.4,
+      "end": 236.56,
+      "text": "I used to be the editor of the Frack magazine in the year 2000 to 2005,"
+    },
+    {
+      "start": 237.44,
+      "end": 242.0,
+      "text": "and I've joined the Frack stuff recently again as an advisor."
+    },
+    {
+      "start": 242.0,
+      "end": 246.32,
+      "text": "Hey, I'm Jim Z. I'm one of the current staff managers of Frack magazine."
+    },
+    {
+      "start": 246.96,
+      "end": 251.68,
+      "text": "In your words, can you tell us what is Frack magazine?"
+    },
+    {
+      "start": 252.48,
+      "end": 258.0,
+      "text": "So, Frack stands for freaking and hacking. And it's a combination of these two words,"
+    },
+    {
+      "start": 258.0,
+      "end": 263.92,
+      "text": "and it used to be the manipulation of the phone lines. Effectively, the main goal was to get"
+    },
+    {
+      "start": 264.56,
+      "end": 270.64,
+      "text": "free phone calls that are very hard to trace. Frack magazine, this is all sorts of things"
+    },
+    {
+      "start": 270.64,
+      "end": 276.32,
+      "text": "hacking related, to be honest. I think there is the famous article on how to make a bomb as well"
+    },
+    {
+      "start": 276.32,
+      "end": 282.32,
+      "text": "for the best. Yeah, I mean, I think I saw that even in issue one, there was a balloon"
+    },
+    {
+      "start": 282.32,
+      "end": 288.24,
+      "text": "that had a cittalene in it that we put like snap caps or pop caps on it and throw some rocks"
+    },
+    {
+      "start": 288.24,
+      "end": 292.4,
+      "text": "together, and you throw the balloon off like a roof. And when it hits the ground, the snap"
+    },
+    {
+      "start": 292.4,
+      "end": 297.04,
+      "text": "pops, the pops, the little popper snapped, and then it creates a little explosion."
+    },
+    {
+      "start": 297.04,
+      "end": 305.68,
+      "text": "I think that was issue one. And so it's interesting how anarchy kind of shows up in Frack."
+    },
+    {
+      "start": 305.68,
+      "end": 309.68,
+      "text": "Like bombs. What is this doing in a hacker magazine?"
+    },
+    {
+      "start": 309.68,
+      "end": 316.96,
+      "text": "I think we have to put this into a different context of where we were 40 years ago."
+    },
+    {
+      "start": 316.96,
+      "end": 321.04,
+      "text": "Terrorism didn't really happen. At least not in most countries."
+    },
+    {
+      "start": 321.04,
+      "end": 326.64,
+      "text": "And so building bombs was not seen as necessarily something evil or criminal,"
+    },
+    {
+      "start": 326.64,
+      "end": 331.68,
+      "text": "but was just young kids exploring things. What can they do? They didn't mean"
+    },
+    {
+      "start": 332.72,
+      "end": 335.36,
+      "text": "to do any harm with them. They're just experimenting."
+    },
+    {
+      "start": 339.28,
+      "end": 344.48,
+      "text": "In my opinion, Frack seems to capture some kind of counter culture. It's notes from the underground"
+    },
+    {
+      "start": 344.48,
+      "end": 350.16,
+      "text": "type stuff. Because back in the 90s, cybersecurity wasn't quite a mainstream profession yet."
+    },
+    {
+      "start": 350.16,
+      "end": 355.44,
+      "text": "Like schools didn't teach you how to secure networks or how to hack. But nowadays, almost every"
+    },
+    {
+      "start": 355.44,
+      "end": 361.28,
+      "text": "major university has a major in cybersecurity. So back in the 90s, there was just this underground"
+    },
+    {
+      "start": 361.28,
+      "end": 366.72,
+      "text": "group of people breaking computers basically and talking about it in chat rooms and on forums."
+    },
+    {
+      "start": 366.72,
+      "end": 372.32,
+      "text": "You had freakers, hackers, rippers, crackers, cedars, which welcomed in artists and musicians"
+    },
+    {
+      "start": 372.32,
+      "end": 378.16,
+      "text": "who were making things on their computers. And this was collectively known as the scene back then."
+    },
+    {
+      "start": 378.72,
+      "end": 383.68,
+      "text": "And I think it was this underground scene that Frack was born out of and has its roots in."
+    },
+    {
+      "start": 383.68,
+      "end": 389.44,
+      "text": "So the scene was made by largely people trying things out with their new hardware that they found"
+    },
+    {
+      "start": 389.44,
+      "end": 394.88,
+      "text": "or trying to make something do something that was not supposed to be doing or that was not"
+    },
+    {
+      "start": 394.88,
+      "end": 399.28,
+      "text": "engineered to do. So that's what the original hacker was all about."
+    },
+    {
+      "start": 399.28,
+      "end": 405.76,
+      "text": "I think if you summarize it, then Frack contains condensed hardcore technical articles"
+    },
+    {
+      "start": 405.84,
+      "end": 409.28,
+      "text": "without any bullshit. The stuff works and is practical."
+    },
+    {
+      "start": 409.28,
+      "end": 414.8,
+      "text": "I'm fascinated by these two cultures, the cybersecurity professional and the scene hacker."
+    },
+    {
+      "start": 414.8,
+      "end": 419.84,
+      "text": "One does it for money and it's their career. And one does it for fun. It's their hobby."
+    },
+    {
+      "start": 420.4,
+      "end": 424.0,
+      "text": "But they're both passionate about it. One tries to do it in the light,"
+    },
+    {
+      "start": 424.0,
+      "end": 427.92,
+      "text": "one wants to do it in the shadows, but they both like sharing what they know."
+    },
+    {
+      "start": 428.56,
+      "end": 433.44,
+      "text": "What's the difference, honestly? Additude? Style?"
+    },
+    {
+      "start": 434.96,
+      "end": 439.44,
+      "text": "But as computers grew more mainstream, becoming more common in every house,"
+    },
+    {
+      "start": 439.44,
+      "end": 445.12,
+      "text": "more interest grew in hacking. I mean, I'm sure you've gotten some kind of new electronic at some"
+    },
+    {
+      "start": 445.12,
+      "end": 449.12,
+      "text": "point in your life and you sat down and you said to yourself, what are all the cool things that"
+    },
+    {
+      "start": 449.12,
+      "end": 455.36,
+      "text": "this thing can do? So imagine getting a computer and learning that it can print stuff and play games"
+    },
+    {
+      "start": 455.44,
+      "end": 460.8,
+      "text": "and make sounds, but then also hearing about some of the secret stuff it can do,"
+    },
+    {
+      "start": 460.8,
+      "end": 465.44,
+      "text": "like hack other people's computers. So more people got fascinated with hacking and we're"
+    },
+    {
+      "start": 465.44,
+      "end": 469.6,
+      "text": "contributing to things like Frack submitting articles on how to do cool secret stuff on your"
+    },
+    {
+      "start": 469.6,
+      "end": 476.4,
+      "text": "computer. But also along with the rise of computers, the cybersecurity profession became popular,"
+    },
+    {
+      "start": 476.4,
+      "end": 481.92,
+      "text": "which sort of brought in a whole new culture of hackers. These weren't the rollerblading cargo"
+    },
+    {
+      "start": 482.08,
+      "end": 488.88,
+      "text": "pants wearing Mohawk kids. The cyber security professional wears a collared shirt and sometimes a tie."
+    },
+    {
+      "start": 489.84,
+      "end": 495.76,
+      "text": "You can see the stark contrast of these two cultures when you go to conferences like Black Hat"
+    },
+    {
+      "start": 495.76,
+      "end": 502.16,
+      "text": "and Defcon. At Black Hat, you see people wearing suits and ties. They say they're geeks and"
+    },
+    {
+      "start": 502.16,
+      "end": 507.04,
+      "text": "nerds, but they don't look at it. At Defcon, there's a lot of people wearing cargo shorts,"
+    },
+    {
+      "start": 507.12,
+      "end": 512.88,
+      "text": "black shirts, hoodies, having Mohawks. At Black Hat, I feel like those people have to be there"
+    },
+    {
+      "start": 512.88,
+      "end": 520.56,
+      "text": "for work. But at Defcon, I feel like those people want to be there for the fun. And because I grew up"
+    },
+    {
+      "start": 520.56,
+      "end": 526.48,
+      "text": "in the scene, my heart is still there. We were the kids who tried stuff with no manual or tutorial."
+    },
+    {
+      "start": 526.48,
+      "end": 532.88,
+      "text": "We built things that weren't possible. We did it without permission or rules. We pushed the boundaries"
+    },
+    {
+      "start": 532.88,
+      "end": 537.44,
+      "text": "and explored a new frontier. Which also, like a lot of those things, they actually paved the ground"
+    },
+    {
+      "start": 537.44,
+      "end": 543.76,
+      "text": "for a lot of the security industry exists now. So a lot of people's jobs exist because of the articles"
+    },
+    {
+      "start": 543.76,
+      "end": 548.16,
+      "text": "that were written there, which is very interesting. At this point, we're 40 years into Frank. And"
+    },
+    {
+      "start": 548.16,
+      "end": 554.4,
+      "text": "some of the articles have historical significance. Historically, the significance has the article of"
+    },
+    {
+      "start": 554.4,
+      "end": 561.92,
+      "text": "the E911 documentation that was released in 1989, I believe. I think it was issue 24."
+    },
+    {
+      "start": 562.88,
+      "end": 571.44,
+      "text": "And it was documentation that detailed how the E911 system works in America. And it was the"
+    },
+    {
+      "start": 571.44,
+      "end": 578.4,
+      "text": "first time that Frank got into some legal problems with the authorities. I think that has some"
+    },
+    {
+      "start": 578.4,
+      "end": 584.24,
+      "text": "significance because it happened right after Operation Sun Devil with the Secret Service hunting"
+    },
+    {
+      "start": 584.24,
+      "end": 590.48,
+      "text": "hackers. And it also sparked the creation of the electronic front confrontation because the"
+    },
+    {
+      "start": 591.28,
+      "end": 595.6,
+      "text": "person who released that article was so unfairly treated by the government and by the corporates."
+    },
+    {
+      "start": 596.96,
+      "end": 603.6,
+      "text": "Yeah, I think that article solidified Frank as the coolest hacker magazine ever because"
+    },
+    {
+      "start": 604.4,
+      "end": 614.0,
+      "text": "the founder night lightning or one of the early founders got arrested for publishing the article"
+    },
+    {
+      "start": 614.0,
+      "end": 619.76,
+      "text": "and then fought the law and won. And so it's like, well, I got arrested for hacking and I beat it and"
+    },
+    {
+      "start": 619.76,
+      "end": 627.12,
+      "text": "I got off, got free. And that that was just such a middle finger to the establishment of like,"
+    },
+    {
+      "start": 627.12,
+      "end": 632.32,
+      "text": "no, we're hackers and we can beat you and we did beat you in your court, in your arena,"
+    },
+    {
+      "start": 632.32,
+      "end": 637.68,
+      "text": "in your court of law. We still won and we didn't do anything wrong. Screw off and leave us alone."
+    },
+    {
+      "start": 637.68,
+      "end": 646.08,
+      "text": "And that must have been just like the most amazing epic moment for the time to beat the law."
+    },
+    {
+      "start": 646.08,
+      "end": 650.0,
+      "text": "And I know there was some other frack contributors that didn't. We weren't so successful"
+    },
+    {
+      "start": 650.8,
+      "end": 655.44,
+      "text": "with that E911 article. They pled guilty before they could fight it. But the fact that"
+    },
+    {
+      "start": 656.32,
+      "end": 662.08,
+      "text": "that happened. And one of the only times anyone ever has been arrested for a CFA violation and"
+    },
+    {
+      "start": 662.08,
+      "end": 667.12,
+      "text": "got off, it's only like, I can count on one hand, I think, how many times that's happened. And"
+    },
+    {
+      "start": 667.12,
+      "end": 672.72,
+      "text": "frack was one of them. So yeah, that was definitely quite an article. Yeah, night lightning"
+    },
+    {
+      "start": 673.36,
+      "end": 679.76,
+      "text": "faces 60 years in prison and 122,000 dollars and fine. That's a lot more money nowadays, I think."
+    },
+    {
+      "start": 681.36,
+      "end": 686.08,
+      "text": "Another article which made big waves was titled smashing the stack for fun and profit."
+    },
+    {
+      "start": 686.08,
+      "end": 693.84,
+      "text": "So smash the stack for the profit issue 49 was the first article that told to the wider audience"
+    },
+    {
+      "start": 693.84,
+      "end": 701.36,
+      "text": "how buffer overflows work. So in the olden days, buffer overflows were used to trigger"
+    },
+    {
+      "start": 701.36,
+      "end": 707.84,
+      "text": "computer a target to execute a program that is not intended to execute, to break into computer"
+    },
+    {
+      "start": 707.84,
+      "end": 714.32,
+      "text": "systems, so to say. And this article detailed it on how to do it yourself, how you can do it."
+    },
+    {
+      "start": 714.32,
+      "end": 720.64,
+      "text": "It was not the first time it was used on the internet. The first time was probably by Robert T. Morris"
+    },
+    {
+      "start": 721.44,
+      "end": 727.2,
+      "text": "who wrote the very first internet worm. And there were other articles around how to"
+    },
+    {
+      "start": 727.68,
+      "end": 734.72,
+      "text": "manipulate the stack. But it was never that detailed in that clarity and reaching such a wide audience."
+    },
+    {
+      "start": 734.72,
+      "end": 739.6,
+      "text": "When this article came out, buffer overflows became the new favorite way hackers would break a"
+    },
+    {
+      "start": 739.6,
+      "end": 745.52,
+      "text": "system. And it was a favorite because of how successful it was to do. Programs just weren't designed"
+    },
+    {
+      "start": 745.52,
+      "end": 751.36,
+      "text": "to stop this from happening. And so many things were vulnerable. I think the race just started with"
+    },
+    {
+      "start": 751.36,
+      "end": 757.44,
+      "text": "source code reviews and finding vulnerabilities, disclosing them, irresponsibly disclosing them in"
+    },
+    {
+      "start": 757.44,
+      "end": 762.32,
+      "text": "the olden days. And then slowly getting out of the earth what responsible disclosure is that"
+    },
+    {
+      "start": 762.32,
+      "end": 767.6,
+      "text": "not every core part is the enemy and trying to work together with them, trying to find common ground"
+    },
+    {
+      "start": 767.6,
+      "end": 770.64,
+      "text": "how we can make the internet a better place for everybody."
+    },
+    {
+      "start": 771.44,
+      "end": 776.08,
+      "text": "And this is one of those cases that this was like a very elite and underground technique."
+    },
+    {
+      "start": 776.72,
+      "end": 779.52,
+      "text": "No problem just by governments or things like this."
+    },
+    {
+      "start": 780.8,
+      "end": 785.68,
+      "text": "That when he hit the article was written. It just like"
+    },
+    {
+      "start": 786.32,
+      "end": 792.0,
+      "text": "collecting so many people's minds. So there was like this medium of software that's like"
+    },
+    {
+      "start": 792.0,
+      "end": 798.24,
+      "text": "abundantly available and like most likely vulnerable. Like it just flew around with it like everywhere."
+    },
+    {
+      "start": 798.24,
+      "end": 804.72,
+      "text": "So yeah. So just to put this in the perspective when I started out with computer security and"
+    },
+    {
+      "start": 804.72,
+      "end": 810.4,
+      "text": "hacking. When I wanted to learn how to break a computer system I've been told what you have to do"
+    },
+    {
+      "start": 810.4,
+      "end": 817.04,
+      "text": "is you have to go to the library. You have to find the book about Robert T. Morris. You have to find"
+    },
+    {
+      "start": 817.04,
+      "end": 821.68,
+      "text": "and read the articles, the news articles to piece together the information how he did it."
+    },
+    {
+      "start": 822.32,
+      "end": 827.52,
+      "text": "And then when Frack came out with smashing stack and fun and profit it was all clear immediately."
+    },
+    {
+      "start": 828.08,
+      "end": 833.92,
+      "text": "Back then hackers weren't very respected. Companies would try to ignore the vulnerabilities that"
+    },
+    {
+      "start": 833.92,
+      "end": 839.6,
+      "text": "they were told about. Almost with the audacity of being upset that somebody would buy their software"
+    },
+    {
+      "start": 839.6,
+      "end": 844.64,
+      "text": "and then try to break it as if hackers were the problems. Like there were just some punk kids trying"
+    },
+    {
+      "start": 844.64,
+      "end": 851.12,
+      "text": "to jab their fingers and somebody's eye. I think that has flipped. And I always like to compare it"
+    },
+    {
+      "start": 851.12,
+      "end": 859.2,
+      "text": "against the early companies who did safety assessment for cars. The car industry tried to"
+    },
+    {
+      "start": 859.2,
+      "end": 863.84,
+      "text": "sue them and outlaw them and says, what are you doing? You can't show the people how dangerous"
+    },
+    {
+      "start": 864.08,
+      "end": 870.4,
+      "text": "it is to drive without seatbelt. But they did. And now everybody has learned that it is right to"
+    },
+    {
+      "start": 870.4,
+      "end": 877.52,
+      "text": "have a seatbelt. It's good to have a seatbelt. And the same thing happened with this article and"
+    },
+    {
+      "start": 877.52,
+      "end": 882.56,
+      "text": "with the exploit development in the beginning, they were hesitant. They were blaming the hackers for"
+    },
+    {
+      "start": 882.56,
+      "end": 888.32,
+      "text": "releasing such destructive technology. But if the hackers hadn't released it, then other governments"
+    },
+    {
+      "start": 888.32,
+      "end": 893.6,
+      "text": "surely would have exploited these holes anyway. Now they don't do this only for the front. They"
+    },
+    {
+      "start": 893.6,
+      "end": 899.52,
+      "text": "do this mainly for the profit. And a hundred percent became a business in a career. People are"
+    },
+    {
+      "start": 899.52,
+      "end": 906.32,
+      "text": "hired now to hack companies to assess their security. You see this every day, there's a lot of"
+    },
+    {
+      "start": 906.32,
+      "end": 912.32,
+      "text": "episodes that you covered already about companies that they hired people to do penetration testing"
+    },
+    {
+      "start": 912.32,
+      "end": 916.8,
+      "text": "and physical security and all those things. This wasn't thinkable back then, I think."
+    },
+    {
+      "start": 917.36,
+      "end": 923.12,
+      "text": "There are so many good articles on frack. I think the, you know, the NMAP won the port scanning,"
+    },
+    {
+      "start": 923.12,
+      "end": 930.8,
+      "text": "the art of port scanning from issue 51, but the other, which followed the release of the NMAP tool."
+    },
+    {
+      "start": 930.8,
+      "end": 936.88,
+      "text": "NMAP was the grandfather of all ports can us out there. Oh, wow. Yeah. NMAP is the de facto tool,"
+    },
+    {
+      "start": 936.88,
+      "end": 942.4,
+      "text": "almost a standard for how we do port scanning today. It's a super simple command line tool."
+    },
+    {
+      "start": 942.4,
+      "end": 948.88,
+      "text": "And the person who made NMAP published how to effectively port scan using the tool on frack."
+    },
+    {
+      "start": 948.88,
+      "end": 954.56,
+      "text": "And that taught millions of people how to port scan even today. NMAP is still highly used by"
+    },
+    {
+      "start": 954.56,
+      "end": 960.16,
+      "text": "just about everyone in cybersecurity. And there's another article on frack, which goes into detail"
+    },
+    {
+      "start": 960.16,
+      "end": 966.88,
+      "text": "of how to do GPS jamming. I like that this article is in there because it shows that GPS jamming"
+    },
+    {
+      "start": 966.96,
+      "end": 974.32,
+      "text": "is not really cyber security. But it is GPS in itself is a technology that everybody uses"
+    },
+    {
+      "start": 974.96,
+      "end": 980.88,
+      "text": "and that nobody ever really thought about how vulnerable it is. And because it is already a week,"
+    },
+    {
+      "start": 980.88,
+      "end": 987.44,
+      "text": "a very weak signal coming from the satellites, of course, we can jam it. But it was not apparent"
+    },
+    {
+      "start": 987.44,
+      "end": 992.24,
+      "text": "to everybody until we release the article. And then you could buy jammas, you know, two years"
+    },
+    {
+      "start": 992.24,
+      "end": 998.32,
+      "text": "later, good jammas all over the place from China and whatnot for very low money. But it was frack"
+    },
+    {
+      "start": 998.32,
+      "end": 1003.04,
+      "text": "first to release that article and got this idea out there that hey, GPS actually very easy to jam,"
+    },
+    {
+      "start": 1003.04,
+      "end": 1008.48,
+      "text": "no one ever thought about that. That's a good point. I don't always know where the line is and"
+    },
+    {
+      "start": 1008.48,
+      "end": 1013.52,
+      "text": "whether something is a cyber security problem or not. I published an episode recently about a"
+    },
+    {
+      "start": 1013.52,
+      "end": 1018.88,
+      "text": "credit card skimmer and a lot of you complained and said that episode had nothing to do with cyber"
+    },
+    {
+      "start": 1018.96,
+      "end": 1023.76,
+      "text": "security. And it made me wonder, okay, well, if it's not a cyber security problem, who's problem is"
+    },
+    {
+      "start": 1023.76,
+      "end": 1028.88,
+      "text": "it? I mean, if you've got articles on frack hacker magazine that shows you how to exploit a technology"
+    },
+    {
+      "start": 1028.88,
+      "end": 1034.0,
+      "text": "and compromise the integrity of it, then maybe that is a cyber security problem. And of course,"
+    },
+    {
+      "start": 1034.0,
+      "end": 1040.4,
+      "text": "we had the hackers manifesto articles from 1986. That was like, yeah. For me, this is the most"
+    },
+    {
+      "start": 1040.4,
+      "end": 1048.16,
+      "text": "significant article in all of them. Just because it sets out the baseline and the conduct"
+    },
+    {
+      "start": 1048.16,
+      "end": 1054.64,
+      "text": "how hackers should behave and what hackers should do and should not do and how we think."
+    },
+    {
+      "start": 1055.36,
+      "end": 1059.36,
+      "text": "Oh yeah, I told you about the hacker manifesto in one of the previous episodes. One of the"
+    },
+    {
+      "start": 1059.36,
+      "end": 1064.32,
+      "text": "legion of Doom members wrote it and published it first on frack. And I'll give you a short excerpt"
+    },
+    {
+      "start": 1064.32,
+      "end": 1069.92,
+      "text": "from it. I'm reading from frack here. This is our world now, the world of the electron and the"
+    },
+    {
+      "start": 1069.92,
+      "end": 1075.52,
+      "text": "switch, the beauty of the pod. We explore and you call us criminals. We seek after knowledge and"
+    },
+    {
+      "start": 1075.52,
+      "end": 1080.64,
+      "text": "you call us criminals. We exist without skin color, without nationality, without religious bias,"
+    },
+    {
+      "start": 1080.64,
+      "end": 1087.12,
+      "text": "and you call us criminals. You build atomic bombs. You wage wars. You murder. You cheat and lie to us"
+    },
+    {
+      "start": 1087.12,
+      "end": 1093.52,
+      "text": "and try to make us believe it's for our own good. Yet we're the criminals. Yes, I am a criminal."
+    },
+    {
+      "start": 1093.52,
+      "end": 1098.72,
+      "text": "My crime is that of curiosity. My crime is that of judging people by what they say and think,"
+    },
+    {
+      "start": 1098.72,
+      "end": 1104.8,
+      "text": "not what they look like. I am a hacker. And this is my manifesto. You may stop this individual,"
+    },
+    {
+      "start": 1104.8,
+      "end": 1111.36,
+      "text": "but you cannot stop us all. After all, we're all alike. Yeah, these things are still valid today."
+    },
+    {
+      "start": 1111.36,
+      "end": 1117.52,
+      "text": "Maybe perhaps even more valid today than they were back then. That we are all equal. We don't care"
+    },
+    {
+      "start": 1117.52,
+      "end": 1126.24,
+      "text": "about skin color religion, our nationality. And a lot of criminals forget this. And that's why"
+    },
+    {
+      "start": 1126.24,
+      "end": 1131.28,
+      "text": "they are criminals. They're not hackers. If you hack for a nation, you're not a hacker. You"
+    },
+    {
+      "start": 1131.28,
+      "end": 1136.56,
+      "text": "actually more concerned about your nationality than about the hacker manifesto, where we don't care"
+    },
+    {
+      "start": 1136.56,
+      "end": 1142.56,
+      "text": "about that. We only care about skills. Correct. Yeah, I wrote a little bit about it in the last"
+    },
+    {
+      "start": 1142.56,
+      "end": 1146.88,
+      "text": "frags, frag 72. We're going to take a quick ad break here, but stay with us because when we get back,"
+    },
+    {
+      "start": 1146.88,
+      "end": 1154.64,
+      "text": "we're going to get into my favorite frag stories. This episode is sponsored by Ripley. Let's face it,"
+    },
+    {
+      "start": 1154.64,
+      "end": 1160.0,
+      "text": "any AI can give you business insights, but Ripley gives you AI that takes action across your global"
+    },
+    {
+      "start": 1160.0,
+      "end": 1166.72,
+      "text": "workforce. So what makes them different? Ripley AI is built on your live global workforce data."
+    },
+    {
+      "start": 1166.72,
+      "end": 1172.48,
+      "text": "It's one platform giving you one unified source of truth with HR, IT, and finance connected"
+    },
+    {
+      "start": 1172.48,
+      "end": 1177.6,
+      "text": "from day one. This means they can operate with the full context of your live business,"
+    },
+    {
+      "start": 1177.6,
+      "end": 1182.64,
+      "text": "surfacing insights and taking action using your org chart and comp history and device"
+    },
+    {
+      "start": 1182.64,
+      "end": 1187.6,
+      "text": "inventory even tenure and so much more. This means you can ask Ripley AI something like,"
+    },
+    {
+      "start": 1187.6,
+      "end": 1192.8,
+      "text": "who are my top performers this year and instantly receive a report supported by your data?"
+    },
+    {
+      "start": 1192.8,
+      "end": 1197.52,
+      "text": "It can take this report and suggest a retention strategy turning insight into action."
+    },
+    {
+      "start": 1197.52,
+      "end": 1204.32,
+      "text": "Don't settle for AI that's all talk. Head to rippling.ai slash darknet and get the only AI built"
+    },
+    {
+      "start": 1204.32,
+      "end": 1209.36,
+      "text": "to give you full visibility across your business and take complex actions across your entire"
+    },
+    {
+      "start": 1209.36,
+      "end": 1218.56,
+      "text": "organization. That's rippling spelled R-I-P-P-L-I-N-G. Rippling.ai slash darknet. Sign up for"
+    },
+    {
+      "start": 1218.56,
+      "end": 1230.16,
+      "text": "exclusive access today. The first issue of frac was published in 1985 before websites were popular,"
+    },
+    {
+      "start": 1230.16,
+      "end": 1235.36,
+      "text": "so it was just hosted on a VBS and you had to like use your home phone and dial into it and read"
+    },
+    {
+      "start": 1235.36,
+      "end": 1238.96,
+      "text": "it that way. And they wanted the articles to spread so they encouraged people to mirror it on"
+    },
+    {
+      "start": 1238.96,
+      "end": 1244.64,
+      "text": "other people's BBS's and other towns but eventually when websites became popular frac moved"
+    },
+    {
+      "start": 1244.64,
+      "end": 1252.4,
+      "text": "to frac.com and that became its new home but it didn't stay that way. I think frac.com got hacked"
+    },
+    {
+      "start": 1252.4,
+      "end": 1262.32,
+      "text": "at least once. The web server was often down not reachable. Somewhere around 1998 frac.com went offline."
+    },
+    {
+      "start": 1262.32,
+      "end": 1267.76,
+      "text": "It stopped publishing articles for two years and was down most of the time. I should also mention"
+    },
+    {
+      "start": 1267.76,
+      "end": 1272.4,
+      "text": "that frac changed owners quite a bit. The original founders went off and did something else."
+    },
+    {
+      "start": 1272.4,
+      "end": 1276.72,
+      "text": "New people came in and they were doing stuff but it's a free magazine and they never tried to"
+    },
+    {
+      "start": 1276.72,
+      "end": 1282.16,
+      "text": "make money so it relied on volunteers to keep it going and they could only spend so many years of"
+    },
+    {
+      "start": 1282.16,
+      "end": 1289.36,
+      "text": "their life before going off and doing something else. By 2000 the site looked dead. The website"
+    },
+    {
+      "start": 1289.36,
+      "end": 1295.68,
+      "text": "had been mostly offline for the past few years and no new articles for two years and at that point"
+    },
+    {
+      "start": 1295.76,
+      "end": 1301.52,
+      "text": "it was ran by Mike Schiffman, aka Rout. Skyper wasn't involved at all and Mike didn't even know who"
+    },
+    {
+      "start": 1301.52,
+      "end": 1309.12,
+      "text": "Skyper was but Skyper had a plan. He wanted to revive frac and needed to do something epic"
+    },
+    {
+      "start": 1309.12,
+      "end": 1318.0,
+      "text": "to prove his worthiness. And so I decided to steal a domain which was frac.org which back then was"
+    },
+    {
+      "start": 1318.0,
+      "end": 1323.84,
+      "text": "not owned by the frac staff. It was owned by somebody who probably didn't even know about frac."
+    },
+    {
+      "start": 1323.92,
+      "end": 1330.56,
+      "text": "How did you steal a domain? Luckily in the olden days these things were rather easy."
+    },
+    {
+      "start": 1331.36,
+      "end": 1337.12,
+      "text": "You would go to the domain registrar and this example was a French one, Ghandi.net and you would"
+    },
+    {
+      "start": 1337.12,
+      "end": 1341.68,
+      "text": "initiate the domain transfer and it would ask you that you need the authorization code"
+    },
+    {
+      "start": 1341.68,
+      "end": 1347.76,
+      "text": "to transfer it and you would right click on the web page and say a few source code of the web"
+    },
+    {
+      "start": 1347.76,
+      "end": 1353.2,
+      "text": "page and the authorization code would be written there in the hidden HTML tag and a form tag."
+    },
+    {
+      "start": 1354.0,
+      "end": 1360.4,
+      "text": "And that was all you needed back then to do hacking. Wow so just by looking at the view source of"
+    },
+    {
+      "start": 1360.4,
+      "end": 1364.96,
+      "text": "a website it would show you the authorization code that it was expecting in order to prove that"
+    },
+    {
+      "start": 1364.96,
+      "end": 1369.92,
+      "text": "you're the owner of the site. I mean it has to compare the authorization code you type in with"
+    },
+    {
+      "start": 1369.92,
+      "end": 1373.84,
+      "text": "something right so there's some logic on the backend somewhere it just happened to be right there"
+    },
+    {
+      "start": 1373.84,
+      "end": 1378.8,
+      "text": "in the source code of the site. It was as simple as just doing view source and then you could take"
+    },
+    {
+      "start": 1378.8,
+      "end": 1383.6,
+      "text": "over anyone's domain. But you also have to put this into perspective back then not many browsers"
+    },
+    {
+      "start": 1383.68,
+      "end": 1389.36,
+      "text": "had a feature to actually view the source code. So Skype or had frack.org and wanted to use it to"
+    },
+    {
+      "start": 1389.36,
+      "end": 1395.2,
+      "text": "revive frack.com but he wasn't doing this alone. He actually was involved with a few hacking groups"
+    },
+    {
+      "start": 1395.2,
+      "end": 1403.04,
+      "text": "specifically Hurt and Tessau. So Hurt stands for the hackers emergency response team and Hurt"
+    },
+    {
+      "start": 1403.04,
+      "end": 1408.64,
+      "text": "was founded around the same time when the search were founded the computer emergency response team"
+    },
+    {
+      "start": 1409.44,
+      "end": 1412.48,
+      "text": "and it was meant to be a counterweight to the"
+    },
+    {
+      "start": 1413.76,
+      "end": 1419.92,
+      "text": "search because the community felt that often they're the search the computer emergency response"
+    },
+    {
+      "start": 1419.92,
+      "end": 1423.2,
+      "text": "team didn't really know what they were doing and the publications were"
+    },
+    {
+      "start": 1424.48,
+      "end": 1429.84,
+      "text": "often not technically correct. And so the community created the hackers emergency response team"
+    },
+    {
+      "start": 1430.4,
+      "end": 1435.2,
+      "text": "where the hackers published their version of the vulnerability and their exploits and their"
+    },
+    {
+      "start": 1435.2,
+      "end": 1444.56,
+      "text": "assessment of the risk. And yeah that was what hurt was and Tessau was a German slash Austrian"
+    },
+    {
+      "start": 1445.44,
+      "end": 1451.68,
+      "text": "hacker group who later became more internationally and went by the name of team Tessau."
+    },
+    {
+      "start": 1451.68,
+      "end": 1457.76,
+      "text": "So with frack.org in hand and with Tessau and Hurt behind him Skype forgot busy recreating the"
+    },
+    {
+      "start": 1457.76,
+      "end": 1464.16,
+      "text": "site to show he can manage a website like that. And then I spent many days and many nights to"
+    },
+    {
+      "start": 1464.4,
+      "end": 1469.04,
+      "text": "recreate all the articles. I put them in the SQL database that was searchable and copied all the"
+    },
+    {
+      "start": 1469.04,
+      "end": 1477.76,
+      "text": "data and created the web page and then put it online and then caught Mike Schiffman who was the"
+    },
+    {
+      "start": 1477.76,
+      "end": 1483.44,
+      "text": "editor in chief back then. I caught him doing breakfast. He was literally saying I'm just having"
+    },
+    {
+      "start": 1483.44,
+      "end": 1489.2,
+      "text": "breakfast but what you're saying sounds great so let's do it. There was no hesitation and it was"
+    },
+    {
+      "start": 1489.2,
+      "end": 1498.24,
+      "text": "a combination of people from Tessau and Hurt who took over the frack magazine in 2000 or revive"
+    },
+    {
+      "start": 1498.24,
+      "end": 1504.24,
+      "text": "the frack magazine in the year 2000. So Skype was now in control of frack and it officially moved"
+    },
+    {
+      "start": 1504.24,
+      "end": 1509.92,
+      "text": "from frack.com to frack.org which is where it remains today and it was a whole new fresh team."
+    },
+    {
+      "start": 1509.92,
+      "end": 1514.88,
+      "text": "Nobody from the old frack staff was around to write any articles or to help. So this new team got"
+    },
+    {
+      "start": 1514.88,
+      "end": 1522.32,
+      "text": "busy with a fresh new issue issue 57. Yeah well first one already was the first hardcover release ever."
+    },
+    {
+      "start": 1522.32,
+      "end": 1527.04,
+      "text": "So we decided we want to land with a big bang and decided for a very first release. Not just"
+    },
+    {
+      "start": 1527.04,
+      "end": 1531.76,
+      "text": "are we going to write all the articles ourselves. We also create the first hardcover release which"
+    },
+    {
+      "start": 1531.76,
+      "end": 1537.84,
+      "text": "we release at a conference, a physical copy. So in 2001 was the first time frack had a hard copy"
+    },
+    {
+      "start": 1537.84,
+      "end": 1543.52,
+      "text": "created elevating it to the next level. Oh fantastic was fantastic success. I think we printed"
+    },
+    {
+      "start": 1544.32,
+      "end": 1551.12,
+      "text": "800 hard copies or so. We all picked them up with a car with a rented car and these hard copies are"
+    },
+    {
+      "start": 1551.12,
+      "end": 1558.8,
+      "text": "heavy to pick them up in the printer in Netherlands and the car almost crashed with all the load"
+    },
+    {
+      "start": 1559.44,
+      "end": 1566.48,
+      "text": "in the trunk on the back seats. We drove to the conference and went to the main tent and announced"
+    },
+    {
+      "start": 1566.48,
+      "end": 1572.24,
+      "text": "that we are going to distribute frack in half an hour and we had a great party and handed out"
+    },
+    {
+      "start": 1572.24,
+      "end": 1579.04,
+      "text": "the magazines and lots of alcohol and celebrating and talking about it was fantastic time."
+    },
+    {
+      "start": 1580.96,
+      "end": 1586.72,
+      "text": "So hackers trying to hack a hacker website is always going to be a thing and frack.org had"
+    },
+    {
+      "start": 1586.72,
+      "end": 1592.72,
+      "text": "its fair share of attacks and there was a group that particularly was trying to take down frack"
+    },
+    {
+      "start": 1593.28,
+      "end": 1599.76,
+      "text": "and they called themselves the frack high council or phc. Yeah around the time there was a movement"
+    },
+    {
+      "start": 1599.84,
+      "end": 1609.12,
+      "text": "called the anti-security movement and it was around the time when hacking really got commercialized"
+    },
+    {
+      "start": 1609.52,
+      "end": 1615.76,
+      "text": "and many many many companies entered the community and started to sell cybersecurity technology"
+    },
+    {
+      "start": 1616.56,
+      "end": 1622.88,
+      "text": "and hackers would start working for these companies and they would sell the secrets that"
+    },
+    {
+      "start": 1622.88,
+      "end": 1628.32,
+      "text": "they did not research and did not discover but that were given to them by the community"
+    },
+    {
+      "start": 1628.96,
+      "end": 1634.56,
+      "text": "and they were making lots of money from it and the community was not very happy about that because"
+    },
+    {
+      "start": 1635.36,
+      "end": 1642.08,
+      "text": "effectively these people stole from the community and so a movement emerged called the anti-security"
+    },
+    {
+      "start": 1642.08,
+      "end": 1649.76,
+      "text": "movement and which basically said well that's that's not okay we can't do that and out of that the"
+    },
+    {
+      "start": 1649.76,
+      "end": 1656.88,
+      "text": "phc materialized and they were probably it's called the radical form of anti-security movement"
+    },
+    {
+      "start": 1656.88,
+      "end": 1664.4,
+      "text": "they would do witch hunt and they would try to hunt down every hacker who would work for corporate"
+    },
+    {
+      "start": 1664.4,
+      "end": 1670.56,
+      "text": "I call it hacker cannibalism where hackers ate other hackers and destroyed other hackers"
+    },
+    {
+      "start": 1670.56,
+      "end": 1678.8,
+      "text": "often unfairly and unjustified it was really a witch hunt and that went on for some time and"
+    },
+    {
+      "start": 1678.8,
+      "end": 1683.28,
+      "text": "phc's then trying to take over frack because they're not happy with the editorial staff"
+    },
+    {
+      "start": 1683.92,
+      "end": 1689.2,
+      "text": "who was running frack of course I tried to hack into the servers and things that you would do"
+    },
+    {
+      "start": 1689.2,
+      "end": 1695.36,
+      "text": "but they also tried to steal articles or sent out call for papers and pretending that they were"
+    },
+    {
+      "start": 1695.36,
+      "end": 1701.04,
+      "text": "fracked but they never never owned the domain oh how interesting they tried to pretend to be fracked"
+    },
+    {
+      "start": 1701.04,
+      "end": 1706.0,
+      "text": "by publishing local like articles that pretended to expose secrets but they weren't actually secrets"
+    },
+    {
+      "start": 1706.64,
+      "end": 1712.48,
+      "text": "a little war was breaking out between the corporate cyber security culture and the underground hacker"
+    },
+    {
+      "start": 1712.48,
+      "end": 1718.32,
+      "text": "culture the frack high council dot if frack publishes articles on how to hack that'll be used by"
+    },
+    {
+      "start": 1718.32,
+      "end": 1722.48,
+      "text": "corporations to make money so therefore don't publish any articles at all or publish articles"
+    },
+    {
+      "start": 1722.48,
+      "end": 1726.72,
+      "text": "that would be detrimental to the cyber security professionals out there who are trying to profit from"
+    },
+    {
+      "start": 1726.72,
+      "end": 1732.88,
+      "text": "it yeah they wanted to keep all the secrets among themselves and so that only they can use them"
+    },
+    {
+      "start": 1734.24,
+      "end": 1742.32,
+      "text": "it's very selfish and it's also counterproductive in a in an intellectual society you need to"
+    },
+    {
+      "start": 1742.32,
+      "end": 1749.28,
+      "text": "share your ideas um to inspire other people and for other people also to verify your ideas and"
+    },
+    {
+      "start": 1750.0,
+      "end": 1755.52,
+      "text": "to take your ideas further to the next step otherwise it's our stagnation and you won't go anywhere"
+    },
+    {
+      "start": 1755.52,
+      "end": 1760.4,
+      "text": "okay so they they try to publish an article as frack just posing as them what else they actually"
+    },
+    {
+      "start": 1760.4,
+      "end": 1766.96,
+      "text": "stole some of the pre-release of frack and um so what happened is that and uh at the frack"
+    },
+    {
+      "start": 1766.96,
+      "end": 1773.2,
+      "text": "stuff always releases the upcoming frack release to the community to some trusted friends"
+    },
+    {
+      "start": 1773.84,
+      "end": 1779.92,
+      "text": "and um then after the release of trusted friends then it's released to some lesser trusted friends"
+    },
+    {
+      "start": 1779.92,
+      "end": 1785.36,
+      "text": "and so on and so on and after a few days it ended up before the official web page release"
+    },
+    {
+      "start": 1785.36,
+      "end": 1791.52,
+      "text": "in the hands of a phc guy so this phc guy knows that we haven't released a publicly yet but it's"
+    },
+    {
+      "start": 1791.52,
+      "end": 1799.12,
+      "text": "still a community release only and he modifies the frack articles put some backdoors in there"
+    },
+    {
+      "start": 1799.12,
+      "end": 1805.12,
+      "text": "and then publishes on his web page a phc web page as a new frack release and these backdoors"
+    },
+    {
+      "start": 1805.12,
+      "end": 1809.44,
+      "text": "they want to even clever backdoors they were just very destructive backdoors so delete your entire"
+    },
+    {
+      "start": 1809.44,
+      "end": 1814.88,
+      "text": "computer wow so have you ever looked up a tutorial online and it had some some script or code or"
+    },
+    {
+      "start": 1814.88,
+      "end": 1819.84,
+      "text": "something and that's what you needed to do that's the command you were looking for and so you just"
+    },
+    {
+      "start": 1819.84,
+      "end": 1825.04,
+      "text": "copy and paste it into your computer but you don't actually know what it does yeah well if you"
+    },
+    {
+      "start": 1825.04,
+      "end": 1832.0,
+      "text": "would have tried to copy and paste this script it had the command rm-rf which would delete your"
+    },
+    {
+      "start": 1832.0,
+      "end": 1838.16,
+      "text": "whole hard drive how funny is that obviously frack staff didn't put that destructive command"
+    },
+    {
+      "start": 1838.16,
+      "end": 1842.16,
+      "text": "in their magazine but that version of the article still existed out there somewhere"
+    },
+    {
+      "start": 1842.96,
+      "end": 1847.6,
+      "text": "skipper and his team had brought frack back they were publishing yearly issues of frack"
+    },
+    {
+      "start": 1848.32,
+      "end": 1851.76,
+      "text": "but then skipper moved on to do other things but there was enough momentum and there was"
+    },
+    {
+      "start": 1851.76,
+      "end": 1856.0,
+      "text": "enough people involved with frack at that point for it to keep going on its own but it was slow"
+    },
+    {
+      "start": 1856.0,
+      "end": 1862.72,
+      "text": "going yearly issues turned into every other year issues and then sometimes there'd be four years"
+    },
+    {
+      "start": 1862.72,
+      "end": 1870.48,
+      "text": "between issues and in 2016 it seemed like that was the last issue of frack frack staff just"
+    },
+    {
+      "start": 1870.48,
+      "end": 1876.88,
+      "text": "wasn't there anymore and there were no issues coming out but five years after that in 2021"
+    },
+    {
+      "start": 1876.88,
+      "end": 1882.88,
+      "text": "to all our surprise a new issue of frack was released we thought it was dead but we were super"
+    },
+    {
+      "start": 1882.88,
+      "end": 1886.96,
+      "text": "happy to see a new issue and I remember hearing people at defcon tell me that year that they"
+    },
+    {
+      "start": 1886.96,
+      "end": 1891.36,
+      "text": "used an exploit that they saw in that new issue of frack to make a bunch of money on bug bounties"
+    },
+    {
+      "start": 1891.36,
+      "end": 1896.32,
+      "text": "that year so it still had teeth and grit and it was hard hitting well at least until things got"
+    },
+    {
+      "start": 1896.32,
+      "end": 1902.32,
+      "text": "patched but that seemed to be the last to rot for frack the internal frack staff just sort of"
+    },
+    {
+      "start": 1902.32,
+      "end": 1907.52,
+      "text": "fizzled out there wasn't support much for it the people were just very loosely involved at"
+    },
+    {
+      "start": 1907.52,
+      "end": 1914.64,
+      "text": "that point and they decided to get together in 2023 to discuss the future of frack and we actually"
+    },
+    {
+      "start": 1914.64,
+      "end": 1923.68,
+      "text": "met in Spain to discuss a bit the future about frack and we decided that's not just for two or"
+    },
+    {
+      "start": 1923.68,
+      "end": 1928.24,
+      "text": "three people to decide that we should really ask Mike Schiffman again and some of the old staffers"
+    },
+    {
+      "start": 1928.24,
+      "end": 1934.72,
+      "text": "and previous staffers what their opinion is and then eventually we had a big phone call with"
+    },
+    {
+      "start": 1935.84,
+      "end": 1941.44,
+      "text": "maybe six or eight people of the old stuff a new stuff on there and we discussed what we should"
+    },
+    {
+      "start": 1941.44,
+      "end": 1946.96,
+      "text": "do and there were various options some people said hey let's do one more frack and let's just"
+    },
+    {
+      "start": 1946.96,
+      "end": 1953.2,
+      "text": "call it that's it you know the last frack and then other people said no we can't even do that"
+    },
+    {
+      "start": 1953.2,
+      "end": 1959.2,
+      "text": "the community is dead and most importantly there were the very few of us who said no no the"
+    },
+    {
+      "start": 1959.2,
+      "end": 1964.24,
+      "text": "community is always there there is still a community that deserves the magazine like this there's"
+    },
+    {
+      "start": 1964.24,
+      "end": 1970.88,
+      "text": "always curiosity as they are and always the need for for people to to publish articles and we have"
+    },
+    {
+      "start": 1970.88,
+      "end": 1975.2,
+      "text": "to provide a platform for them so they can do it and frack is the perfect platform for for these"
+    },
+    {
+      "start": 1975.2,
+      "end": 1982.16,
+      "text": "articles so we were brainstorming about who we could contact out there who was experienced with"
+    },
+    {
+      "start": 1982.16,
+      "end": 1988.72,
+      "text": "running magazine who who would enjoy running magazine and who was also technically skilled because"
+    },
+    {
+      "start": 1988.72,
+      "end": 1996.0,
+      "text": "you know frack in the end is a it's a very technical magazine so the the group that came to our"
+    },
+    {
+      "start": 1996.0,
+      "end": 2002.16,
+      "text": "minds were the people who were running already temp out magazine temp out is very similar to frack"
+    },
+    {
+      "start": 2002.16,
+      "end": 2007.92,
+      "text": "it's an easy which post articles on hacking it has its own edginess to it like there's a bunch of"
+    },
+    {
+      "start": 2007.92,
+      "end": 2015.36,
+      "text": "asky art and hard-hitting articles and it was TMZ here who co-founded temp out so temp out is a group"
+    },
+    {
+      "start": 2015.36,
+      "end": 2022.4,
+      "text": "that is a research group that we formed maybe five years ago now we started this in IST is that"
+    },
+    {
+      "start": 2022.4,
+      "end": 2028.72,
+      "text": "three people were just wanted to like a research ELF infection technique so Linux viruses and things"
+    },
+    {
+      "start": 2028.72,
+      "end": 2033.84,
+      "text": "like this we thought it was like a very niche area that we had like a people in common that wanted"
+    },
+    {
+      "start": 2033.84,
+      "end": 2039.6,
+      "text": "to do that and so we kind of you know brainstormed a little bit and then more people were joining"
+    },
+    {
+      "start": 2039.6,
+      "end": 2043.52,
+      "text": "and then eventually we had like a discord channel there's like a thousand five hundred people there"
+    },
+    {
+      "start": 2044.64,
+      "end": 2050.72,
+      "text": "and suddenly we you know the community was like okay what if we make like a scene you know"
+    },
+    {
+      "start": 2050.72,
+      "end": 2054.56,
+      "text": "like in the old days people like oh yeah when it writes the script or whatever"
+    },
+    {
+      "start": 2055.76,
+      "end": 2061.6,
+      "text": "so we just give it a go like and we made four volumes already of it so far"
+    },
+    {
+      "start": 2062.56,
+      "end": 2069.36,
+      "text": "and it's being like a really nice and we contacted them and we went had a phone call together"
+    },
+    {
+      "start": 2069.36,
+      "end": 2078.16,
+      "text": "and the rest is history I was honestly like speechless when it happened like I was very very anxious"
+    },
+    {
+      "start": 2078.16,
+      "end": 2085.36,
+      "text": "I remember that I was a vacation and I just ran to the I was actually to about to catch a flight"
+    },
+    {
+      "start": 2085.36,
+      "end": 2090.48,
+      "text": "so I just like found like a the quietest corner of the airport lounge that I could"
+    },
+    {
+      "start": 2090.48,
+      "end": 2097.44,
+      "text": "flight and had to call with them and took notes of everything essentially like I did the idea was"
+    },
+    {
+      "start": 2097.44,
+      "end": 2103.2,
+      "text": "like okay if you wanted to give it a go you know trust you with that the former staff also was"
+    },
+    {
+      "start": 2103.2,
+      "end": 2108.64,
+      "text": "saying like okay we maybe should you know do something different this time like make frac"
+    },
+    {
+      "start": 2108.64,
+      "end": 2114.64,
+      "text": "like well known again the tempout team had already established themselves as a group who was"
+    },
+    {
+      "start": 2114.64,
+      "end": 2120.4,
+      "text": "technical smart and could ship articles and immediately got busy reviving frac once again"
+    },
+    {
+      "start": 2120.96,
+      "end": 2125.68,
+      "text": "I had no idea that the teams behind frac have shifted so much throughout the 40 years"
+    },
+    {
+      "start": 2125.68,
+      "end": 2130.4,
+      "text": "but when his volunteer driven I suppose that's what happens so the tempout team was excited to"
+    },
+    {
+      "start": 2130.4,
+      "end": 2136.08,
+      "text": "be taken over frac and wanted to make their first issue a big one it was 2023 and in the seven"
+    },
+    {
+      "start": 2136.08,
+      "end": 2140.64,
+      "text": "years before that there had only been one frac issue released so a lot of people just thought it was"
+    },
+    {
+      "start": 2140.64,
+      "end": 2147.04,
+      "text": "dead but to show them that it wasn't dead they wanted to make a physical copy and release it at"
+    },
+    {
+      "start": 2147.04,
+      "end": 2152.64,
+      "text": "DevCon yeah we just thought actually about doing only our online release we didn't really"
+    },
+    {
+      "start": 2152.64,
+      "end": 2159.68,
+      "text": "thought about actually doing a physical release last year until kind of late in the process and then"
+    },
+    {
+      "start": 2159.68,
+      "end": 2165.68,
+      "text": "we were just like okay what if we do it you know can we do it do we have like some budget can we"
+    },
+    {
+      "start": 2165.68,
+      "end": 2172.08,
+      "text": "like talk to some people so we're ready to raise some funds and we're ready to get like 500 copies"
+    },
+    {
+      "start": 2172.08,
+      "end": 2179.68,
+      "text": "down to Vegas yeah it was the first a very interesting first experience on logistics because"
+    },
+    {
+      "start": 2179.68,
+      "end": 2185.76,
+      "text": "you know releasing a physical copy of things it's not as easy as it sounds like not only like you"
+    },
+    {
+      "start": 2185.76,
+      "end": 2192.08,
+      "text": "have to actually make the material but you know the distribution especially at DevCon wow okay so"
+    },
+    {
+      "start": 2192.08,
+      "end": 2197.92,
+      "text": "last year you actually reached out to me to you were looking for a place to to spread them or give"
+    },
+    {
+      "start": 2197.92,
+      "end": 2204.56,
+      "text": "them out yeah yeah yeah so we had a few of them downstairs right and then we're just like yeah"
+    },
+    {
+      "start": 2204.56,
+      "end": 2210.48,
+      "text": "sure but we kind of want to like a place more sensualized for that and that was very nice to get some"
+    },
+    {
+      "start": 2210.48,
+      "end": 2215.44,
+      "text": "of the copies there at the party at the darkness party people really liked it and I remember like a"
+    },
+    {
+      "start": 2215.44,
+      "end": 2221.92,
+      "text": "lot of people were so happy and I think that's what made me feel like very realized as far as like"
+    },
+    {
+      "start": 2222.96,
+      "end": 2227.52,
+      "text": "a lot of people they looked at it and they looked at it as the most precious thing that I ever touched"
+    },
+    {
+      "start": 2227.52,
+      "end": 2233.6,
+      "text": "like you know they they say yeah I'm here and I like what I do now because of Frac like 25"
+    },
+    {
+      "start": 2233.6,
+      "end": 2239.68,
+      "text": "years ago 30 years ago so you know that that's that's really like a very very nice to you it was a"
+    },
+    {
+      "start": 2239.68,
+      "end": 2244.72,
+      "text": "special moment for me I mean the fact that the Frac staff came in and started handing out Frac"
+    },
+    {
+      "start": 2244.72,
+      "end": 2251.84,
+      "text": "magazines at my party was I felt like man I this is this is special this is cool I didn't I'm"
+    },
+    {
+      "start": 2251.84,
+      "end": 2256.16,
+      "text": "I'm feel honored to have been one of the places to to spread it because I think you only"
+    },
+    {
+      "start": 2256.56,
+      "end": 2263.04,
+      "text": "pick like three or four places to spread out the magazines there yeah correct and thank you for having"
+    },
+    {
+      "start": 2263.04,
+      "end": 2268.24,
+      "text": "this was really I cherish my copy that I got from you I wish I got it signed as soon as I left"
+    },
+    {
+      "start": 2268.24,
+      "end": 2273.76,
+      "text": "that night I was like oh no how did I not get it signed by you but yeah that's that feels like"
+    },
+    {
+      "start": 2273.76,
+      "end": 2279.44,
+      "text": "a very special book to own it's it's more of a book it's in my hand here and my gosh this"
+    },
+    {
+      "start": 2279.44,
+      "end": 2285.84,
+      "text": "thing is heavy so Frac 71 I'm just looking through it it's very text there's hardly any pictures"
+    },
+    {
+      "start": 2285.84,
+      "end": 2291.04,
+      "text": "at all and I guess that's because you were saying you know we weren't even thinking about printing it"
+    },
+    {
+      "start": 2291.04,
+      "end": 2294.56,
+      "text": "and then when you finally got around printing it's like okay well we'll just print the articles"
+    },
+    {
+      "start": 2296.16,
+      "end": 2300.4,
+      "text": "yeah so editing this is already hard yeah for somebody that doesn't have like you know that"
+    },
+    {
+      "start": 2300.4,
+      "end": 2306.72,
+      "text": "doesn't work with it I guess but we also like okay we we keep the style right like that's for"
+    },
+    {
+      "start": 2306.72,
+      "end": 2312.24,
+      "text": "the first thought like also so it's easier because it's not less editing but that was to like"
+    },
+    {
+      "start": 2313.2,
+      "end": 2317.76,
+      "text": "which is already pretty hard but you know we keep the text plain text style which a lot of people"
+    },
+    {
+      "start": 2317.76,
+      "end": 2325.2,
+      "text": "relate to and you really like the temp out prove themselves to be able to ship an issue of Frac"
+    },
+    {
+      "start": 2325.2,
+      "end": 2332.56,
+      "text": "great but Frac started in 1985 so with 2025 coming it would mark the 40th anniversary of Frac"
+    },
+    {
+      "start": 2332.56,
+      "end": 2338.64,
+      "text": "which got a lot of people excited to pitch in and help make a great new issue Frac 72 because"
+    },
+    {
+      "start": 2338.64,
+      "end": 2346.48,
+      "text": "it's marked our 40th anniversary we all wanted to make something very special so we the initial"
+    },
+    {
+      "start": 2346.48,
+      "end": 2353.44,
+      "text": "idea was to go back to the Netherlands to release the magazine there again as a hard copy where"
+    },
+    {
+      "start": 2353.44,
+      "end": 2360.72,
+      "text": "we released the first hard copy 24 years before but we got enough funding and we got enough"
+    },
+    {
+      "start": 2360.72,
+      "end": 2367.76,
+      "text": "community support to then be able to coordinate a release at three different conferences at the same"
+    },
+    {
+      "start": 2367.76,
+      "end": 2375.84,
+      "text": "time which was in Netherlands and at Defcon in Las Vegas and at Hope in New York City and then"
+    },
+    {
+      "start": 2375.84,
+      "end": 2381.84,
+      "text": "very smaller conferences all around the world so that was that was beautiful how the community"
+    },
+    {
+      "start": 2381.84,
+      "end": 2388.16,
+      "text": "came together and everybody chipped in some dollars and helped us the one that I have actually has"
+    },
+    {
+      "start": 2388.16,
+      "end": 2393.6,
+      "text": "a Defcon special edition written on the covers so were there multiple covers yes we have three"
+    },
+    {
+      "start": 2393.6,
+      "end": 2399.84,
+      "text": "different covers actually four one of them is gonna be released later this year I like to add"
+    },
+    {
+      "start": 2399.84,
+      "end": 2405.92,
+      "text": "something there when teams that says there are four covers three that are already released and one"
+    },
+    {
+      "start": 2405.92,
+      "end": 2411.52,
+      "text": "of them that will be released at the end of the year it's because we're going to release the PDF"
+    },
+    {
+      "start": 2411.52,
+      "end": 2417.92,
+      "text": "online for everybody to to print it at home or print it on a professional print shop and get"
+    },
+    {
+      "start": 2417.92,
+      "end": 2425.36,
+      "text": "a chip to their home address so frack issue 72 was released at Defcon in 2025 and I was there"
+    },
+    {
+      "start": 2425.36,
+      "end": 2430.16,
+      "text": "to get a copy of it yeah this year we turned it up at notch this year we didn't show up with 500"
+    },
+    {
+      "start": 2430.16,
+      "end": 2436.48,
+      "text": "copies we turned up with close to a thousand copies at Defcon most if not all articles of frack are"
+    },
+    {
+      "start": 2436.48,
+      "end": 2440.96,
+      "text": "simply text files there are no visuals or graphics at all well I should say you could see some"
+    },
+    {
+      "start": 2440.96,
+      "end": 2445.84,
+      "text": "ask you are there but that's just still text in the shape of a picture but this 40th anniversary"
+    },
+    {
+      "start": 2446.8,
+      "end": 2452.48,
+      "text": "man is it pop every page has a graphic on it and it's really cool it feels like a high-quality"
+    },
+    {
+      "start": 2452.48,
+      "end": 2459.04,
+      "text": "magazine at this point and it's bulky and has a ton of articles in it yeah so we got the opportunity"
+    },
+    {
+      "start": 2459.92,
+      "end": 2464.24,
+      "text": "to have the wonderful people at the page from page dot which is another magazine as well"
+    },
+    {
+      "start": 2465.68,
+      "end": 2471.04,
+      "text": "to do the graphics for us I mean as you can as you know because you saw it already it just"
+    },
+    {
+      "start": 2471.52,
+      "end": 2478.88,
+      "text": "mind blowing at the quality is so so good and I remember when I got the confirmation that they"
+    },
+    {
+      "start": 2478.88,
+      "end": 2485.44,
+      "text": "would do it I was so relieved that I didn't have to do it myself because the one I mean I know"
+    },
+    {
+      "start": 2485.44,
+      "end": 2490.32,
+      "text": "it's hard for me because I'm not an expert on this and second like I would never be able to"
+    },
+    {
+      "start": 2490.32,
+      "end": 2496.24,
+      "text": "mesh this quality or nobody at least that it's in the current staff and they just like"
+    },
+    {
+      "start": 2497.12,
+      "end": 2504.0,
+      "text": "it's just incredible and I think like frack never looked that good yeah it looks great yeah you"
+    },
+    {
+      "start": 2504.64,
+      "end": 2509.36,
+      "text": "it feels like you're coming coming of age but you've 40 years later and it's like look"
+    },
+    {
+      "start": 2509.36,
+      "end": 2516.8,
+      "text": "and great I like that that makes me excited about the future um getting it getting you said 8,000"
+    },
+    {
+      "start": 2516.8,
+      "end": 2524.64,
+      "text": "copies to defcon yeah we had it I think around 15,000 copies spread amongst those three conferences"
+    },
+    {
+      "start": 2524.64,
+      "end": 2530.56,
+      "text": "yeah I mean uh gosh how much does that even weigh how do you even get that to defcon"
+    },
+    {
+      "start": 2533.44,
+      "end": 2538.8,
+      "text": "it's part of the problem as well um first to solve these issues we tried to find like local"
+    },
+    {
+      "start": 2538.8,
+      "end": 2545.28,
+      "text": "printers right and it is it is very very challenging because the transportation is very costly"
+    },
+    {
+      "start": 2546.08,
+      "end": 2553.52,
+      "text": "so we found a Vegas printer and I think the for defcon that was 10 tons or something 10 tons"
+    },
+    {
+      "start": 2553.68,
+      "end": 2561.52,
+      "text": "paper wow yeah yeah so the logistical issue is is that you don't only have to deliver it by truck"
+    },
+    {
+      "start": 2561.52,
+      "end": 2569.84,
+      "text": "to defcon you also need manpower on the ground to yeah hand carry 10 tons from the loading bay"
+    },
+    {
+      "start": 2569.84,
+      "end": 2576.56,
+      "text": "to the registration desk so all these little details we had to learn and figure out"
+    },
+    {
+      "start": 2577.12,
+      "end": 2582.0,
+      "text": "it was great to see frack all over the place at defcon this year people were showing me how excited"
+    },
+    {
+      "start": 2582.0,
+      "end": 2587.12,
+      "text": "they were when they got their copy some got it signed by the frack staff some had me sign it"
+    },
+    {
+      "start": 2587.12,
+      "end": 2593.28,
+      "text": "for some reason it was a wonderful time but what surprised me is that this is such a high quality"
+    },
+    {
+      "start": 2593.28,
+      "end": 2599.44,
+      "text": "magazine but then thousands of them were given out to everyone just for free frack is for the community"
+    },
+    {
+      "start": 2599.44,
+      "end": 2605.84,
+      "text": "always it's always free so somebody tries to sell you a frack you know that is not from us"
+    },
+    {
+      "start": 2605.84,
+      "end": 2610.64,
+      "text": "do you so you're never going to charge for these things we're never going to charge no no"
+    },
+    {
+      "start": 2611.52,
+      "end": 2615.92,
+      "text": "it's so cool having you're welcome to help us in any way right to the communities there for this"
+    },
+    {
+      "start": 2615.92,
+      "end": 2623.36,
+      "text": "that people can help us with like article reviews with art as well and they people did which"
+    },
+    {
+      "start": 2623.36,
+      "end": 2629.52,
+      "text": "is very very nice to see like this years there's a lot of people involved you know the artist"
+    },
+    {
+      "start": 2629.52,
+      "end": 2634.64,
+      "text": "that draw the time the covers for example as well so there's several ways that people can help"
+    },
+    {
+      "start": 2634.64,
+      "end": 2639.68,
+      "text": "us make this happen and and we do it for them and they do it for for the communities for"
+    },
+    {
+      "start": 2640.72,
+      "end": 2647.2,
+      "text": "well it's a impressive that you're able to make it happen and and have such a high quality"
+    },
+    {
+      "start": 2647.2,
+      "end": 2653.04,
+      "text": "print print magazine here I mean this thing is like a hundred pages long it needs to be said that"
+    },
+    {
+      "start": 2653.04,
+      "end": 2658.16,
+      "text": "of course these things cost money to print the printer still wants to be paid he doesn't do a"
+    },
+    {
+      "start": 2658.16,
+      "end": 2666.24,
+      "text": "favor for frack and so the the death comprint in its own was about 55 thousand US dollars so"
+    },
+    {
+      "start": 2666.24,
+      "end": 2673.2,
+      "text": "this is still money that we had to raise from the community but good thing is that many of our"
+    },
+    {
+      "start": 2673.2,
+      "end": 2680.8,
+      "text": "friends who who were doing frack with us in the year 2000 in 2001 and who were reading frack"
+    },
+    {
+      "start": 2680.8,
+      "end": 2686.96,
+      "text": "with us and who were writing articles for us now 24 years later they have all made their fortunes"
+    },
+    {
+      "start": 2686.96,
+      "end": 2693.28,
+      "text": "they're running big companies some of them are traded on the stock exchange but these people"
+    },
+    {
+      "start": 2693.28,
+      "end": 2698.4,
+      "text": "came back to us and they were happy to support us financially and and help us with this immense cost"
+    },
+    {
+      "start": 2699.44,
+      "end": 2708.72,
+      "text": "magazine that launched 10,000 cybersecurity careers on exactly well so that's where we're at today"
+    },
+    {
+      "start": 2708.72,
+      "end": 2715.6,
+      "text": "40th anniversary we'll congrats on the on a 40 years of running a running a thing or keep it"
+    },
+    {
+      "start": 2715.6,
+      "end": 2720.32,
+      "text": "going and it's so fascinating that's community driven almost like a dread pirate Roberts right he's"
+    },
+    {
+      "start": 2721.12,
+      "end": 2726.0,
+      "text": "his name lives on but it's not always the same person that lives on right and so frack continues"
+    },
+    {
+      "start": 2726.0,
+      "end": 2730.24,
+      "text": "to live on because the community keeps it going and the community is as strong as ever now"
+    },
+    {
+      "start": 2730.24,
+      "end": 2736.96,
+      "text": "and I think it's gonna grow even further yeah tell us about the future yeah so I think we really"
+    },
+    {
+      "start": 2736.96,
+      "end": 2743.04,
+      "text": "want to keep the community growing we want to get a little bit better so every time we do a release"
+    },
+    {
+      "start": 2743.04,
+      "end": 2748.96,
+      "text": "we learn a lot about everything logistics and article reviewing and you know project management"
+    },
+    {
+      "start": 2748.96,
+      "end": 2754.8,
+      "text": "and other things so we're not experts on this we also like have you know our day jobs and other"
+    },
+    {
+      "start": 2754.8,
+      "end": 2764.08,
+      "text": "things so we're learning as we go as well and the community I think we want to grow and have like"
+    },
+    {
+      "start": 2764.08,
+      "end": 2769.52,
+      "text": "more people involved to help us we have a lot of people that sometimes they say yeah I don't have"
+    },
+    {
+      "start": 2769.52,
+      "end": 2774.88,
+      "text": "time to write an article this year or something like this but you know they do have spare time"
+    },
+    {
+      "start": 2775.04,
+      "end": 2779.04,
+      "text": "to like help with the article reviews so for example this is already like a very big"
+    },
+    {
+      "start": 2781.04,
+      "end": 2785.68,
+      "text": "I think in the future we want to get more people involved like if you want to to to say like in a"
+    },
+    {
+      "start": 2785.68,
+      "end": 2791.52,
+      "text": "very brief way we want like to be accessible okay so I got a physical copy but that's just because"
+    },
+    {
+      "start": 2791.52,
+      "end": 2795.76,
+      "text": "I happen to be at the right time and right places there a way to get a physical copy by ordering it"
+    },
+    {
+      "start": 2795.76,
+      "end": 2801.84,
+      "text": "yes like last year we made it available for self-print at cost obviously so we don't profit"
+    },
+    {
+      "start": 2802.4,
+      "end": 2806.88,
+      "text": "and of course you can print anywhere you want we have just a recommended printer whatever it"
+    },
+    {
+      "start": 2806.88,
+      "end": 2813.04,
+      "text": "doesn't really matter because we release the full high quality PDF as well so you can print and"
+    },
+    {
+      "start": 2813.04,
+      "end": 2817.12,
+      "text": "edit if you want to your own local print shop and this year is going to be it's the same"
+    },
+    {
+      "start": 2817.68,
+      "end": 2821.92,
+      "text": "Frank is currently looking for new articles for the upcoming issue if you've got a new hacking"
+    },
+    {
+      "start": 2821.92,
+      "end": 2826.24,
+      "text": "technique or a thinkative researching a specific technology or protocol breach out to the"
+    },
+    {
+      "start": 2826.24,
+      "end": 2831.92,
+      "text": "frack staff with your draft or even just an idea they are very helpful at giving you feedback"
+    },
+    {
+      "start": 2831.92,
+      "end": 2836.16,
+      "text": "to help you draft a great article even if your English is not very good they can help co-author"
+    },
+    {
+      "start": 2836.16,
+      "end": 2842.0,
+      "text": "the article with you and of course you can still read every issue of frack free of charge at frack.org"
+    },
+    {
+      "start": 2842.0,
+      "end": 2858.24,
+      "text": "here's to another 40 years of an awesome hacker magazine"
+    },
+    {
+      "start": 2858.24,
+      "end": 2862.48,
+      "text": "a big thank you to skyper and TMZ for coming on the show and sharing the history and stories"
+    },
+    {
+      "start": 2862.48,
+      "end": 2866.8,
+      "text": "of frack it really is looking better than ever and I can't wait to see what they make next"
+    },
+    {
+      "start": 2866.8,
+      "end": 2871.04,
+      "text": "in the show notes you'll find links to where you can order a physical copy of issue 72"
+    },
+    {
+      "start": 2871.04,
+      "end": 2875.6,
+      "text": "or just download the PDF and print it at home the show is made by me the packet tickler jack"
+    },
+    {
+      "start": 2875.6,
+      "end": 2881.04,
+      "text": "reciter editing by the control all delight Tristan ledger mixing by proximity sound and our theme"
+    },
+    {
+      "start": 2881.04,
+      "end": 2887.92,
+      "text": "music is by the mysterious brake master cylinder I named my dog redgex because nobody understands"
+    },
+    {
+      "start": 2887.92,
+      "end": 2908.32,
+      "text": "them not even me this is darken a diaries"
+    }
+  ],
+  "full_text": "Hey, it's Jack, host of the show. So the last two episodes talked about hacking in the 80s and 90s, which was primarily phone-freaking. In those episodes, I talked about a digital magazine called Frack, which was incredibly influential to the hacking scene. It wasn't uncommon to be in a chat room and someone come in and ask, how do we get started as a hacker? And then someone else simply say, go to Frack site, start reading it at issue one, but at the time you're all caught up, you'll be a great hacker. It's probably good to go and listen to the two episodes before this, before doing this one just to have the context, but you don't have to, if you'd rather not. But the thing is, is that in this episode, I interviewed two of the Frack staff. The magazine just celebrated their 40th anniversary, and I'm pretty sure if you run a hacker magazine for 40 years, there's got to be some interesting stories in there somewhere. These are true stories from the dark side of the internet. I'm Jack Resider. This is Dark Net Diaries. This episode is sponsored by Drawda. Let's face it, if you're leading GRC at your organization, chances are you're drowning in a sea of spreadsheets every day, balancing security, risk, and compliance in an ever-changing landscape of threats and regulatory frameworks can feel like running a never-ending marathon. Enter Drawda's agentic trust management platform designed for leaders like you. Drawda automates the tedious tasks, security questionnaires, responses, continuous evidence collection, and much more, saving you hundreds of hours each year. With Drawda, you can spend less time chasing documents and more time solving real security problems. With Drawda, you also get access to a powerful trust center, a live customizable product that supports you in expediting your never-ending security review requests in the deal process. It's perfect for sharing your security posture with stakeholders or potential customers cutting down on the back and forth questions and building trust at every interaction. Ready to modernize your GRC program and take back your time? Visit Drawda.com slash Darknet Diaries to learn more. That's Drawda spelled D-R-A-T-A. Drawda.com slash Darknet Diaries. This episode is sponsored by Vanta. What's the one thing in business that's spreading as fast as AI? AI risk? Every new tool your team signs up for, every vendor that turns on AI features, every new integration, each one is an opportunity for something to go wrong, and most security programs weren't built for AI's pace of growth. Enter Vanta. Vanta is the number one agentic trust platform used by over 16,000 fast-moving companies like Ramp, Cursor, and Harvey to ensure they're always audit-ready. And now Vanta is helping companies like yours watch for the risks that show up between audits. Across your vendors, your AI tools, your whole environment. How? The Vanta agent works like a 24-7 GRC engineer in the background, finding issues, drafting fixes for you, and cutting vendor assessment time by up to 50%. Whether you're a fast growing startup or a global enterprise, Vanta is here to help you automate your security and compliance and earn and prove trust. Get started today at Vanta.com-slash-darknet. That's spelled V-A-N-T-A-Vanta.com-slash-darknet. Okay, first, let's start out with some introductions. Hi, my name is Skipper. I used to be the editor of the Frack magazine in the year 2000 to 2005, and I've joined the Frack stuff recently again as an advisor. Hey, I'm Jim Z. I'm one of the current staff managers of Frack magazine. In your words, can you tell us what is Frack magazine? So, Frack stands for freaking and hacking. And it's a combination of these two words, and it used to be the manipulation of the phone lines. Effectively, the main goal was to get free phone calls that are very hard to trace. Frack magazine, this is all sorts of things hacking related, to be honest. I think there is the famous article on how to make a bomb as well for the best. Yeah, I mean, I think I saw that even in issue one, there was a balloon that had a cittalene in it that we put like snap caps or pop caps on it and throw some rocks together, and you throw the balloon off like a roof. And when it hits the ground, the snap pops, the pops, the little popper snapped, and then it creates a little explosion. I think that was issue one. And so it's interesting how anarchy kind of shows up in Frack. Like bombs. What is this doing in a hacker magazine? I think we have to put this into a different context of where we were 40 years ago. Terrorism didn't really happen. At least not in most countries. And so building bombs was not seen as necessarily something evil or criminal, but was just young kids exploring things. What can they do? They didn't mean to do any harm with them. They're just experimenting. In my opinion, Frack seems to capture some kind of counter culture. It's notes from the underground type stuff. Because back in the 90s, cybersecurity wasn't quite a mainstream profession yet. Like schools didn't teach you how to secure networks or how to hack. But nowadays, almost every major university has a major in cybersecurity. So back in the 90s, there was just this underground group of people breaking computers basically and talking about it in chat rooms and on forums. You had freakers, hackers, rippers, crackers, cedars, which welcomed in artists and musicians who were making things on their computers. And this was collectively known as the scene back then. And I think it was this underground scene that Frack was born out of and has its roots in. So the scene was made by largely people trying things out with their new hardware that they found or trying to make something do something that was not supposed to be doing or that was not engineered to do. So that's what the original hacker was all about. I think if you summarize it, then Frack contains condensed hardcore technical articles without any bullshit. The stuff works and is practical. I'm fascinated by these two cultures, the cybersecurity professional and the scene hacker. One does it for money and it's their career. And one does it for fun. It's their hobby. But they're both passionate about it. One tries to do it in the light, one wants to do it in the shadows, but they both like sharing what they know. What's the difference, honestly? Additude? Style? But as computers grew more mainstream, becoming more common in every house, more interest grew in hacking. I mean, I'm sure you've gotten some kind of new electronic at some point in your life and you sat down and you said to yourself, what are all the cool things that this thing can do? So imagine getting a computer and learning that it can print stuff and play games and make sounds, but then also hearing about some of the secret stuff it can do, like hack other people's computers. So more people got fascinated with hacking and we're contributing to things like Frack submitting articles on how to do cool secret stuff on your computer. But also along with the rise of computers, the cybersecurity profession became popular, which sort of brought in a whole new culture of hackers. These weren't the rollerblading cargo pants wearing Mohawk kids. The cyber security professional wears a collared shirt and sometimes a tie. You can see the stark contrast of these two cultures when you go to conferences like Black Hat and Defcon. At Black Hat, you see people wearing suits and ties. They say they're geeks and nerds, but they don't look at it. At Defcon, there's a lot of people wearing cargo shorts, black shirts, hoodies, having Mohawks. At Black Hat, I feel like those people have to be there for work. But at Defcon, I feel like those people want to be there for the fun. And because I grew up in the scene, my heart is still there. We were the kids who tried stuff with no manual or tutorial. We built things that weren't possible. We did it without permission or rules. We pushed the boundaries and explored a new frontier. Which also, like a lot of those things, they actually paved the ground for a lot of the security industry exists now. So a lot of people's jobs exist because of the articles that were written there, which is very interesting. At this point, we're 40 years into Frank. And some of the articles have historical significance. Historically, the significance has the article of the E911 documentation that was released in 1989, I believe. I think it was issue 24. And it was documentation that detailed how the E911 system works in America. And it was the first time that Frank got into some legal problems with the authorities. I think that has some significance because it happened right after Operation Sun Devil with the Secret Service hunting hackers. And it also sparked the creation of the electronic front confrontation because the person who released that article was so unfairly treated by the government and by the corporates. Yeah, I think that article solidified Frank as the coolest hacker magazine ever because the founder night lightning or one of the early founders got arrested for publishing the article and then fought the law and won. And so it's like, well, I got arrested for hacking and I beat it and I got off, got free. And that that was just such a middle finger to the establishment of like, no, we're hackers and we can beat you and we did beat you in your court, in your arena, in your court of law. We still won and we didn't do anything wrong. Screw off and leave us alone. And that must have been just like the most amazing epic moment for the time to beat the law. And I know there was some other frack contributors that didn't. We weren't so successful with that E911 article. They pled guilty before they could fight it. But the fact that that happened. And one of the only times anyone ever has been arrested for a CFA violation and got off, it's only like, I can count on one hand, I think, how many times that's happened. And frack was one of them. So yeah, that was definitely quite an article. Yeah, night lightning faces 60 years in prison and 122,000 dollars and fine. That's a lot more money nowadays, I think. Another article which made big waves was titled smashing the stack for fun and profit. So smash the stack for the profit issue 49 was the first article that told to the wider audience how buffer overflows work. So in the olden days, buffer overflows were used to trigger computer a target to execute a program that is not intended to execute, to break into computer systems, so to say. And this article detailed it on how to do it yourself, how you can do it. It was not the first time it was used on the internet. The first time was probably by Robert T. Morris who wrote the very first internet worm. And there were other articles around how to manipulate the stack. But it was never that detailed in that clarity and reaching such a wide audience. When this article came out, buffer overflows became the new favorite way hackers would break a system. And it was a favorite because of how successful it was to do. Programs just weren't designed to stop this from happening. And so many things were vulnerable. I think the race just started with source code reviews and finding vulnerabilities, disclosing them, irresponsibly disclosing them in the olden days. And then slowly getting out of the earth what responsible disclosure is that not every core part is the enemy and trying to work together with them, trying to find common ground how we can make the internet a better place for everybody. And this is one of those cases that this was like a very elite and underground technique. No problem just by governments or things like this. That when he hit the article was written. It just like collecting so many people's minds. So there was like this medium of software that's like abundantly available and like most likely vulnerable. Like it just flew around with it like everywhere. So yeah. So just to put this in the perspective when I started out with computer security and hacking. When I wanted to learn how to break a computer system I've been told what you have to do is you have to go to the library. You have to find the book about Robert T. Morris. You have to find and read the articles, the news articles to piece together the information how he did it. And then when Frack came out with smashing stack and fun and profit it was all clear immediately. Back then hackers weren't very respected. Companies would try to ignore the vulnerabilities that they were told about. Almost with the audacity of being upset that somebody would buy their software and then try to break it as if hackers were the problems. Like there were just some punk kids trying to jab their fingers and somebody's eye. I think that has flipped. And I always like to compare it against the early companies who did safety assessment for cars. The car industry tried to sue them and outlaw them and says, what are you doing? You can't show the people how dangerous it is to drive without seatbelt. But they did. And now everybody has learned that it is right to have a seatbelt. It's good to have a seatbelt. And the same thing happened with this article and with the exploit development in the beginning, they were hesitant. They were blaming the hackers for releasing such destructive technology. But if the hackers hadn't released it, then other governments surely would have exploited these holes anyway. Now they don't do this only for the front. They do this mainly for the profit. And a hundred percent became a business in a career. People are hired now to hack companies to assess their security. You see this every day, there's a lot of episodes that you covered already about companies that they hired people to do penetration testing and physical security and all those things. This wasn't thinkable back then, I think. There are so many good articles on frack. I think the, you know, the NMAP won the port scanning, the art of port scanning from issue 51, but the other, which followed the release of the NMAP tool. NMAP was the grandfather of all ports can us out there. Oh, wow. Yeah. NMAP is the de facto tool, almost a standard for how we do port scanning today. It's a super simple command line tool. And the person who made NMAP published how to effectively port scan using the tool on frack. And that taught millions of people how to port scan even today. NMAP is still highly used by just about everyone in cybersecurity. And there's another article on frack, which goes into detail of how to do GPS jamming. I like that this article is in there because it shows that GPS jamming is not really cyber security. But it is GPS in itself is a technology that everybody uses and that nobody ever really thought about how vulnerable it is. And because it is already a week, a very weak signal coming from the satellites, of course, we can jam it. But it was not apparent to everybody until we release the article. And then you could buy jammas, you know, two years later, good jammas all over the place from China and whatnot for very low money. But it was frack first to release that article and got this idea out there that hey, GPS actually very easy to jam, no one ever thought about that. That's a good point. I don't always know where the line is and whether something is a cyber security problem or not. I published an episode recently about a credit card skimmer and a lot of you complained and said that episode had nothing to do with cyber security. And it made me wonder, okay, well, if it's not a cyber security problem, who's problem is it? I mean, if you've got articles on frack hacker magazine that shows you how to exploit a technology and compromise the integrity of it, then maybe that is a cyber security problem. And of course, we had the hackers manifesto articles from 1986. That was like, yeah. For me, this is the most significant article in all of them. Just because it sets out the baseline and the conduct how hackers should behave and what hackers should do and should not do and how we think. Oh yeah, I told you about the hacker manifesto in one of the previous episodes. One of the legion of Doom members wrote it and published it first on frack. And I'll give you a short excerpt from it. I'm reading from frack here. This is our world now, the world of the electron and the switch, the beauty of the pod. We explore and you call us criminals. We seek after knowledge and you call us criminals. We exist without skin color, without nationality, without religious bias, and you call us criminals. You build atomic bombs. You wage wars. You murder. You cheat and lie to us and try to make us believe it's for our own good. Yet we're the criminals. Yes, I am a criminal. My crime is that of curiosity. My crime is that of judging people by what they say and think, not what they look like. I am a hacker. And this is my manifesto. You may stop this individual, but you cannot stop us all. After all, we're all alike. Yeah, these things are still valid today. Maybe perhaps even more valid today than they were back then. That we are all equal. We don't care about skin color religion, our nationality. And a lot of criminals forget this. And that's why they are criminals. They're not hackers. If you hack for a nation, you're not a hacker. You actually more concerned about your nationality than about the hacker manifesto, where we don't care about that. We only care about skills. Correct. Yeah, I wrote a little bit about it in the last frags, frag 72. We're going to take a quick ad break here, but stay with us because when we get back, we're going to get into my favorite frag stories. This episode is sponsored by Ripley. Let's face it, any AI can give you business insights, but Ripley gives you AI that takes action across your global workforce. So what makes them different? Ripley AI is built on your live global workforce data. It's one platform giving you one unified source of truth with HR, IT, and finance connected from day one. This means they can operate with the full context of your live business, surfacing insights and taking action using your org chart and comp history and device inventory even tenure and so much more. This means you can ask Ripley AI something like, who are my top performers this year and instantly receive a report supported by your data? It can take this report and suggest a retention strategy turning insight into action. Don't settle for AI that's all talk. Head to rippling.ai slash darknet and get the only AI built to give you full visibility across your business and take complex actions across your entire organization. That's rippling spelled R-I-P-P-L-I-N-G. Rippling.ai slash darknet. Sign up for exclusive access today. The first issue of frac was published in 1985 before websites were popular, so it was just hosted on a VBS and you had to like use your home phone and dial into it and read it that way. And they wanted the articles to spread so they encouraged people to mirror it on other people's BBS's and other towns but eventually when websites became popular frac moved to frac.com and that became its new home but it didn't stay that way. I think frac.com got hacked at least once. The web server was often down not reachable. Somewhere around 1998 frac.com went offline. It stopped publishing articles for two years and was down most of the time. I should also mention that frac changed owners quite a bit. The original founders went off and did something else. New people came in and they were doing stuff but it's a free magazine and they never tried to make money so it relied on volunteers to keep it going and they could only spend so many years of their life before going off and doing something else. By 2000 the site looked dead. The website had been mostly offline for the past few years and no new articles for two years and at that point it was ran by Mike Schiffman, aka Rout. Skyper wasn't involved at all and Mike didn't even know who Skyper was but Skyper had a plan. He wanted to revive frac and needed to do something epic to prove his worthiness. And so I decided to steal a domain which was frac.org which back then was not owned by the frac staff. It was owned by somebody who probably didn't even know about frac. How did you steal a domain? Luckily in the olden days these things were rather easy. You would go to the domain registrar and this example was a French one, Ghandi.net and you would initiate the domain transfer and it would ask you that you need the authorization code to transfer it and you would right click on the web page and say a few source code of the web page and the authorization code would be written there in the hidden HTML tag and a form tag. And that was all you needed back then to do hacking. Wow so just by looking at the view source of a website it would show you the authorization code that it was expecting in order to prove that you're the owner of the site. I mean it has to compare the authorization code you type in with something right so there's some logic on the backend somewhere it just happened to be right there in the source code of the site. It was as simple as just doing view source and then you could take over anyone's domain. But you also have to put this into perspective back then not many browsers had a feature to actually view the source code. So Skype or had frack.org and wanted to use it to revive frack.com but he wasn't doing this alone. He actually was involved with a few hacking groups specifically Hurt and Tessau. So Hurt stands for the hackers emergency response team and Hurt was founded around the same time when the search were founded the computer emergency response team and it was meant to be a counterweight to the search because the community felt that often they're the search the computer emergency response team didn't really know what they were doing and the publications were often not technically correct. And so the community created the hackers emergency response team where the hackers published their version of the vulnerability and their exploits and their assessment of the risk. And yeah that was what hurt was and Tessau was a German slash Austrian hacker group who later became more internationally and went by the name of team Tessau. So with frack.org in hand and with Tessau and Hurt behind him Skype forgot busy recreating the site to show he can manage a website like that. And then I spent many days and many nights to recreate all the articles. I put them in the SQL database that was searchable and copied all the data and created the web page and then put it online and then caught Mike Schiffman who was the editor in chief back then. I caught him doing breakfast. He was literally saying I'm just having breakfast but what you're saying sounds great so let's do it. There was no hesitation and it was a combination of people from Tessau and Hurt who took over the frack magazine in 2000 or revive the frack magazine in the year 2000. So Skype was now in control of frack and it officially moved from frack.com to frack.org which is where it remains today and it was a whole new fresh team. Nobody from the old frack staff was around to write any articles or to help. So this new team got busy with a fresh new issue issue 57. Yeah well first one already was the first hardcover release ever. So we decided we want to land with a big bang and decided for a very first release. Not just are we going to write all the articles ourselves. We also create the first hardcover release which we release at a conference, a physical copy. So in 2001 was the first time frack had a hard copy created elevating it to the next level. Oh fantastic was fantastic success. I think we printed 800 hard copies or so. We all picked them up with a car with a rented car and these hard copies are heavy to pick them up in the printer in Netherlands and the car almost crashed with all the load in the trunk on the back seats. We drove to the conference and went to the main tent and announced that we are going to distribute frack in half an hour and we had a great party and handed out the magazines and lots of alcohol and celebrating and talking about it was fantastic time. So hackers trying to hack a hacker website is always going to be a thing and frack.org had its fair share of attacks and there was a group that particularly was trying to take down frack and they called themselves the frack high council or phc. Yeah around the time there was a movement called the anti-security movement and it was around the time when hacking really got commercialized and many many many companies entered the community and started to sell cybersecurity technology and hackers would start working for these companies and they would sell the secrets that they did not research and did not discover but that were given to them by the community and they were making lots of money from it and the community was not very happy about that because effectively these people stole from the community and so a movement emerged called the anti-security movement and which basically said well that's that's not okay we can't do that and out of that the phc materialized and they were probably it's called the radical form of anti-security movement they would do witch hunt and they would try to hunt down every hacker who would work for corporate I call it hacker cannibalism where hackers ate other hackers and destroyed other hackers often unfairly and unjustified it was really a witch hunt and that went on for some time and phc's then trying to take over frack because they're not happy with the editorial staff who was running frack of course I tried to hack into the servers and things that you would do but they also tried to steal articles or sent out call for papers and pretending that they were fracked but they never never owned the domain oh how interesting they tried to pretend to be fracked by publishing local like articles that pretended to expose secrets but they weren't actually secrets a little war was breaking out between the corporate cyber security culture and the underground hacker culture the frack high council dot if frack publishes articles on how to hack that'll be used by corporations to make money so therefore don't publish any articles at all or publish articles that would be detrimental to the cyber security professionals out there who are trying to profit from it yeah they wanted to keep all the secrets among themselves and so that only they can use them it's very selfish and it's also counterproductive in a in an intellectual society you need to share your ideas um to inspire other people and for other people also to verify your ideas and to take your ideas further to the next step otherwise it's our stagnation and you won't go anywhere okay so they they try to publish an article as frack just posing as them what else they actually stole some of the pre-release of frack and um so what happened is that and uh at the frack stuff always releases the upcoming frack release to the community to some trusted friends and um then after the release of trusted friends then it's released to some lesser trusted friends and so on and so on and after a few days it ended up before the official web page release in the hands of a phc guy so this phc guy knows that we haven't released a publicly yet but it's still a community release only and he modifies the frack articles put some backdoors in there and then publishes on his web page a phc web page as a new frack release and these backdoors they want to even clever backdoors they were just very destructive backdoors so delete your entire computer wow so have you ever looked up a tutorial online and it had some some script or code or something and that's what you needed to do that's the command you were looking for and so you just copy and paste it into your computer but you don't actually know what it does yeah well if you would have tried to copy and paste this script it had the command rm-rf which would delete your whole hard drive how funny is that obviously frack staff didn't put that destructive command in their magazine but that version of the article still existed out there somewhere skipper and his team had brought frack back they were publishing yearly issues of frack but then skipper moved on to do other things but there was enough momentum and there was enough people involved with frack at that point for it to keep going on its own but it was slow going yearly issues turned into every other year issues and then sometimes there'd be four years between issues and in 2016 it seemed like that was the last issue of frack frack staff just wasn't there anymore and there were no issues coming out but five years after that in 2021 to all our surprise a new issue of frack was released we thought it was dead but we were super happy to see a new issue and I remember hearing people at defcon tell me that year that they used an exploit that they saw in that new issue of frack to make a bunch of money on bug bounties that year so it still had teeth and grit and it was hard hitting well at least until things got patched but that seemed to be the last to rot for frack the internal frack staff just sort of fizzled out there wasn't support much for it the people were just very loosely involved at that point and they decided to get together in 2023 to discuss the future of frack and we actually met in Spain to discuss a bit the future about frack and we decided that's not just for two or three people to decide that we should really ask Mike Schiffman again and some of the old staffers and previous staffers what their opinion is and then eventually we had a big phone call with maybe six or eight people of the old stuff a new stuff on there and we discussed what we should do and there were various options some people said hey let's do one more frack and let's just call it that's it you know the last frack and then other people said no we can't even do that the community is dead and most importantly there were the very few of us who said no no the community is always there there is still a community that deserves the magazine like this there's always curiosity as they are and always the need for for people to to publish articles and we have to provide a platform for them so they can do it and frack is the perfect platform for for these articles so we were brainstorming about who we could contact out there who was experienced with running magazine who who would enjoy running magazine and who was also technically skilled because you know frack in the end is a it's a very technical magazine so the the group that came to our minds were the people who were running already temp out magazine temp out is very similar to frack it's an easy which post articles on hacking it has its own edginess to it like there's a bunch of asky art and hard-hitting articles and it was TMZ here who co-founded temp out so temp out is a group that is a research group that we formed maybe five years ago now we started this in IST is that three people were just wanted to like a research ELF infection technique so Linux viruses and things like this we thought it was like a very niche area that we had like a people in common that wanted to do that and so we kind of you know brainstormed a little bit and then more people were joining and then eventually we had like a discord channel there's like a thousand five hundred people there and suddenly we you know the community was like okay what if we make like a scene you know like in the old days people like oh yeah when it writes the script or whatever so we just give it a go like and we made four volumes already of it so far and it's being like a really nice and we contacted them and we went had a phone call together and the rest is history I was honestly like speechless when it happened like I was very very anxious I remember that I was a vacation and I just ran to the I was actually to about to catch a flight so I just like found like a the quietest corner of the airport lounge that I could flight and had to call with them and took notes of everything essentially like I did the idea was like okay if you wanted to give it a go you know trust you with that the former staff also was saying like okay we maybe should you know do something different this time like make frac like well known again the tempout team had already established themselves as a group who was technical smart and could ship articles and immediately got busy reviving frac once again I had no idea that the teams behind frac have shifted so much throughout the 40 years but when his volunteer driven I suppose that's what happens so the tempout team was excited to be taken over frac and wanted to make their first issue a big one it was 2023 and in the seven years before that there had only been one frac issue released so a lot of people just thought it was dead but to show them that it wasn't dead they wanted to make a physical copy and release it at DevCon yeah we just thought actually about doing only our online release we didn't really thought about actually doing a physical release last year until kind of late in the process and then we were just like okay what if we do it you know can we do it do we have like some budget can we like talk to some people so we're ready to raise some funds and we're ready to get like 500 copies down to Vegas yeah it was the first a very interesting first experience on logistics because you know releasing a physical copy of things it's not as easy as it sounds like not only like you have to actually make the material but you know the distribution especially at DevCon wow okay so last year you actually reached out to me to you were looking for a place to to spread them or give them out yeah yeah yeah so we had a few of them downstairs right and then we're just like yeah sure but we kind of want to like a place more sensualized for that and that was very nice to get some of the copies there at the party at the darkness party people really liked it and I remember like a lot of people were so happy and I think that's what made me feel like very realized as far as like a lot of people they looked at it and they looked at it as the most precious thing that I ever touched like you know they they say yeah I'm here and I like what I do now because of Frac like 25 years ago 30 years ago so you know that that's that's really like a very very nice to you it was a special moment for me I mean the fact that the Frac staff came in and started handing out Frac magazines at my party was I felt like man I this is this is special this is cool I didn't I'm I'm feel honored to have been one of the places to to spread it because I think you only pick like three or four places to spread out the magazines there yeah correct and thank you for having this was really I cherish my copy that I got from you I wish I got it signed as soon as I left that night I was like oh no how did I not get it signed by you but yeah that's that feels like a very special book to own it's it's more of a book it's in my hand here and my gosh this thing is heavy so Frac 71 I'm just looking through it it's very text there's hardly any pictures at all and I guess that's because you were saying you know we weren't even thinking about printing it and then when you finally got around printing it's like okay well we'll just print the articles yeah so editing this is already hard yeah for somebody that doesn't have like you know that doesn't work with it I guess but we also like okay we we keep the style right like that's for the first thought like also so it's easier because it's not less editing but that was to like which is already pretty hard but you know we keep the text plain text style which a lot of people relate to and you really like the temp out prove themselves to be able to ship an issue of Frac great but Frac started in 1985 so with 2025 coming it would mark the 40th anniversary of Frac which got a lot of people excited to pitch in and help make a great new issue Frac 72 because it's marked our 40th anniversary we all wanted to make something very special so we the initial idea was to go back to the Netherlands to release the magazine there again as a hard copy where we released the first hard copy 24 years before but we got enough funding and we got enough community support to then be able to coordinate a release at three different conferences at the same time which was in Netherlands and at Defcon in Las Vegas and at Hope in New York City and then very smaller conferences all around the world so that was that was beautiful how the community came together and everybody chipped in some dollars and helped us the one that I have actually has a Defcon special edition written on the covers so were there multiple covers yes we have three different covers actually four one of them is gonna be released later this year I like to add something there when teams that says there are four covers three that are already released and one of them that will be released at the end of the year it's because we're going to release the PDF online for everybody to to print it at home or print it on a professional print shop and get a chip to their home address so frack issue 72 was released at Defcon in 2025 and I was there to get a copy of it yeah this year we turned it up at notch this year we didn't show up with 500 copies we turned up with close to a thousand copies at Defcon most if not all articles of frack are simply text files there are no visuals or graphics at all well I should say you could see some ask you are there but that's just still text in the shape of a picture but this 40th anniversary man is it pop every page has a graphic on it and it's really cool it feels like a high-quality magazine at this point and it's bulky and has a ton of articles in it yeah so we got the opportunity to have the wonderful people at the page from page dot which is another magazine as well to do the graphics for us I mean as you can as you know because you saw it already it just mind blowing at the quality is so so good and I remember when I got the confirmation that they would do it I was so relieved that I didn't have to do it myself because the one I mean I know it's hard for me because I'm not an expert on this and second like I would never be able to mesh this quality or nobody at least that it's in the current staff and they just like it's just incredible and I think like frack never looked that good yeah it looks great yeah you it feels like you're coming coming of age but you've 40 years later and it's like look and great I like that that makes me excited about the future um getting it getting you said 8,000 copies to defcon yeah we had it I think around 15,000 copies spread amongst those three conferences yeah I mean uh gosh how much does that even weigh how do you even get that to defcon it's part of the problem as well um first to solve these issues we tried to find like local printers right and it is it is very very challenging because the transportation is very costly so we found a Vegas printer and I think the for defcon that was 10 tons or something 10 tons paper wow yeah yeah so the logistical issue is is that you don't only have to deliver it by truck to defcon you also need manpower on the ground to yeah hand carry 10 tons from the loading bay to the registration desk so all these little details we had to learn and figure out it was great to see frack all over the place at defcon this year people were showing me how excited they were when they got their copy some got it signed by the frack staff some had me sign it for some reason it was a wonderful time but what surprised me is that this is such a high quality magazine but then thousands of them were given out to everyone just for free frack is for the community always it's always free so somebody tries to sell you a frack you know that is not from us do you so you're never going to charge for these things we're never going to charge no no it's so cool having you're welcome to help us in any way right to the communities there for this that people can help us with like article reviews with art as well and they people did which is very very nice to see like this years there's a lot of people involved you know the artist that draw the time the covers for example as well so there's several ways that people can help us make this happen and and we do it for them and they do it for for the communities for well it's a impressive that you're able to make it happen and and have such a high quality print print magazine here I mean this thing is like a hundred pages long it needs to be said that of course these things cost money to print the printer still wants to be paid he doesn't do a favor for frack and so the the death comprint in its own was about 55 thousand US dollars so this is still money that we had to raise from the community but good thing is that many of our friends who who were doing frack with us in the year 2000 in 2001 and who were reading frack with us and who were writing articles for us now 24 years later they have all made their fortunes they're running big companies some of them are traded on the stock exchange but these people came back to us and they were happy to support us financially and and help us with this immense cost magazine that launched 10,000 cybersecurity careers on exactly well so that's where we're at today 40th anniversary we'll congrats on the on a 40 years of running a running a thing or keep it going and it's so fascinating that's community driven almost like a dread pirate Roberts right he's his name lives on but it's not always the same person that lives on right and so frack continues to live on because the community keeps it going and the community is as strong as ever now and I think it's gonna grow even further yeah tell us about the future yeah so I think we really want to keep the community growing we want to get a little bit better so every time we do a release we learn a lot about everything logistics and article reviewing and you know project management and other things so we're not experts on this we also like have you know our day jobs and other things so we're learning as we go as well and the community I think we want to grow and have like more people involved to help us we have a lot of people that sometimes they say yeah I don't have time to write an article this year or something like this but you know they do have spare time to like help with the article reviews so for example this is already like a very big I think in the future we want to get more people involved like if you want to to to say like in a very brief way we want like to be accessible okay so I got a physical copy but that's just because I happen to be at the right time and right places there a way to get a physical copy by ordering it yes like last year we made it available for self-print at cost obviously so we don't profit and of course you can print anywhere you want we have just a recommended printer whatever it doesn't really matter because we release the full high quality PDF as well so you can print and edit if you want to your own local print shop and this year is going to be it's the same Frank is currently looking for new articles for the upcoming issue if you've got a new hacking technique or a thinkative researching a specific technology or protocol breach out to the frack staff with your draft or even just an idea they are very helpful at giving you feedback to help you draft a great article even if your English is not very good they can help co-author the article with you and of course you can still read every issue of frack free of charge at frack.org here's to another 40 years of an awesome hacker magazine a big thank you to skyper and TMZ for coming on the show and sharing the history and stories of frack it really is looking better than ever and I can't wait to see what they make next in the show notes you'll find links to where you can order a physical copy of issue 72 or just download the PDF and print it at home the show is made by me the packet tickler jack reciter editing by the control all delight Tristan ledger mixing by proximity sound and our theme music is by the mysterious brake master cylinder I named my dog redgex because nobody understands them not even me this is darken a diaries"
+}
