@@ -1,6 +1,6 @@
 # P10 — Podcast Engagement Risk Scorer
 
-An end-to-end ML pipeline that scores podcast episodes for **engagement risk** — identifying episodes whose opening 8 minutes show content-quality signals associated with listener abandonment.
+An end-to-end ML pipeline that scores podcast episodes for **engagement risk** - identifying episodes whose opening 8 minutes show content-quality signals associated with listener abandonment.
 
 Built as a portfolio project demonstrating production-grade ML engineering: multi-modal feature extraction, rigorous label design, cross-format generalization evaluation, and a full test suite.
 
@@ -11,7 +11,7 @@ Built as a portfolio project demonstrating production-grade ML engineering: mult
 | Layer | Component | Description |
 |-------|-----------|-------------|
 | 1 | Data Acquisition | RSS ingestion, stratified episode selection (150 episodes, 7 shows), resumable audio download |
-| 2 | Transcription | faster-whisper (base, int8 CTranslate2) — ~4–5x CPU speedup over vanilla Whisper |
+| 2 | Transcription | faster-whisper (base, int8 CTranslate2) - ~4–5x CPU speedup over vanilla Whisper |
 | 3 | Feature Extraction | Dual-modality: text (WPM trajectory, sentiment, topic coherence) + audio (RMS energy, pitch, silence ratio) |
 | 4 | Modeling | XGBoost with 5-fold GroupKFold by show_id, OOF ensemble blending, SHAP explainability |
 | 5 | GenAI Summarization | Claude (claude-sonnet-4-6) transcript summarization — **v2.0 roadmap** |
@@ -56,6 +56,7 @@ The model generalises well within similar format clusters (0.75+ AUC within-form
 - **Audio:** downloaded directly from RSS feed URLs; actual durations verified via librosa
 - **Transcripts:** faster-whisper base model, int8 quantized, CPU inference (~7hrs total runtime)
 - **No proprietary data** — all sources are publicly available via RSS
+- **Reproducible:** `data/raw/metadata/selected_episodes.csv` (committed to this repo) contains the exact 150 episode audio URLs used. Running `python src/ingestion/audio_downloader.py` after cloning will re-download the exact same episodes.
 
 ---
 
